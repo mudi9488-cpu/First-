@@ -1,0 +1,513 @@
+<template>
+  <style>
+    @font-face { font-family: 'Lilita'; src: url('assets/LilitaOne-Regular.ttf') format('truetype'); }
+    #root { position:absolute; inset:0; }
+    .wd { position:absolute; left:40px; right:40px; top:1290px; text-align:center; overflow:visible; }
+    .wd span { display:inline-block; font-family:'Lilita',sans-serif; font-size:100px; line-height:1; color:#E8FF3A;
+      -webkit-text-stroke:18px #000; paint-order:stroke fill; text-shadow:0 7px 0 #000, 0 0 24px rgba(0,0,0,0.45); }
+    .wd.big span { font-size:122px; }
+    .wd.sK span { color:#5CE1FF; } .wd.sM span { color:#FF7AB8; }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <div id="wd0" class="clip wd sT" data-start="0.13" data-duration="0.14" data-track-index="1"><span>In</span></div>
+    <div id="wd1" class="clip wd sT" data-start="0.27" data-duration="0.18" data-track-index="1"><span>this</span></div>
+    <div id="wd2" class="clip wd sT" data-start="0.45" data-duration="0.5" data-track-index="1"><span>town</span></div>
+    <div id="wd3" class="clip wd sT" data-start="0.95" data-duration="0.12" data-track-index="1"><span>if</span></div>
+    <div id="wd4" class="clip wd sT" data-start="1.07" data-duration="0.1" data-track-index="1"><span>an</span></div>
+    <div id="wd5" class="clip wd sT" data-start="1.17" data-duration="0.32" data-track-index="1"><span>unknown</span></div>
+    <div id="wd6" class="clip wd sT" data-start="1.49" data-duration="0.36" data-track-index="1"><span>number</span></div>
+    <div id="wd7" class="clip wd sT" data-start="1.85" data-duration="0.3" data-track-index="1"><span>texts</span></div>
+    <div id="wd8" class="clip wd sT" data-start="2.15" data-duration="0.22" data-track-index="1"><span>you</span></div>
+    <div id="wd9" class="clip wd sT" data-start="2.37" data-duration="0.1" data-track-index="1"><span>a</span></div>
+    <div id="wd10" class="clip wd sT" data-start="2.47" data-duration="0.58" data-track-index="1"><span>rule</span></div>
+    <div id="wd11" class="clip wd sT" data-start="3.05" data-duration="0.14" data-track-index="1"><span>you</span></div>
+    <div id="wd12" class="clip wd sT" data-start="3.19" data-duration="0.34" data-track-index="1"><span>follow</span></div>
+    <div id="wd13" class="clip wd sT" data-start="3.53" data-duration="0.69" data-track-index="1"><span>it</span></div>
+    <div id="wd14" class="clip wd sT" data-start="4.28" data-duration="0.3" data-track-index="1"><span>Mr</span></div>
+    <div id="wd15" class="clip wd sT" data-start="4.58" data-duration="0.16" data-track-index="1"><span>Henderson</span></div>
+    <div id="wd16" class="clip wd sT" data-start="4.74" data-duration="0.72" data-track-index="1"><span>didn't</span></div>
+    <div id="wd17" class="clip wd sT" data-start="5.46" data-duration="0.2" data-track-index="1"><span>Now</span></div>
+    <div id="wd18" class="clip wd sT" data-start="5.66" data-duration="0.18" data-track-index="1"><span>he</span></div>
+    <div id="wd19" class="clip wd sT" data-start="5.84" data-duration="0.12" data-track-index="1"><span>can</span></div>
+    <div id="wd20" class="clip wd sT" data-start="5.96" data-duration="0.18" data-track-index="1"><span>only</span></div>
+    <div id="wd21" class="clip wd sT" data-start="6.14" data-duration="0.2" data-track-index="1"><span>walk</span></div>
+    <div id="wd22" class="clip wd sT" data-start="6.34" data-duration="0.91" data-track-index="1"><span>backwards</span></div>
+    <div id="wd23" class="clip wd sT" data-start="7.31" data-duration="0.36" data-track-index="1"><span>Mrs</span></div>
+    <div id="wd24" class="clip wd sT" data-start="7.67" data-duration="0.22" data-track-index="1"><span>Patel</span></div>
+    <div id="wd25" class="clip wd sT" data-start="7.89" data-duration="0.24" data-track-index="1"><span>ignored</span></div>
+    <div id="wd26" class="clip wd sT" data-start="8.13" data-duration="0.3" data-track-index="1"><span>one</span></div>
+    <div id="wd27" class="clip wd sT" data-start="8.43" data-duration="0.5" data-track-index="1"><span>too</span></div>
+    <div id="wd28" class="clip wd sT" data-start="8.93" data-duration="0.18" data-track-index="1"><span>Now</span></div>
+    <div id="wd29" class="clip wd sT" data-start="9.11" data-duration="0.2" data-track-index="1"><span>her</span></div>
+    <div id="wd30" class="clip wd sT" data-start="9.31" data-duration="0.3" data-track-index="1"><span>dog</span></div>
+    <div id="wd31" class="clip wd sT" data-start="9.61" data-duration="0.24" data-track-index="1"><span>is</span></div>
+    <div id="wd32" class="clip wd sT" data-start="9.85" data-duration="0.14" data-track-index="1"><span>the</span></div>
+    <div id="wd33" class="clip wd sT" data-start="9.99" data-duration="0.67" data-track-index="1"><span>mayor</span></div>
+    <div id="wd34" class="clip wd sT" data-start="10.72" data-duration="0.24" data-track-index="1"><span>Nobody</span></div>
+    <div id="wd35" class="clip wd sT" data-start="10.96" data-duration="0.36" data-track-index="1"><span>knows</span></div>
+    <div id="wd36" class="clip wd sT" data-start="11.32" data-duration="0.22" data-track-index="1"><span>who</span></div>
+    <div id="wd37" class="clip wd sT" data-start="11.54" data-duration="0.28" data-track-index="1"><span>sends</span></div>
+    <div id="wd38" class="clip wd sT" data-start="11.82" data-duration="0.71" data-track-index="1"><span>them</span></div>
+    <div id="wd39" class="clip wd sT" data-start="12.59" data-duration="0.12" data-track-index="1"><span>And</span></div>
+    <div id="wd40" class="clip wd sT" data-start="12.71" data-duration="0.82" data-track-index="1"><span>tonight</span></div>
+    <div id="wd41" class="clip wd sT" data-start="13.53" data-duration="0.1" data-track-index="1"><span>at</span></div>
+    <div id="wd42" class="clip wd sT" data-start="13.63" data-duration="0.48" data-track-index="1"><span>Kevin's</span></div>
+    <div id="wd43" class="clip wd sT" data-start="14.11" data-duration="0.89" data-track-index="1"><span>sleepover</span></div>
+    <div id="wd44" class="clip wd sT" data-start="15.03" data-duration="0.14" data-track-index="1"><span>my</span></div>
+    <div id="wd45" class="clip wd sT" data-start="15.17" data-duration="0.3" data-track-index="1"><span>phone</span></div>
+    <div id="wd46" class="clip wd sT" data-start="15.47" data-duration="1.05" data-track-index="1"><span>buzzed</span></div>
+    <div id="wd47" class="clip wd sK" data-start="18.77" data-duration="0.66" data-track-index="1"><span>Bro</span></div>
+    <div id="wd48" class="clip wd sK" data-start="19.43" data-duration="0.3" data-track-index="1"><span>who's</span></div>
+    <div id="wd49" class="clip wd sK" data-start="19.73" data-duration="0.32" data-track-index="1"><span>texting</span></div>
+    <div id="wd50" class="clip wd sK" data-start="20.05" data-duration="0.24" data-track-index="1"><span>you</span></div>
+    <div id="wd51" class="clip wd sK" data-start="20.29" data-duration="0.1" data-track-index="1"><span>at</span></div>
+    <div id="wd52" class="clip wd sK" data-start="20.39" data-duration="0.83" data-track-index="1"><span>midnight</span></div>
+    <div id="wd53" class="clip wd sT" data-start="21.23" data-duration="0.48" data-track-index="1"><span>Kevin</span></div>
+    <div id="wd54" class="clip wd sT" data-start="21.71" data-duration="0.24" data-track-index="1"><span>Where's</span></div>
+    <div id="wd55" class="clip wd sT" data-start="21.95" data-duration="0.1" data-track-index="1"><span>your</span></div>
+    <div id="wd56" class="clip wd sT" data-start="22.05" data-duration="0.16" data-track-index="1"><span>mom</span></div>
+    <div id="wd57" class="clip wd sT" data-start="22.21" data-duration="0.2" data-track-index="1"><span>right</span></div>
+    <div id="wd58" class="clip wd sT" data-start="22.41" data-duration="0.65" data-track-index="1"><span>now</span></div>
+    <div id="wd59" class="clip wd sK" data-start="23.06" data-duration="0.3" data-track-index="1"><span>Night</span></div>
+    <div id="wd60" class="clip wd sK" data-start="23.36" data-duration="0.16" data-track-index="1"><span>shift</span></div>
+    <div id="wd61" class="clip wd sK" data-start="23.52" data-duration="0.18" data-track-index="1"><span>at</span></div>
+    <div id="wd62" class="clip wd sK" data-start="23.7" data-duration="0.1" data-track-index="1"><span>the</span></div>
+    <div id="wd63" class="clip wd sK" data-start="23.8" data-duration="0.84" data-track-index="1"><span>hospital</span></div>
+    <div id="wd64" class="clip wd sK" data-start="24.64" data-duration="0.2" data-track-index="1"><span>She's</span></div>
+    <div id="wd65" class="clip wd sK" data-start="24.84" data-duration="0.1" data-track-index="1"><span>not</span></div>
+    <div id="wd66" class="clip wd sK" data-start="24.94" data-duration="0.2" data-track-index="1"><span>home</span></div>
+    <div id="wd67" class="clip wd sK" data-start="25.14" data-duration="0.14" data-track-index="1"><span>till</span></div>
+    <div id="wd68" class="clip wd sK" data-start="25.28" data-duration="0.76" data-track-index="1"><span>six</span></div>
+    <div id="wd69" class="clip wd sK" data-start="26.04" data-duration="0.65" data-track-index="1"><span>Why</span></div>
+    <div id="wd70" class="clip wd sT" data-start="26.7" data-duration="0.14" data-track-index="1"><span>Read</span></div>
+    <div id="wd71" class="clip wd sT" data-start="26.84" data-duration="0.75" data-track-index="1"><span>this</span></div>
+    <div id="wd72" class="clip wd sK" data-start="27.6" data-duration="0.34" data-track-index="1"><span>Don't</span></div>
+    <div id="wd73" class="clip wd sK" data-start="27.94" data-duration="0.18" data-track-index="1"><span>let</span></div>
+    <div id="wd74" class="clip wd sK" data-start="28.12" data-duration="0.2" data-track-index="1"><span>him</span></div>
+    <div id="wd75" class="clip wd sK" data-start="28.32" data-duration="0.32" data-track-index="1"><span>open</span></div>
+    <div id="wd76" class="clip wd sK" data-start="28.64" data-duration="0.2" data-track-index="1"><span>the</span></div>
+    <div id="wd77" class="clip wd sK" data-start="28.84" data-duration="0.81" data-track-index="1"><span>door</span></div>
+    <div id="wd78" class="clip wd sK" data-start="29.84" data-duration="0.26" data-track-index="1"><span>How</span></div>
+    <div id="wd79" class="clip wd sK" data-start="30.1" data-duration="0.08" data-track-index="1"><span>do</span></div>
+    <div id="wd80" class="clip wd sK" data-start="30.18" data-duration="0.12" data-track-index="1"><span>they</span></div>
+    <div id="wd81" class="clip wd sK" data-start="30.3" data-duration="0.24" data-track-index="1"><span>know</span></div>
+    <div id="wd82" class="clip wd sK" data-start="30.54" data-duration="0.26" data-track-index="1"><span>about</span></div>
+    <div id="wd83" class="clip wd sK" data-start="30.8" data-duration="0.69" data-track-index="1"><span>me</span></div>
+    <div id="wd84" class="clip wd sM" data-start="32.74" data-duration="0.95" data-track-index="1"><span>Kevin</span></div>
+    <div id="wd85" class="clip wd sM" data-start="33.7" data-duration="0.89" data-track-index="1"><span>Sweetie</span></div>
+    <div id="wd86" class="clip wd sM" data-start="34.62" data-duration="0.18" data-track-index="1"><span>it's</span></div>
+    <div id="wd87" class="clip wd sM" data-start="34.8" data-duration="0.76" data-track-index="1"><span>Mom</span></div>
+    <div id="wd88" class="clip wd sM" data-start="35.56" data-duration="0.22" data-track-index="1"><span>I</span></div>
+    <div id="wd89" class="clip wd sM" data-start="35.78" data-duration="0.2" data-track-index="1"><span>forgot</span></div>
+    <div id="wd90" class="clip wd sM" data-start="35.98" data-duration="0.22" data-track-index="1"><span>my</span></div>
+    <div id="wd91" class="clip wd sM" data-start="36.2" data-duration="0.85" data-track-index="1"><span>keys</span></div>
+    <div id="wd92" class="clip wd sT" data-start="37.16" data-duration="0.14" data-track-index="1"><span>I</span></div>
+    <div id="wd93" class="clip wd sT" data-start="37.3" data-duration="0.14" data-track-index="1"><span>thought</span></div>
+    <div id="wd94" class="clip wd sT" data-start="37.44" data-duration="0.14" data-track-index="1"><span>she</span></div>
+    <div id="wd95" class="clip wd sT" data-start="37.58" data-duration="0.12" data-track-index="1"><span>was</span></div>
+    <div id="wd96" class="clip wd sT" data-start="37.7" data-duration="0.1" data-track-index="1"><span>at</span></div>
+    <div id="wd97" class="clip wd sT" data-start="37.8" data-duration="0.16" data-track-index="1"><span>work</span></div>
+    <div id="wd98" class="clip wd sT" data-start="37.96" data-duration="0.18" data-track-index="1"><span>till</span></div>
+    <div id="wd99" class="clip wd sT" data-start="38.14" data-duration="0.79" data-track-index="1"><span>six</span></div>
+    <div id="wd100" class="clip wd sK" data-start="38.94" data-duration="0.36" data-track-index="1"><span>Maybe</span></div>
+    <div id="wd101" class="clip wd sK" data-start="39.3" data-duration="0.16" data-track-index="1"><span>she</span></div>
+    <div id="wd102" class="clip wd sK" data-start="39.46" data-duration="0.18" data-track-index="1"><span>came</span></div>
+    <div id="wd103" class="clip wd sK" data-start="39.64" data-duration="0.18" data-track-index="1"><span>home</span></div>
+    <div id="wd104" class="clip wd sK" data-start="39.82" data-duration="0.62" data-track-index="1"><span>early</span></div>
+    <div id="wd105" class="clip wd sK" data-start="40.44" data-duration="0.16" data-track-index="1"><span>I'm</span></div>
+    <div id="wd106" class="clip wd sK" data-start="40.6" data-duration="0.22" data-track-index="1"><span>opening</span></div>
+    <div id="wd107" class="clip wd sK" data-start="40.82" data-duration="0.62" data-track-index="1"><span>it</span></div>
+    <div id="wd108" class="clip wd sT" data-start="41.44" data-duration="0.42" data-track-index="1"><span>Wait</span></div>
+    <div id="wd109" class="clip wd sT" data-start="41.86" data-duration="0.08" data-track-index="1"><span>Look</span></div>
+    <div id="wd110" class="clip wd sT" data-start="41.94" data-duration="0.18" data-track-index="1"><span>through</span></div>
+    <div id="wd111" class="clip wd sT" data-start="42.12" data-duration="0.1" data-track-index="1"><span>the</span></div>
+    <div id="wd112" class="clip wd sT" data-start="42.22" data-duration="0.32" data-track-index="1"><span>peephole</span></div>
+    <div id="wd113" class="clip wd sT" data-start="42.54" data-duration="0.77" data-track-index="1"><span>first</span></div>
+    <div id="wd114" class="clip wd sK" data-start="44.02" data-duration="0.34" data-track-index="1"><span>She's</span></div>
+    <div id="wd115" class="clip wd sK" data-start="44.36" data-duration="0.85" data-track-index="1"><span>smiling</span></div>
+    <div id="wd116" class="clip wd sK" data-start="45.32" data-duration="0.22" data-track-index="1"><span>Why</span></div>
+    <div id="wd117" class="clip wd sK" data-start="45.54" data-duration="0.12" data-track-index="1"><span>is</span></div>
+    <div id="wd118" class="clip wd sK" data-start="45.66" data-duration="0.12" data-track-index="1"><span>she</span></div>
+    <div id="wd119" class="clip wd sK" data-start="45.78" data-duration="0.44" data-track-index="1"><span>smiling</span></div>
+    <div id="wd120" class="clip wd sK" data-start="46.22" data-duration="0.26" data-track-index="1"><span>like</span></div>
+    <div id="wd121" class="clip wd sK" data-start="46.48" data-duration="0.69" data-track-index="1"><span>that</span></div>
+    <div id="wd122" class="clip wd sM" data-start="47.23" data-duration="0.3" data-track-index="1"><span>Open</span></div>
+    <div id="wd123" class="clip wd sM" data-start="47.53" data-duration="0.2" data-track-index="1"><span>the</span></div>
+    <div id="wd124" class="clip wd sM" data-start="47.73" data-duration="0.34" data-track-index="1"><span>door</span></div>
+    <div id="wd125" class="clip wd sM" data-start="48.07" data-duration="0.73" data-track-index="1"><span>sweetie</span></div>
+    <div id="wd126" class="clip wd sM" data-start="48.87" data-duration="0.22" data-track-index="1"><span>It's</span></div>
+    <div id="wd127" class="clip wd sM" data-start="49.09" data-duration="0.26" data-track-index="1"><span>cold</span></div>
+    <div id="wd128" class="clip wd sM" data-start="49.35" data-duration="0.24" data-track-index="1"><span>out</span></div>
+    <div id="wd129" class="clip wd sM" data-start="49.59" data-duration="0.77" data-track-index="1"><span>here</span></div>
+    <div id="wd130" class="clip wd sT" data-start="50.37" data-duration="0.2" data-track-index="1"><span>Ask</span></div>
+    <div id="wd131" class="clip wd sT" data-start="50.57" data-duration="0.12" data-track-index="1"><span>her</span></div>
+    <div id="wd132" class="clip wd sT" data-start="50.69" data-duration="0.22" data-track-index="1"><span>something</span></div>
+    <div id="wd133" class="clip wd sT" data-start="50.91" data-duration="0.34" data-track-index="1"><span>only</span></div>
+    <div id="wd134" class="clip wd sT" data-start="51.25" data-duration="0.24" data-track-index="1"><span>your</span></div>
+    <div id="wd135" class="clip wd sT" data-start="51.49" data-duration="0.22" data-track-index="1"><span>real</span></div>
+    <div id="wd136" class="clip wd sT" data-start="51.71" data-duration="0.22" data-track-index="1"><span>mom</span></div>
+    <div id="wd137" class="clip wd sT" data-start="51.93" data-duration="0.18" data-track-index="1"><span>would</span></div>
+    <div id="wd138" class="clip wd sT" data-start="52.11" data-duration="0.69" data-track-index="1"><span>know</span></div>
+    <div id="wd139" class="clip wd sK" data-start="52.81" data-duration="0.72" data-track-index="1"><span>Mom</span></div>
+    <div id="wd140" class="clip wd sK" data-start="53.53" data-duration="0.4" data-track-index="1"><span>what's</span></div>
+    <div id="wd141" class="clip wd sK" data-start="53.93" data-duration="0.1" data-track-index="1"><span>my</span></div>
+    <div id="wd142" class="clip wd sK" data-start="54.03" data-duration="0.34" data-track-index="1"><span>dog's</span></div>
+    <div id="wd143" class="clip wd sK" data-start="54.37" data-duration="0.61" data-track-index="1"><span>name</span></div>
+    <div id="wd144" class="clip wd sM" data-start="56.19" data-duration="0.38" data-track-index="1"><span>Just</span></div>
+    <div id="wd145" class="clip wd sM" data-start="56.57" data-duration="0.82" data-track-index="1"><span>open</span></div>
+    <div id="wd146" class="clip wd sM" data-start="57.39" data-duration="0.2" data-track-index="1"><span>the</span></div>
+    <div id="wd147" class="clip wd sM" data-start="57.59" data-duration="0.6" data-track-index="1"><span>door</span></div>
+    <div id="wd148" class="clip wd sM" data-start="58.19" data-duration="1.03" data-track-index="1"><span>sweetie</span></div>
+    <div id="wd149" class="clip wd sK" data-start="59.33" data-duration="0.12" data-track-index="1"><span>She</span></div>
+    <div id="wd150" class="clip wd sK" data-start="59.45" data-duration="0.22" data-track-index="1"><span>didn't</span></div>
+    <div id="wd151" class="clip wd sK" data-start="59.67" data-duration="0.64" data-track-index="1"><span>answer</span></div>
+    <div id="wd152" class="clip wd sK" data-start="60.31" data-duration="0.44" data-track-index="1"><span>Bro</span></div>
+    <div id="wd153" class="clip wd sK" data-start="60.75" data-duration="0.18" data-track-index="1"><span>she</span></div>
+    <div id="wd154" class="clip wd sK" data-start="60.93" data-duration="0.2" data-track-index="1"><span>didn't</span></div>
+    <div id="wd155" class="clip wd sK" data-start="61.13" data-duration="0.81" data-track-index="1"><span>answer</span></div>
+    <div id="wd156" class="clip wd sT" data-start="61.94" data-duration="0.2" data-track-index="1"><span>Call</span></div>
+    <div id="wd157" class="clip wd sT" data-start="62.14" data-duration="0.36" data-track-index="1"><span>her</span></div>
+    <div id="wd158" class="clip wd sT" data-start="62.5" data-duration="0.12" data-track-index="1"><span>Call</span></div>
+    <div id="wd159" class="clip wd sT" data-start="62.62" data-duration="0.16" data-track-index="1"><span>your</span></div>
+    <div id="wd160" class="clip wd sT" data-start="62.78" data-duration="0.38" data-track-index="1"><span>mom</span></div>
+    <div id="wd161" class="clip wd sT" data-start="63.16" data-duration="0.18" data-track-index="1"><span>Right</span></div>
+    <div id="wd162" class="clip wd sT" data-start="63.34" data-duration="0.73" data-track-index="1"><span>now</span></div>
+    <div id="wd163" class="clip wd sM" data-start="65.98" data-duration="0.72" data-track-index="1"><span>Kevin</span></div>
+    <div id="wd164" class="clip wd sM" data-start="66.7" data-duration="0.46" data-track-index="1"><span>Honey</span></div>
+    <div id="wd165" class="clip wd sM" data-start="67.16" data-duration="0.14" data-track-index="1"><span>I'm</span></div>
+    <div id="wd166" class="clip wd sM" data-start="67.3" data-duration="0.2" data-track-index="1"><span>still</span></div>
+    <div id="wd167" class="clip wd sM" data-start="67.5" data-duration="0.14" data-track-index="1"><span>at</span></div>
+    <div id="wd168" class="clip wd sM" data-start="67.64" data-duration="0.72" data-track-index="1"><span>work</span></div>
+    <div id="wd169" class="clip wd sM" data-start="68.36" data-duration="0.12" data-track-index="1"><span>Is</span></div>
+    <div id="wd170" class="clip wd sM" data-start="68.48" data-duration="0.24" data-track-index="1"><span>everything</span></div>
+    <div id="wd171" class="clip wd sM" data-start="68.72" data-duration="0.75" data-track-index="1"><span>okay</span></div>
+    <div id="wd172" class="clip wd sK" data-start="70.68" data-duration="0.22" data-track-index="1"><span>Then</span></div>
+    <div id="wd173" class="clip wd sK" data-start="70.9" data-duration="0.28" data-track-index="1"><span>who</span></div>
+    <div id="wd174" class="clip wd sK" data-start="71.18" data-duration="0.16" data-track-index="1"><span>is</span></div>
+    <div id="wd175" class="clip wd sK" data-start="71.34" data-duration="0.14" data-track-index="1"><span>at</span></div>
+    <div id="wd176" class="clip wd sK" data-start="71.48" data-duration="0.1" data-track-index="1"><span>the</span></div>
+    <div id="wd177" class="clip wd sK" data-start="71.58" data-duration="0.85" data-track-index="1"><span>door</span></div>
+    <div id="wd178" class="clip wd sK" data-start="74.74" data-duration="0.26" data-track-index="1"><span>I'm</span></div>
+    <div id="wd179" class="clip wd sK" data-start="75" data-duration="0.18" data-track-index="1"><span>not</span></div>
+    <div id="wd180" class="clip wd sK" data-start="75.18" data-duration="0.34" data-track-index="1"><span>hiding</span></div>
+    <div id="wd181" class="clip wd sK" data-start="75.52" data-duration="0.16" data-track-index="1"><span>in</span></div>
+    <div id="wd182" class="clip wd sK" data-start="75.68" data-duration="0.14" data-track-index="1"><span>a</span></div>
+    <div id="wd183" class="clip wd sK" data-start="75.82" data-duration="0.7" data-track-index="1"><span>closet</span></div>
+    <div id="wd184" class="clip wd sT" data-start="76.52" data-duration="0.62" data-track-index="1"><span>Kevin</span></div>
+    <div id="wd185" class="clip wd sT" data-start="77.14" data-duration="0.7" data-track-index="1"><span>Closet</span></div>
+    <div id="wd186" class="clip wd sT" data-start="77.84" data-duration="0.79" data-track-index="1"><span>Now</span></div>
+    <div id="wd187" class="clip wd sM" data-start="80.14" data-duration="0.81" data-track-index="1"><span>Kevin</span></div>
+    <div id="wd188" class="clip wd sM" data-start="81.08" data-duration="0.26" data-track-index="1"><span>I</span></div>
+    <div id="wd189" class="clip wd sM" data-start="81.34" data-duration="0.22" data-track-index="1"><span>know</span></div>
+    <div id="wd190" class="clip wd sM" data-start="81.56" data-duration="0.24" data-track-index="1"><span>you're</span></div>
+    <div id="wd191" class="clip wd sM" data-start="81.8" data-duration="0.77" data-track-index="1"><span>home</span></div>
+    <div id="wd192" class="clip wd sK" data-start="85.68" data-duration="0.69" data-track-index="1"><span>Okay</span></div>
+    <div id="wd193" class="clip wd sK" data-start="86.46" data-duration="0.34" data-track-index="1"><span>Closets</span></div>
+    <div id="wd194" class="clip wd sK" data-start="86.8" data-duration="0.14" data-track-index="1"><span>are</span></div>
+    <div id="wd195" class="clip wd sK" data-start="86.94" data-duration="0.75" data-track-index="1"><span>safe</span></div>
+    <div id="wd196" class="clip wd sK" data-start="87.74" data-duration="0.24" data-track-index="1"><span>Closets</span></div>
+    <div id="wd197" class="clip wd sK" data-start="87.98" data-duration="0.16" data-track-index="1"><span>are</span></div>
+    <div id="wd198" class="clip wd sK" data-start="88.14" data-duration="0.62" data-track-index="1"><span>good</span></div>
+    <div id="wd199" class="clip wd sT" data-start="88.76" data-duration="0.22" data-track-index="1"><span>Who</span></div>
+    <div id="wd200" class="clip wd sT" data-start="88.98" data-duration="0.18" data-track-index="1"><span>is</span></div>
+    <div id="wd201" class="clip wd sT" data-start="89.16" data-duration="0.3" data-track-index="1"><span>sending</span></div>
+    <div id="wd202" class="clip wd sT" data-start="89.46" data-duration="0.85" data-track-index="1"><span>these</span></div>
+    <div id="wd203" class="clip wd sT" data-start="90.97" data-duration="0.92" data-track-index="1"><span>Kevin</span></div>
+    <div id="wd204" class="clip wd sT" data-start="91.89" data-duration="0.2" data-track-index="1"><span>why</span></div>
+    <div id="wd205" class="clip wd sT" data-start="92.09" data-duration="0.16" data-track-index="1"><span>does</span></div>
+    <div id="wd206" class="clip wd sT" data-start="92.25" data-duration="0.14" data-track-index="1"><span>your</span></div>
+    <div id="wd207" class="clip wd sT" data-start="92.39" data-duration="0.28" data-track-index="1"><span>phone</span></div>
+    <div id="wd208" class="clip wd sT" data-start="92.67" data-duration="0.24" data-track-index="1"><span>say</span></div>
+    <div id="wd209" class="clip wd sT" data-start="92.91" data-duration="0.84" data-track-index="1"><span>sent</span></div>
+    <div id="wd210" class="clip wd sK" data-start="93.75" data-duration="1.21" data-track-index="1"><span>Bro</span></div>
+    <div id="wd211" class="clip wd sK" data-start="95.05" data-duration="0.2" data-track-index="1"><span>I</span></div>
+    <div id="wd212" class="clip wd sK" data-start="95.25" data-duration="0.14" data-track-index="1"><span>can</span></div>
+    <div id="wd213" class="clip wd sK" data-start="95.39" data-duration="0.91" data-track-index="1"><span>explain</span></div>
+    <div id="wd214" class="clip wd sK" data-start="96.31" data-duration="0.18" data-track-index="1"><span>It</span></div>
+    <div id="wd215" class="clip wd sK" data-start="96.49" data-duration="0.16" data-track-index="1"><span>was</span></div>
+    <div id="wd216" class="clip wd sK" data-start="96.65" data-duration="0.69" data-track-index="1"><span>me</span></div>
+    <div id="wd217" class="clip wd sK" data-start="97.37" data-duration="0.16" data-track-index="1"><span>I</span></div>
+    <div id="wd218" class="clip wd sK" data-start="97.53" data-duration="0.18" data-track-index="1"><span>sent</span></div>
+    <div id="wd219" class="clip wd sK" data-start="97.71" data-duration="0.16" data-track-index="1"><span>the</span></div>
+    <div id="wd220" class="clip wd sK" data-start="97.87" data-duration="0.66" data-track-index="1"><span>rules</span></div>
+    <div id="wd221" class="clip wd sK" data-start="98.53" data-duration="0.24" data-track-index="1"><span>All</span></div>
+    <div id="wd222" class="clip wd sK" data-start="98.77" data-duration="0.14" data-track-index="1"><span>of</span></div>
+    <div id="wd223" class="clip wd sK" data-start="98.91" data-duration="0.65" data-track-index="1"><span>them</span></div>
+    <div id="wd224" class="clip wd sK" data-start="99.62" data-duration="0.32" data-track-index="1"><span>Because</span></div>
+    <div id="wd225" class="clip wd sK" data-start="99.94" data-duration="0.28" data-track-index="1"><span>she's</span></div>
+    <div id="wd226" class="clip wd sK" data-start="100.22" data-duration="0.16" data-track-index="1"><span>not</span></div>
+    <div id="wd227" class="clip wd sK" data-start="100.38" data-duration="0.28" data-track-index="1"><span>here</span></div>
+    <div id="wd228" class="clip wd sK" data-start="100.66" data-duration="0.22" data-track-index="1"><span>for</span></div>
+    <div id="wd229" class="clip wd sK" data-start="100.88" data-duration="0.69" data-track-index="1"><span>me</span></div>
+    <div id="wd230" class="clip wd sK" data-start="101.68" data-duration="0.32" data-track-index="1"><span>She's</span></div>
+    <div id="wd231" class="clip wd sK" data-start="102" data-duration="0.18" data-track-index="1"><span>here</span></div>
+    <div id="wd232" class="clip wd sK" data-start="102.18" data-duration="0.22" data-track-index="1"><span>for</span></div>
+    <div id="wd233" class="clip wd sK" data-start="102.4" data-duration="0.77" data-track-index="1"><span>you</span></div>
+    <div id="wd234" class="clip wd sT" data-start="103.88" data-duration="0.24" data-track-index="1"><span>Then</span></div>
+    <div id="wd235" class="clip wd sT" data-start="104.12" data-duration="0.14" data-track-index="1"><span>the</span></div>
+    <div id="wd236" class="clip wd sT" data-start="104.26" data-duration="0.34" data-track-index="1"><span>handle</span></div>
+    <div id="wd237" class="clip wd sT" data-start="104.6" data-duration="0.6" data-track-index="1"><span>started</span></div>
+    <div id="wd238" class="clip wd sT" data-start="105.2" data-duration="0.24" data-track-index="1"><span>to</span></div>
+    <div id="wd239" class="clip wd sT" data-start="105.44" data-duration="0.79" data-track-index="1"><span>turn</span></div>
+    <div id="wd240" class="clip wd sT" data-start="106.54" data-duration="0.2" data-track-index="1"><span>And</span></div>
+    <div id="wd241" class="clip wd sT" data-start="106.74" data-duration="0.58" data-track-index="1"><span>then</span></div>
+    <div id="wd242" class="clip wd sT" data-start="107.32" data-duration="0.22" data-track-index="1"><span>my</span></div>
+    <div id="wd243" class="clip wd sT" data-start="107.54" data-duration="0.32" data-track-index="1"><span>phone</span></div>
+    <div id="wd244" class="clip wd sT" data-start="107.86" data-duration="0.44" data-track-index="1"><span>buzzed</span></div>
+    <div id="wd245" class="clip wd sT" data-start="108.3" data-duration="0.2" data-track-index="1"><span>one</span></div>
+    <div id="wd246" class="clip wd sT" data-start="108.5" data-duration="0.2" data-track-index="1"><span>more</span></div>
+    <div id="wd247" class="clip wd sT" data-start="108.7" data-duration="0.81" data-track-index="1"><span>time</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#wd0 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 0.13);
+    tl.fromTo("#wd1 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 0.27);
+    tl.fromTo("#wd2 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 0.45);
+    tl.fromTo("#wd3 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 0.95);
+    tl.fromTo("#wd4 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 1.07);
+    tl.fromTo("#wd5 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 1.17);
+    tl.fromTo("#wd6 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 1.49);
+    tl.fromTo("#wd7 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 1.85);
+    tl.fromTo("#wd8 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 2.15);
+    tl.fromTo("#wd9 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 2.37);
+    tl.fromTo("#wd10 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 2.47);
+    tl.fromTo("#wd11 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 3.05);
+    tl.fromTo("#wd12 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 3.19);
+    tl.fromTo("#wd13 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 3.53);
+    tl.fromTo("#wd14 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 4.28);
+    tl.fromTo("#wd15 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 4.58);
+    tl.fromTo("#wd16 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 4.74);
+    tl.fromTo("#wd17 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 5.46);
+    tl.fromTo("#wd18 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 5.66);
+    tl.fromTo("#wd19 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 5.84);
+    tl.fromTo("#wd20 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 5.96);
+    tl.fromTo("#wd21 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 6.14);
+    tl.fromTo("#wd22 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 6.34);
+    tl.fromTo("#wd23 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 7.31);
+    tl.fromTo("#wd24 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 7.67);
+    tl.fromTo("#wd25 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 7.89);
+    tl.fromTo("#wd26 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 8.13);
+    tl.fromTo("#wd27 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 8.43);
+    tl.fromTo("#wd28 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 8.93);
+    tl.fromTo("#wd29 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 9.11);
+    tl.fromTo("#wd30 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 9.31);
+    tl.fromTo("#wd31 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 9.61);
+    tl.fromTo("#wd32 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 9.85);
+    tl.fromTo("#wd33 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 9.99);
+    tl.fromTo("#wd34 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 10.72);
+    tl.fromTo("#wd35 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 10.96);
+    tl.fromTo("#wd36 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 11.32);
+    tl.fromTo("#wd37 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 11.54);
+    tl.fromTo("#wd38 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 11.82);
+    tl.fromTo("#wd39 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 12.59);
+    tl.fromTo("#wd40 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 12.71);
+    tl.fromTo("#wd41 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 13.53);
+    tl.fromTo("#wd42 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 13.63);
+    tl.fromTo("#wd43 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 14.11);
+    tl.fromTo("#wd44 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 15.03);
+    tl.fromTo("#wd45 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 15.17);
+    tl.fromTo("#wd46 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 15.47);
+    tl.fromTo("#wd47 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 18.77);
+    tl.fromTo("#wd48 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 19.43);
+    tl.fromTo("#wd49 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 19.73);
+    tl.fromTo("#wd50 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 20.05);
+    tl.fromTo("#wd51 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 20.29);
+    tl.fromTo("#wd52 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 20.39);
+    tl.fromTo("#wd53 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 21.23);
+    tl.fromTo("#wd54 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 21.71);
+    tl.fromTo("#wd55 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 21.95);
+    tl.fromTo("#wd56 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 22.05);
+    tl.fromTo("#wd57 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 22.21);
+    tl.fromTo("#wd58 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 22.41);
+    tl.fromTo("#wd59 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 23.06);
+    tl.fromTo("#wd60 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 23.36);
+    tl.fromTo("#wd61 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 23.52);
+    tl.fromTo("#wd62 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 23.7);
+    tl.fromTo("#wd63 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 23.8);
+    tl.fromTo("#wd64 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 24.64);
+    tl.fromTo("#wd65 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 24.84);
+    tl.fromTo("#wd66 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 24.94);
+    tl.fromTo("#wd67 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 25.14);
+    tl.fromTo("#wd68 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 25.28);
+    tl.fromTo("#wd69 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 26.04);
+    tl.fromTo("#wd70 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 26.7);
+    tl.fromTo("#wd71 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 26.84);
+    tl.fromTo("#wd72 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 27.6);
+    tl.fromTo("#wd73 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 27.94);
+    tl.fromTo("#wd74 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 28.12);
+    tl.fromTo("#wd75 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 28.32);
+    tl.fromTo("#wd76 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 28.64);
+    tl.fromTo("#wd77 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 28.84);
+    tl.fromTo("#wd78 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 29.84);
+    tl.fromTo("#wd79 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 30.1);
+    tl.fromTo("#wd80 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 30.18);
+    tl.fromTo("#wd81 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 30.3);
+    tl.fromTo("#wd82 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 30.54);
+    tl.fromTo("#wd83 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 30.8);
+    tl.fromTo("#wd84 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 32.74);
+    tl.fromTo("#wd85 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 33.7);
+    tl.fromTo("#wd86 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 34.62);
+    tl.fromTo("#wd87 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 34.8);
+    tl.fromTo("#wd88 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 35.56);
+    tl.fromTo("#wd89 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 35.78);
+    tl.fromTo("#wd90 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 35.98);
+    tl.fromTo("#wd91 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 36.2);
+    tl.fromTo("#wd92 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 37.16);
+    tl.fromTo("#wd93 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 37.3);
+    tl.fromTo("#wd94 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 37.44);
+    tl.fromTo("#wd95 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 37.58);
+    tl.fromTo("#wd96 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 37.7);
+    tl.fromTo("#wd97 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 37.8);
+    tl.fromTo("#wd98 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 37.96);
+    tl.fromTo("#wd99 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 38.14);
+    tl.fromTo("#wd100 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 38.94);
+    tl.fromTo("#wd101 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 39.3);
+    tl.fromTo("#wd102 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 39.46);
+    tl.fromTo("#wd103 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 39.64);
+    tl.fromTo("#wd104 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 39.82);
+    tl.fromTo("#wd105 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 40.44);
+    tl.fromTo("#wd106 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 40.6);
+    tl.fromTo("#wd107 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 40.82);
+    tl.fromTo("#wd108 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 41.44);
+    tl.fromTo("#wd109 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 41.86);
+    tl.fromTo("#wd110 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 41.94);
+    tl.fromTo("#wd111 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 42.12);
+    tl.fromTo("#wd112 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 42.22);
+    tl.fromTo("#wd113 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 42.54);
+    tl.fromTo("#wd114 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 44.02);
+    tl.fromTo("#wd115 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 44.36);
+    tl.fromTo("#wd116 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 45.32);
+    tl.fromTo("#wd117 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 45.54);
+    tl.fromTo("#wd118 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 45.66);
+    tl.fromTo("#wd119 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 45.78);
+    tl.fromTo("#wd120 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 46.22);
+    tl.fromTo("#wd121 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 46.48);
+    tl.fromTo("#wd122 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 47.23);
+    tl.fromTo("#wd123 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 47.53);
+    tl.fromTo("#wd124 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 47.73);
+    tl.fromTo("#wd125 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 48.07);
+    tl.fromTo("#wd126 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 48.87);
+    tl.fromTo("#wd127 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 49.09);
+    tl.fromTo("#wd128 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 49.35);
+    tl.fromTo("#wd129 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 49.59);
+    tl.fromTo("#wd130 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 50.37);
+    tl.fromTo("#wd131 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 50.57);
+    tl.fromTo("#wd132 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 50.69);
+    tl.fromTo("#wd133 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 50.91);
+    tl.fromTo("#wd134 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 51.25);
+    tl.fromTo("#wd135 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 51.49);
+    tl.fromTo("#wd136 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 51.71);
+    tl.fromTo("#wd137 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 51.93);
+    tl.fromTo("#wd138 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 52.11);
+    tl.fromTo("#wd139 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 52.81);
+    tl.fromTo("#wd140 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 53.53);
+    tl.fromTo("#wd141 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 53.93);
+    tl.fromTo("#wd142 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 54.03);
+    tl.fromTo("#wd143 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 54.37);
+    tl.fromTo("#wd144 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 56.19);
+    tl.fromTo("#wd145 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 56.57);
+    tl.fromTo("#wd146 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 57.39);
+    tl.fromTo("#wd147 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 57.59);
+    tl.fromTo("#wd148 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 58.19);
+    tl.fromTo("#wd149 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 59.33);
+    tl.fromTo("#wd150 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 59.45);
+    tl.fromTo("#wd151 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 59.67);
+    tl.fromTo("#wd152 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 60.31);
+    tl.fromTo("#wd153 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 60.75);
+    tl.fromTo("#wd154 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 60.93);
+    tl.fromTo("#wd155 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 61.13);
+    tl.fromTo("#wd156 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 61.94);
+    tl.fromTo("#wd157 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 62.14);
+    tl.fromTo("#wd158 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 62.5);
+    tl.fromTo("#wd159 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 62.62);
+    tl.fromTo("#wd160 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 62.78);
+    tl.fromTo("#wd161 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 63.16);
+    tl.fromTo("#wd162 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 63.34);
+    tl.fromTo("#wd163 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 65.98);
+    tl.fromTo("#wd164 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 66.7);
+    tl.fromTo("#wd165 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 67.16);
+    tl.fromTo("#wd166 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 67.3);
+    tl.fromTo("#wd167 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 67.5);
+    tl.fromTo("#wd168 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 67.64);
+    tl.fromTo("#wd169 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 68.36);
+    tl.fromTo("#wd170 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 68.48);
+    tl.fromTo("#wd171 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 68.72);
+    tl.fromTo("#wd172 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 70.68);
+    tl.fromTo("#wd173 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 70.9);
+    tl.fromTo("#wd174 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 71.18);
+    tl.fromTo("#wd175 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 71.34);
+    tl.fromTo("#wd176 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 71.48);
+    tl.fromTo("#wd177 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 71.58);
+    tl.fromTo("#wd178 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 74.74);
+    tl.fromTo("#wd179 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 75);
+    tl.fromTo("#wd180 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 75.18);
+    tl.fromTo("#wd181 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 75.52);
+    tl.fromTo("#wd182 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 75.68);
+    tl.fromTo("#wd183 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 75.82);
+    tl.fromTo("#wd184 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 76.52);
+    tl.fromTo("#wd185 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 77.14);
+    tl.fromTo("#wd186 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 77.84);
+    tl.fromTo("#wd187 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 80.14);
+    tl.fromTo("#wd188 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 81.08);
+    tl.fromTo("#wd189 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 81.34);
+    tl.fromTo("#wd190 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 81.56);
+    tl.fromTo("#wd191 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 81.8);
+    tl.fromTo("#wd192 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 85.68);
+    tl.fromTo("#wd193 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 86.46);
+    tl.fromTo("#wd194 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 86.8);
+    tl.fromTo("#wd195 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 86.94);
+    tl.fromTo("#wd196 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 87.74);
+    tl.fromTo("#wd197 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 87.98);
+    tl.fromTo("#wd198 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 88.14);
+    tl.fromTo("#wd199 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 88.76);
+    tl.fromTo("#wd200 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 88.98);
+    tl.fromTo("#wd201 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 89.16);
+    tl.fromTo("#wd202 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 89.46);
+    tl.fromTo("#wd203 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 90.97);
+    tl.fromTo("#wd204 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 91.89);
+    tl.fromTo("#wd205 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 92.09);
+    tl.fromTo("#wd206 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 92.25);
+    tl.fromTo("#wd207 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 92.39);
+    tl.fromTo("#wd208 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 92.67);
+    tl.fromTo("#wd209 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 92.91);
+    tl.fromTo("#wd210 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 93.75);
+    tl.fromTo("#wd211 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 95.05);
+    tl.fromTo("#wd212 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 95.25);
+    tl.fromTo("#wd213 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 95.39);
+    tl.fromTo("#wd214 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 96.31);
+    tl.fromTo("#wd215 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 96.49);
+    tl.fromTo("#wd216 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 96.65);
+    tl.fromTo("#wd217 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 97.37);
+    tl.fromTo("#wd218 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 97.53);
+    tl.fromTo("#wd219 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 97.71);
+    tl.fromTo("#wd220 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 97.87);
+    tl.fromTo("#wd221 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 98.53);
+    tl.fromTo("#wd222 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 98.77);
+    tl.fromTo("#wd223 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 98.91);
+    tl.fromTo("#wd224 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 99.62);
+    tl.fromTo("#wd225 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 99.94);
+    tl.fromTo("#wd226 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 100.22);
+    tl.fromTo("#wd227 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 100.38);
+    tl.fromTo("#wd228 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 100.66);
+    tl.fromTo("#wd229 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 100.88);
+    tl.fromTo("#wd230 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 101.68);
+    tl.fromTo("#wd231 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 102);
+    tl.fromTo("#wd232 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 102.18);
+    tl.fromTo("#wd233 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 102.4);
+    tl.fromTo("#wd234 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 103.88);
+    tl.fromTo("#wd235 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 104.12);
+    tl.fromTo("#wd236 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 104.26);
+    tl.fromTo("#wd237 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 104.6);
+    tl.fromTo("#wd238 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 105.2);
+    tl.fromTo("#wd239 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 105.44);
+    tl.fromTo("#wd240 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 106.54);
+    tl.fromTo("#wd241 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 106.74);
+    tl.fromTo("#wd242 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 107.32);
+    tl.fromTo("#wd243 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 107.54);
+    tl.fromTo("#wd244 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 107.86);
+    tl.fromTo("#wd245 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 108.3);
+    tl.fromTo("#wd246 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 108.5);
+    tl.fromTo("#wd247 span", {scale:0.82}, {scale:1, duration:0.1, ease:"back.out(3)"}, 108.7);
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

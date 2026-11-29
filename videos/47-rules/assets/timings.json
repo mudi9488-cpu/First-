@@ -1,0 +1,1498 @@
+{
+ "duration": 115.226,
+ "beats": [
+  {
+   "id": "b0",
+   "label": "all",
+   "lines": [
+    {
+     "show": "In this town, if an unknown number texts you a rule... you follow it.",
+     "start": 0.15,
+     "end": 3.77,
+     "words": [
+      {
+       "text": "In",
+       "start": 0.15,
+       "end": 0.29
+      },
+      {
+       "text": "this",
+       "start": 0.29,
+       "end": 0.47
+      },
+      {
+       "text": "town,",
+       "start": 0.47,
+       "end": 0.77
+      },
+      {
+       "text": "if",
+       "start": 0.97,
+       "end": 1.09
+      },
+      {
+       "text": "an",
+       "start": 1.09,
+       "end": 1.19
+      },
+      {
+       "text": "unknown",
+       "start": 1.19,
+       "end": 1.51
+      },
+      {
+       "text": "number",
+       "start": 1.51,
+       "end": 1.87
+      },
+      {
+       "text": "texts",
+       "start": 1.87,
+       "end": 2.17
+      },
+      {
+       "text": "you",
+       "start": 2.17,
+       "end": 2.39
+      },
+      {
+       "text": "a",
+       "start": 2.39,
+       "end": 2.49
+      },
+      {
+       "text": "rule...",
+       "start": 2.49,
+       "end": 2.69
+      },
+      {
+       "text": "you",
+       "start": 3.07,
+       "end": 3.21
+      },
+      {
+       "text": "follow",
+       "start": 3.21,
+       "end": 3.55
+      },
+      {
+       "text": "it.",
+       "start": 3.55,
+       "end": 3.77
+      }
+     ]
+    },
+    {
+     "show": "Mr. Henderson didn't. Now he can only walk backwards.",
+     "start": 4.3,
+     "end": 6.8,
+     "words": [
+      {
+       "text": "Mr.",
+       "start": 4.3,
+       "end": 4.5
+      },
+      {
+       "text": "Henderson",
+       "start": 4.6,
+       "end": 4.76
+      },
+      {
+       "text": "didn't.",
+       "start": 4.76,
+       "end": 5.32
+      },
+      {
+       "text": "Now",
+       "start": 5.48,
+       "end": 5.68
+      },
+      {
+       "text": "he",
+       "start": 5.68,
+       "end": 5.86
+      },
+      {
+       "text": "can",
+       "start": 5.86,
+       "end": 5.98
+      },
+      {
+       "text": "only",
+       "start": 5.98,
+       "end": 6.16
+      },
+      {
+       "text": "walk",
+       "start": 6.16,
+       "end": 6.36
+      },
+      {
+       "text": "backwards.",
+       "start": 6.36,
+       "end": 6.8
+      }
+     ]
+    },
+    {
+     "show": "Mrs. Patel ignored one too. Now her dog is the mayor.",
+     "start": 7.33,
+     "end": 10.21,
+     "words": [
+      {
+       "text": "Mrs.",
+       "start": 7.33,
+       "end": 7.51
+      },
+      {
+       "text": "Patel",
+       "start": 7.69,
+       "end": 7.91
+      },
+      {
+       "text": "ignored",
+       "start": 7.91,
+       "end": 8.15
+      },
+      {
+       "text": "one",
+       "start": 8.15,
+       "end": 8.45
+      },
+      {
+       "text": "too.",
+       "start": 8.45,
+       "end": 8.69
+      },
+      {
+       "text": "Now",
+       "start": 8.95,
+       "end": 9.13
+      },
+      {
+       "text": "her",
+       "start": 9.13,
+       "end": 9.33
+      },
+      {
+       "text": "dog",
+       "start": 9.33,
+       "end": 9.63
+      },
+      {
+       "text": "is",
+       "start": 9.63,
+       "end": 9.87
+      },
+      {
+       "text": "the",
+       "start": 9.87,
+       "end": 10.01
+      },
+      {
+       "text": "mayor.",
+       "start": 10.01,
+       "end": 10.21
+      }
+     ]
+    },
+    {
+     "show": "Nobody knows who sends them.",
+     "start": 10.74,
+     "end": 12.08,
+     "words": [
+      {
+       "text": "Nobody",
+       "start": 10.74,
+       "end": 10.98
+      },
+      {
+       "text": "knows",
+       "start": 10.98,
+       "end": 11.34
+      },
+      {
+       "text": "who",
+       "start": 11.34,
+       "end": 11.56
+      },
+      {
+       "text": "sends",
+       "start": 11.56,
+       "end": 11.84
+      },
+      {
+       "text": "them.",
+       "start": 11.84,
+       "end": 12.08
+      }
+     ]
+    },
+    {
+     "show": "And tonight, at Kevin's sleepover... my phone buzzed.",
+     "start": 12.61,
+     "end": 16.07,
+     "words": [
+      {
+       "text": "And",
+       "start": 12.61,
+       "end": 12.73
+      },
+      {
+       "text": "tonight,",
+       "start": 12.73,
+       "end": 13.09
+      },
+      {
+       "text": "at",
+       "start": 13.55,
+       "end": 13.65
+      },
+      {
+       "text": "Kevin's",
+       "start": 13.65,
+       "end": 14.13
+      },
+      {
+       "text": "sleepover...",
+       "start": 14.13,
+       "end": 14.55
+      },
+      {
+       "text": "my",
+       "start": 15.05,
+       "end": 15.19
+      },
+      {
+       "text": "phone",
+       "start": 15.19,
+       "end": 15.49
+      },
+      {
+       "text": "buzzed.",
+       "start": 15.49,
+       "end": 16.07
+      }
+     ]
+    },
+    {
+     "show": "Bro, who's texting you at midnight?",
+     "start": 18.79,
+     "end": 20.77,
+     "words": [
+      {
+       "text": "Bro,",
+       "start": 18.79,
+       "end": 19.11
+      },
+      {
+       "text": "who's",
+       "start": 19.45,
+       "end": 19.75
+      },
+      {
+       "text": "texting",
+       "start": 19.75,
+       "end": 20.07
+      },
+      {
+       "text": "you",
+       "start": 20.07,
+       "end": 20.31
+      },
+      {
+       "text": "at",
+       "start": 20.31,
+       "end": 20.41
+      },
+      {
+       "text": "midnight?",
+       "start": 20.41,
+       "end": 20.77
+      }
+     ]
+    },
+    {
+     "show": "Kevin. Where's your mom right now?",
+     "start": 21.25,
+     "end": 22.65,
+     "words": [
+      {
+       "text": "Kevin.",
+       "start": 21.25,
+       "end": 21.45
+      },
+      {
+       "text": "Where's",
+       "start": 21.73,
+       "end": 21.97
+      },
+      {
+       "text": "your",
+       "start": 21.97,
+       "end": 22.07
+      },
+      {
+       "text": "mom",
+       "start": 22.07,
+       "end": 22.23
+      },
+      {
+       "text": "right",
+       "start": 22.23,
+       "end": 22.43
+      },
+      {
+       "text": "now?",
+       "start": 22.43,
+       "end": 22.65
+      }
+     ]
+    },
+    {
+     "show": "Night shift at the hospital. She's not home till six. Why?",
+     "start": 23.08,
+     "end": 26.24,
+     "words": [
+      {
+       "text": "Night",
+       "start": 23.08,
+       "end": 23.38
+      },
+      {
+       "text": "shift",
+       "start": 23.38,
+       "end": 23.54
+      },
+      {
+       "text": "at",
+       "start": 23.54,
+       "end": 23.72
+      },
+      {
+       "text": "the",
+       "start": 23.72,
+       "end": 23.82
+      },
+      {
+       "text": "hospital.",
+       "start": 23.82,
+       "end": 24.2
+      },
+      {
+       "text": "She's",
+       "start": 24.66,
+       "end": 24.86
+      },
+      {
+       "text": "not",
+       "start": 24.86,
+       "end": 24.96
+      },
+      {
+       "text": "home",
+       "start": 24.96,
+       "end": 25.16
+      },
+      {
+       "text": "till",
+       "start": 25.16,
+       "end": 25.3
+      },
+      {
+       "text": "six.",
+       "start": 25.3,
+       "end": 25.64
+      },
+      {
+       "text": "Why?",
+       "start": 26.06,
+       "end": 26.24
+      }
+     ]
+    },
+    {
+     "show": "Read this.",
+     "start": 26.72,
+     "end": 27.14,
+     "words": [
+      {
+       "text": "Read",
+       "start": 26.72,
+       "end": 26.86
+      },
+      {
+       "text": "this.",
+       "start": 26.86,
+       "end": 27.14
+      }
+     ]
+    },
+    {
+     "show": "Don't let him open the door... How do they know about me?",
+     "start": 27.62,
+     "end": 31.04,
+     "words": [
+      {
+       "text": "Don't",
+       "start": 27.62,
+       "end": 27.96
+      },
+      {
+       "text": "let",
+       "start": 27.96,
+       "end": 28.14
+      },
+      {
+       "text": "him",
+       "start": 28.14,
+       "end": 28.34
+      },
+      {
+       "text": "open",
+       "start": 28.34,
+       "end": 28.66
+      },
+      {
+       "text": "the",
+       "start": 28.66,
+       "end": 28.86
+      },
+      {
+       "text": "door...",
+       "start": 28.86,
+       "end": 29.2
+      },
+      {
+       "text": "How",
+       "start": 29.86,
+       "end": 30.12
+      },
+      {
+       "text": "do",
+       "start": 30.12,
+       "end": 30.2
+      },
+      {
+       "text": "they",
+       "start": 30.2,
+       "end": 30.32
+      },
+      {
+       "text": "know",
+       "start": 30.32,
+       "end": 30.56
+      },
+      {
+       "text": "about",
+       "start": 30.56,
+       "end": 30.82
+      },
+      {
+       "text": "me?",
+       "start": 30.82,
+       "end": 31.04
+      }
+     ]
+    },
+    {
+     "show": "Kevin? Sweetie, it's Mom. I forgot my keys.",
+     "start": 32.76,
+     "end": 36.6,
+     "words": [
+      {
+       "text": "Kevin?",
+       "start": 32.76,
+       "end": 33.24
+      },
+      {
+       "text": "Sweetie,",
+       "start": 33.72,
+       "end": 34.14
+      },
+      {
+       "text": "it's",
+       "start": 34.64,
+       "end": 34.82
+      },
+      {
+       "text": "Mom.",
+       "start": 34.82,
+       "end": 35.12
+      },
+      {
+       "text": "I",
+       "start": 35.58,
+       "end": 35.8
+      },
+      {
+       "text": "forgot",
+       "start": 35.8,
+       "end": 36.0
+      },
+      {
+       "text": "my",
+       "start": 36.0,
+       "end": 36.22
+      },
+      {
+       "text": "keys.",
+       "start": 36.22,
+       "end": 36.6
+      }
+     ]
+    },
+    {
+     "show": "I thought she was at work till six.",
+     "start": 37.18,
+     "end": 38.48,
+     "words": [
+      {
+       "text": "I",
+       "start": 37.18,
+       "end": 37.32
+      },
+      {
+       "text": "thought",
+       "start": 37.32,
+       "end": 37.46
+      },
+      {
+       "text": "she",
+       "start": 37.46,
+       "end": 37.6
+      },
+      {
+       "text": "was",
+       "start": 37.6,
+       "end": 37.72
+      },
+      {
+       "text": "at",
+       "start": 37.72,
+       "end": 37.82
+      },
+      {
+       "text": "work",
+       "start": 37.82,
+       "end": 37.98
+      },
+      {
+       "text": "till",
+       "start": 37.98,
+       "end": 38.16
+      },
+      {
+       "text": "six.",
+       "start": 38.16,
+       "end": 38.48
+      }
+     ]
+    },
+    {
+     "show": "Maybe she came home early. I'm opening it.",
+     "start": 38.96,
+     "end": 41.08,
+     "words": [
+      {
+       "text": "Maybe",
+       "start": 38.96,
+       "end": 39.32
+      },
+      {
+       "text": "she",
+       "start": 39.32,
+       "end": 39.48
+      },
+      {
+       "text": "came",
+       "start": 39.48,
+       "end": 39.66
+      },
+      {
+       "text": "home",
+       "start": 39.66,
+       "end": 39.84
+      },
+      {
+       "text": "early.",
+       "start": 39.84,
+       "end": 40.06
+      },
+      {
+       "text": "I'm",
+       "start": 40.46,
+       "end": 40.62
+      },
+      {
+       "text": "opening",
+       "start": 40.62,
+       "end": 40.84
+      },
+      {
+       "text": "it.",
+       "start": 40.84,
+       "end": 41.08
+      }
+     ]
+    },
+    {
+     "show": "Wait! Look through the peephole first.",
+     "start": 41.46,
+     "end": 42.86,
+     "words": [
+      {
+       "text": "Wait!",
+       "start": 41.46,
+       "end": 41.64
+      },
+      {
+       "text": "Look",
+       "start": 41.88,
+       "end": 41.96
+      },
+      {
+       "text": "through",
+       "start": 41.96,
+       "end": 42.14
+      },
+      {
+       "text": "the",
+       "start": 42.14,
+       "end": 42.24
+      },
+      {
+       "text": "peephole",
+       "start": 42.24,
+       "end": 42.56
+      },
+      {
+       "text": "first.",
+       "start": 42.56,
+       "end": 42.86
+      }
+     ]
+    },
+    {
+     "show": "She's smiling. Why is she smiling like that?",
+     "start": 44.04,
+     "end": 46.72,
+     "words": [
+      {
+       "text": "She's",
+       "start": 44.04,
+       "end": 44.38
+      },
+      {
+       "text": "smiling.",
+       "start": 44.38,
+       "end": 44.76
+      },
+      {
+       "text": "Why",
+       "start": 45.34,
+       "end": 45.56
+      },
+      {
+       "text": "is",
+       "start": 45.56,
+       "end": 45.68
+      },
+      {
+       "text": "she",
+       "start": 45.68,
+       "end": 45.8
+      },
+      {
+       "text": "smiling",
+       "start": 45.8,
+       "end": 46.24
+      },
+      {
+       "text": "like",
+       "start": 46.24,
+       "end": 46.5
+      },
+      {
+       "text": "that?",
+       "start": 46.5,
+       "end": 46.72
+      }
+     ]
+    },
+    {
+     "show": "Open the door, sweetie. It's cold out here.",
+     "start": 47.25,
+     "end": 49.91,
+     "words": [
+      {
+       "text": "Open",
+       "start": 47.25,
+       "end": 47.55
+      },
+      {
+       "text": "the",
+       "start": 47.55,
+       "end": 47.75
+      },
+      {
+       "text": "door,",
+       "start": 47.75,
+       "end": 47.97
+      },
+      {
+       "text": "sweetie.",
+       "start": 48.09,
+       "end": 48.35
+      },
+      {
+       "text": "It's",
+       "start": 48.89,
+       "end": 49.11
+      },
+      {
+       "text": "cold",
+       "start": 49.11,
+       "end": 49.37
+      },
+      {
+       "text": "out",
+       "start": 49.37,
+       "end": 49.61
+      },
+      {
+       "text": "here.",
+       "start": 49.61,
+       "end": 49.91
+      }
+     ]
+    },
+    {
+     "show": "Ask her something only your real mom would know.",
+     "start": 50.39,
+     "end": 52.35,
+     "words": [
+      {
+       "text": "Ask",
+       "start": 50.39,
+       "end": 50.59
+      },
+      {
+       "text": "her",
+       "start": 50.59,
+       "end": 50.71
+      },
+      {
+       "text": "something",
+       "start": 50.71,
+       "end": 50.93
+      },
+      {
+       "text": "only",
+       "start": 50.93,
+       "end": 51.27
+      },
+      {
+       "text": "your",
+       "start": 51.27,
+       "end": 51.51
+      },
+      {
+       "text": "real",
+       "start": 51.51,
+       "end": 51.73
+      },
+      {
+       "text": "mom",
+       "start": 51.73,
+       "end": 51.95
+      },
+      {
+       "text": "would",
+       "start": 51.95,
+       "end": 52.13
+      },
+      {
+       "text": "know.",
+       "start": 52.13,
+       "end": 52.35
+      }
+     ]
+    },
+    {
+     "show": "Mom... what's my dog's name?",
+     "start": 52.83,
+     "end": 54.53,
+     "words": [
+      {
+       "text": "Mom...",
+       "start": 52.83,
+       "end": 53.11
+      },
+      {
+       "text": "what's",
+       "start": 53.55,
+       "end": 53.95
+      },
+      {
+       "text": "my",
+       "start": 53.95,
+       "end": 54.05
+      },
+      {
+       "text": "dog's",
+       "start": 54.05,
+       "end": 54.39
+      },
+      {
+       "text": "name?",
+       "start": 54.39,
+       "end": 54.53
+      }
+     ]
+    },
+    {
+     "show": "Just... open the door... sweetie.",
+     "start": 56.21,
+     "end": 58.77,
+     "words": [
+      {
+       "text": "Just...",
+       "start": 56.21,
+       "end": 56.59
+      },
+      {
+       "text": "open",
+       "start": 56.59,
+       "end": 57.41
+      },
+      {
+       "text": "the",
+       "start": 57.41,
+       "end": 57.61
+      },
+      {
+       "text": "door...",
+       "start": 57.61,
+       "end": 57.93
+      },
+      {
+       "text": "sweetie.",
+       "start": 58.21,
+       "end": 58.77
+      }
+     ]
+    },
+    {
+     "show": "She didn't answer. Bro, she didn't answer!",
+     "start": 59.35,
+     "end": 61.53,
+     "words": [
+      {
+       "text": "She",
+       "start": 59.35,
+       "end": 59.47
+      },
+      {
+       "text": "didn't",
+       "start": 59.47,
+       "end": 59.69
+      },
+      {
+       "text": "answer.",
+       "start": 59.69,
+       "end": 59.95
+      },
+      {
+       "text": "Bro,",
+       "start": 60.33,
+       "end": 60.57
+      },
+      {
+       "text": "she",
+       "start": 60.77,
+       "end": 60.95
+      },
+      {
+       "text": "didn't",
+       "start": 60.95,
+       "end": 61.15
+      },
+      {
+       "text": "answer!",
+       "start": 61.15,
+       "end": 61.53
+      }
+     ]
+    },
+    {
+     "show": "Call her. Call your mom. Right now.",
+     "start": 61.96,
+     "end": 63.62,
+     "words": [
+      {
+       "text": "Call",
+       "start": 61.96,
+       "end": 62.16
+      },
+      {
+       "text": "her.",
+       "start": 62.16,
+       "end": 62.36
+      },
+      {
+       "text": "Call",
+       "start": 62.52,
+       "end": 62.64
+      },
+      {
+       "text": "your",
+       "start": 62.64,
+       "end": 62.8
+      },
+      {
+       "text": "mom.",
+       "start": 62.8,
+       "end": 63.04
+      },
+      {
+       "text": "Right",
+       "start": 63.18,
+       "end": 63.36
+      },
+      {
+       "text": "now.",
+       "start": 63.36,
+       "end": 63.62
+      }
+     ]
+    },
+    {
+     "show": "Kevin? Honey, I'm still at work. Is everything okay?",
+     "start": 66.0,
+     "end": 69.02,
+     "words": [
+      {
+       "text": "Kevin?",
+       "start": 66.0,
+       "end": 66.26
+      },
+      {
+       "text": "Honey,",
+       "start": 66.72,
+       "end": 66.96
+      },
+      {
+       "text": "I'm",
+       "start": 67.18,
+       "end": 67.32
+      },
+      {
+       "text": "still",
+       "start": 67.32,
+       "end": 67.52
+      },
+      {
+       "text": "at",
+       "start": 67.52,
+       "end": 67.66
+      },
+      {
+       "text": "work.",
+       "start": 67.66,
+       "end": 67.94
+      },
+      {
+       "text": "Is",
+       "start": 68.38,
+       "end": 68.5
+      },
+      {
+       "text": "everything",
+       "start": 68.5,
+       "end": 68.74
+      },
+      {
+       "text": "okay?",
+       "start": 68.74,
+       "end": 69.02
+      }
+     ]
+    },
+    {
+     "show": "Then who is at the door?!",
+     "start": 70.7,
+     "end": 71.98,
+     "words": [
+      {
+       "text": "Then",
+       "start": 70.7,
+       "end": 70.92
+      },
+      {
+       "text": "who",
+       "start": 70.92,
+       "end": 71.2
+      },
+      {
+       "text": "is",
+       "start": 71.2,
+       "end": 71.36
+      },
+      {
+       "text": "at",
+       "start": 71.36,
+       "end": 71.5
+      },
+      {
+       "text": "the",
+       "start": 71.5,
+       "end": 71.6
+      },
+      {
+       "text": "door?!",
+       "start": 71.6,
+       "end": 71.98
+      }
+     ]
+    },
+    {
+     "show": "I'm not hiding in a closet!",
+     "start": 74.76,
+     "end": 76.16,
+     "words": [
+      {
+       "text": "I'm",
+       "start": 74.76,
+       "end": 75.02
+      },
+      {
+       "text": "not",
+       "start": 75.02,
+       "end": 75.2
+      },
+      {
+       "text": "hiding",
+       "start": 75.2,
+       "end": 75.54
+      },
+      {
+       "text": "in",
+       "start": 75.54,
+       "end": 75.7
+      },
+      {
+       "text": "a",
+       "start": 75.7,
+       "end": 75.84
+      },
+      {
+       "text": "closet!",
+       "start": 75.84,
+       "end": 76.16
+      }
+     ]
+    },
+    {
+     "show": "Kevin. Closet. Now.",
+     "start": 76.54,
+     "end": 78.18,
+     "words": [
+      {
+       "text": "Kevin.",
+       "start": 76.54,
+       "end": 76.86
+      },
+      {
+       "text": "Closet.",
+       "start": 77.16,
+       "end": 77.6
+      },
+      {
+       "text": "Now.",
+       "start": 77.86,
+       "end": 78.18
+      }
+     ]
+    },
+    {
+     "show": "Kevin? I know you're home.",
+     "start": 80.16,
+     "end": 82.12,
+     "words": [
+      {
+       "text": "Kevin?",
+       "start": 80.16,
+       "end": 80.5
+      },
+      {
+       "text": "I",
+       "start": 81.1,
+       "end": 81.36
+      },
+      {
+       "text": "know",
+       "start": 81.36,
+       "end": 81.58
+      },
+      {
+       "text": "you're",
+       "start": 81.58,
+       "end": 81.82
+      },
+      {
+       "text": "home.",
+       "start": 81.82,
+       "end": 82.12
+      }
+     ]
+    },
+    {
+     "show": "Okay. Closets are safe. Closets are good.",
+     "start": 85.7,
+     "end": 88.36,
+     "words": [
+      {
+       "text": "Okay.",
+       "start": 85.7,
+       "end": 85.92
+      },
+      {
+       "text": "Closets",
+       "start": 86.48,
+       "end": 86.82
+      },
+      {
+       "text": "are",
+       "start": 86.82,
+       "end": 86.96
+      },
+      {
+       "text": "safe.",
+       "start": 86.96,
+       "end": 87.24
+      },
+      {
+       "text": "Closets",
+       "start": 87.76,
+       "end": 88.0
+      },
+      {
+       "text": "are",
+       "start": 88.0,
+       "end": 88.16
+      },
+      {
+       "text": "good.",
+       "start": 88.16,
+       "end": 88.36
+      }
+     ]
+    },
+    {
+     "show": "Who is sending these?",
+     "start": 88.78,
+     "end": 89.86,
+     "words": [
+      {
+       "text": "Who",
+       "start": 88.78,
+       "end": 89.0
+      },
+      {
+       "text": "is",
+       "start": 89.0,
+       "end": 89.18
+      },
+      {
+       "text": "sending",
+       "start": 89.18,
+       "end": 89.48
+      },
+      {
+       "text": "these?",
+       "start": 89.48,
+       "end": 89.86
+      }
+     ]
+    },
+    {
+     "show": "Kevin... why does your phone say sent?",
+     "start": 90.99,
+     "end": 93.33,
+     "words": [
+      {
+       "text": "Kevin...",
+       "start": 90.99,
+       "end": 91.59
+      },
+      {
+       "text": "why",
+       "start": 91.91,
+       "end": 92.11
+      },
+      {
+       "text": "does",
+       "start": 92.11,
+       "end": 92.27
+      },
+      {
+       "text": "your",
+       "start": 92.27,
+       "end": 92.41
+      },
+      {
+       "text": "phone",
+       "start": 92.41,
+       "end": 92.69
+      },
+      {
+       "text": "say",
+       "start": 92.69,
+       "end": 92.93
+      },
+      {
+       "text": "sent?",
+       "start": 92.93,
+       "end": 93.33
+      }
+     ]
+    },
+    {
+     "show": "Bro... I can explain.",
+     "start": 93.77,
+     "end": 95.85,
+     "words": [
+      {
+       "text": "Bro...",
+       "start": 93.77,
+       "end": 94.51
+      },
+      {
+       "text": "I",
+       "start": 95.07,
+       "end": 95.27
+      },
+      {
+       "text": "can",
+       "start": 95.27,
+       "end": 95.41
+      },
+      {
+       "text": "explain.",
+       "start": 95.41,
+       "end": 95.85
+      }
+     ]
+    },
+    {
+     "show": "It was me. I sent the rules. All of them.",
+     "start": 96.33,
+     "end": 99.11,
+     "words": [
+      {
+       "text": "It",
+       "start": 96.33,
+       "end": 96.51
+      },
+      {
+       "text": "was",
+       "start": 96.51,
+       "end": 96.67
+      },
+      {
+       "text": "me.",
+       "start": 96.67,
+       "end": 96.89
+      },
+      {
+       "text": "I",
+       "start": 97.39,
+       "end": 97.55
+      },
+      {
+       "text": "sent",
+       "start": 97.55,
+       "end": 97.73
+      },
+      {
+       "text": "the",
+       "start": 97.73,
+       "end": 97.89
+      },
+      {
+       "text": "rules.",
+       "start": 97.89,
+       "end": 98.11
+      },
+      {
+       "text": "All",
+       "start": 98.55,
+       "end": 98.79
+      },
+      {
+       "text": "of",
+       "start": 98.79,
+       "end": 98.93
+      },
+      {
+       "text": "them.",
+       "start": 98.93,
+       "end": 99.11
+      }
+     ]
+    },
+    {
+     "show": "Because she's not here for me.",
+     "start": 99.64,
+     "end": 101.12,
+     "words": [
+      {
+       "text": "Because",
+       "start": 99.64,
+       "end": 99.96
+      },
+      {
+       "text": "she's",
+       "start": 99.96,
+       "end": 100.24
+      },
+      {
+       "text": "not",
+       "start": 100.24,
+       "end": 100.4
+      },
+      {
+       "text": "here",
+       "start": 100.4,
+       "end": 100.68
+      },
+      {
+       "text": "for",
+       "start": 100.68,
+       "end": 100.9
+      },
+      {
+       "text": "me.",
+       "start": 100.9,
+       "end": 101.12
+      }
+     ]
+    },
+    {
+     "show": "She's here for you.",
+     "start": 101.7,
+     "end": 102.72,
+     "words": [
+      {
+       "text": "She's",
+       "start": 101.7,
+       "end": 102.02
+      },
+      {
+       "text": "here",
+       "start": 102.02,
+       "end": 102.2
+      },
+      {
+       "text": "for",
+       "start": 102.2,
+       "end": 102.42
+      },
+      {
+       "text": "you.",
+       "start": 102.42,
+       "end": 102.72
+      }
+     ]
+    },
+    {
+     "show": "Then the handle... started to turn.",
+     "start": 103.9,
+     "end": 105.78,
+     "words": [
+      {
+       "text": "Then",
+       "start": 103.9,
+       "end": 104.14
+      },
+      {
+       "text": "the",
+       "start": 104.14,
+       "end": 104.28
+      },
+      {
+       "text": "handle...",
+       "start": 104.28,
+       "end": 104.62
+      },
+      {
+       "text": "started",
+       "start": 104.62,
+       "end": 105.22
+      },
+      {
+       "text": "to",
+       "start": 105.22,
+       "end": 105.46
+      },
+      {
+       "text": "turn.",
+       "start": 105.46,
+       "end": 105.78
+      }
+     ]
+    },
+    {
+     "show": "And then... my phone buzzed one more time.",
+     "start": 106.56,
+     "end": 109.06,
+     "words": [
+      {
+       "text": "And",
+       "start": 106.56,
+       "end": 106.76
+      },
+      {
+       "text": "then...",
+       "start": 106.76,
+       "end": 107.08
+      },
+      {
+       "text": "my",
+       "start": 107.34,
+       "end": 107.56
+      },
+      {
+       "text": "phone",
+       "start": 107.56,
+       "end": 107.88
+      },
+      {
+       "text": "buzzed",
+       "start": 107.88,
+       "end": 108.32
+      },
+      {
+       "text": "one",
+       "start": 108.32,
+       "end": 108.52
+      },
+      {
+       "text": "more",
+       "start": 108.52,
+       "end": 108.72
+      },
+      {
+       "text": "time.",
+       "start": 108.72,
+       "end": 109.06
+      }
+     ]
+    }
+   ],
+   "start": 0.15,
+   "end": 109.06
+  }
+ ]
+}

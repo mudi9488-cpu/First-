@@ -1,0 +1,247 @@
+[
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "In this town, if an unknown number texts you a rule... you follow it.",
+  "start": 0.15,
+  "end": 3.89
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "Mr. Henderson didn't. Now he can only walk backwards.",
+  "start": 4.24,
+  "end": 6.92
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "Mrs. Patel ignored one too. Now her dog is the mayor.",
+  "start": 7.27,
+  "end": 10.33
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "Nobody knows who sends them.",
+  "start": 10.68,
+  "end": 12.2
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "And tonight, at Kevin's sleepover... my phone buzzed.",
+  "start": 12.55,
+  "end": 16.19
+ },
+ {
+  "spk": "K",
+  "fx": "",
+  "show": "Bro, who's texting you at midnight?",
+  "start": 18.79,
+  "end": 20.89
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "Kevin. Where's your mom right now?",
+  "start": 21.19,
+  "end": 22.77
+ },
+ {
+  "spk": "K",
+  "fx": "",
+  "show": "Night shift at the hospital. She's not home till six. Why?",
+  "start": 23.02,
+  "end": 26.36
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "Read this.",
+  "start": 26.66,
+  "end": 27.26
+ },
+ {
+  "spk": "K",
+  "fx": "",
+  "show": "Don't let him open the door... How do they know about me?",
+  "start": 27.56,
+  "end": 31.16
+ },
+ {
+  "spk": "M",
+  "fx": "door",
+  "show": "Kevin? Sweetie, it's Mom. I forgot my keys.",
+  "start": 32.76,
+  "end": 36.72
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "I thought she was at work till six.",
+  "start": 37.12,
+  "end": 38.6
+ },
+ {
+  "spk": "K",
+  "fx": "",
+  "show": "Maybe she came home early. I'm opening it.",
+  "start": 38.9,
+  "end": 41.2
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "Wait! Look through the peephole first.",
+  "start": 41.4,
+  "end": 42.98
+ },
+ {
+  "spk": "K",
+  "fx": "",
+  "show": "She's smiling. Why is she smiling like that?",
+  "start": 43.98,
+  "end": 46.84
+ },
+ {
+  "spk": "M",
+  "fx": "door",
+  "show": "Open the door, sweetie. It's cold out here.",
+  "start": 47.19,
+  "end": 50.03
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "Ask her something only your real mom would know.",
+  "start": 50.33,
+  "end": 52.47
+ },
+ {
+  "spk": "K",
+  "fx": "",
+  "show": "Mom... what's my dog's name?",
+  "start": 52.77,
+  "end": 54.65
+ },
+ {
+  "spk": "M",
+  "fx": "door",
+  "show": "Just... open the door... sweetie.",
+  "start": 56.15,
+  "end": 58.89
+ },
+ {
+  "spk": "K",
+  "fx": "",
+  "show": "She didn't answer. Bro, she didn't answer!",
+  "start": 59.29,
+  "end": 61.65
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "Call her. Call your mom. Right now.",
+  "start": 61.9,
+  "end": 63.74
+ },
+ {
+  "spk": "M",
+  "fx": "phone",
+  "show": "Kevin? Honey, I'm still at work. Is everything okay?",
+  "start": 65.94,
+  "end": 69.14
+ },
+ {
+  "spk": "K",
+  "fx": "",
+  "show": "Then who is at the door?!",
+  "start": 70.64,
+  "end": 72.1
+ },
+ {
+  "spk": "K",
+  "fx": "",
+  "show": "I'm not hiding in a closet!",
+  "start": 74.7,
+  "end": 76.28
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "Kevin. Closet. Now.",
+  "start": 76.48,
+  "end": 78.3
+ },
+ {
+  "spk": "M",
+  "fx": "room",
+  "show": "Kevin? I know you're home.",
+  "start": 80.1,
+  "end": 82.24
+ },
+ {
+  "spk": "K",
+  "fx": "",
+  "show": "Okay. Closets are safe. Closets are good.",
+  "start": 85.64,
+  "end": 88.32
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "Who is sending these?",
+  "start": 88.72,
+  "end": 89.82
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "Kevin... why does your phone say sent?",
+  "start": 91.02,
+  "end": 93.45
+ },
+ {
+  "spk": "K",
+  "fx": "",
+  "show": "Bro... I can explain.",
+  "start": 93.8,
+  "end": 95.97
+ },
+ {
+  "spk": "K",
+  "fx": "",
+  "show": "It was me. I sent the rules. All of them.",
+  "start": 96.27,
+  "end": 99.23
+ },
+ {
+  "spk": "K",
+  "fx": "",
+  "show": "Because she's not here for me.",
+  "start": 99.58,
+  "end": 101.24
+ },
+ {
+  "spk": "K",
+  "fx": "",
+  "show": "She's here for you.",
+  "start": 101.64,
+  "end": 102.84
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "Then the handle... started to turn.",
+  "start": 103.84,
+  "end": 105.9
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "And then... my phone buzzed one more time.",
+  "start": 106.5,
+  "end": 109.18
+ }
+]

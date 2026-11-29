@@ -1,0 +1,63 @@
+  // ---------- Einstellungen
+  // Video 47: cam.pov {e,e2,at|atc,at2,fov,push,walk}, fp {k,up}, kph [key, who, mode], peep, door47, rattle47, flicker47, pflick
+  const C = (x) => CX + x, K = (x) => KH + x;
+  const TWs = (ex, o) => ["me", K(-0.35), 2.25, 180, "sit", ex || "neutral", Object.assign({ y: 0.23 }, o)];
+  const KVs = (ex, ry, p, o) => ["kevin", K(2.35), 2.25, ry === undefined ? 250 : ry, p || "sit", ex || "neutral", Object.assign({ y: 0.23 }, o)];
+  const EYE = [K(-0.35), 2.08, 2.2], KHEAD = [K(1.75), 2.02, 2.25], DOOR = [K(-3), 1.8, -5.0];
+  const KD = (ex, p, ry, o) => ["kevin", K(-2.5), -3.9, ry === undefined ? 160 : ry, p || "idle", ex || "neutral", o];
+  const EYEd = [K(0.8), 2.35, 0.4];
+  const MOMp = (ex, p, o) => ["momF", K(-3), -6.7, 0, p || "idle", ex || "grin", Object.assign({ tilt: 0.12 }, o)];
+  const CLO = [K(6.75), 1.45, 1.7], KVc = (ex, p, ry, o) => ["kevin", K(6.72), 3.15, ry === undefined ? 178 : ry, p === "phone" ? "sitHold" : "sit", ex || "scared", Object.assign({ y: -0.45 }, o)];
+  const PEEPc = { pov: { e: [K(-3), 2.36, -5.45], at: [K(-3), 2.2, -7.2], fov: 108, push: 0.25 } };
+  const S = [
+    /* L0 */ { m: "cityN", peds: [14, 6], grade: "saturate(1.15)", cams: [{ p: [C(0), 46, 70], p2: [C(0), 30, 44], t: [C(0), 0, -20], fov: 54 }, { p: [C(-7.4), 2.7, 6.5], p2: [C(-7.8), 2.65, 6.4], t: [C(-10.4), 2.2, 6], fov: 42 }], cast: [["manA", C(-10.4), 6, 90, "phone", "shock", { headDown: true }]], kph: ["lock9", "manA", "show", 0.4] },
+    /* L1 */ { m: "cityD", grade: "saturate(1.2)", cast: [["grandpa", C(-10.4), 2, 180, "walk", "neutral", { to: [C(-10.4), 7], dur: 3.2 }], ["womA", C(-9.0), 9, 200, "idle", "shock"], ["manA", C(-11.8), 9.5, 160, "idle", "shock"]], cams: [{ p: [C(-5.2), 2.4, 6.0], p2: [C(-5.4), 2.4, 7.0], t: [C(-10.4), 2.0, 4.5], t2: [C(-10.4), 2.0, 6.5], fov: 48 }, { p: [C(-10.4), 2.5, -2.0], p2: [C(-10.4), 2.5, -1.4], t: [C(-10.4), 2.2, 6], fov: 46 }] },
+    /* L2 */ { m: "day", grade: "saturate(1.2)", podium: [0, -34.5], dogs: [["pep", 0, 1.38, -34.5, 0, "sit", { happy: 1, wag: 1 }]], dogHat: "pep", cast: [["womA", 1.6, -33.2, 200, "cover", "sad"], ["manA", -2.0, -30.5, 180, "cheer", "grin"], ["kidA", -0.6, -29.8, 180, "cheer", "grin"], ["kidB", 1.0, -30.2, 180, "up", "grin"], ["grandpa", 2.6, -30.8, 190, "clap", "smile"]], cams: [{ p: [0.2, 3.4, -25.0], p2: [0.2, 3.2, -26.5], t: [0, 1.9, -34.5], fov: 50 }, { p: [0.4, 2.4, -32.2], p2: [0.35, 2.4, -32.5], t: [0, 2.1, -34.5], fov: 54 }] },
+    /* L3 */ { m: "cityN", peds: [18, 4], grade: "saturate(0.9) hue-rotate(-8deg)", cam: { p: [C(-4.2), 2.6, 18], p2: [C(-4.6), 2.6, 15], t: [C(-9.5), 2.2, -10], fov: 52 }, pops: [["???", C(-9.4), 5.0, 2, 0.3, 1.4, 1.2]] },
+    /* L4 */ { m: "porch", rain47: 1, cams: [{ p: [K(-6.5), 2.2, -19], p2: [K(-5.5), 2.3, -15.5], t: [K(-2.5), 2.6, -5.5], fov: 50 }, { pov: { e: EYE, atc: "kevin", fov: 94 }, m2: "kh" }, { pov: { e: EYE, at: [K(0.9), 1.2, 1.4], fov: 94, push: 0.05 }, m2: "kh", fpUp: 1 }], cast: [KVs("smile", 190, "sitEat")], fp: { k: "lock0" } },
+    /* T16.25 */ { m: "kh", cast: [KVs("smile", 190, "sitEat")], cam: { pov: { e: EYE, at: [K(0.6), 1.3, 1.4], fov: 94, push: 0.05 } }, fp: { k: "lock1", up: 1 }, part: 1 },
+    /* L5 */ { m: "kh", cast: [KVs("neutral", 240, "sitEat")], cam: { pov: { e: EYE, atc: "kevin", fov: 92 } }, fp: { k: "lock1", up: 0 } },
+    /* L6 */ { m: "kh", cast: [KVs("neutral", 240), TWs("serious", { show: [0.92, 9] })], cams: [{ pov: { e: EYE, atc: "kevin", fov: 86, push: 0.2 } }, { p: [K(1.0), 2.7, -2.9], p2: [K(1.0), 2.65, -2.5], t: [K(1.0), 1.6, 2.25], fov: 56 }], cast2: 1, fp: { k: "lock1", up: 0 } },
+    /* L7 */ { m: "kh", cast: [KVs("neutral", 240, "sit")], cams: [{ pov: { e: EYE, atc: "kevin", fov: 89 } }, { m2: "hosp47", p: [5100.8, 2.6, -1.0], p2: [5100.8, 2.5, -2.0], t: [5100, 2.1, -8], fov: 48 }, { pov: { e: EYE, atc: "kevin", fov: 84 } }], cast47h: [["momR", 5100, -9, 0, "walk", "neutral", { to: [5100, -4], dur: 3 }]], fp: { k: "lock1", up: 0 } },
+    /* L8 */ { m: "kh", cast: [KVs("neutral", 240)], cam: { pov: { e: EYE, atc: "kevin", fov: 89 } }, fp: { k: "lock1", up: 1, give: 1 } },
+    /* L9 */ { m: "kh", cast: [KVs("shock", 250, "sit")], cams: [{ pov: { e: EYE, at: [K(1.2), 1.95, 2.1], fov: 81 } }, { pov: { e: EYE, atc: "kevin", fov: 78, push: 0.25 } }], fp: { k: "lock1", up: 1, give: 1 } },
+    /* T31.3 */ { m: "kh", cast: [KVs("shock", 200, "sit")], knock47: 0.15, cams: [{ pov: { e: EYE, at: DOOR, fov: 81, push: 0.3 } }, { m2: "porch", rain47: 1, p: [K(-1.5), 2.4, -9.6], p2: [K(-1.7), 2.4, -9.2], t: [K(-3), 2.0, -6.4], fov: 50 }], castP: [["momF", K(-3), -6.0, 0, "knock", "grin"]], fp: { k: "lock1", up: 0 } },
+    /* L10 */ { m: "kh", cast: [KVs("smile", 200, "sit")], cams: [{ pov: { e: EYE, at: DOOR, fov: 78, push: 0.2 } }, { pov: { e: EYE, atc: "kevin", fov: 86 } }], fp: { k: "lock1", up: 0 } },
+    /* L11 */ { m: "kh", cast: [["kevin", K(1.9), -0.2, 220, "idle", "smile"]], cam: { pov: { e: EYE, atc: "kevin", fov: 89, ady: 0 } }, fp: { k: "lock1", up: 0 } },
+    /* L12 */ { m: "kh", cast: [["kevin", K(1.9), -0.2, 210, "walk", "smile", { to: [K(-2.4), -3.8], dur: 2.6 }]], cam: { pov: { e: [K(-0.35), 2.08, 2.2], e2: [K(0.8), 2.35, 0.4], atc: "kevin", fov: 89, walk: 1 } }, fp: { k: "lock1", up: 0 } },
+    /* L13 */ { m: "kh", cast: [KD("neutral", "reach", 180)], cam: { pov: { e: EYEd, atc: "kevin", fov: 86, walk: 1, push: 0.3 } }, fp: { k: "lock1", up: 0 } },
+    /* T43.05 */ { m: "porch", rain47: 1, peep: 1, cast: [MOMp("grin")], cam: PEEPc, fp: 0 },
+    /* L14 */ { m: "kh", cast: [KD("scared", "idle", 20)], cams: [{ pov: { e: EYEd, atc: "kevin", fov: 84 } }, { m2: "porch", rain47: 1, peep: 1, pov: { e: [K(-3), 2.36, -5.45], at: [K(-3), 2.3, -7.2], fov: 96, push: 0.3 } }], castP: [MOMp("grin")], fp: { k: "lock1", up: 0 } },
+    /* L15 */ { m: "porch", rain47: 1, cast: [MOMp("grin", "idle", { tilt: 0.25 })], cams: [{ peep: 1, pov: { e: [K(-3), 2.36, -5.45], at: [K(-3), 2.3, -7.2], fov: 88, push: 0.3 } }, { m2: "kh", pov: { e: EYEd, at: [K(-2.2), 1.5, -5.0], fov: 76, push: 0.2 }, knob47: 1 }], castK: [KD("scared", "idle", 20)], fp: 0 },
+    /* L16 */ { m: "kh", cast: [KD("scared", "idle", 20)], cam: { pov: { e: EYEd, atc: "kevin", fov: 84, push: 0.2 } }, fp: { k: "lock1", up: 0 } },
+    /* L17 */ { m: "kh", cast: [KD("neutral", "idle", 175)], cams: [{ pov: { e: EYEd, atc: "kevin", fov: 86 } }, { m2: "porch", p: [K(-0.9), 2.6, -5.65], p2: [K(-1.1), 2.6, -5.7], t: [K(-3), 2.3, -6.7], fov: 66 }], castP: [MOMp("grin", "idle", { tilt: 0.3 })], fp: { k: "lock1", up: 0 } },
+    /* T54.75 */ { m: "porch", rain47: 1, peep: 1, pflick: 1, cast: [MOMp("grin", "idle", { tilt: 0.42 })], cam: { pov: { e: [K(-3), 2.36, -5.45], at: [K(-3), 2.32, -7.2], fov: 70, push: 0.35 } }, fp: 0 },
+    /* L18 */ { m: "porch", rain47: 1, pflick: 1, cast: [MOMp("evil", "idle", { tilt: 0.42 })], cams: [{ peep: 1, pov: { e: [K(-3), 2.36, -5.45], at: [K(-3), 2.32, -7.2], fov: 58, push: 0.3 } }, { p: [K(-1.4), 1.5, -5.65], p2: [K(-1.5), 1.55, -5.7], t: [K(-3), 2.5, -6.7], fov: 70 }], fp: 0 },
+    /* L19 */ { m: "kh", cast: [KD("scared", "hands", 20)], shake: 1, cam: { pov: { e: EYEd, atc: "kevin", fov: 86, push: 0.3 } }, fp: { k: "lock1", up: 0 } },
+    /* L20 */ { m: "kh", cast: [KD("scared", "phone", 20)], cam: { pov: { e: EYEd, atc: "kevin", fov: 84 } }, fp: { k: "lock1", up: 0 } },
+    /* T63.9 */ { m: "kh", cast: [KD("scared", "phone", 20)], kph: ["callK", "kevin", "show"], cam: { pov: { e: EYEd, atc: "kevin", ady: -0.45, fov: 34, push: 0.2 } }, fp: 0 },
+    /* L21 */ { m: "kh", cast: [KD("scared", "phone", 20)], kph: ["callK", "kevin", "show"], cams: [{ m2: "hosp47", p: [5100.9, 2.5, -2.5], p2: [5100.7, 2.45, -3.0], t: [5100, 2.2, -6.5], fov: 44 }, { pov: { e: EYEd, atc: "kevin", fov: 81, push: 0.2 } }], cast47h: [["momR", 5100, -6.5, 0, "phone", "smile"]], fp: { k: "lock1", up: 0 } },
+    /* T69.3 */ { m: "kh", cast: [KD("shock", "idle", 160)], knock47: 0.15, shake: 1, cam: { pov: { e: EYEd, at: DOOR, fov: 78, push: 0.3 } }, fp: { k: "lock1", up: 0 } },
+    /* L22 */ { m: "kh", cast: [KD("wide", "hands", 20)], cam: { pov: { e: EYEd, atc: "kevin", fov: 81, push: 0.35 } }, fp: { k: "lock1", up: 0 } },
+    /* T72.25 */ { m: "kh", cast: [KD("wide", "hands", 20)], cam: { pov: { e: EYEd, at: [K(-1.8), 1.2, -3.0], fov: 89 } }, fp: { k: "lock2", up: 1 } },
+    /* L23 */ { m: "khDark", flicker47: 1, cast: [KD("scared", "no", 20)], cam: { pov: { e: EYEd, atc: "kevin", fov: 84 } }, fp: { k: "lock2", up: 0 } },
+    /* L24 */ { m: "khDark", cast: [["kevin", K(-1.6), -2.6, 90, "run", "scared", { to: [K(4.4), 2.0], dur: 1.6 }]], cams: [{ pov: { e: EYEd, at: [K(5.8), 1.6, 2.4], fov: 86, walk: 1 } }, { p: [K(0.6), 3.2, -3.2], p2: [K(1.0), 3.1, -2.9], t: [K(6.0), 1.4, 2.4], fov: 56 }], cast2b: [["me", K(3.2), 0.6, 60, "run", "scared", { to: [K(5.6), 2.0], dur: 1.0, from: 77.4, show: [0.98, 9] }]], fp: { k: "lock2", up: 0 } },
+    /* T78.45 */ { m: "clo", cast: [KVc("scared")], door47: [0, -1.3, 0.2, 1.4], cam: { pov: { e: [K(6.38), 1.5, 3.15], at: [K(-2.5), 1.7, -4.6], fov: 81, push: 0.15 } }, fp: 0 },
+    /* L25 */ { m: "clo", cast: [KVc("scared"), ["momF", K(-2.7), -4.4, 30, "walk", "grin", { to: [K(-1.2), -2.0], dur: 2.2 }]], door47: [-1.3, -1.3], cam: { pov: { e: [K(6.38), 1.5, 3.15], at: [K(-2.0), 1.9, -3.6], fov: 76, push: 0.15 } }, fp: 0 },
+    /* T82.35 */ { m: "clo", cast: [KVc("scared"), ["momF", K(4.6), -1.6, 0, "walk", "grin", { to: [K(4.6), 4.2], dur: 1.6 }]], door47: [-1.3, -1.3], cam: { pov: { e: CLO, at: [K(4.0), 1.9, 2.0], fov: 81 } }, fp: 0 },
+    /* T83.5 */ { m: "clo", cast: [KVc("scared")], door47: [-1.3, -1.3], cam: { pov: { e: CLO, at: [K(6.9), 0.8, 1.9], fov: 86 } }, fp: { k: "lock3", up: 1 } },
+    /* L26 */ { m: "clo", cast: [KVc("scared", "sit")], door47: [-1.3, -1.3], cam: { pov: { e: CLO, atc: "kevin", fov: 86, push: 0.12 } }, fp: { k: "lock3", up: 0 }, glowK: 1 },
+    /* L27 */ { m: "clo", cast: [KVc("scared", "sit")], door47: [-1.3, -1.3], cam: { pov: { e: CLO, at: [K(6.9), 0.9, 1.9], fov: 86 } }, fp: { k: "chat3", up: 1 } },
+    /* T89.95 */ { m: "clo", cast: [KVc("neutral", "phone")], kph: ["sentK", "kevin", "show", 0.72], door47: [-1.3, -1.3], cam: { pov: { e: CLO, atc: "kevin", ady: -0.4, fov: 66, push: 0.1 } }, fp: { k: "chat3", up: 0 } },
+    /* L28 */ { m: "clo", cast: [KVc("neutral", "phone")], kph: ["sentK", "kevin", "show", 0.72], door47: [-1.3, -1.3], cams: [{ pov: { e: CLO, atc: "kevin", ady: -0.4, fov: 60 } }, { pov: { e: CLO, atc: "kevin", fov: 78, push: 0.15 } }], fp: { k: "chat3", up: 0 } },
+    /* L29 */ { m: "clo", cast: [KVc("sad", "sit")], door47: [-1.3, -1.3], glowK: 1, cam: { pov: { e: CLO, atc: "kevin", fov: 78, push: 0.12 } }, fp: { k: "chat3", up: 0 } },
+    /* L30 */ { m: "clo", cast: [KVc("serious", "sit")], door47: [-1.3, -1.3], glowK: 1, cam: { pov: { e: CLO, atc: "kevin", fov: 73, push: 0.15 } }, fp: { k: "chat3", up: 0 } },
+    /* L31 */ { m: "clo", cast: [KVc("serious", "sit")], door47: [-1.3, -1.3], glowK: 1, cam: { pov: { e: CLO, atc: "kevin", fov: 65, push: 0.15 } }, fp: 0 },
+    /* L32 */ { m: "clo", cast: [KVc("serious", "sit")], door47: [-1.3, -1.3], glowK: 1, cam: { pov: { e: CLO, atc: "kevin", fov: 54, push: 0.2 } }, fp: 0 },
+    /* T102.95 */ { m: "clo", cast: [KVc("shock", "sit"), ["momF", K(5.4), 2.2, 90, "reach", "grin"]], door47: [-1.3, -1.3], rattle47: 0.1, cam: { pov: { e: CLO, at: [K(6.2), 1.45, 2.3], fov: 65, push: 0.1 } }, fp: 0 },
+    /* L33 */ { m: "clo", cast: [KVc("wide", "sit"), ["momF", K(5.4), 2.2, 90, "reach", "grin"]], door47: [-1.3, -1.3], rattle47: 0, cams: [{ pov: { e: CLO, at: [K(6.15), 1.45, 2.3], fov: 49 } }, { pov: { e: CLO, atc: "kevin", fov: 76 } }], fp: 0 },
+    /* L34 */ { m: "clo", cast: [KVc("wide", "sit"), ["momF", K(5.4), 2.2, 90, "reach", "grin"]], door47: [-1.3, -1.3], rattle47: 0, cams: [{ pov: { e: CLO, at: [K(6.9), 0.9, 1.9], fov: 81 } }, { pov: { e: CLO, at: [K(6.9), 0.8, 1.9], fov: 84 } }], fp: { k: "lock4", up: [0, 1, 1.4, 0.4] } },
+    /* T109.3 */ { m: "clo", cast: [KVc("wide", "sit"), ["momF", K(5.4), 2.2, 90, "reach", "grin"]], door47: [-1.3, -1.3], rattle47: 0, cam: { pov: { e: CLO, at: [K(6.9), 0.8, 1.9], fov: 81, push: 0.08 } }, fp: { k: "lock4", up: 1 } },
+    /* T110.4 */ { m: "clo", cast: [KVc("wide", "sit"), ["momF", K(5.4), 2.2, 90, "reach", "grin"]], door47: [-1.3, -1.3], rattle47: 0, cam: { pov: { e: CLO, at: [K(5.6), 1.8, 2.3], fov: 81 } }, fp: { k: "lock4", up: 0 }, choice: 1 },
+  ];
+  S.forEach((s0) => { s0.cast = (s0.cast || []).concat(s0.castP || [], s0.castK || [], s0.cast47h || [], s0.cast2b || []); });
