@@ -1,0 +1,219 @@
+[
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "In this town, when the rules tell you to run... you run.",
+  "start": 0.15,
+  "end": 3.25
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "Rule four said: Kevin is lying. Run. Now.",
+  "start": 3.7,
+  "end": 6.78
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "So I kicked the closet door open.",
+  "start": 8.28,
+  "end": 9.74
+ },
+ {
+  "spk": "K",
+  "fx": "",
+  "show": "Bro, wait! Don't go out there!",
+  "start": 10.64,
+  "end": 12.66
+ },
+ {
+  "spk": "M",
+  "fx": "room",
+  "show": "There you are, sweetie.",
+  "start": 13.36,
+  "end": 14.44
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "She wasn't looking at Kevin. She was looking at me.",
+  "start": 14.84,
+  "end": 17.0
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "The front door was still open.",
+  "start": 17.8,
+  "end": 19.22
+ },
+ {
+  "spk": "K",
+  "fx": "far",
+  "show": "Townie! You don't understand! Come back!",
+  "start": 19.52,
+  "end": 22.28
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "So I ran. Out into the rain.",
+  "start": 22.68,
+  "end": 24.54
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "Behind me... footsteps. Fast ones.",
+  "start": 26.94,
+  "end": 29.06
+ },
+ {
+  "spk": "M",
+  "fx": "far",
+  "show": "Townie... sweetie... come back inside. It's cold.",
+  "start": 32.06,
+  "end": 36.0
+ },
+ {
+  "spk": "K",
+  "fx": "far",
+  "show": "Bro, just turn around! Just look at me!",
+  "start": 36.8,
+  "end": 39.32
+ },
+ {
+  "spk": "K",
+  "fx": "far",
+  "show": "Please don't leave me here with her!",
+  "start": 39.92,
+  "end": 41.66
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "I didn't turn around. Not once.",
+  "start": 42.26,
+  "end": 44.0
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "Then my phone buzzed again.",
+  "start": 45.0,
+  "end": 46.42
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "Kevin's mom. The real one. At the hospital.",
+  "start": 49.42,
+  "end": 51.68
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "I ran three blocks without stopping.",
+  "start": 52.28,
+  "end": 54.02
+ },
+ {
+  "spk": "M",
+  "fx": "",
+  "show": "Townie? It's one in the morning! What are you doing here?",
+  "start": 57.02,
+  "end": 60.36
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "Someone's in your house. She looks exactly like you.",
+  "start": 60.76,
+  "end": 63.22
+ },
+ {
+  "spk": "M",
+  "fx": "",
+  "show": "That's impossible. I've been at work all night.",
+  "start": 63.62,
+  "end": 66.3
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "Kevin's still in there with her!",
+  "start": 66.65,
+  "end": 68.06
+ },
+ {
+  "spk": "M",
+  "fx": "",
+  "show": "Townie... what are you talking about? Kevin's right here.",
+  "start": 68.56,
+  "end": 72.06
+ },
+ {
+  "spk": "K",
+  "fx": "",
+  "show": "Townie? Why are you soaking wet?",
+  "start": 73.06,
+  "end": 75.2
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "Kevin? But... you were at the sleepover.",
+  "start": 75.6,
+  "end": 77.44
+ },
+ {
+  "spk": "K",
+  "fx": "",
+  "show": "What sleepover? I've been here all night.",
+  "start": 77.84,
+  "end": 79.96
+ },
+ {
+  "spk": "M",
+  "fx": "",
+  "show": "He's been here with me since eight o'clock.",
+  "start": 80.36,
+  "end": 82.22
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "Then who was in the closet with me?",
+  "start": 82.82,
+  "end": 84.55
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "And then... I looked at the glass doors.",
+  "start": 87.55,
+  "end": 89.25
+ },
+ {
+  "spk": "K",
+  "fx": "",
+  "show": "Townie... who is that?",
+  "start": 91.85,
+  "end": 93.63
+ },
+ {
+  "spk": "M",
+  "fx": "",
+  "show": "Kevin... get away from the doors.",
+  "start": 94.23,
+  "end": 96.39
+ },
+ {
+  "spk": "T",
+  "fx": "",
+  "show": "My phone buzzed one last time. It was from Kevin.",
+  "start": 97.29,
+  "end": 99.85
+ }
+]
