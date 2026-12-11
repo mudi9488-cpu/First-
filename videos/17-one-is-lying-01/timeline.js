@@ -1,0 +1,63 @@
+window.TL = {
+  "title": "ONE IS LYING · Part 1",
+  "fps": 30,
+  "total": 97.0,
+  "voice": [
+    {"id": "m1",  "who": "merle",  "at": 0.4},
+    {"id": "a0",  "who": "merle",  "at": 6.6},
+    {"id": "k1",  "who": "mats",   "at": 12.5},
+    {"id": "a1",  "who": "merle",  "at": 15.9},
+    {"id": "a2",  "who": "read",   "at": 20.2},
+    {"id": "a4",  "who": "read",   "at": 27.9},
+    {"id": "k3",  "who": "mats",   "at": 32.8},
+    {"id": "k2",  "who": "mats",   "at": 38.8},
+    {"id": "a8",  "who": "merle",  "at": 40.6},
+    {"id": "s1",  "who": "door",   "at": 44.0},
+    {"id": "a5",  "who": "merle",  "at": 48.7},
+    {"id": "s2",  "who": "door",   "at": 53.3},
+    {"id": "m3",  "who": "merle",  "at": 61.3},
+    {"id": "a9",  "who": "merle",  "at": 64.4},
+    {"id": "s3",  "who": "door",   "at": 68.3},
+    {"id": "a10", "who": "merle",  "at": 73.0},
+    {"id": "a6",  "who": "read",   "at": 78.3},
+    {"id": "k4",  "who": "mats",   "at": 84.4}
+  ],
+  "notifs": [
+    {"at": 19.9, "until": 27.5, "tag": "MESSAGE 1", "from": "Sandra 🏠", "html": "On my way. Got my key."},
+    {"at": 22.7, "until": 27.5, "tag": "MESSAGE 2", "from": "Sandra 🏠", "html": "Do <b class='r'>NOT</b> open the door. No matter who rings."},
+    {"at": 27.6, "until": 32.6, "tag": "MESSAGE 3", "from": "Sandra 🏠", "html": "And if Max wakes up, make him a peanut butter toast. It calms him down 🙂"},
+    {"at": 78.0, "until": 84.0, "tag": "MESSAGE 4", "from": "Sandra 🏠", "html": "Be there in 2 min. Do <b class='r'>NOT</b> open!!"}
+  ],
+  "pulse": [[0, 72], [19.5, 84], [37.0, 84], [37.6, 118], [44, 126], [60, 134], [78, 146], [87.8, 162]],
+  "sfx": [
+    {"id": "vibration", "at": 19.85, "gain": 0.7},
+    {"id": "msg_pop", "at": 19.9, "gain": 0.6},
+    {"id": "msg_pop", "at": 22.7, "gain": 0.6},
+    {"id": "vibration", "at": 27.55, "gain": 0.6},
+    {"id": "msg_pop", "at": 27.6, "gain": 0.6},
+    {"id": "whoosh", "at": 11.8, "gain": 0.9},
+    {"id": "whoosh", "at": 32.4, "gain": 0.7},
+    {"id": "doorbell", "at": 37.0, "gain": 1.0},
+    {"id": "whoosh", "at": 37.15, "gain": 0.9},
+    {"id": "knocks", "at": 42.9, "gain": 1.0},
+    {"id": "knocks", "at": 52.9, "gain": 0.8},
+    {"id": "tap", "at": 72.4, "gain": 0.9},
+    {"id": "vibration", "at": 77.95, "gain": 0.9},
+    {"id": "msg_pop", "at": 78.0, "gain": 0.7},
+    {"id": "whoosh", "at": 87.35, "gain": 1.0},
+    {"id": "hit", "at": 87.75, "gain": 1.0},
+    {"id": "whoosh", "at": 89.95, "gain": 0.8},
+    {"id": "heartbeat", "at": 90.6, "gain": 0.8},
+    {"id": "heartbeat", "at": 91.6, "gain": 0.8},
+    {"id": "heartbeat", "at": 92.6, "gain": 0.85},
+    {"id": "heartbeat", "at": 93.6, "gain": 0.85},
+    {"id": "heartbeat", "at": 94.6, "gain": 0.9},
+    {"id": "heartbeat", "at": 95.6, "gain": 0.9}
+  ],
+  "steps": [[4.1, 6.9], [44.2, 47.6], [62.0, 63.5]],
+  "beds": [
+    {"id": "roomtone", "from": 0.0, "to": 97.0, "gain": 1.0},
+    {"id": "tick", "from": 6.0, "to": 11.6, "every": 1.0, "gain": 1.0},
+    {"id": "drone", "from": 37.0, "to": 90.0, "gain": 0.6}
+  ]
+}
