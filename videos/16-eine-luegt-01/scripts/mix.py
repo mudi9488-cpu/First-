@@ -79,12 +79,12 @@ def level(x, target_db=-20.0):
 
 
 for v in TL["voice"]:
-    x = level(load(ROOT / v["file"]))
+    x = level(load(ROOT / "assets" / "voice2" / f"{v['id']}.mp3"))
     if v["who"] == "door":
         # durch die Haustür: dumpf, Raumhall, etwas leiser, leicht rechts (Tür)
         x = band(x, 220, 2400)
         x = room(x, 0.35, 0.22)
-        place(x, v["at"], db(-4), 0.12)
+        place(x, v["at"], db(-0.5), 0.12)
     else:
         # Merle: nah, trocken, mittig
         x = band(x, 90, 0)
@@ -120,13 +120,27 @@ for b in TL["beds"]:
     if b["id"] == "drone":
         # Stille-Moment: Fläche bleibt vor der Auflösung kurz weg (bei 39.0 übernimmt der Schlag)
         tt = np.arange(n) / SR + b["from"]
-        seg *= np.where((tt > 38.85) & (tt < 39.6), 0.15, 1.0)
+        seg *= 1.0
     place(seg, b["from"], b["gain"] * db(-3))
+
+# Schritte
+def step():
+    n = int(0.12 * SR); tt = np.arange(n) / SR
+    rng = np.random.default_rng(11)
+    return band(rng.standard_normal(n), 60, 900) * np.exp(-tt / 0.02) * 0.6 + np.sin(2 * np.pi * 70 * tt) * np.exp(-tt / 0.03)
+st = step() / np.max(np.abs(step()))
+for a, b in TL["steps"]:
+    k = 0
+    t = a
+    while t < b:
+        place(st * (0.9 if k % 2 else 1.0), t, db(-16), -0.15 if k % 2 else 0.15)
+        t += 0.52; k += 1
 
 # Stille vor der Abstimmung: Raumton allein (33.4–35.0) wird zusätzlich gesenkt
 tt = np.arange(N) / SR
 duck = np.ones(N)
-duck[(tt > 51.4)] = np.linspace(1, 0.0, int((N - int(51.4 * SR))))[: (tt > 51.4).sum()]
+fo = tt > TL['total'] - 0.6
+duck[fo] = np.linspace(1, 0.0, fo.sum())
 L *= duck
 R *= duck
 
@@ -142,14 +156,29 @@ with wave.open(str(out), "wb") as w:
     w.writeframes((np.clip(mix, -1, 1) * 32767).astype(np.int16).tobytes())
 print("mix", out, f"{N / SR:.2f}s")
 
-# ---- SRT
+# ---- SRT (gleiche Häppchen wie im Bild)
+WORDS = json.loads((ROOT / "assets" / "voice2" / "words.json").read_text())
+chunks = []
+for v in TL["voice"]:
+    cur = []
+    def flush():
+        global cur
+        if cur:
+            chunks.append([v["at"] + cur[0][1], v["at"] + cur[-1][2] + .12, " ".join(w[0] for w in cur), v["who"]])
+        cur = []
+    for w in WORDS[v["id"]]:
+        cur.append(w)
+        if len(cur) >= 3 or w[0][-1] in ".!?:,…“":
+            flush()
+    flush()
+for j in range(len(chunks) - 1):
+    chunks[j][1] = min(chunks[j][1] + .25, chunks[j + 1][0])
+
 def ts(x):
     ms = int(round(x * 1000))
     return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
 
-lines = []
-for i, c in enumerate(TL["captions"], 1):
-    text = c["text"] if c["who"] != "door" else f"(hinter der Tür) {c['text']}"
-    lines.append(f"{i}\n{ts(c['t'][0])} --> {ts(c['t'][1])}\n{text}\n")
+NAMES = {"merle": "", "read": "", "mats": "Mats: ", "door": "(Tür) "}
+lines = [f"{j}\n{ts(a)} --> {ts(b)}\n{NAMES[w]}{x}\n" for j, (a, b, x, w) in enumerate(chunks, 1)]
 (ROOT / "renders" / "eine-luegt-01.srt").write_text("\n".join(lines), encoding="utf-8")
-print("srt ok")
+print("srt ok", len(lines))
