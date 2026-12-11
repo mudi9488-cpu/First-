@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+"""Mischt Stimmen + Geräusche nach timeline.js zu renders/mix.wav (48 kHz, Stereo) und schreibt die SRT.
+
+Usage: python3 scripts/mix.py <projekt-ordner>
+"""
+import json
+import subprocess
+import sys
+import wave
+from pathlib import Path
+
+import numpy as np
+
+SR = 48000
+ROOT = Path(sys.argv[1]).resolve()
+TL = json.loads((ROOT / "timeline.js").read_text().split("=", 1)[1].strip().rstrip(";"))
+N = int(TL["total"] * SR)
+
+
+def load(path):
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
+                         capture_output=True, check=True).stdout
+    return np.frombuffer(raw, dtype=np.float32).astype(np.float64)
+
+
+def band(x, lo, hi):
+    n = len(x)
+    X = np.fft.rfft(x)
+    f = np.fft.rfftfreq(n, 1 / SR)
+    m = np.ones_like(f)
+    if lo:
+        m *= 1 / (1 + (lo / np.maximum(f, 1)) ** 4)
+    if hi:
+        m *= 1 / (1 + (f / hi) ** 4)
+    return np.fft.irfft(X * m, n)
+
+
+def room(x, decay=0.5, mix=0.35):
+    rng = np.random.default_rng(3)
+    L = int(decay * 4 * SR)
+    ir = rng.standard_normal(L) * np.exp(-np.arange(L) / (decay * SR))
+    ir = band(ir, 150, 2500)
+    ir /= np.sqrt(np.sum(ir ** 2))
+    n = len(x) + L
+    wet = np.fft.irfft(np.fft.rfft(x, n) * np.fft.rfft(ir, n), n)
+    out = wet * mix
+    out[: len(x)] += x * (1 - mix)
+    return out
+
+
+L = np.zeros(N)
+R = np.zeros(N)
+
+
+def place(x, at, gain=1.0, pan=0.0):
+    i = int(round(at * SR))
+    if i >= N:
+        return
+    x = x[: N - i] * gain
+    gl = np.cos((pan + 1) * np.pi / 4)
+    gr = np.sin((pan + 1) * np.pi / 4)
+    L[i: i + len(x)] += x * gl * 1.414
+    R[i: i + len(x)] += x * gr * 1.414
+
+
+def db(v):
+    return 10 ** (v / 20)
+
+
+# ---- Stimmen
+def level(x, target_db=-20.0):
+    """Sprachpegel angleichen: RMS über die lauten 20-ms-Blöcke auf target_db."""
+    blk = int(0.02 * SR)
+    n = len(x) // blk
+    r = np.sqrt(np.mean(x[: n * blk].reshape(n, blk) ** 2, 1))
+    act = r[r > 10 ** (-45 / 20)]
+    cur = 20 * np.log10(np.sqrt(np.mean(act ** 2)) + 1e-9)
+    return x * 10 ** ((target_db - cur) / 20)
+
+
+for v in TL["voice"]:
+    x = level(load(ROOT / v["file"]))
+    if v["who"] == "door":
+        # durch die Haustür: dumpf, Raumhall, etwas leiser, leicht rechts (Tür)
+        x = band(x, 220, 2400)
+        x = room(x, 0.35, 0.22)
+        place(x, v["at"], db(-4), 0.12)
+    else:
+        # Merle: nah, trocken, mittig
+        x = band(x, 90, 0)
+        place(x, v["at"], db(0))
+
+# ---- Geräusche
+sfx = {}
+def S(name):
+    if name not in sfx:
+        sfx[name] = load(ROOT / "assets" / "sfx" / f"{name}.wav")
+    return sfx[name]
+
+PAN = {"doorbell": 0.15, "knocks": 0.2, "key_lock": -0.55, "door_creak": -0.45, "floor_creak": -0.25}
+for e in TL["sfx"]:
+    place(S(e["id"]), e["at"], e["gain"] * db(-7), PAN.get(e["id"], 0.0))
+
+for b in TL["beds"]:
+    x = S(b["id"])
+    if "every" in b:
+        t = b["from"]
+        k = 0
+        while t < b["to"]:
+            place(x * (1.0 if k % 2 == 0 else 0.7), t, b["gain"] * db(-4), -0.3)
+            t += b["every"]
+            k += 1
+        continue
+    d = b["to"] - b["from"]
+    n = int(d * SR)
+    seg = np.resize(x, n).copy()
+    f = int(0.8 * SR)
+    seg[:f] *= np.linspace(0, 1, f)
+    seg[-f:] *= np.linspace(1, 0, f)
+    if b["id"] == "drone":
+        # Stille-Moment: Fläche bleibt vor der Auflösung kurz weg (bei 39.0 übernimmt der Schlag)
+        tt = np.arange(n) / SR + b["from"]
+        seg *= np.where((tt > 38.85) & (tt < 39.6), 0.15, 1.0)
+    place(seg, b["from"], b["gain"] * db(-3))
+
+# Stille vor der Abstimmung: Raumton allein (33.4–35.0) wird zusätzlich gesenkt
+tt = np.arange(N) / SR
+duck = np.ones(N)
+duck[(tt > 51.4)] = np.linspace(1, 0.0, int((N - int(51.4 * SR))))[: (tt > 51.4).sum()]
+L *= duck
+R *= duck
+
+mix = np.stack([L, R], 1)
+peak = np.max(np.abs(mix))
+mix = mix / peak * db(-1.5)
+out = ROOT / "renders" / "mix.wav"
+out.parent.mkdir(exist_ok=True)
+with wave.open(str(out), "wb") as w:
+    w.setnchannels(2)
+    w.setsampwidth(2)
+    w.setframerate(SR)
+    w.writeframes((np.clip(mix, -1, 1) * 32767).astype(np.int16).tobytes())
+print("mix", out, f"{N / SR:.2f}s")
+
+# ---- SRT
+def ts(x):
+    ms = int(round(x * 1000))
+    return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
+
+lines = []
+for i, c in enumerate(TL["captions"], 1):
+    text = c["text"] if c["who"] != "door" else f"(hinter der Tür) {c['text']}"
+    lines.append(f"{i}\n{ts(c['t'][0])} --> {ts(c['t'][1])}\n{text}\n")
+(ROOT / "renders" / "eine-luegt-01.srt").write_text("\n".join(lines), encoding="utf-8")
+print("srt ok")
