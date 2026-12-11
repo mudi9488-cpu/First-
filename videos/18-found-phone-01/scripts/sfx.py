@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Synthetisiert alle Geräusche für „EINE LÜGT – Folge 1“ (keine fremden Samples).
+"""Synthetisiert alle Geräusche für „FOUND PHONE – Part 1“ (keine fremden Samples).
 
 Usage: python3 scripts/sfx.py <projekt-ordner>
 Schreibt WAV-Dateien (48 kHz, mono, float→16 bit) nach <projekt>/assets/sfx/.
@@ -231,6 +231,79 @@ def whoosh(d=0.45):
     return norm(x, 0.18)
 
 
+def ringtone():
+    """Eigene Klingelton-Melodie (Marimba-artig), zweimal gespielt, aus dem Handy-Lautsprecher."""
+    notes = [(0.0, 784), (0.16, 988), (0.32, 1175), (0.48, 988), (0.72, 784), (0.88, 1319)]
+    x = np.zeros(int(2.2 * SR))
+    for rep in (0.0, 1.1):
+        for at, f in notes:
+            tt = t(0.45)
+            n = (np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(2 * np.pi * 4 * f * tt) * np.exp(-tt / 0.01)) * np.exp(-tt / 0.12)
+            o = int((rep + at) * SR)
+            x[o: o + len(n)] += n[: len(x) - o]
+    x = band(x, 500, 5000)
+    return norm(fade(x, 0.002, 0.1), 0.45)
+
+
+def call_end():
+    """Drei kurze Töne: Verbindung abgebrochen."""
+    x = np.zeros(int(1.2 * SR))
+    for i in range(3):
+        tt = t(0.16)
+        b = np.sin(2 * np.pi * 480 * tt) * np.minimum(1, tt / 0.005) * np.minimum(1, (0.16 - tt) / 0.01)
+        o = int(i * 0.36 * SR)
+        x[o: o + len(b)] += b
+    return norm(band(x, 300, 3400), 0.3)
+
+
+def bus_horn():
+    tt = t(1.1)
+    f = 311
+    x = sum(a * np.sign(np.sin(2 * np.pi * f * k * tt)) for k, a in [(1, 1), (1.26, 0.8)])
+    e = np.minimum(1, tt / 0.03) * np.minimum(1, (1.1 - tt) / 0.12)
+    x = band(x * e, 200, 2500)
+    return norm(fade(reverb(x, 0.9, 0.35), 0.001, 0.3), 0.75)
+
+
+def brake():
+    """Luftbremse + Quietschen beim Anhalten."""
+    d = 1.6
+    tt = t(d)
+    sq = np.sin(2 * np.pi * np.cumsum(2400 + 300 * np.sin(2 * np.pi * 3 * tt)) / SR) * np.sin(np.pi * tt / d) ** 2 * 0.25
+    hiss = band(rng.standard_normal(len(tt)), 2500, 9000) * np.exp(-np.maximum(0, tt - 1.2) / 0.08) * (tt > 1.15) * 0.8
+    return norm(fade(sq + hiss, 0.01, 0.1), 0.5)
+
+
+def door_hiss():
+    d = 1.3
+    tt = t(d)
+    hiss = band(rng.standard_normal(len(tt)), 1500, 8000) * np.exp(-tt / 0.35)
+    thunk = np.sin(2 * np.pi * 90 * tt) * np.exp(-np.maximum(0, tt - 0.75) / 0.05) * (tt > 0.75)
+    return norm(fade(hiss + thunk * 0.7, 0.002, 0.1), 0.6)
+
+
+def night(d):
+    """Nacht an der Straße: Wind, ferner Verkehr, ein paar Grillen."""
+    tt = t(d)
+    brown = np.cumsum(rng.standard_normal(len(tt)))
+    brown = band(brown - np.mean(brown), 40, 500)
+    brown /= np.max(np.abs(brown)) + 1e-9
+    wind = band(rng.standard_normal(len(tt)), 200, 1200) * (0.5 + 0.5 * np.sin(2 * np.pi * 0.05 * tt + 1) ** 2) * 0.15
+    cr = np.sin(2 * np.pi * 4300 * tt) * (np.sin(2 * np.pi * 30 * tt) > 0.3) * (np.sin(2 * np.pi * 0.9 * tt) > 0.6) * 0.04
+    return norm(brown * 0.6 + wind + cr, 0.07)
+
+
+def bus_engine(d):
+    """Dieselmotor nähert sich (wird lauter), dann Leerlauf."""
+    tt = t(d)
+    rpm = 32 + 10 * np.clip(1 - np.abs(tt - 3.5) / 3.5, 0, 1)
+    ph = 2 * np.pi * np.cumsum(rpm) / SR
+    x = np.sign(np.sin(ph)) * 0.5 + np.sin(2 * ph) * 0.4 + band(rng.standard_normal(len(tt)), 60, 700) * 0.4
+    x = band(x, 30, 900)
+    e = np.clip(tt / 4.0, 0, 1) ** 2 * 0.7 + 0.3 * np.clip(tt / 4.0, 0, 1)
+    return norm(x * e, 0.5)
+
+
 def main():
     out = Path(sys.argv[1]) / "assets" / "sfx"
     out.mkdir(parents=True, exist_ok=True)
@@ -238,17 +311,17 @@ def main():
         "vibration": vibration(),
         "msg_pop": msg_pop(),
         "tap": tap(),
-        "doorbell": doorbell(),
-        "knocks": knocks(),
         "heartbeat": heartbeat(),
-        "tick": tick(),
-        "roomtone": roomtone(50),
-        "drone": drone(16),
+        "drone": drone(60),
         "hit": hit(),
-        "key_lock": key_lock(),
-        "door_creak": creak(1.4, 330, 470, 0.8),
-        "floor_creak": creak(0.7, 210, 260, 0.6),
         "whoosh": whoosh(),
+        "ringtone": ringtone(),
+        "call_end": call_end(),
+        "bus_horn": bus_horn(),
+        "brake": brake(),
+        "door_hiss": door_hiss(),
+        "night": night(100),
+        "bus_engine": bus_engine(11),
     }
     for k, v in items.items():
         save(k, v, out)

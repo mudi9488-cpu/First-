@@ -39,7 +39,7 @@ async function part(url, from, to, fps, file) {
   srv.close();
   const list = path.join(R, "_parts.txt");
   fs.writeFileSync(list, files.map((f) => `file '${f}'`).join("\n"));
-  const out = path.join(R, "one-is-lying-01.mp4");
+  const out = path.join(R, "found-phone-01.mp4");
   execFileSync("ffmpeg", ["-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", list, "-i", path.join(R, "mix_master.wav"),
     "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out]);
   for (const f of files) fs.unlinkSync(f); fs.unlinkSync(list);

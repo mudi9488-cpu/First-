@@ -80,15 +80,22 @@ def level(x, target_db=-20.0):
 
 for v in TL["voice"]:
     x = level(load(ROOT / "assets" / "voice_en" / f"{v['id']}.mp3"))
-    if v["who"] == "door":
-        # durch die Haustür: dumpf, Raumhall, etwas leiser, leicht rechts (Tür)
-        x = band(x, 220, 2400)
-        x = room(x, 0.35, 0.22)
-        place(x, v["at"], db(-0.5), 0.12)
+    if v["who"] == "lily":
+        # am Telefon: schmalbandig, leicht verzerrt, Hörer rechts am Ohr
+        x = band(x, 380, 3100)
+        x = np.tanh(x * 3.0) / 3.0
+        x = level(x, -21.0)
+        place(x, v["at"], db(-0.5), 0.25)
+    elif v["who"] == "man":
+        # draußen auf dem Gehweg: etwas Raum; aus der Ferne (d1) leiser und halliger
+        far = v.get("far", False)
+        x = band(x, 110 if far else 80, 5000 if far else 0)
+        x = room(x, 0.6 if far else 0.35, 0.35 if far else 0.12)
+        place(x, v["at"], db(-4.5 if far else -0.5), -0.05)
     else:
-        # Merle: nah, trocken, mittig
+        # Ich / vorgelesene Nachrichten: nah, trocken, mittig
         x = band(x, 90, 0)
-        place(x, v["at"], db(0))
+        place(x, v["at"], db(-1.0 if v["who"] == "read" else 0))
 
 # ---- Geräusche
 sfx = {}
@@ -97,7 +104,7 @@ def S(name):
         sfx[name] = load(ROOT / "assets" / "sfx" / f"{name}.wav")
     return sfx[name]
 
-PAN = {"doorbell": 0.15, "knocks": 0.2, "key_lock": -0.55, "door_creak": -0.45, "floor_creak": -0.25}
+PAN = {"bus_horn": 0.35, "brake": 0.45, "door_hiss": 0.5, "ringtone": 0.1}
 for e in TL["sfx"]:
     place(S(e["id"]), e["at"], e["gain"] * db(-7), PAN.get(e["id"], 0.0))
 
@@ -121,7 +128,7 @@ for b in TL["beds"]:
         # Stille-Moment: Fläche bleibt vor der Auflösung kurz weg (bei 39.0 übernimmt der Schlag)
         tt = np.arange(n) / SR + b["from"]
         seg *= 1.0
-    place(seg, b["from"], b["gain"] * db(-3))
+    place(seg, b["from"], b["gain"] * db(-3), 0.4 if b["id"] == "bus_engine" else 0.0)
 
 # Schritte
 def step():
@@ -133,10 +140,10 @@ for a, b in TL["steps"]:
     k = 0
     t = a
     while t < b:
-        place(st * (0.9 if k % 2 else 1.0), t, db(-16), -0.15 if k % 2 else 0.15)
-        t += 0.52; k += 1
+        place(st * (0.9 if k % 2 else 1.0), t, db(-26 + 10 * min(1, (t - a) / max(0.1, b - a))), -0.1 if k % 2 else 0.05)
+        t += 0.58; k += 1
 
-# Stille vor der Abstimmung: Raumton allein (33.4–35.0) wird zusätzlich gesenkt
+# Ausblenden am Ende
 tt = np.arange(N) / SR
 duck = np.ones(N)
 fo = tt > TL['total'] - 0.6
@@ -178,7 +185,7 @@ def ts(x):
     ms = int(round(x * 1000))
     return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
 
-NAMES = {"merle": "", "read": "", "mats": "Max: ", "door": "(door) "}
+NAMES = {"me": "", "read": "", "lily": "Lily (phone): ", "man": "Man: "}
 lines = [f"{j}\n{ts(a)} --> {ts(b)}\n{NAMES[w]}{x}\n" for j, (a, b, x, w) in enumerate(chunks, 1)]
-(ROOT / "renders" / "one-is-lying-01.srt").write_text("\n".join(lines), encoding="utf-8")
+(ROOT / "renders" / "found-phone-01.srt").write_text("\n".join(lines), encoding="utf-8")
 print("srt ok", len(lines))
