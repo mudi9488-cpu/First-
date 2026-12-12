@@ -1,1 +1,3 @@
 renders/*.wav
+renders/_part*
+renders/_parts.txt
