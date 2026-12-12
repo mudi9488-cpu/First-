@@ -1,0 +1,62 @@
+window.TL = {
+  "title": "FOUND PHONE · Part 2",
+  "fps": 30,
+  "total": 90.0,
+  "voice": [
+    {"id": "p1",  "who": "me",     "at": 0.4},
+    {"id": "p2",  "who": "me",     "at": 4.8},
+    {"id": "p3",  "who": "me",     "at": 10.6},
+    {"id": "r1",  "who": "read",   "at": 16.2},
+    {"id": "p4",  "who": "me",     "at": 19.0},
+    {"id": "v1",  "who": "driver", "at": 24.9},
+    {"id": "p5",  "who": "me",     "at": 30.8},
+    {"id": "g1",  "who": "lily",   "at": 32.6},
+    {"id": "p6",  "who": "me",     "at": 39.5},
+    {"id": "g2",  "who": "lily",   "at": 42.8},
+    {"id": "p7",  "who": "me",     "at": 50.0},
+    {"id": "p8",  "who": "me",     "at": 55.4},
+    {"id": "r2",  "who": "read",   "at": 64.7},
+    {"id": "p9",  "who": "me",     "at": 69.5},
+    {"id": "v2",  "who": "driver", "at": 73.3},
+    {"id": "p10", "who": "me",     "at": 76.3}
+  ],
+  "notifs": [
+    {"at": 16.0, "until": 21.0, "tag": "MESSAGE 4", "ic": "👨", "from": "Dad", "html": "Good choice. <b class='r'>See you at Fifth.</b> 🙂"},
+    {"at": 28.8, "until": 30.9, "tag": "INCOMING CALL", "ic": "📞", "from": "Unknown number", "html": "Ringing …"},
+    {"at": 31.0, "until": 47.6, "tag": "ON CALL", "ic": "📞", "from": "Unknown number", "html": "<span class='g'>●</span> “Lily?”"},
+    {"at": 47.65, "until": 50.0, "tag": "CALL ENDED", "ic": "📞", "from": "Unknown number", "html": "<b class='r'>Call dropped.</b>"},
+    {"at": 64.5, "until": 69.4, "tag": "NEW MESSAGE", "ic": "👩", "from": "Mom ❤️", "html": "Lily is <b class='r'>HOME</b>. She's been asleep since 9. Who has her phone??"}
+  ],
+  "pulse": [[0, 128], [5.0, 118], [10.6, 134], [16.0, 142], [24.9, 126], [28.8, 134], [39.5, 142], [50.0, 136], [55.4, 128], [64.5, 152], [69.5, 164], [76.3, 172]],
+  "sfx": [
+    {"id": "door_hiss", "at": 3.3, "gain": 0.8},
+    {"id": "whoosh", "at": 4.6, "gain": 0.6},
+    {"id": "hit", "at": 10.7, "gain": 0.5},
+    {"id": "vibration", "at": 15.85, "gain": 0.8},
+    {"id": "msg_pop", "at": 16.0, "gain": 0.6},
+    {"id": "chime", "at": 24.2, "gain": 0.8},
+    {"id": "ringtone", "at": 28.8, "gain": 0.75},
+    {"id": "tap", "at": 30.7, "gain": 0.9},
+    {"id": "call_end", "at": 47.65, "gain": 0.8},
+    {"id": "brake", "at": 61.0, "gain": 0.8},
+    {"id": "vibration", "at": 64.35, "gain": 0.9},
+    {"id": "msg_pop", "at": 64.5, "gain": 0.7},
+    {"id": "whoosh", "at": 69.4, "gain": 0.7},
+    {"id": "door_hiss", "at": 72.4, "gain": 0.9},
+    {"id": "whoosh", "at": 76.1, "gain": 0.6},
+    {"id": "hit", "at": 81.4, "gain": 1.0},
+    {"id": "whoosh", "at": 81.75, "gain": 0.8},
+    {"id": "heartbeat", "at": 82.3, "gain": 0.8},
+    {"id": "heartbeat", "at": 83.3, "gain": 0.8},
+    {"id": "heartbeat", "at": 84.3, "gain": 0.85},
+    {"id": "heartbeat", "at": 85.3, "gain": 0.85},
+    {"id": "heartbeat", "at": 86.3, "gain": 0.9},
+    {"id": "heartbeat", "at": 87.3, "gain": 0.9},
+    {"id": "heartbeat", "at": 88.3, "gain": 0.9}
+  ],
+  "steps": [],
+  "beds": [
+    {"id": "bus_ride", "from": 0.0, "to": 90.0, "gain": 1.0},
+    {"id": "drone", "from": 10.0, "to": 81.8, "gain": 0.55}
+  ]
+}
