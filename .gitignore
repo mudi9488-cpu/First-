@@ -22,3 +22,4 @@ video-production/productions/*/scenes/*.log
 video-production/productions/*/edit/shots/
 video-production/productions/*/edit/picture.mp4
 video-production/productions/*/logs/
+video-production/productions/*/edit/words.json
