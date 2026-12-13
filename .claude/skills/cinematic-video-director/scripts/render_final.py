@@ -29,6 +29,13 @@ from common import load_json, probe, save_json  # noqa: E402
 SUB = O.CFG["subtitle"]
 
 
+def write_if_changed(path, text):
+    """Nur schreiben, wenn sich der Inhalt ändert – sonst würde die mtime alle Exporte unnötig invalidieren."""
+    path = Path(path)
+    if not (path.exists() and path.read_text(encoding="utf-8") == text):
+        path.write_text(text, encoding="utf-8")
+
+
 def ass_time(t):
     t = max(0, t)
     h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60
@@ -82,7 +89,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             cur = b
         text = "{\\blur3}" + "".join(parts).rstrip()
         ev.append(f"Dialogue: 0,{ass_time(t0)},{ass_time(t1)},Ref,,0,0,0,,{text}")
-    Path(path).write_text(hdr + "\n".join(ev) + "\n", encoding="utf-8")
+    write_if_changed(path, hdr + "\n".join(ev) + "\n")
     return len(ev)
 
 
@@ -92,11 +99,20 @@ def write_srt(tl, path):
     rows = []
     for k, (ph, t0, t1) in enumerate(phrases(tl), 1):
         rows.append(f"{k}\n{st(t0)} --> {st(t1)}\n{' '.join(w for w, _, _ in ph)}\n")
-    Path(path).write_text("\n".join(rows), encoding="utf-8")
+    write_if_changed(path, "\n".join(rows))
 
 
 def ff(*args):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *args], check=True)
+
+
+def probe_dur(p):
+    r = subprocess.run(["ffprobe", "-v", "0", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)],
+                       capture_output=True, text=True)
+    try:
+        return float(r.stdout.strip())
+    except ValueError:
+        return 0.0
 
 
 def main():
@@ -104,6 +120,7 @@ def main():
     ap.add_argument("prod")
     ap.add_argument("--name", default=None)
     ap.add_argument("--thumb-shot", default=None)
+    ap.add_argument("--force", action="store_true", help="alle Exporte neu kodieren")
     a = ap.parse_args()
     prod = Path(a.prod)
     plan = load_json(prod / "screenplay/plan.json")
@@ -119,12 +136,24 @@ def main():
     vf = f"ass={ass}:fontsdir={fonts}"
     common_v = ["-c:v", "libx264", "-profile:v", "high", "-pix_fmt", "yuv420p", "-r", "30",
                 "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-movflags", "+faststart"]
-    ff("-i", str(pic), "-i", str(mix), "-vf", vf, *common_v, "-preset", "slow", "-crf", "14",
-       "-c:a", "aac", "-b:a", "320k", "-ar", "48000", "-shortest", str(ex / f"{name}_master.mp4"))
-    ff("-i", str(pic), "-i", str(mix), *common_v, "-preset", "slow", "-crf", "14",
-       "-c:a", "aac", "-b:a", "320k", "-ar", "48000", "-shortest", str(ex / f"{name}_nosubs.mp4"))
-    ff("-i", str(pic), "-i", str(mix), "-vf", vf, *common_v, "-preset", "slow", "-crf", "19", "-maxrate", "10M",
-       "-bufsize", "20M", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", str(ex / f"{name}_social.mp4"))
+    want = min(probe_dur(pic), probe_dur(mix))
+    srcs = [pic, mix, ass]
+
+    def fresh(out):
+        # Export überspringen, wenn er vollständig ist und jünger als alle Eingänge (abgebrochene Encodes werden neu gemacht)
+        return (not a.force and out.exists() and out.stat().st_mtime > max(x.stat().st_mtime for x in srcs)
+                and abs(probe_dur(out) - want) < 0.2)
+
+    jobs = [("master", ["-vf", vf, "-crf", "14", "-b:a", "320k"]),
+            ("nosubs", ["-crf", "14", "-b:a", "320k"]),
+            ("social", ["-vf", vf, "-crf", "19", "-maxrate", "10M", "-bufsize", "20M", "-b:a", "192k"])]
+    for tag, extra in jobs:
+        out = ex / f"{name}_{tag}.mp4"
+        if fresh(out):
+            print(f"{tag}: aktuell, übersprungen")
+            continue
+        ff("-i", str(pic), "-i", str(mix), *common_v, "-preset", "slow", *extra,
+           "-c:a", "aac", "-ar", "48000", "-shortest", str(out))
     for f in (prod / "audio/mix").glob("*.wav"):
         if f.stem in ("dialog", "music", "sfx", "ambience", "mix"):
             shutil.copy(f, ex / "stems" / f.name)

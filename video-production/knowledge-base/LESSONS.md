@@ -96,3 +96,5 @@ Jede Zeile: **Befund → Ursache → Lösung → Beleg**. Neue Erkenntnisse komm
 - Hebel in dieser Reihenfolge: dekorrelierte L/R-Ambience → Stereo-Hall auf Dialog → Whoosh-Pan ±0,3 → Ambience-Pegel +10 dB (≈ −34,6 LUFS).
 - Ergebnis: 0,0053 (im Korridor), Gesamt-LUFS unverändert −14,1.
 - s15_0 „Und wessen Gesicht?“ hörte Whisper als „…Gesichter?“ (WER 0,33), „Wessen Gesicht denn?“ als „Wissengesicht im…“. „Und welches Gesicht?“ ergab WER 0. Regel: Genitiv-Fragen („wessen“) mit Maskenfilter vermeiden.
+- Shot-Cache: Animationsplates müssen über Bildanzahl und mtime in den Hash eingehen, sonst bleibt ein Shot gecacht, der während eines noch laufenden Plate-Renders entstanden ist (s03 hatte nur 74/96 Bilder).
+- Export: nie mit `timeout` kapseln, denn ein abgebrochener Encode hinterlässt eine kürzere, aber abspielbare Datei (social nur 68 s). render_final prüft jetzt die Dauer und überspringt nur vollständige, aktuelle Exporte. ASS/SRT werden nur bei geändertem Inhalt geschrieben.

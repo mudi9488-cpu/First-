@@ -23,3 +23,9 @@ video-production/productions/*/edit/shots/
 video-production/productions/*/edit/picture.mp4
 video-production/productions/*/logs/
 video-production/productions/*/edit/words.json
+# Videoexporte und Stems: zu groß für GitHub (>100 MB), bleiben lokal / als Release-Asset
+video-production/productions/*/exports/*.mp4
+video-production/productions/*/exports/stems/
+video-production/productions/*/quality-control/compare/*.mp4
+# side_by_side.jpg enthält Referenz-Frames (fremdes Material, Repo ist öffentlich)
+video-production/productions/*/quality-control/compare/side_by_side.jpg

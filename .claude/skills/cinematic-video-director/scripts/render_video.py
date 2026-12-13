@@ -324,6 +324,9 @@ def shot_hash(prod, shot, tl):
             p = Path(prod) / "scenes/plates" / f"{s[k]}.png"
             if p.exists():
                 h.update(str(p.stat().st_mtime).encode())
+    if s.get("anim"):  # Animationssequenz: Anzahl + jüngste Änderung, sonst bleibt ein halbfertiger Render im Cache
+        seq = list((Path(prod) / "scenes/plates" / s["plate"]).glob("f_*.png"))
+        h.update(f"{len(seq)}:{max((q.stat().st_mtime for q in seq), default=0)}".encode())
     for f in ("overlays.py", "post.py"):
         h.update(code_fingerprint(Path(__file__).parent / f).encode())
     h.update(json.dumps(P.GRADES.get(s.get("grade", ""), {}), sort_keys=True).encode())
