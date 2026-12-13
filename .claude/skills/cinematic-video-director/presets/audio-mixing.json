@@ -5,7 +5,7 @@
   "hall_wet": 0.07
  },
  "music": {
-  "lufs_raw": -21,
+  "lufs_raw": -19,
   "duck_db": 7,
   "duck_threshold": 0.05
  },

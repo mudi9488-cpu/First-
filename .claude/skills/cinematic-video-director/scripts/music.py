@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Prozeduraler Score im Referenz-Profil (presets/music-profile.json).
+"""Prozeduraler Score im Referenz-Profil (presets/music-profile.json), v2 mit Action-Layer
+(Halbzeit-Trap-Drums, 808, Spiccato-Ostinato, Riser, Braam-Impacts).
 
 Gemessen an den Referenzen (analysis/music/audio-ref-*.json): D-Moll in 6/9 Videos, Puls 161–167 BPM
 (= 80–83 BPM Halbzeit), Spektrum bass-lastig (60–250 Hz ≈ 44–54 %), fast mono, getragene Fläche mit
@@ -182,6 +183,81 @@ class Score:
         x = np.sin(2 * np.pi * hz(note) * t) * adsr(n, 0.6, 0.1, 1.0, 0.8)
         self.add("bass", (x * gain).astype(np.float32), t0)
 
+    # ------------------------------------------------ Action-Layer (v2: Trailer/Trap-Heist)
+    def hat(self, t0, gain=0.05, open_=False):
+        L = int((0.18 if open_ else 0.045) * SR)
+        t = np.arange(L) / SR
+        x = hp(self.rng.standard_normal(L), 7000) * np.exp(-t * (18 if open_ else 140))
+        self.add("perc", (x * gain).astype(np.float32), t0, pan=0.12)
+
+    def snare(self, t0, gain=0.32):
+        L = int(0.45 * SR)
+        t = np.arange(L) / SR
+        body = np.sin(2 * np.pi * 185 * t) * np.exp(-t * 30)
+        noise = hp(lp(self.rng.standard_normal(L), 7500), 900) * np.exp(-t * 14)
+        x = body * 0.5 + noise * 0.8
+        self.add("perc", (x * gain).astype(np.float32), t0, width=0.08)
+
+    def b808(self, chord, t0, dur, gain=0.42):
+        n = int(dur * SR)
+        t = np.arange(n) / SR
+        f = hz(BASS[chord]) * (1 + 0.5 * np.exp(-t * 40))
+        x = np.tanh(2.2 * np.sin(2 * np.pi * np.cumsum(f) / SR)) * adsr(n, 0.005, 0.2, 0.7, min(0.3, dur * 0.4))
+        self.add("bass", (lp(x, 900) * gain).astype(np.float32), t0)
+
+    def ostinato(self, chord, t0, dur, gain=0.07):
+        """Staccato-Celli in 16teln (Heist-Spiccato), Muster 1-1-5-1 / 1-1-b6-5."""
+        root = hz(BASS[chord]) * 4
+        pat = [1, 1, 2 ** (7 / 12), 1, 1, 1, 2 ** (8 / 12), 2 ** (7 / 12)]
+        step = self.beat / 4
+        k = 0
+        while k * step < dur - 0.01:
+            L = int(step * 0.8 * SR)
+            t = np.arange(L) / SR
+            f = root * pat[k % 8]
+            x = saw(f, t) * np.exp(-t * 22) * (1.0 if k % 4 == 0 else 0.7)
+            self.add("arp", (lp(x, 2600) * gain).astype(np.float32), t0 + k * step, pan=-0.15, width=0.04)
+            k += 1
+
+    def riser(self, t0, dur, gain=0.12):
+        n = int(dur * SR)
+        t = np.arange(n) / SR
+        noise = self.rng.standard_normal(n)
+        y = np.zeros(n)
+        B = 2400
+        for i in range(0, n, B):
+            y[i:i + B] = hp(noise[i:i + B], 300 + 6000 * (i / n) ** 2)
+        tone = np.sin(2 * np.pi * np.cumsum(110 * 2 ** (3 * t / dur)) / SR) * 0.4
+        self.add("fx", ((y * 0.5 + tone) * (t / dur) ** 2 * gain).astype(np.float32), t0, width=0.1)
+
+    def braam(self, t0, chord="Dm", gain=0.3):
+        """Trailer-Impact: Kick + tiefer verzerrter Blech-Cluster + Rausch-Schlag."""
+        self.kick(t0, 0.85)
+        n = int(2.8 * SR)
+        t = np.arange(n) / SR
+        x = sum(saw(hz(nm), t, self.rng.uniform(0, 6)) for nm in ("D2", "A2", "D3", "F3"))
+        x = np.tanh(1.8 * lp(x, 1100)) * np.exp(-t * 1.4)
+        x += lp(self.rng.standard_normal(n), 3000) * np.exp(-t * 9) * 0.5
+        self.add("fx", (x * gain / 3).astype(np.float32), t0, width=0.08)
+
+    def drums_halftime(self, t, d, hats=True, roll=False):
+        """162-BPM-Puls als 81-BPM-Halbzeit: Kick 1 + 'und von 2', Snare auf 3, Hats 16tel."""
+        for b, g in ((0, 0.55), (1.5, 0.4)):
+            if b * self.beat < d:
+                self.kick(t + b * self.beat, g)
+        if 2 * self.beat < d:
+            self.snare(t + 2 * self.beat)
+        if hats:
+            for k in range(16):
+                tt = k * self.beat / 4
+                if tt < d:
+                    self.hat(t + tt, 0.045 if k % 2 else 0.06, open_=(k == 14))
+        if roll:
+            for k in range(8):
+                tt = 3 * self.beat + k * self.beat / 8
+                if tt < d:
+                    self.hat(t + tt, 0.03 + 0.005 * k)
+
     def final_hit(self, t0):
         self.kick(t0, 0.8)
         self.pad("Dm", t0, 5.0, cutoff=2600, gain=0.22, attack=0.02)
@@ -202,18 +278,23 @@ class Score:
             elif kind == "pulse":
                 self.pad(ch, t, d + 0.8, cutoff=1700, gain=0.12)
                 self.bass_pulse(ch, t, d, div=2, gain=0.28)
+                self.ostinato(ch, t, d, gain=0.05)
                 for b in range(8):
                     if b * self.beat / 2 < d:
                         self.tick(t + b * self.beat / 2, 0.05 if b % 2 else 0.08)
+                if 2 * self.beat < d:
+                    self.snare(t + 2 * self.beat, 0.16)
             elif kind in ("main", "outro"):
-                self.pad(ch, t, d + 0.8, cutoff=2600, gain=0.15)
-                self.organ_line({"Dm": "A4", "Bb": "F4", "Gm": "D5", "A": "C#5", "F": "A4", "C": "G4"}.get(ch, "A4"), t, d + 0.4, gain=0.05)
-                self.bass_pulse(ch, t, d, div=2, gain=0.3)
-                for b in (0, 2):
-                    if b * self.beat < d:
-                        self.kick(t + b * self.beat, 0.5)
+                if k == 0:
+                    self.braam(t)
+                self.pad(ch, t, d + 0.8, cutoff=2600, gain=0.13)
+                self.organ_line({"Dm": "A4", "Bb": "F4", "Gm": "D5", "A": "C#5", "F": "A4", "C": "G4"}.get(ch, "A4"), t, d + 0.4, gain=0.04)
+                self.b808(ch, t, min(d, self.beat * 1.4))
+                self.b808(ch, t + 1.5 * self.beat, min(max(d - 1.5 * self.beat, 0.05), self.beat * 1.2), gain=0.32)
+                self.ostinato(ch, t, d, gain=0.065)
+                self.drums_halftime(t, d, roll=(k % 4 == 3))
                 if k % 2 == 1 or kind == "outro":
-                    self.arp(ch, t, d, gain=0.045)
+                    self.arp(ch, t, d, gain=0.04)
             elif kind == "drop":
                 self.pad(ch, t, d + 0.8, cutoff=650, gain=0.16)
                 self.sub_drone(t, d + 0.3, gain=0.14)
@@ -222,8 +303,11 @@ class Score:
             elif kind == "swell":
                 if k == 0:
                     self.swell(t, min(t1 - t + 0.6, 6.0))
-                    self.kick(t + 0.0, 0.7)
+                    self.braam(t, gain=0.24)
                 self.bass_pulse("D", t, d, div=1, gain=0.2)
+                if k >= 1:   # nach dem Auf-Atmen: Drums kommen zurück und treiben in den Höhepunkt
+                    self.ostinato(ch, t, d, gain=0.055)
+                    self.drums_halftime(t, d, hats=k >= 2, roll=True)
             t += self.bar
             k += 1
 
@@ -242,8 +326,9 @@ def render(cues, dur, out_path, stems_dir=None):
     for i, (t0, kind) in enumerate(cues):
         t1 = cues[i + 1][0] if i + 1 < len(cues) else dur
         sc.section(kind, t0, t1)
-        if kind == "outro":
-            pass
+        # Riser in die nächste große Sektion (nicht in die Stille: dort bricht alles abrupt ab)
+        if i + 1 < len(cues) and cues[i + 1][1] in ("main", "swell", "outro") and t1 - t0 > 2.0:
+            sc.riser(max(t0, t1 - 2.4), min(2.4, t1 - t0))
     end_hit = [c for c in cues if c[1] == "outro_hit"]
     for t0, _ in end_hit:
         sc.final_hit(t0)

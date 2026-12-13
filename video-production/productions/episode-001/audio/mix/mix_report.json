@@ -1,10 +1,10 @@
 {
- "lufs": -14.05,
- "true_peak_db": -1.18,
- "dialog_lufs": -14.01,
- "music_lufs": -25.79,
- "sfx_lufs": -21.14,
- "ambience_lufs": -35.09,
+ "lufs": -14.06,
+ "true_peak_db": -1.07,
+ "dialog_lufs": -14.05,
+ "music_lufs": -23.9,
+ "sfx_lufs": -21.18,
+ "ambience_lufs": -35.13,
  "music_cues": [
   [
    0.0,

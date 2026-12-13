@@ -104,3 +104,16 @@ Jede Zeile: **Befund → Ursache → Lösung → Beleg**. Neue Erkenntnisse komm
 - `eleven_v4` mit deutschen Inline-Tags (`[leise, angespannt]`): Alle Testzeilen hatten WER 0, auch hinter `mask_deep`/`mask_chrome`. Piper/Coqui brauchten dafür Umformulierungen.
 - Erzähler-Casting nach f0 gegen die Referenz (≈ 124 Hz): Jonathan 121 Hz ✓, Hans 98 Hz (zu tief), Markus 114 Hz.
 - Download-Links sind signiert und laufen ab, also gleich nach der Statusabfrage laden. Pro Abfrage maximal 20 Sessions.
+
+## Runde 6 – Musik mit mehr Action (Nutzerwunsch)
+- Nutzerfeedback: Der prozedurale Score (Fläche + Taiko auf 1/3) wirkte zu ruhig. Die Referenz-Serie nutzt meist fertige Tracks eines Fremdkünstlers. Diese dürfen wir **nicht** verwenden, es sei denn, der Nutzer hat nachweislich die Rechte.
+- music.py v2 hat jetzt einen Action-Layer:
+  - Halbzeit-Trap-Drums mit Kick auf 1 und auf „und von 2“, Snare auf 3, Hi-Hats in 16teln und Wirbel im 4. Takt
+  - verzerrter 808-Bass
+  - Spiccato-Ostinato in 16teln
+  - Riser vor main, swell und outro
+  - Braam-Impact am Beginn jeder main- bzw. outro-Sektion
+  - Die Stille-Sektion bleibt unberührt.
+- Die Musik liegt jetzt 2 dB lauter (lufs_raw −19, im Mix ≈ −23,9 LUFS). Der Dialog bleibt bei −14, das Ducking bleibt aktiv.
+- mix_audio.py liest optional `music_file` (und `music_offset`) aus plan.json, etwa für ElevenLabs Music oder einen lizenzierten Track. Die dramaturgische Stille aus den Cues wird automatisch eingestanzt (−30 dB, 60-ms-Rampen), am Ende folgt ein Fade von 1,5 s.
+- ElevenLabs Music (eleven_music_v2_5, 90 s, instrumental): Schätzung 2.475 Credits ≈ 0,45 $ für 2 Varianten. Der Node liegt im Flow bereit (`j4OxU4hYEGIwMgCwri0K`). Er wird nur nach Freigabe gestartet, weil eine Musik-Generierung eine neue kostenpflichtige Aktion ist.

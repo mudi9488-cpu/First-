@@ -17,3 +17,15 @@ Quelle: `analysis/music/audio-ref-*.json` (librosa: Tempo, Chroma-Key, Spektrum)
 
 ## Prompt für externe Musikmodelle (optional, nur mit Freigabe)
 > Dark cinematic underscore, D minor, 82 BPM half-time with steady 164 BPM eighth-note pulse, warm sustained pad, low organ/string line, sub drone, sparse ticking percussion, near-mono, heavy low end, no vocals, builds tension, drops to silence before a reveal, ends with one low impact hit.
+
+## v2 – Action-Layer (Runde 6)
+| Element | Wo | Wirkung |
+|---|---|---|
+| Halbzeit-Trap-Drums (Kick 1 + 2&, Snare 3, Hats 16tel) | pulse (nur Snare leise), main, outro, swell ab Takt 2 | Tempo-Gefühl 162 BPM ohne hektische Sprache |
+| 808 (verzerrt, Pitch-Drop) | main, outro | Druck, Referenz-Bassanteil 44–54 % |
+| Spiccato-Ostinato 16tel (1-1-5-1-1-1-b6-5) | pulse, main, outro, swell | Heist-Spannung, Uhr-tickt-Gefühl |
+| Riser 2,4 s | vor jeder main-, swell- und outro-Sektion | Vorhersehbarer Aufprall |
+| Braam-Impact | Beginn von main, outro und swell | Akzent auf Reveal, Twist und Ende |
+| Stille | silence-Cue, unverändert | Referenz-Kniff „Stille vor der Pointe“ |
+
+Externe Musik (ElevenLabs Music oder lizenziert) wird über `plan.json → music_file` eingebunden. Die Cue-Stille bleibt dabei erhalten. Prompt-Vorlage: siehe `templates/music-prompt.md`.

@@ -95,6 +95,32 @@ def group_of(spec):
     return "interior"
 
 
+def load_music_file(path, dur, cues, offset=0.0):
+    """Externe Musikdatei laden (wav/mp3/flac), auf 48 kHz stereo bringen, auf Länge schneiden und
+    die dramaturgische Stille aus den Cues hart einsetzen ('silence' = Musik fällt 30 dB, 60 ms Rampen),
+    damit auch fertige Tracks den Referenz-Kniff 'Stille vor der Pointe' behalten."""
+    import subprocess
+    import tempfile
+    with tempfile.NamedTemporaryFile(suffix=".wav") as tmp:
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(offset), "-i", str(path), "-ar", str(SR), "-ac", "2", tmp.name], check=True)
+        x, _ = sf.read(tmp.name, dtype="float32", always_2d=True)
+    n = int(dur * SR)
+    x = np.pad(x[:n], ((0, max(0, n - len(x))), (0, 0)))
+    g = np.ones(n, np.float32)
+    cs = sorted(cues)
+    for i, (t0, kind) in enumerate(cs):
+        if kind != "silence":
+            continue
+        t1 = cs[i + 1][0] if i + 1 < len(cs) else dur
+        a, b, r = int(t0 * SR), int(t1 * SR), int(0.06 * SR)
+        g[a:b] = 10 ** (-30 / 20)
+        g[max(0, a - r):a] = np.linspace(1, g[a], len(g[max(0, a - r):a]))
+        g[b:b + r] = np.linspace(g[min(b, n - 1)], 1, len(g[b:b + r]))
+    fo = int(1.5 * SR)  # Ausklang statt hartem Ende
+    g[-fo:] *= np.linspace(1, 0, fo)
+    return x * g[:, None]
+
+
 def main(prod):
     prod = Path(prod)
     tl = load_json(prod / "edit/timeline.json")
@@ -123,7 +149,13 @@ def main(prod):
     if not cues or cues[0][0] > 0.01:
         cues.insert(0, (0.0, "intro"))
     mpath = out_dir / "score.wav"
-    M.render(cues, dur, str(mpath), stems_dir=out_dir / "music_stems")
+    plan = load_json(prod / "screenplay/plan.json")
+    ext = plan.get("music_file")  # optional: lizenzierte/generierte Musik statt prozeduralem Score
+    if ext and (prod / ext).exists():
+        mus = load_music_file(prod / ext, dur, cues, plan.get("music_offset", 0.0))
+        sf.write(mpath, mus, SR)
+    else:
+        M.render(cues, dur, str(mpath), stems_dir=out_dir / "music_stems")
     mus, _ = sf.read(mpath, dtype="float32", always_2d=True)
     mus = set_lufs(mus[:n], MIX["music"]["lufs_raw"])
     mus = np.pad(mus, ((0, n - len(mus)), (0, 0)))
