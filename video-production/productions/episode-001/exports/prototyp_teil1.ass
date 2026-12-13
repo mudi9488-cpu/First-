@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Ref,Lato Medium,65,&H00FFFFFF,&H009A9A9A,&H70000000,&H80000000,0,0,0,0,100,100,0,0,1,2.2,1.2,2,60,60,431,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.07,0:00:02.30,Ref,,0,0,0,,{\blur3}{\k5}{\k48}Dieses {\k50}Auto {\k32}gibt {\k28}es {\k62}offiziell
+Dialogue: 0,0:00:02.27,0:00:03.47,Ref,,0,0,0,,{\blur3}{\k5}{\k32}noch {\k28}nicht.
+Dialogue: 0,0:00:03.44,0:00:05.64,Ref,,0,0,0,,{\blur3}{\k5}{\k60}Morgen {\k30}früh {\k18}sieht {\k16}es {\k20}die {\k26}Welt.
+Dialogue: 0,0:00:05.61,0:00:06.86,Ref,,0,0,0,,{\blur3}{\k5}{\k50}Heute {\k42}Nacht {\k30}steht
+Dialogue: 0,0:00:06.83,0:00:08.07,Ref,,0,0,0,,{\blur3}{\k5}{\k22}es {\k18}noch {\k24}hier.
+Dialogue: 0,0:00:08.04,0:00:10.73,Ref,,0,0,0,,{\blur3}{\k5}{\k58}Kuno, {\k34}{\k24}Sol {\k48}und {\k50}Mara.
+Dialogue: 0,0:00:10.70,0:00:12.31,Ref,,0,0,0,,{\blur3}{\k5}{\k48}Drei {\k48}Masken.
+Dialogue: 0,0:00:12.97,0:00:14.17,Ref,,0,0,0,,{\blur3}{\k5}{\k36}Ein {\k24}Plan.
+Dialogue: 0,0:00:14.14,0:00:16.07,Ref,,0,0,0,,{\blur3}{\k5}{\k66}Zwölf {\k74}Kameras.
+Dialogue: 0,0:00:16.04,0:00:17.95,Ref,,0,0,0,,{\blur3}{\k5}{\k66}Abschalten {\k32}fällt {\k46}sofort {\k28}auf.
+Dialogue: 0,0:00:17.92,0:00:19.53,Ref,,0,0,0,,{\blur3}{\k5}{\k26}Wir {\k38}spielen {\k30}ihnen {\k20}die {\k44}letzten
+Dialogue: 0,0:00:19.50,0:00:21.23,Ref,,0,0,0,,{\blur3}{\k5}{\k32}vier {\k32}Minuten {\k34}nochmal {\k28}vor.
+Dialogue: 0,0:00:21.20,0:00:22.33,Ref,,0,0,0,,{\blur3}{\k5}{\k30}Vier {\k50}Minuten.
+Dialogue: 0,0:00:22.30,0:00:24.13,Ref,,0,0,0,,{\blur3}{\k5}{\k28}Dann {\k42}merkt {\k20}es {\k32}jemand.
+Dialogue: 0,0:00:24.10,0:00:25.51,Ref,,0,0,0,,{\blur3}{\k5}{\k20}Die {\k20}Uhr {\k36}läuft.
+Dialogue: 0,0:00:26.94,0:00:28.25,Ref,,0,0,0,,{\blur3}{\k5}{\k46}Halle {\k20}vier.
+Dialogue: 0,0:00:28.50,0:00:30.57,Ref,,0,0,0,,{\blur3}{\k5}{\k24}Sie {\k28}nennen {\k32}ihn {\k58}Onyx.
+Dialogue: 0,0:00:30.70,0:00:32.71,Ref,,0,0,0,,{\blur3}{\k5}{\k80}Vierzehnhundert {\k56}PS.
+Dialogue: 0,0:00:32.87,0:00:35.08,Ref,,0,0,0,,{\blur3}{\k5}{\k26}Es {\k28}gibt {\k24}nur {\k28}ein {\k50}einziges.
+Dialogue: 0,0:00:35.20,0:00:36.99,Ref,,0,0,0,,{\blur3}{\k5}{\k26}Wo {\k14}ist {\k14}der {\k44}Schlüssel, {\k30}{\k22}Kuno?
+Dialogue: 0,0:00:36.96,0:00:38.18,Ref,,0,0,0,,{\blur3}{\k5}{\k22}Es {\k34}gibt {\k32}keinen.
+Dialogue: 0,0:00:38.15,0:00:39.90,Ref,,0,0,0,,{\blur3}{\k5}{\k26}Der {\k36}Wagen {\k32}erkennt {\k42}Gesichter.
+Dialogue: 0,0:00:39.87,0:00:41.50,Ref,,0,0,0,,{\blur3}{\k5}{\k36}Und {\k36}welches {\k38}Gesicht?
+Dialogue: 0,0:00:41.47,0:00:43.20,Ref,,0,0,0,,{\blur3}{\k5}{\k36}Im {\k56}Wachraum {\k44}schaut {\k34}einer
+Dialogue: 0,0:00:43.17,0:00:44.25,Ref,,0,0,0,,{\blur3}{\k5}{\k48}genauer {\k18}hin.
+Dialogue: 0,0:00:44.22,0:00:46.87,Ref,,0,0,0,,{\blur3}{\k5}{\k32}Auf {\k26}dem {\k62}Monitor {\k48}regnet {\k32}es.
+Dialogue: 0,0:00:46.84,0:00:48.61,Ref,,0,0,0,,{\blur3}{\k5}{\k70}Draußen {\k22}hat {\k16}es {\k30}vor {\k36}zwei
+Dialogue: 0,0:00:48.58,0:00:50.40,Ref,,0,0,0,,{\blur3}{\k5}{\k54}Minuten {\k78}aufgehört.
+Dialogue: 0,0:00:50.37,0:00:52.30,Ref,,0,0,0,,{\blur3}{\k5}{\k26}Er {\k22}ruft {\k34}die {\k46}Polizei.
+Dialogue: 0,0:00:52.40,0:00:53.81,Ref,,0,0,0,,{\blur3}{\k5}{\k28}Wir {\k32}müssen {\k54}raus.
+Dialogue: 0,0:00:53.78,0:00:54.53,Ref,,0,0,0,,{\blur3}{\k5}{\k10}Sofort!
+Dialogue: 0,0:01:01.10,0:01:02.60,Ref,,0,0,0,,{\blur3}{\k5}{\k24}Der {\k40}Wagen {\k32}kennt {\k8}dich?
+Dialogue: 0,0:01:02.57,0:01:04.02,Ref,,0,0,0,,{\blur3}{\k5}{\k16}Ich {\k16}hab {\k18}es {\k30}gebaut.
+Dialogue: 0,0:01:04.97,0:01:06.72,Ref,,0,0,0,,{\blur3}{\k5}{\k38}Drei {\k32}Jahre {\k56}Arbeit.
+Dialogue: 0,0:01:06.69,0:01:08.44,Ref,,0,0,0,,{\blur3}{\k5}{\k31}Dann {\k30}warf {\k42}Vantek {\k25}sie {\k30}raus {\k14}–
+Dialogue: 0,0:01:08.41,0:01:10.50,Ref,,0,0,0,,{\blur3}{\k5}{\k25}und {\k47}löschte {\k36}ihren {\k36}Namen.
+Dialogue: 0,0:01:10.50,0:01:12.31,Ref,,0,0,0,,{\blur3}{\k5}{\k24}Die {\k58}Polizei {\k36}ist {\k28}da.
+Dialogue: 0,0:01:12.28,0:01:13.49,Ref,,0,0,0,,{\blur3}{\k5}{\k36}Und {\k24}das {\k58}Hallentor
+Dialogue: 0,0:01:13.46,0:01:14.83,Ref,,0,0,0,,{\blur3}{\k5}{\k58}schließt {\k18}sich.
+Dialogue: 0,0:01:14.80,0:01:16.31,Ref,,0,0,0,,{\blur3}{\k5}{\k54}Sofort {\k76}losfahren {\k18}–
+Dialogue: 0,0:01:16.28,0:01:19.05,Ref,,0,0,0,,{\blur3}{\k5}{\k32}und {\k54}Vantek {\k47}sieht {\k40}jede {\k54}Straße?
+Dialogue: 0,0:01:19.02,0:01:20.54,Ref,,0,0,0,,{\blur3}{\k5}{\k34}Oder {\k34}erst {\k28}den {\k53}Tracker
+Dialogue: 0,0:01:20.51,0:01:22.12,Ref,,0,0,0,,{\blur3}{\k5}{\k59}ausbauen {\k16}– {\k28}und {\k28}das {\k28}Tor
+Dialogue: 0,0:01:22.09,0:01:23.66,Ref,,0,0,0,,{\blur3}{\k5}{\k28}ist {\k71}vielleicht {\k22}zu?
+Dialogue: 0,0:01:23.63,0:01:25.04,Ref,,0,0,0,,{\blur3}{\k5}{\k78}Entscheide.

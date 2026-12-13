@@ -1,0 +1,192 @@
+{
+ "video": "exports/prototyp_teil1_nosubs.mp4",
+ "summary": {
+  "luma_mean": 41.352,
+  "black_p1": 0.577,
+  "white_p99": 218.661,
+  "contrast_std": 47.361,
+  "sat_mean": 148.184,
+  "clip_share": 0.0,
+  "warmth_b_minus_r": 13.305,
+  "sharpness": 148.967,
+  "global_palette": [
+   {
+    "hex": "#070A1A",
+    "rgb": [
+     6,
+     10,
+     26
+    ],
+    "share": 0.585
+   },
+   {
+    "hex": "#373542",
+    "rgb": [
+     54,
+     53,
+     66
+    ],
+    "share": 0.174
+   },
+   {
+    "hex": "#5E5E6C",
+    "rgb": [
+     94,
+     93,
+     108
+    ],
+    "share": 0.126
+   },
+   {
+    "hex": "#935251",
+    "rgb": [
+     147,
+     81,
+     80
+    ],
+    "share": 0.064
+   },
+   {
+    "hex": "#B1ADB4",
+    "rgb": [
+     176,
+     173,
+     180
+    ],
+    "share": 0.05
+   }
+  ]
+ },
+ "shots": [
+  {
+   "palette": [
+    {
+     "hex": "#04050B",
+     "rgb": [
+      3,
+      4,
+      11
+     ],
+     "share": 0.321
+    },
+    {
+     "hex": "#514852",
+     "rgb": [
+      81,
+      71,
+      81
+     ],
+     "share": 0.272
+    },
+    {
+     "hex": "#1F202C",
+     "rgb": [
+      31,
+      32,
+      43
+     ],
+     "share": 0.21
+    },
+    {
+     "hex": "#8D5C5E",
+     "rgb": [
+      141,
+      91,
+      93
+     ],
+     "share": 0.153
+    },
+    {
+     "hex": "#B0A3A9",
+     "rgb": [
+      175,
+      162,
+      169
+     ],
+     "share": 0.043
+    }
+   ],
+   "luma_mean": 52.9,
+   "black_p1": 0.0,
+   "white_p99": 210.0,
+   "contrast_std": 48.4,
+   "sat_mean": 105.4,
+   "clip_share": 0.0,
+   "warmth_b_minus_r": -2.4,
+   "rgb_mean": [
+    59.1,
+    48.9,
+    56.8
+   ],
+   "sharpness": 204.8,
+   "i": 0,
+   "start": 0.0,
+   "dur": 3.367
+  },
+  {
+   "palette": [
+    {
+     "hex": "#04081D",
+     "rgb": [
+      3,
+      8,
+      28
+     ],
+     "share": 0.661
+    },
+    {
+     "hex": "#1F2537",
+     "rgb": [
+      30,
+      37,
+      54
+     ],
+     "share": 0.153
+    },
+    {
+     "hex": "#434C60",
+     "rgb": [
+      67,
+      75,
+      96
+     ],
+     "share": 0.095
+    },
+    {
+     "hex": "#7A8294",
+     "rgb": [
+      121,
+      129,
+      147
+     ],
+     "share": 0.06
+    },
+    {
+     "hex": "#C7C9CF",
+     "rgb": [
+      199,
+      201,
+      207
+     ],
+     "share": 0.031
+    }
+   ],
+   "luma_mean": 32.9,
+   "black_p1": 1.0,
+   "white_p99": 225.0,
+   "contrast_std": 46.6,
+   "sat_mean": 179.5,
+   "clip_share": 0.0,
+   "warmth_b_minus_r": 24.8,
+   "rgb_mean": [
+    27.1,
+    32.4,
+    51.9
+   ],
+   "sharpness": 108.1,
+   "i": 1,
+   "start": 3.367,
+   "dur": 4.6
+  }
+ ]
+}
