@@ -6,7 +6,7 @@ Usage: python3 generate_voice.py <plan.json> <out_dir> [--only s07,s14] [--force
 Engines (in plan.cast):
   coqui  – Coqui-TTS (idiap-Fork), z. B. tts_models/de/thorsten/vits (Erzähler, Apache-2.0-Modell)
   piper  – Piper (GitHub-Release v0.0.2), z. B. karlsson-low
-  file   – vorhandene Aufnahme (ElevenLabs-Export, eigene Stimme): cast.X.dir/<shot>_<k>.wav
+  file   – vorhandene Aufnahme (ElevenLabs-Export, eigene Stimme): cast.X.dir/<shot>_<k>.(wav|mp3|flac)
 Effekte (cast.X.fx): narrator | mask_deep | mask_chrome | radio | none  (+ pitch in Halbtönen)
 
 Ausgabe: <out_dir>/<shot>_<k>.wav (48 kHz mono, normalisiert) und lines.json mit Dauern.
@@ -181,7 +181,11 @@ def main():
                 x, sr = tts_piper(text, c["model"], c.get("speed", 1.0))
             elif c["engine"] == "file":
                 import librosa
-                x, sr = librosa.load(str(Path(c["dir"]) / f"{key}.wav"), sr=None, mono=True)
+                d = Path(c["dir"])
+                src = next((d / f"{key}{ext}" for ext in (".wav", ".mp3", ".flac") if (d / f"{key}{ext}").exists()), None)
+                if src is None:
+                    sys.exit(f"Aufnahme fehlt: {d}/{key}.(wav|mp3|flac)")
+                x, sr = librosa.load(str(src), sr=None, mono=True)
             else:
                 sys.exit(f"unbekannte Engine {c['engine']}")
             x = trim(resample(x, sr))

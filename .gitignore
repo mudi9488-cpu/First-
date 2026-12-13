@@ -29,3 +29,6 @@ video-production/productions/*/exports/stems/
 video-production/productions/*/quality-control/compare/*.mp4
 # side_by_side.jpg enthält Referenz-Frames (fremdes Material, Repo ist öffentlich)
 video-production/productions/*/quality-control/compare/side_by_side.jpg
+# ElevenLabs-Rohdateien, signierte URLs, Backups (lokal, regenerierbar)
+video-production/productions/*/audio/voice_el/
+video-production/productions/*/audio/voice_piper_backup/

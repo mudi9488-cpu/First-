@@ -19,36 +19,57 @@
  "cast": {
   "N": {
    "name": "Erzähler",
-   "engine": "piper",
-   "model": "pavoque-low",
-   "speed": 0.93,
-   "fx": "narrator_v3"
+   "engine": "file",
+   "dir": "audio/voice_el/raw",
+   "fx": "narrator_v3",
+   "source": {
+    "provider": "elevenlabs",
+    "model": "eleven_v4",
+    "flow": "bRpH3kONlIuMCL07rALh",
+    "voice": "Jonathan - German Storyteller",
+    "voice_id": "mkTT6GIqKagxXjLjSDZf"
+   }
   },
   "KUNO": {
    "name": "Kuno",
-   "engine": "coqui",
-   "model": "tts_models/de/thorsten/vits",
-   "speed": 1.02,
+   "engine": "file",
+   "dir": "audio/voice_el/raw",
    "fx": "mask_deep",
-   "pitch": -3,
-   "fxv": 2
+   "fxv": 2,
+   "source": {
+    "provider": "elevenlabs",
+    "model": "eleven_v4",
+    "flow": "bRpH3kONlIuMCL07rALh",
+    "voice": "Bastian - Clear, Deep",
+    "voice_id": "l1MmkbjOiSIpNzsgSH4R"
+   }
   },
   "SOL": {
    "name": "Sol",
-   "engine": "piper",
-   "model": "karlsson-low",
-   "speed": 1.0,
+   "engine": "file",
+   "dir": "audio/voice_el/raw",
    "fx": "mask_deep",
-   "pitch": -2,
-   "fxv": 2
+   "fxv": 2,
+   "source": {
+    "provider": "elevenlabs",
+    "model": "eleven_v4",
+    "flow": "bRpH3kONlIuMCL07rALh",
+    "voice": "Timon - Energetic and Clear",
+    "voice_id": "0i5UT3fATBWphA0jBZug"
+   }
   },
   "MARA": {
    "name": "Mara",
-   "engine": "coqui",
-   "model": "tts_models/de/css10/vits-neon",
-   "speed": 0.95,
+   "engine": "file",
+   "dir": "audio/voice_el/raw",
    "fx": "mask_chrome",
-   "pitch": -2
+   "source": {
+    "provider": "elevenlabs",
+    "model": "eleven_v4",
+    "flow": "bRpH3kONlIuMCL07rALh",
+    "voice": "Nexa - The System",
+    "voice_id": "HkESLncErpfXT5IWi6vH"
+   }
   }
  },
  "shots": [

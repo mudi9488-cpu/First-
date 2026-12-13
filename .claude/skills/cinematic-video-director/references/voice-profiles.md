@@ -7,7 +7,23 @@ Quelle: `analysis/voices/voices-ref-02.json` (Segment-f0, Silben/s, Spektral-Zen
   - Sachlich-spannend, kurze Hauptsätze, fallende Satzmelodie am Ende, kaum Raumanteil.
 - **Masken-Figuren:** stark bearbeitet, tief und gedämpft. f0 nicht stabil messbar (Pitch-Shift und Filter). Sehr kurze Sätze (2–5 Wörter), leiser als der Erzähler (−4…−6 dB RMS).
 
-## Unsere Besetzung (lizenzierte lokale TTS, Benchmark `scripts/voice_benchmark.py`)
+## Besetzung A – ElevenLabs (ab Episode 001 v2, mit Freigabe des Nutzers)
+
+Modell `eleven_v4`, deutsche Library-Stimmen (keine Klone). Regieanweisung als Inline-Tag auf Deutsch vor dem Text, z. B. `[leise, angespannt]`. Die Tags werden nicht mitgesprochen.
+Einbindung: Engine `file`, Dateien `audio/voice_el/raw/<shot>_<k>.mp3`, dann wie gewohnt FX und Lautheit über `generate_voice.py`.
+
+| Rolle | ElevenLabs-Stimme (voice_id) | FX | Messung (Testzeile) |
+|---|---|---|---|
+| Erzähler | Jonathan – German Storyteller (`mkTT6GIqKagxXjLjSDZf`) | `narrator_v3` | f0 121 Hz (Referenz ≈ 124), WER 0 |
+| KUNO | Bastian – Clear, Deep (`l1MmkbjOiSIpNzsgSH4R`) | `mask_deep` | f0 ≈ 94 Hz, WER 0 mit Maske |
+| SOL | Timon – Energetic and Clear (`0i5UT3fATBWphA0jBZug`) | `mask_deep` | f0 ≈ 164 Hz, WER 0 mit Maske |
+| MARA | Nexa – The System (`HkESLncErpfXT5IWi6vH`) | `mask_chrome` | f0 ≈ 135 Hz, WER 0 mit Maske |
+
+Verworfen: „Hans – Deep German Audiobook“ (f0 98 Hz, zu tief für die Referenz) und „Markus – Narrator“ (114 Hz).
+Kosten Episode 001: ≈ 1.400 Credits für 33 Zeilen à 2 Takes plus 10 Testtakes, mit MCP-Rabatt im Cent-Bereich.
+Ablauf: eine Flow-ID pro Episode, je Zeile `creative_generate_speech` (2 Takes), danach Statusabfrage. Die signierte `thumbnail_url` ist rund 2,5 h gültig, also sofort herunterladen. Signierte URLs nie committen.
+
+## Besetzung B – lokal (Fallback ohne Bezahldienst, Benchmark `scripts/voice_benchmark.py`)
 
 | Rolle | Engine / Modell | Lizenz | FX | Messung |
 |---|---|---|---|---|

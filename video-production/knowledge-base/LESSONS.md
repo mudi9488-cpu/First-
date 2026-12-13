@@ -98,3 +98,9 @@ Jede Zeile: **Befund → Ursache → Lösung → Beleg**. Neue Erkenntnisse komm
 - s15_0 „Und wessen Gesicht?“ hörte Whisper als „…Gesichter?“ (WER 0,33), „Wessen Gesicht denn?“ als „Wissengesicht im…“. „Und welches Gesicht?“ ergab WER 0. Regel: Genitiv-Fragen („wessen“) mit Maskenfilter vermeiden.
 - Shot-Cache: Animationsplates müssen über Bildanzahl und mtime in den Hash eingehen, sonst bleibt ein Shot gecacht, der während eines noch laufenden Plate-Renders entstanden ist (s03 hatte nur 74/96 Bilder).
 - Export: nie mit `timeout` kapseln, denn ein abgebrochener Encode hinterlässt eine kürzere, aber abspielbare Datei (social nur 68 s). render_final prüft jetzt die Dauer und überspringt nur vollständige, aktuelle Exporte. ASS/SRT werden nur bei geändertem Inhalt geschrieben.
+
+### Runde 5 – ElevenLabs-Stimmen (mit Freigabe)
+- Der Connector meldete bei `account_get_usage` fehlende Berechtigung, Stimmensuche und Generierung funktionierten trotzdem. Nicht vorschnell „nicht verbunden“ melden, sondern ein zweites Tool probieren.
+- `eleven_v4` mit deutschen Inline-Tags (`[leise, angespannt]`): Alle Testzeilen hatten WER 0, auch hinter `mask_deep`/`mask_chrome`. Piper/Coqui brauchten dafür Umformulierungen.
+- Erzähler-Casting nach f0 gegen die Referenz (≈ 124 Hz): Jonathan 121 Hz ✓, Hans 98 Hz (zu tief), Markus 114 Hz.
+- Download-Links sind signiert und laufen ab, also gleich nach der Statusabfrage laden. Pro Abfrage maximal 20 Sessions.
