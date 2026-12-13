@@ -1,200 +1,200 @@
 {
  "s01_0": {
-  "hash": "66b1f1f022ed",
+  "hash": "49e498cc9b46",
   "who": "N",
   "text": "Dieses Auto gibt es offiziell noch nicht.",
-  "dur": 3.024
+  "dur": 2.454
  },
  "s14_0": {
-  "hash": "631d664a5516",
+  "hash": "2abde83064cc",
   "who": "SOL",
   "text": "Wo ist der Schlüssel, Kuno?",
-  "dur": 1.613
+  "dur": 1.821
  },
  "s14_1": {
-  "hash": "7b3b3ca65bf1",
+  "hash": "1549f369175c",
   "who": "KUNO",
   "text": "Es gibt keinen.",
-  "dur": 1.049
+  "dur": 0.988
  },
  "s14_2": {
-  "hash": "a8daa91a3abb",
+  "hash": "60c05d794bfc",
   "who": "KUNO",
   "text": "Der Wagen erkennt Gesichter.",
-  "dur": 1.382
+  "dur": 2.4
  },
  "s02_0": {
-  "hash": "a5e4f967520b",
+  "hash": "2dd066bc7948",
   "who": "N",
   "text": "Morgen früh sieht es die Welt.",
-  "dur": 2.032
+  "dur": 2.12
  },
  "s02_1": {
-  "hash": "b89f80e260b6",
+  "hash": "60020a3325a0",
   "who": "N",
   "text": "Heute Nacht steht es noch hier.",
-  "dur": 2.096
+  "dur": 1.822
  },
  "s03_0": {
-  "hash": "3152726a1db4",
+  "hash": "3df1a714e5c4",
   "who": "N",
   "text": "Kuno, Sol und Mara.",
-  "dur": 2.32
+  "dur": 2.489
  },
  "s04_0": {
-  "hash": "9e5030df68a8",
+  "hash": "c948e85b7eb6",
   "who": "N",
   "text": "Drei Masken.",
-  "dur": 1.136
+  "dur": 1.193
  },
  "s06_0": {
-  "hash": "ede0a0782a28",
+  "hash": "616a23f7ab97",
   "who": "N",
   "text": "Ein Plan.",
-  "dur": 0.832
+  "dur": 0.78
  },
  "s07_0": {
-  "hash": "d560716b4ce1",
+  "hash": "45d4219e60e1",
   "who": "N",
   "text": "Zwölf Kameras.",
-  "dur": 1.76
+  "dur": 1.534
  },
  "s07_1": {
-  "hash": "17997214a5be",
+  "hash": "4465815206e0",
   "who": "KUNO",
   "text": "Abschalten fällt sofort auf.",
-  "dur": 1.746
+  "dur": 1.907
  },
  "s07_2": {
-  "hash": "c59631e4e1b6",
+  "hash": "6d8dd26a9935",
   "who": "KUNO",
   "text": "Wir spielen ihnen die letzten vier Minuten nochmal vor.",
-  "dur": 2.927
+  "dur": 2.611
  },
  "s08_0": {
-  "hash": "f2d3999527c0",
+  "hash": "b7a462b48449",
   "who": "N",
   "text": "Vier Minuten. Dann merkt es jemand.",
-  "dur": 2.752
+  "dur": 2.85
  },
  "s08_1": {
-  "hash": "fc0cf91796d3",
+  "hash": "1fdeda693a55",
   "who": "SOL",
   "text": "Die Uhr läuft.",
-  "dur": 0.894
+  "dur": 1.236
  },
  "s10_0": {
-  "hash": "3f3f520a12d8",
+  "hash": "0f20c9eea75c",
   "who": "N",
   "text": "Halle vier.",
-  "dur": 0.96
+  "dur": 0.973
  },
  "s11_0": {
-  "hash": "e3f7fc1c7282",
+  "hash": "2ef485a37015",
   "who": "N",
   "text": "Sie nennen ihn Onyx.",
-  "dur": 1.712
+  "dur": 1.906
  },
  "s12_0": {
-  "hash": "b76646760dd7",
+  "hash": "3bdcc1d007c9",
   "who": "N",
   "text": "Vierzehnhundert PS.",
-  "dur": 1.824
+  "dur": 2.182
  },
  "s13_0": {
-  "hash": "76266459a21f",
+  "hash": "3d1e962f788c",
   "who": "N",
   "text": "Es gibt nur ein einziges.",
-  "dur": 1.984
+  "dur": 1.964
  },
  "s15_0": {
-  "hash": "56bd8fd6152d",
+  "hash": "dad4f189a83f",
   "who": "SOL",
   "text": "Und welches Gesicht?",
-  "dur": 1.259
+  "dur": 1.713
  },
  "s16_0": {
-  "hash": "c38d1e74d04c",
+  "hash": "9f3414c98ae5",
   "who": "N",
   "text": "Im Wachraum schaut einer genauer hin.",
-  "dur": 2.61
+  "dur": 2.81
  },
  "s16_1": {
-  "hash": "df3e7a1fc741",
+  "hash": "59cb4b3bffad",
   "who": "N",
   "text": "Auf dem Monitor regnet es.",
-  "dur": 2.272
+  "dur": 2.332
  },
  "s17_0": {
-  "hash": "94e262d87ce4",
+  "hash": "c3523b7453dc",
   "who": "N",
   "text": "Draußen hat es vor zwei Minuten aufgehört.",
-  "dur": 3.179
+  "dur": 2.998
  },
  "s18_0": {
-  "hash": "729961819e90",
+  "hash": "ba5c2810b739",
   "who": "N",
   "text": "Er ruft die Polizei.",
-  "dur": 1.68
+  "dur": 1.388
  },
  "s19_0": {
-  "hash": "fbc43a520684",
+  "hash": "49c4fbfaf619",
   "who": "SOL",
   "text": "Wir müssen raus. Sofort!",
-  "dur": 1.773
+  "dur": 1.81
  },
  "s23_0": {
-  "hash": "7cec9b185fb1",
+  "hash": "344eccdfab4a",
   "who": "SOL",
   "text": "Der Wagen kennt dich?",
-  "dur": 1.14
+  "dur": 1.578
  },
  "s24_0": {
-  "hash": "35891c09676a",
+  "hash": "75d45675a014",
   "who": "MARA",
   "text": "Ich hab es gebaut.",
-  "dur": 1.096
+  "dur": 1.529
  },
  "s25_0": {
-  "hash": "a20aaf7e51c3",
+  "hash": "47e83bbf58d9",
   "who": "N",
   "text": "Drei Jahre Arbeit.",
-  "dur": 1.584
+  "dur": 1.894
  },
  "s25_1": {
-  "hash": "c59253f4b6ad",
+  "hash": "c600acc2bc49",
   "who": "N",
   "text": "Dann warf Vantek sie raus – und löschte ihren Namen.",
-  "dur": 3.472
+  "dur": 3.425
  },
  "s26_0": {
-  "hash": "59a9be59f0cf",
+  "hash": "7d52b3fc9a84",
   "who": "N",
   "text": "Die Polizei ist da.",
-  "dur": 1.632
+  "dur": 1.533
  },
  "s26_1": {
-  "hash": "4e5b940bfa93",
+  "hash": "aad70a6a9be6",
   "who": "N",
   "text": "Und das Hallentor schließt sich.",
-  "dur": 2.201
+  "dur": 2.098
  },
  "s27_0": {
-  "hash": "020f959830d0",
+  "hash": "840b433a65f1",
   "who": "N",
   "text": "Sofort losfahren – und Vantek sieht jede Straße?",
-  "dur": 4.08
+  "dur": 3.458
  },
  "s27_1": {
-  "hash": "d1c9e0440a2f",
+  "hash": "0d944985fcd7",
   "who": "N",
   "text": "Oder erst den Tracker ausbauen – und das Tor ist vielleicht zu?",
-  "dur": 4.464
+  "dur": 4.005
  },
  "s27_2": {
-  "hash": "7a59d4f25479",
+  "hash": "d98d6143b73f",
   "who": "N",
   "text": "Entscheide.",
-  "dur": 1.008
+  "dur": 0.957
  }
 }
