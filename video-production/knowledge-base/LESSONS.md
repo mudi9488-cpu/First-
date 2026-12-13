@@ -95,3 +95,4 @@ Jede Zeile: **Befund → Ursache → Lösung → Beleg**. Neue Erkenntnisse komm
 - Mono-Ambience und Mono-Hall ergaben side/mid ≈ 0,0002 (Referenz 0,004–0,034).
 - Hebel in dieser Reihenfolge: dekorrelierte L/R-Ambience → Stereo-Hall auf Dialog → Whoosh-Pan ±0,3 → Ambience-Pegel +10 dB (≈ −34,6 LUFS).
 - Ergebnis: 0,0053 (im Korridor), Gesamt-LUFS unverändert −14,1.
+- s15_0 „Und wessen Gesicht?“ hörte Whisper als „…Gesichter?“ (WER 0,33), „Wessen Gesicht denn?“ als „Wissengesicht im…“. „Und welches Gesicht?“ ergab WER 0. Regel: Genitiv-Fragen („wessen“) mit Maskenfilter vermeiden.
