@@ -36,7 +36,7 @@ def main(prod, master):
     plan = load_json(prod / "screenplay/plan.json")
     tl = load_json(prod / "edit/timeline.json")
     mixr = load_json(prod / "audio/mix/mix_report.json")
-    words = load_json(prod / "edit/words.json")
+    words = load_json(prod / "edit/timeline.json")["qa"]["lines"]  # nur aktive Zeilen, aktuelles Modell
     cmp_ = load_json(qc / "compare/metrics.json") if (qc / "compare/metrics.json").exists() else {"rows": []}
     manual = load_json(qc / "manual_review.json") if (qc / "manual_review.json").exists() else {}
     checks, caps = [], {}

@@ -1,10 +1,10 @@
 {
  "lufs": -14.09,
- "true_peak_db": -1.3,
+ "true_peak_db": -1.35,
  "dialog_lufs": -14.04,
- "music_lufs": -25.49,
- "sfx_lufs": -20.96,
- "ambience_lufs": -42.91,
+ "music_lufs": -25.5,
+ "sfx_lufs": -20.97,
+ "ambience_lufs": -34.63,
  "music_cues": [
   [
    0.0,
@@ -39,7 +39,7 @@
    "outro"
   ],
   [
-   84.5,
+   84.702,
    "outro_hit"
   ]
  ],
@@ -165,5 +165,5 @@
    "start": 71.4
   }
  ],
- "duration": 87.27
+ "duration": 87.47
 }

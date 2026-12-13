@@ -26,9 +26,9 @@
  },
  "ambience": {
   "_doc": "Durchgehende Betten je Plate-Gruppe (Reference: leise Raumatmo unter allem, nie komplette digitale Stille außer bewusst)",
-  "interior": {"gen": "room_tone", "gain_db": -30},
-  "exterior_rain": {"gen": "rain", "gain_db": -27},
-  "exterior_dry": {"gen": "room_tone", "gain_db": -34},
-  "hud": {"gen": "room_tone", "gain_db": -36}
+  "interior": {"gen": "room_tone", "gain_db": -20},
+  "exterior_rain": {"gen": "rain", "gain_db": -17},
+  "exterior_dry": {"gen": "room_tone", "gain_db": -24},
+  "hud": {"gen": "room_tone", "gain_db": -26}
  }
 }

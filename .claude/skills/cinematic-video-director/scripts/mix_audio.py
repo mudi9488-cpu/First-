@@ -108,14 +108,14 @@ def main(prod):
     # ---------------- Dialog
     try:
         from pedalboard import Pedalboard, Reverb
-        hall = Pedalboard([Reverb(room_size=0.35, damping=0.5, wet_level=MIX["dialog"]["hall_wet"], dry_level=1.0, width=0.0)])
+        hall = Pedalboard([Reverb(room_size=0.35, damping=0.5, wet_level=MIX["dialog"]["hall_wet"], dry_level=1.0, width=1.0)])
     except Exception:
         hall = None
     for ln in tl["events"]["lines"]:
         x = SD.load_wav(prod / f"audio/voice/{ln['key']}.wav")
         sid = ln["key"].rsplit("_", 1)[0]
         if hall is not None and ln["who"] != "N" and group_of(shots[sid]["spec"]) == "interior":
-            x = hall(x[None, :], SR)[0]
+            x = hall(np.stack([x, x]), SR).T  # Stereo-Hall: trockene Stimme mittig, Raum breit
         place(buses["dialog"], x, ln["start"], 10 ** (MIX["dialog"]["gain_db"] / 20))
 
     # ---------------- Musik
@@ -142,6 +142,9 @@ def main(prod):
         if spec.get("align") == "next_cut":
             sh = shots[e["shot"]]
             t = sh["start"] + sh["dur"]
+        pan = spec.get("pan", (0.3 if len(report_sfx) % 2 else -0.3) if "whoosh" in e["id"] else 0.0)
+        if pan and x.ndim == 1:  # gleichlautes Panning für Bewegungsgeräusche
+            x = np.stack([x * np.sqrt((1 - pan) / 2) * 1.414, x * np.sqrt((1 + pan) / 2) * 1.414], 1)
         place(buses["sfx"], x, t - sync, 10 ** (MIX["sfx"]["gain_db"] / 20))
         report_sfx.append({"id": e["id"], "t": round(t, 3), "start": round(t - sync, 3)})
 
@@ -156,13 +159,25 @@ def main(prod):
             spec = dict(SD.LIB["ambience"][gname])
             gdb = spec.pop("gain_db", -30)
             gen = spec.pop("gen")
-            amb_cache[gname] = SD.GENS[gen](dur=dur, **spec) * 10 ** (gdb / 20)
+            g = SD.GENS[gen]
+            # Stereo-Atmo: links/rechts aus verschiedenen Seeds (dekorreliert) -> natürliche Breite
+            # (Referenz Seite/Mitte 0,004–0,034; vorher 0,000 = mono)
+            import inspect
+            if "seed" in inspect.signature(g).parameters:
+                base = spec.pop("seed", 11)
+                L, R = g(dur=dur, seed=base, **spec), g(dur=dur, seed=base + 101, **spec)
+                n2 = min(len(L), len(R))
+                amb = np.stack([0.8 * L[:n2] + 0.2 * R[:n2], 0.2 * L[:n2] + 0.8 * R[:n2]], 1)
+            else:
+                amb = g(dur=dur, **spec)
+            amb_cache[gname] = amb * 10 ** (gdb / 20)
         a = amb_cache[gname]
         i0, i1 = int(s["start"] * SR), int((s["start"] + s["dur"]) * SR)
         seg = a[i0:i1 + xf].copy()
         if len(seg) > 2 * xf:
-            seg[:xf] *= np.linspace(0, 1, xf)
-            seg[-xf:] *= np.linspace(1, 0, xf)
+            ramp = np.linspace(0, 1, xf) if seg.ndim == 1 else np.linspace(0, 1, xf)[:, None]
+            seg[:xf] *= ramp
+            seg[-xf:] *= ramp[::-1]
         place(buses["ambience"], seg, s["start"] - (0.15 if s["start"] > 0 else 0))
 
     # ---------------- Master

@@ -251,7 +251,7 @@ def render(cues, dur, out_path, stems_dir=None):
     out = out[: int(dur * SR)]
     try:   # Raum: kurzer Plate-Hall wie Referenz (kein großer Hall)
         from pedalboard import Pedalboard, Reverb
-        pb = Pedalboard([Reverb(room_size=0.55, damping=0.6, wet_level=0.16, dry_level=0.9, width=0.1)])
+        pb = Pedalboard([Reverb(room_size=0.55, damping=0.6, wet_level=0.16, dry_level=0.9, width=0.35)])
         out = pb(out.T, SR).T.astype(np.float32)
         out /= np.max(np.abs(out)) / 0.89
     except Exception:

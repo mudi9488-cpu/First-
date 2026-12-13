@@ -90,3 +90,8 @@ Jede Zeile: **Befund → Ursache → Lösung → Beleg**. Neue Erkenntnisse komm
   - Jetzt liegen die Reveal-Impacts bei −14 dB RMS (p80 = −15,2) mit Tiefbass-Anteil 0,39–0,56 und werden erkannt. Lautheit und Peak des Masters bleiben unverändert.
   - Regel: **Reveal-Impacts müssen das p80 des Mixes überragen.** Nach jedem Mix mit `analyze_audio.py` prüfen.
 - **Spektrum nach Stimmwechsel:** Mitten 1–4 kHz 0,128 (vorher 0,042), Bass 0,37. Beides liegt im Referenzkorridor.
+
+### Runde 4 – Stereobreite
+- Mono-Ambience und Mono-Hall ergaben side/mid ≈ 0,0002 (Referenz 0,004–0,034).
+- Hebel in dieser Reihenfolge: dekorrelierte L/R-Ambience → Stereo-Hall auf Dialog → Whoosh-Pan ±0,3 → Ambience-Pegel +10 dB (≈ −34,6 LUFS).
+- Ergebnis: 0,0053 (im Korridor), Gesamt-LUFS unverändert −14,1.
