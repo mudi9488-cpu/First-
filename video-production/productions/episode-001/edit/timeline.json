@@ -4,7 +4,7 @@
   1080,
   1920
  ],
- "duration": 85.5,
+ "duration": 86.667,
  "shots": [
   {
    "id": "s01",
@@ -53,8 +53,8 @@
   {
    "id": "s02",
    "start": 3.3667,
-   "dur": 4.3,
-   "frames": 129,
+   "dur": 4.6,
+   "frames": 138,
    "spec": {
     "id": "s02",
     "plate": "ext_factory",
@@ -69,7 +69,7 @@
     "lines": [
      {
       "who": "N",
-      "text": "Morgen sieht es die Welt."
+      "text": "Morgen früh sieht es die Welt."
      },
      {
       "who": "N",
@@ -87,7 +87,7 @@
   },
   {
    "id": "s03",
-   "start": 7.6667,
+   "start": 7.9667,
    "dur": 2.6667,
    "frames": 80,
    "spec": {
@@ -117,7 +117,7 @@
   },
   {
    "id": "s04",
-   "start": 10.3334,
+   "start": 10.6334,
    "dur": 1.4667,
    "frames": 44,
    "spec": {
@@ -147,7 +147,7 @@
   },
   {
    "id": "s05",
-   "start": 11.8001,
+   "start": 12.1001,
    "dur": 0.8,
    "frames": 24,
    "spec": {
@@ -166,12 +166,13 @@
       "id": "whoosh",
       "at": -0.1
      }
-    ]
+    ],
+    "beat": "Masken-Stakkato (Figur 2)"
    }
   },
   {
    "id": "s06",
-   "start": 12.6001,
+   "start": 12.9001,
    "dur": 1.1667,
    "frames": 35,
    "spec": {
@@ -199,14 +200,15 @@
       "id": "hit_soft",
       "at": 0.1
      }
-    ]
+    ],
+    "beat": "Masken-Stakkato (Figur 3) + Versprechen"
    }
   },
   {
    "id": "s07",
-   "start": 13.7668,
-   "dur": 6.5667,
-   "frames": 197,
+   "start": 14.0668,
+   "dur": 7.0667,
+   "frames": 212,
    "spec": {
     "id": "s07",
     "plate": "hud_cameras",
@@ -223,7 +225,7 @@
      },
      {
       "who": "KUNO",
-      "text": "Ausschalten fällt auf."
+      "text": "Abschalten fällt sofort auf."
      },
      {
       "who": "KUNO",
@@ -245,9 +247,9 @@
   },
   {
    "id": "s08",
-   "start": 20.3335,
-   "dur": 3.8333,
-   "frames": 115,
+   "start": 21.1335,
+   "dur": 4.1333,
+   "frames": 124,
    "spec": {
     "id": "s08",
     "plate": "hall_door",
@@ -270,7 +272,7 @@
      },
      {
       "who": "SOL",
-      "text": "Uhr läuft."
+      "text": "Die Uhr läuft."
      }
     ],
     "sfx": [
@@ -289,7 +291,7 @@
   },
   {
    "id": "s09",
-   "start": 24.1668,
+   "start": 25.2668,
    "dur": 1.6,
    "frames": 48,
    "spec": {
@@ -315,9 +317,9 @@
   },
   {
    "id": "s10",
-   "start": 25.7668,
-   "dur": 1.8,
-   "frames": 54,
+   "start": 26.8668,
+   "dur": 1.5667,
+   "frames": 47,
    "spec": {
     "id": "s10",
     "plate": "hall_cover_close",
@@ -330,7 +332,7 @@
     "lines": [
      {
       "who": "N",
-      "text": "Testhalle vier."
+      "text": "Halle vier."
      }
     ],
     "sfx": [
@@ -339,12 +341,13 @@
       "at": 0
      }
     ],
-    "silence_after": 0.25
+    "silence_after": 0.25,
+    "beat": "Ortsmarke, Spannung vor dem Reveal"
    }
   },
   {
    "id": "s11",
-   "start": 27.5668,
+   "start": 28.4335,
    "dur": 2.2,
    "frames": 66,
    "spec": {
@@ -359,7 +362,7 @@
     "lines": [
      {
       "who": "N",
-      "text": "Onyx."
+      "text": "Sie nennen ihn Onyx."
      }
     ],
     "min_dur": 2.2,
@@ -379,7 +382,7 @@
   },
   {
    "id": "s12",
-   "start": 29.7668,
+   "start": 30.6335,
    "dur": 2.1667,
    "frames": 65,
    "spec": {
@@ -410,7 +413,7 @@
   },
   {
    "id": "s13",
-   "start": 31.9335,
+   "start": 32.8002,
    "dur": 2.3333,
    "frames": 70,
    "spec": {
@@ -429,12 +432,13 @@
       "who": "N",
       "text": "Es gibt nur ein einziges."
      }
-    ]
+    ],
+    "beat": "Einzigartigkeit = Fallhöhe"
    }
   },
   {
    "id": "s14",
-   "start": 34.2668,
+   "start": 35.1335,
    "dur": 4.6667,
    "frames": 140,
    "spec": {
@@ -464,7 +468,7 @@
   },
   {
    "id": "s15",
-   "start": 38.9335,
+   "start": 39.8002,
    "dur": 1.5667,
    "frames": 47,
    "spec": {
@@ -481,12 +485,13 @@
       "who": "SOL",
       "text": "Und wessen Gesicht?"
      }
-    ]
+    ],
+    "beat": "Frage, die den Twist vorbereitet (Setup)"
    }
   },
   {
    "id": "s16",
-   "start": 40.5002,
+   "start": 41.3669,
    "dur": 5.3667,
    "frames": 161,
    "spec": {
@@ -520,7 +525,7 @@
   },
   {
    "id": "s17",
-   "start": 45.8669,
+   "start": 46.7336,
    "dur": 3.5333,
    "frames": 106,
    "spec": {
@@ -549,7 +554,7 @@
   },
   {
    "id": "s18",
-   "start": 49.4002,
+   "start": 50.2669,
    "dur": 2.0333,
    "frames": 61,
    "spec": {
@@ -574,34 +579,38 @@
      "NOTRUF · 110",
      "»Einbruch im VANTEK-Werk. Halle 4.«",
      "STREIFE 14/2 · ANFAHRT 3 MIN"
-    ]
+    ],
+    "beat": "Uhr läuft: Polizei alarmiert"
    }
   },
   {
    "id": "s19",
-   "start": 51.4335,
+   "start": 52.3002,
    "dur": 2.1,
    "frames": 63,
    "spec": {
     "id": "s19",
-    "plate": "cu_sol_hall",
+    "plate": "crew_by_car",
     "grade": "interior_dark",
     "cam": {
-     "zoom0": 1.12,
-     "zoom1": 1.2,
-     "shake": 1.6
+     "preset": "handheld_alarm",
+     "zoom0": 1.1,
+     "zoom1": 1.16,
+     "x0": -0.05,
+     "x1": -0.06
     },
     "lines": [
      {
       "who": "SOL",
       "text": "Wir müssen raus. Sofort!"
      }
-    ]
+    ],
+    "beat": "Fluchtimpuls – Gruppe kippt"
    }
   },
   {
    "id": "s20",
-   "start": 53.5335,
+   "start": 54.4002,
    "dur": 2.3,
    "frames": 69,
    "spec": {
@@ -627,7 +636,7 @@
   },
   {
    "id": "s21",
-   "start": 55.8335,
+   "start": 56.7002,
    "dur": 1.7,
    "frames": 51,
    "spec": {
@@ -651,12 +660,13 @@
       "id": "scan",
       "at": 0
      }
-    ]
+    ],
+    "beat": "Auto „öffnet das Auge“"
    }
   },
   {
    "id": "s22",
-   "start": 57.5335,
+   "start": 58.4002,
    "dur": 2.6,
    "frames": 78,
    "spec": {
@@ -694,9 +704,9 @@
   },
   {
    "id": "s23",
-   "start": 60.1335,
-   "dur": 1.1667,
-   "frames": 35,
+   "start": 61.0002,
+   "dur": 1.4667,
+   "frames": 44,
    "spec": {
     "id": "s23",
     "plate": "cu_sol_hall",
@@ -708,14 +718,15 @@
     "lines": [
      {
       "who": "SOL",
-      "text": "Es kennt dich?"
+      "text": "Der Wagen kennt dich?"
      }
-    ]
+    ],
+    "beat": "Reaktion: Unglaube"
    }
   },
   {
    "id": "s24",
-   "start": 61.3002,
+   "start": 62.4669,
    "dur": 2.4,
    "frames": 72,
    "spec": {
@@ -739,7 +750,7 @@
   },
   {
    "id": "s25",
-   "start": 63.7002,
+   "start": 64.8669,
    "dur": 5.5333,
    "frames": 166,
    "spec": {
@@ -779,7 +790,7 @@
   },
   {
    "id": "s26",
-   "start": 69.2335,
+   "start": 70.4002,
    "dur": 4.3,
    "frames": 129,
    "spec": {
@@ -825,7 +836,7 @@
   },
   {
    "id": "s27",
-   "start": 73.5335,
+   "start": 74.7002,
    "dur": 11.9667,
    "frames": 359,
    "spec": {
@@ -921,34 +932,39 @@
    {
     "key": "s02_0",
     "who": "N",
-    "text": "Morgen sieht es die Welt.",
+    "text": "Morgen früh sieht es die Welt.",
     "start": 3.487,
-    "dur": 1.728,
+    "dur": 2.032,
     "words": [
      [
       "Morgen",
       3.487,
-      3.967
+      3.867
+     ],
+     [
+      "früh",
+      4.067,
+      4.207
      ],
      [
       "sieht",
-      3.967,
-      4.167
+      4.207,
+      4.467
      ],
      [
       "es",
-      4.167,
-      4.347
+      4.467,
+      4.667
      ],
      [
       "die",
-      4.347,
-      4.507
+      4.667,
+      4.807
      ],
      [
       "Welt.",
-      4.507,
-      4.767
+      4.807,
+      5.027
      ]
     ]
    },
@@ -956,38 +972,38 @@
     "key": "s02_1",
     "who": "N",
     "text": "Heute Nacht steht es noch hier.",
-    "start": 5.355,
+    "start": 5.659,
     "dur": 2.096,
     "words": [
      [
       "Heute",
-      5.355,
-      5.635
+      5.659,
+      5.939
      ],
      [
       "Nacht",
-      5.635,
-      5.995
+      5.939,
+      6.299
      ],
      [
       "steht",
-      5.995,
-      6.475
+      6.299,
+      6.779
      ],
      [
       "es",
-      6.475,
-      6.675
+      6.779,
+      6.979
      ],
      [
       "noch",
-      6.675,
-      6.875
+      6.979,
+      7.179
      ],
      [
       "hier.",
-      6.875,
-      7.135
+      7.179,
+      7.439
      ]
     ]
    },
@@ -995,28 +1011,28 @@
     "key": "s03_0",
     "who": "N",
     "text": "Kuno, Sol und Mara.",
-    "start": 7.787,
+    "start": 8.087,
     "dur": 2.32,
     "words": [
      [
       "Kuno,",
-      7.787,
-      8.347
+      8.087,
+      8.647
      ],
      [
       "Sol",
-      8.587,
-      8.827
+      8.887,
+      9.127
      ],
      [
       "und",
-      8.827,
-      9.227
+      9.127,
+      9.527
      ],
      [
       "Mara.",
-      9.227,
-      9.807
+      9.527,
+      10.107
      ]
     ]
    },
@@ -1024,18 +1040,18 @@
     "key": "s04_0",
     "who": "N",
     "text": "Drei Masken.",
-    "start": 10.453,
+    "start": 10.753,
     "dur": 1.136,
     "words": [
      [
       "Drei",
-      10.453,
-      10.773
+      10.753,
+      11.073
      ],
      [
       "Masken.",
-      10.773,
-      11.293
+      11.073,
+      11.593
      ]
     ]
    },
@@ -1043,18 +1059,18 @@
     "key": "s06_0",
     "who": "N",
     "text": "Ein Plan.",
-    "start": 12.72,
+    "start": 13.02,
     "dur": 0.832,
     "words": [
      [
       "Ein",
-      12.72,
-      12.9
+      13.02,
+      13.2
      ],
      [
       "Plan.",
-      12.9,
-      13.2
+      13.2,
+      13.5
      ]
     ]
    },
@@ -1062,42 +1078,47 @@
     "key": "s07_0",
     "who": "N",
     "text": "Zwölf Kameras.",
-    "start": 13.887,
+    "start": 14.187,
     "dur": 1.76,
     "words": [
      [
       "Zwölf",
-      13.887,
-      14.327
+      14.187,
+      14.627
      ],
      [
       "Kameras.",
-      14.327,
-      15.127
+      14.627,
+      15.427
      ]
     ]
    },
    {
     "key": "s07_1",
     "who": "KUNO",
-    "text": "Ausschalten fällt auf.",
-    "start": 15.787,
-    "dur": 1.259,
+    "text": "Abschalten fällt sofort auf.",
+    "start": 16.087,
+    "dur": 1.746,
     "words": [
      [
-      "Ausschalten",
-      15.787,
-      16.327
+      "Abschalten",
+      16.087,
+      16.647
      ],
      [
       "fällt",
-      16.487,
-      16.667
+      16.647,
+      16.927
+     ],
+     [
+      "sofort",
+      16.927,
+      17.367
      ],
      [
       "auf.",
-      16.667,
-      16.867
+      17.367,
+      17.707
      ]
     ]
    },
@@ -1105,53 +1126,53 @@
     "key": "s07_2",
     "who": "KUNO",
     "text": "Wir spielen ihnen die letzten vier Minuten nochmal vor.",
-    "start": 17.186,
+    "start": 17.973,
     "dur": 2.927,
     "words": [
      [
       "Wir",
-      17.186,
-      17.393
+      17.973,
+      18.18
      ],
      [
       "spielen",
-      17.393,
-      17.785
+      18.18,
+      18.572
      ],
      [
       "ihnen",
-      17.785,
-      18.084
+      18.572,
+      18.871
      ],
      [
       "die",
-      18.084,
-      18.291
+      18.871,
+      19.078
      ],
      [
       "letzten",
-      18.291,
-      18.683
+      19.078,
+      19.47
      ],
      [
       "vier",
-      18.683,
-      18.936
+      19.47,
+      19.723
      ],
      [
       "Minuten",
-      18.936,
-      19.327
+      19.723,
+      20.114
      ],
      [
       "nochmal",
-      19.327,
-      19.719
+      20.114,
+      20.506
      ],
      [
       "vor.",
-      19.719,
-      19.926
+      20.506,
+      20.713
      ]
     ]
    },
@@ -1159,90 +1180,110 @@
     "key": "s08_0",
     "who": "N",
     "text": "Vier Minuten. Dann merkt es jemand.",
-    "start": 20.454,
+    "start": 21.254,
     "dur": 2.752,
     "words": [
      [
       "Vier",
-      20.454,
-      20.674
+      21.254,
+      21.474
      ],
      [
       "Minuten.",
-      20.674,
-      21.034
+      21.474,
+      21.834
      ],
      [
       "Dann",
-      21.454,
-      21.734
+      22.254,
+      22.534
      ],
      [
       "merkt",
-      21.734,
-      22.154
+      22.534,
+      22.954
      ],
      [
       "es",
-      22.154,
-      22.314
+      22.954,
+      23.114
      ],
      [
       "jemand.",
-      22.314,
-      22.654
+      23.114,
+      23.454
      ]
     ]
    },
    {
     "key": "s08_1",
     "who": "SOL",
-    "text": "Uhr läuft.",
-    "start": 23.346,
-    "dur": 0.611,
+    "text": "Die Uhr läuft.",
+    "start": 24.146,
+    "dur": 0.894,
     "words": [
      [
+      "Die",
+      24.146,
+      24.286
+     ],
+     [
       "Uhr",
-      23.346,
-      23.542
+      24.286,
+      24.486
      ],
      [
       "läuft.",
-      23.542,
-      23.826
+      24.486,
+      24.746
      ]
     ]
    },
    {
     "key": "s10_0",
     "who": "N",
-    "text": "Testhalle vier.",
-    "start": 25.887,
-    "dur": 1.2,
+    "text": "Halle vier.",
+    "start": 26.987,
+    "dur": 0.96,
     "words": [
      [
-      "Testhalle",
-      25.887,
-      26.327
+      "Halle",
+      26.987,
+      27.345
      ],
      [
       "vier.",
-      26.327,
-      26.667
+      27.345,
+      27.647
      ]
     ]
    },
    {
     "key": "s11_0",
     "who": "N",
-    "text": "Onyx.",
-    "start": 27.687,
-    "dur": 0.816,
+    "text": "Sie nennen ihn Onyx.",
+    "start": 28.554,
+    "dur": 1.712,
     "words": [
      [
+      "Sie",
+      28.554,
+      28.82
+     ],
+     [
+      "nennen",
+      28.82,
+      29.263
+     ],
+     [
+      "ihn",
+      29.263,
+      29.529
+     ],
+     [
       "Onyx.",
-      27.687,
-      28.087
+      29.529,
+      29.854
      ]
     ]
    },
@@ -1250,18 +1291,18 @@
     "key": "s12_0",
     "who": "N",
     "text": "Vierzehnhundert PS.",
-    "start": 29.887,
+    "start": 30.754,
     "dur": 1.824,
     "words": [
      [
       "Vierzehnhundert",
-      29.887,
-      30.447
+      30.754,
+      31.314
      ],
      [
       "PS.",
-      30.447,
-      31.027
+      31.314,
+      31.894
      ]
     ]
    },
@@ -1269,33 +1310,33 @@
     "key": "s13_0",
     "who": "N",
     "text": "Es gibt nur ein einziges.",
-    "start": 32.053,
+    "start": 32.92,
     "dur": 1.984,
     "words": [
      [
       "Es",
-      32.054,
-      32.254
+      32.92,
+      33.12
      ],
      [
       "gibt",
-      32.254,
-      32.434
+      33.12,
+      33.3
      ],
      [
       "nur",
-      32.434,
-      32.713
+      33.3,
+      33.58
      ],
      [
       "ein",
-      32.713,
-      32.914
+      33.58,
+      33.78
      ],
      [
       "einziges.",
-      32.914,
-      33.454
+      33.78,
+      34.32
      ]
     ]
    },
@@ -1303,33 +1344,33 @@
     "key": "s14_0",
     "who": "SOL",
     "text": "Wo ist der Schlüssel, Kuno?",
-    "start": 34.387,
+    "start": 35.254,
     "dur": 1.613,
     "words": [
      [
       "Wo",
-      34.387,
-      34.567
+      35.254,
+      35.434
      ],
      [
       "ist",
-      34.567,
-      34.727
+      35.434,
+      35.594
      ],
      [
       "der",
-      34.727,
-      34.867
+      35.594,
+      35.733
      ],
      [
       "Schlüssel,",
-      34.867,
-      35.187
+      35.733,
+      36.053
      ],
      [
       "Kuno?",
-      35.467,
-      35.787
+      36.334,
+      36.654
      ]
     ]
    },
@@ -1337,23 +1378,23 @@
     "key": "s14_1",
     "who": "KUNO",
     "text": "Es gibt keinen.",
-    "start": 36.14,
+    "start": 37.007,
     "dur": 1.049,
     "words": [
      [
       "Es",
-      36.14,
-      36.3
+      37.007,
+      37.166
      ],
      [
       "gibt",
-      36.3,
-      36.48
+      37.166,
+      37.347
      ],
      [
       "keinen.",
-      36.48,
-      36.88
+      37.347,
+      37.747
      ]
     ]
    },
@@ -1361,28 +1402,28 @@
     "key": "s14_2",
     "who": "KUNO",
     "text": "Der Wagen erkennt Gesichter.",
-    "start": 37.329,
+    "start": 38.196,
     "dur": 1.382,
     "words": [
      [
       "Der",
-      37.329,
-      37.489
+      38.196,
+      38.355
      ],
      [
       "Wagen",
-      37.489,
-      37.829
+      38.355,
+      38.696
      ],
      [
       "erkennt",
-      37.829,
-      38.149
+      38.696,
+      39.016
      ],
      [
       "Gesichter.",
-      38.149,
-      38.629
+      39.016,
+      39.495
      ]
     ]
    },
@@ -1390,23 +1431,23 @@
     "key": "s15_0",
     "who": "SOL",
     "text": "Und wessen Gesicht?",
-    "start": 39.053,
+    "start": 39.92,
     "dur": 1.233,
     "words": [
      [
       "Und",
-      39.054,
-      39.274
+      39.92,
+      40.14
      ],
      [
       "wessen",
-      39.274,
-      39.638
+      40.14,
+      40.505
      ],
      [
       "Gesicht?",
-      39.638,
-      40.054
+      40.505,
+      40.92
      ]
     ]
    },
@@ -1414,38 +1455,38 @@
     "key": "s16_0",
     "who": "N",
     "text": "Im Wachraum schaut einer genauer hin.",
-    "start": 40.62,
+    "start": 41.487,
     "dur": 2.61,
     "words": [
      [
       "Im",
-      40.62,
-      40.8
+      41.487,
+      41.667
      ],
      [
       "Wachraum",
-      40.8,
-      41.4
+      41.667,
+      42.267
      ],
      [
       "schaut",
-      41.4,
-      41.8
+      42.267,
+      42.667
      ],
      [
       "einer",
-      41.8,
-      42.16
+      42.667,
+      43.027
      ],
      [
       "genauer",
-      42.16,
-      42.68
+      43.027,
+      43.547
      ],
      [
       "hin.",
-      42.68,
-      42.86
+      43.547,
+      43.727
      ]
     ]
    },
@@ -1453,33 +1494,33 @@
     "key": "s16_1",
     "who": "N",
     "text": "Auf dem Monitor regnet es.",
-    "start": 43.37,
+    "start": 44.237,
     "dur": 2.272,
     "words": [
      [
       "Auf",
-      43.37,
-      43.59
+      44.237,
+      44.457
      ],
      [
       "dem",
-      43.59,
-      43.79
+      44.457,
+      44.657
      ],
      [
       "Monitor",
-      43.79,
-      44.29
+      44.657,
+      45.157
      ],
      [
       "regnet",
-      44.29,
-      45.03
+      45.157,
+      45.897
      ],
      [
       "es.",
-      45.03,
-      45.27
+      45.897,
+      46.137
      ]
     ]
    },
@@ -1487,43 +1528,43 @@
     "key": "s17_0",
     "who": "N",
     "text": "Draußen hat es vor zwei Minuten aufgehört.",
-    "start": 45.987,
+    "start": 46.854,
     "dur": 3.179,
     "words": [
      [
       "Draußen",
-      45.987,
-      46.507
+      46.854,
+      47.374
      ],
      [
       "hat",
-      46.507,
-      46.847
+      47.374,
+      47.714
      ],
      [
       "es",
-      46.847,
-      47.007
+      47.714,
+      47.874
      ],
      [
       "vor",
-      47.007,
-      47.187
+      47.874,
+      48.054
      ],
      [
       "zwei",
-      47.187,
-      47.587
+      48.054,
+      48.454
      ],
      [
       "Minuten",
-      47.587,
-      48.027
+      48.454,
+      48.894
      ],
      [
       "aufgehört.",
-      48.027,
-      48.947
+      48.894,
+      49.814
      ]
     ]
    },
@@ -1531,28 +1572,28 @@
     "key": "s18_0",
     "who": "N",
     "text": "Er ruft die Polizei.",
-    "start": 49.52,
+    "start": 50.387,
     "dur": 1.68,
     "words": [
      [
       "Er",
-      49.52,
-      49.72
+      50.387,
+      50.587
      ],
      [
       "ruft",
-      49.72,
-      49.98
+      50.587,
+      50.847
      ],
      [
       "die",
-      49.98,
-      50.1
+      50.847,
+      50.967
      ],
      [
       "Polizei.",
-      50.1,
-      50.62
+      50.967,
+      51.487
      ]
     ]
    },
@@ -1560,52 +1601,57 @@
     "key": "s19_0",
     "who": "SOL",
     "text": "Wir müssen raus. Sofort!",
-    "start": 51.553,
+    "start": 52.42,
     "dur": 1.773,
     "words": [
      [
       "Wir",
-      51.553,
-      51.773
+      52.42,
+      52.64
      ],
      [
       "müssen",
-      51.773,
-      52.013
+      52.64,
+      52.88
      ],
      [
       "raus.",
-      52.013,
-      52.373
+      52.88,
+      53.24
      ],
      [
       "Sofort!",
-      52.753,
-      52.893
+      53.62,
+      53.76
      ]
     ]
    },
    {
     "key": "s23_0",
     "who": "SOL",
-    "text": "Es kennt dich?",
-    "start": 60.253,
-    "dur": 0.839,
+    "text": "Der Wagen kennt dich?",
+    "start": 61.12,
+    "dur": 1.14,
     "words": [
      [
-      "Es",
-      60.253,
-      60.494
+      "Der",
+      61.12,
+      61.327
+     ],
+     [
+      "Wagen",
+      61.327,
+      61.627
      ],
      [
       "kennt",
-      60.494,
-      60.814
+      61.627,
+      61.927
      ],
      [
       "dich?",
-      60.814,
-      61.053
+      61.927,
+      62.18
      ]
     ]
    },
@@ -1613,28 +1659,28 @@
     "key": "s24_0",
     "who": "MARA",
     "text": "Ich hab es gebaut.",
-    "start": 61.42,
+    "start": 62.587,
     "dur": 1.096,
     "words": [
      [
       "Ich",
-      61.42,
-      61.56
+      62.587,
+      62.727
      ],
      [
       "hab",
-      61.56,
-      61.7
+      62.727,
+      62.867
      ],
      [
       "es",
-      61.7,
-      61.84
+      62.867,
+      63.007
      ],
      [
       "gebaut.",
-      61.84,
-      62.1
+      63.007,
+      63.267
      ]
     ]
    },
@@ -1642,23 +1688,23 @@
     "key": "s25_0",
     "who": "N",
     "text": "Drei Jahre Arbeit.",
-    "start": 63.82,
+    "start": 64.987,
     "dur": 1.584,
     "words": [
      [
       "Drei",
-      63.82,
-      64.06
+      64.987,
+      65.227
      ],
      [
       "Jahre",
-      64.06,
-      64.4
+      65.227,
+      65.567
      ],
      [
       "Arbeit.",
-      64.4,
-      64.84
+      65.567,
+      66.007
      ]
     ]
    },
@@ -1666,58 +1712,58 @@
     "key": "s25_1",
     "who": "N",
     "text": "Dann warf Vantek sie raus – und löschte ihren Namen.",
-    "start": 65.544,
+    "start": 66.711,
     "dur": 3.472,
     "words": [
      [
       "Dann",
-      65.544,
-      65.839
+      66.711,
+      67.006
      ],
      [
       "warf",
-      65.839,
-      66.135
+      67.006,
+      67.302
      ],
      [
       "Vantek",
-      66.135,
-      66.537
+      67.302,
+      67.704
      ],
      [
       "sie",
-      66.537,
-      66.779
+      67.704,
+      67.946
      ],
      [
       "raus",
-      66.779,
-      67.074
+      67.946,
+      68.241
      ],
      [
       "–",
-      67.074,
-      67.208
+      68.241,
+      68.375
      ],
      [
       "und",
-      67.208,
-      67.45
+      68.375,
+      68.617
      ],
      [
       "löschte",
-      67.45,
-      67.906
+      68.617,
+      69.073
      ],
      [
       "ihren",
-      67.906,
-      68.255
+      69.073,
+      69.422
      ],
      [
       "Namen.",
-      68.255,
-      68.604
+      69.422,
+      69.771
      ]
     ]
    },
@@ -1725,28 +1771,28 @@
     "key": "s26_0",
     "who": "N",
     "text": "Die Polizei ist da.",
-    "start": 69.353,
+    "start": 70.52,
     "dur": 1.632,
     "words": [
      [
       "Die",
-      69.354,
-      69.474
+      70.52,
+      70.64
      ],
      [
       "Polizei",
-      69.474,
-      69.994
+      70.64,
+      71.16
      ],
      [
       "ist",
-      69.994,
-      70.374
+      71.16,
+      71.54
      ],
      [
       "da.",
-      70.374,
-      70.694
+      71.54,
+      71.86
      ]
     ]
    },
@@ -1754,33 +1800,33 @@
     "key": "s26_1",
     "who": "N",
     "text": "Und das Hallentor schließt sich.",
-    "start": 71.126,
+    "start": 72.292,
     "dur": 2.201,
     "words": [
      [
       "Und",
-      71.126,
-      71.306
+      72.292,
+      72.472
      ],
      [
       "das",
-      71.306,
-      71.546
+      72.472,
+      72.712
      ],
      [
       "Hallentor",
-      71.546,
-      72.226
+      72.712,
+      73.392
      ],
      [
       "schließt",
-      72.226,
-      72.806
+      73.392,
+      73.972
      ],
      [
       "sich.",
-      72.806,
-      72.946
+      73.972,
+      74.112
      ]
     ]
    },
@@ -1788,48 +1834,48 @@
     "key": "s27_0",
     "who": "N",
     "text": "Sofort losfahren – und Vantek sieht jeden Meter?",
-    "start": 73.653,
+    "start": 74.82,
     "dur": 3.878,
     "words": [
      [
       "Sofort",
-      73.654,
-      74.113
+      74.82,
+      75.28
      ],
      [
       "losfahren",
-      74.113,
-      74.934
+      75.28,
+      76.1
      ],
      [
       "–",
-      74.934,
-      75.354
+      76.1,
+      76.52
      ],
      [
       "und",
-      75.354,
-      75.613
+      76.52,
+      76.78
      ],
      [
       "Vantek",
-      75.613,
-      75.934
+      76.78,
+      77.1
      ],
      [
       "sieht",
-      75.934,
-      76.473
+      77.1,
+      77.64
      ],
      [
       "jeden",
-      76.473,
-      76.733
+      77.64,
+      77.9
      ],
      [
       "Meter?",
-      76.733,
-      77.054
+      77.9,
+      78.22
      ]
     ]
    },
@@ -1837,68 +1883,68 @@
     "key": "s27_1",
     "who": "N",
     "text": "Oder erst den Tracker ausbauen – und das Tor ist vielleicht zu?",
-    "start": 77.671,
+    "start": 78.838,
     "dur": 4.464,
     "words": [
      [
       "Oder",
-      77.672,
-      78.002
+      78.838,
+      79.168
      ],
      [
       "erst",
-      78.002,
-      78.331
+      79.168,
+      79.498
      ],
      [
       "den",
-      78.331,
-      78.602
+      79.498,
+      79.768
      ],
      [
       "Tracker",
-      78.602,
-      79.111
+      79.768,
+      80.278
      ],
      [
       "ausbauen",
-      79.111,
-      79.682
+      80.278,
+      80.848
      ],
      [
       "–",
-      79.682,
-      79.831
+      80.848,
+      80.998
      ],
      [
       "und",
-      79.831,
-      80.102
+      80.998,
+      81.268
      ],
      [
       "das",
-      80.102,
-      80.372
+      81.268,
+      81.538
      ],
      [
       "Tor",
-      80.372,
-      80.642
+      81.538,
+      81.808
      ],
      [
       "ist",
-      80.642,
-      80.911
+      81.808,
+      82.078
      ],
      [
       "vielleicht",
-      80.911,
-      81.602
+      82.078,
+      82.768
      ],
      [
       "zu?",
-      81.602,
-      81.812
+      82.768,
+      82.978
      ]
     ]
    },
@@ -1906,13 +1952,13 @@
     "key": "s27_2",
     "who": "N",
     "text": "Entscheide.",
-    "start": 82.275,
+    "start": 83.442,
     "dur": 1.008,
     "words": [
      [
       "Entscheide.",
-      82.276,
-      82.996
+      83.442,
+      84.162
      ]
     ]
    }
@@ -1935,107 +1981,107 @@
    },
    {
     "id": "steps_wet",
-    "t": 7.667,
+    "t": 7.967,
     "shot": "s03"
    },
    {
     "id": "whoosh",
-    "t": 10.233,
+    "t": 10.533,
     "shot": "s04"
    },
    {
     "id": "whoosh",
-    "t": 11.7,
+    "t": 12.0,
     "shot": "s05"
    },
    {
     "id": "whoosh",
-    "t": 12.5,
+    "t": 12.8,
     "shot": "s06"
    },
    {
     "id": "hit_soft",
-    "t": 12.7,
+    "t": 13.0,
     "shot": "s06"
    },
    {
     "id": "ui_beep",
-    "t": 13.967,
+    "t": 14.267,
     "shot": "s07"
    },
    {
     "id": "ui_glitch",
-    "t": 17.186,
+    "t": 17.973,
     "shot": "s07"
    },
    {
     "id": "door_metal",
-    "t": 20.634,
+    "t": 21.434,
     "shot": "s08"
    },
    {
     "id": "tick",
-    "t": 20.334,
+    "t": 21.134,
     "shot": "s08"
    },
    {
     "id": "laser_hum",
-    "t": 24.167,
+    "t": 25.267,
     "shot": "s09"
    },
    {
     "id": "riser",
-    "t": 25.767,
+    "t": 26.867,
     "shot": "s10"
    },
    {
     "id": "cloth_whoosh",
-    "t": 27.417,
+    "t": 28.284,
     "shot": "s11"
    },
    {
     "id": "impact_big",
-    "t": 27.567,
+    "t": 28.434,
     "shot": "s11"
    },
    {
     "id": "drip",
-    "t": 45.867,
+    "t": 46.734,
     "shot": "s17"
    },
    {
     "id": "radio_squelch",
-    "t": 49.4,
+    "t": 50.267,
     "shot": "s18"
    },
    {
     "id": "steps_hall",
-    "t": 53.733,
+    "t": 54.6,
     "shot": "s20"
    },
    {
     "id": "scan",
-    "t": 55.833,
+    "t": 56.7,
     "shot": "s21"
    },
    {
     "id": "chime",
-    "t": 57.983,
+    "t": 58.85,
     "shot": "s22"
    },
    {
     "id": "impact_big",
-    "t": 57.983,
+    "t": 58.85,
     "shot": "s22"
    },
    {
     "id": "sirens",
-    "t": 69.233,
+    "t": 70.4,
     "shot": "s26"
    },
    {
     "id": "gate_motor",
-    "t": 70.233,
+    "t": 71.4,
     "shot": "s26"
    }
   ],
@@ -2045,35 +2091,35 @@
     "intro"
    ],
    [
-    20.334,
+    21.134,
     "pulse"
    ],
    [
-    27.567,
+    28.434,
     "main"
    ],
    [
-    40.5,
+    41.367,
     "drop"
    ],
    [
-    49.4,
+    50.267,
     "main"
    ],
    [
-    53.533,
+    54.4,
     "silence"
    ],
    [
-    57.533,
+    58.4,
     "swell"
    ],
    [
-    73.533,
+    74.7,
     "outro"
    ],
    [
-    83.333,
+    84.5,
     "outro_hit"
    ]
   ],
@@ -2091,39 +2137,39 @@
     "type": "timer",
     "from": 240,
     "label": "SCHLEIFE",
-    "t": 20.334,
+    "t": 21.134,
     "shot": "s08",
-    "shot_end": 24.167
+    "shot_end": 25.267
    },
    {
     "type": "spec",
     "title": "ONYX · PROTOTYP",
     "sub": "1.400 PS · 0–100 IN 1,9 S · 4 E-MOTOREN",
-    "t": 29.767,
+    "t": 30.634,
     "shot": "s12",
-    "shot_end": 31.934
+    "shot_end": 32.8
    },
    {
     "type": "timer_show",
     "value": 132,
-    "t": 40.5,
+    "t": 41.367,
     "shot": "s16",
-    "shot_end": 45.867
+    "shot_end": 46.734
    },
    {
     "type": "scan",
     "text": "GESICHT WIRD GEPRÜFT",
-    "t": 55.833,
+    "t": 56.7,
     "shot": "s21",
-    "shot_end": 57.533
+    "shot_end": 58.4
    },
    {
     "type": "welcome",
     "text": "WILLKOMMEN ZURÜCK, MARA.",
     "at": 0.5,
-    "t": 58.033,
+    "t": 58.9,
     "shot": "s22",
-    "shot_end": 60.133
+    "shot_end": 61.0
    },
    {
     "type": "document",
@@ -2133,33 +2179,33 @@
      "M. ████████"
     ],
     "at": 0.3,
-    "t": 64.0,
+    "t": 65.167,
     "shot": "s25",
-    "shot_end": 69.233
+    "shot_end": 70.4
    },
    {
     "type": "alert",
     "text": "TOR SCHLIESST · 0:40",
     "at": 1.2,
-    "t": 70.433,
+    "t": 71.6,
     "shot": "s26",
-    "shot_end": 73.533
+    "shot_end": 74.7
    },
    {
     "type": "choice",
     "a": "MIT ONYX DURCHS TOR",
     "b": "ERST DEN TRACKER RAUS",
     "at": 0.2,
-    "t": 73.733,
+    "t": 74.9,
     "shot": "s27",
-    "shot_end": 85.5
+    "shot_end": 86.667
    },
    {
     "type": "comment_cta",
     "at": "line:2",
-    "t": 82.275,
+    "t": 83.442,
     "shot": "s27",
-    "shot_end": 85.5
+    "shot_end": 86.667
    }
   ]
  },
@@ -2186,8 +2232,8 @@
     "method": "whisper"
    },
    "s02_0": {
-    "wer": 0.2,
-    "heard": "Morten sieht es die Welt.",
+    "wer": 0.0,
+    "heard": "Morgen, früh sieht es die Welt.",
     "method": "whisper"
    },
    "s02_1": {
@@ -2211,13 +2257,13 @@
     "method": "whisper"
    },
    "s07_0": {
-    "wer": 0.5,
+    "wer": 0.0,
     "heard": "12 Kameras",
     "method": "whisper"
    },
    "s07_1": {
-    "wer": 0.667,
-    "heard": "Aufschalten, Fick auf!",
+    "wer": 0.0,
+    "heard": "Abschalten fällt sofort auf.",
     "method": "whisper"
    },
    "s07_2": {
@@ -2231,29 +2277,24 @@
     "method": "whisper"
    },
    "s08_1": {
-    "wer": 1.0,
-    "heard": "odoise",
-    "method": "whisper_span"
+    "wer": 0.0,
+    "heard": "Die Uhr läuft.",
+    "method": "whisper"
    },
    "s10_0": {
     "wer": 1.0,
-    "heard": "Testteil 4.",
-    "method": "whisper"
+    "heard": "Hallefjahr!",
+    "method": "whisper_span"
    },
    "s11_0": {
-    "wer": 2.0,
-    "heard": "Bon floating!",
+    "wer": 0.5,
+    "heard": "Sie nennen ihn O'Nyx.",
     "method": "whisper_span"
    },
    "s12_0": {
-    "wer": 0.5,
+    "wer": 0.0,
     "heard": "1400 PS.",
     "method": "whisper"
-   },
-   "s12_1": {
-    "wer": null,
-    "heard": null,
-    "method": "proportional"
    },
    "s13_0": {
     "wer": 0.0,
@@ -2291,9 +2332,9 @@
     "method": "whisper"
    },
    "s23_0": {
-    "wer": 0.667,
-    "heard": "Es klingt wie...",
-    "method": "whisper"
+    "wer": 0.75,
+    "heard": "Der Wagenkünftige.",
+    "method": "whisper_span"
    },
    "s24_0": {
     "wer": 0.0,
@@ -2309,11 +2350,6 @@
     "wer": 0.333,
     "heard": "dann wach Van Texy raus und löschte ihren Namen.",
     "method": "whisper_span"
-   },
-   "s25_2": {
-    "wer": null,
-    "heard": null,
-    "method": "proportional"
    },
    "s26_0": {
     "wer": 0.0,
@@ -2339,11 +2375,6 @@
     "wer": 0.0,
     "heard": "Entscheide",
     "method": "whisper"
-   },
-   "s27_3": {
-    "wer": null,
-    "heard": null,
-    "method": "proportional"
    }
   }
  }

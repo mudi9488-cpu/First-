@@ -84,7 +84,8 @@ def word_timings(lines, voice_dir, cache_path, use_whisper=True):
         if key.startswith("_"):
             continue
         if key in cache and cache[key].get("hash") == ln["hash"] and \
-                (cache[key].get("method", "").startswith("whisper") or not use_whisper):
+                (not use_whisper or (cache[key].get("method", "").startswith("whisper")
+                                     and cache[key].get("model") == ED.get("whisper_model", "small"))):
             if cache[key].get("heard") is not None:  # WER mit aktueller Normalisierung neu rechnen (kein neuer Whisper-Lauf)
                 cache[key]["wer"] = round(wer(ln["text"], cache[key]["heard"]), 3)
             continue  # proportionale Einträge werden bei Whisper-Lauf nachgeprüft
@@ -97,8 +98,10 @@ def word_timings(lines, voice_dir, cache_path, use_whisper=True):
             if model is None:
                 import whisper
                 model = whisper.load_model(ED.get("whisper_model", "small"))
-            r = model.transcribe(str(wav), language="de", word_timestamps=True, fp16=False,
-                                 initial_prompt=None, condition_on_previous_text=False)
+            # deterministisch (temperature 0, Beam 5): kurze Clips schwanken sonst von Lauf zu Lauf
+            r = model.transcribe(str(wav), language="de", word_timestamps=True, fp16=False, temperature=0.0,
+                                 beam_size=5, initial_prompt=None, condition_on_previous_text=False)
+            entry["model"] = ED.get("whisper_model", "small")
             hw = [w for s in r["segments"] for w in s.get("words", [])]
             entry["heard"] = r["text"].strip()
             entry["wer"] = round(wer(ln["text"], r["text"]), 3)

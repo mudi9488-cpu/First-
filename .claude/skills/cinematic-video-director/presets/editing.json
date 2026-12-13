@@ -4,9 +4,16 @@
  "gap": 0.14,
  "trail": 0.22,
  "min_shot": 0.8,
- "target_cuts_per_min": [16, 30],
- "target_mean_shot": [2.0, 3.6],
- "whisper_model": "small",
+ "target_cuts_per_min": [
+  16,
+  30
+ ],
+ "target_mean_shot": [
+  2.0,
+  3.6
+ ],
+ "whisper_model": "medium",
  "crossfade_frames": 0,
- "transitions": "harte Schnitte; Akzente durch Whoosh/Impact statt Blenden (Referenz: 0 Blenden gemessen)"
+ "transitions": "harte Schnitte; Akzente durch Whoosh/Impact statt Blenden (Referenz: 0 Blenden gemessen)",
+ "_whisper": "medium statt small: small war auf 1-s-Clips instabil (gleiche Datei: WER 0 vs 1,0 zwischen Läufen)"
 }
