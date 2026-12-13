@@ -32,3 +32,9 @@ video-production/productions/*/quality-control/compare/side_by_side.jpg
 # ElevenLabs-Rohdateien, signierte URLs, Backups (lokal, regenerierbar)
 video-production/productions/*/audio/voice_el/
 video-production/productions/*/audio/voice_piper_backup/
+
+# Nutzer-Musik (Rechte beim Nutzer, nicht im öffentlichen Repo)
+video-production/assets/music/*.mp3
+video-production/assets/music/*.wav
+video-production/productions/*/audio/mix/*.wav
+video-production/productions/*/audio/mix/music_stems/

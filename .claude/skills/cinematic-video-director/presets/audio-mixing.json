@@ -7,7 +7,14 @@
  "music": {
   "lufs_raw": -19,
   "duck_db": 7,
-  "duck_threshold": 0.05
+  "duck_threshold": 0.05,
+  "default_playlist": [
+   "video-production/assets/music/audio_music_4.mp3",
+   "video-production/assets/music/audio_music_5.mp3"
+  ],
+  "playlist_xfade": 0.25,
+  "playlist_lufs_raw": -19,
+  "_playlist_note": "Nutzer-Standard ab Folge 1: Musik 4, direkt danach Musik 5, auf Videolänge geschnitten (Fade-out 1,5 s). Pfade relativ zum Repo-Root. plan.json → music_file überschreibt; music_file: \"procedural\" erzwingt music.py."
  },
  "sfx": {
   "gain_db": -5

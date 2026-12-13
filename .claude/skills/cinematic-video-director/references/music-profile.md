@@ -29,3 +29,6 @@ Quelle: `analysis/music/audio-ref-*.json` (librosa: Tempo, Chroma-Key, Spektrum)
 | Stille | silence-Cue, unverändert | Referenz-Kniff „Stille vor der Pointe“ |
 
 Externe Musik (ElevenLabs Music oder lizenziert) wird über `plan.json → music_file` eingebunden. Die Cue-Stille bleibt dabei erhalten. Prompt-Vorlage: siehe `templates/music-prompt.md`.
+
+## Standard ab Runde 7: Nutzer-Playlist
+Jede Folge nutzt `video-production/assets/music/audio_music_4.mp3` und direkt danach `audio_music_5.mp3`, auf Videolänge gekürzt. Konfiguriert ist das im Preset `audio-mixing.json → music.default_playlist`. Der Score aus `music.py` dient nur noch als Fallback, wenn die Dateien fehlen, oder bei `plan.json → "music_file": "procedural"`.

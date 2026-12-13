@@ -22,7 +22,8 @@ Die Referenzserie ist eine Mitmach-Serie: Maskierte Crew, Auto-Fakten, A/B-Wahl 
 - **Lokale Produktion:**
   - Bild: Blender Cycles CPU (`bpy`) → 2,5D-Post (`post.py`) → ffmpeg
   - Stimmen: Piper/Coqui
-  - Musik und SFX: prozedural, plus CC0
+  - **Musik (Nutzer-Standard für jede Folge):** `assets/music/audio_music_4.mp3`, direkt danach `audio_music_5.mp3`, auf Videolänge geschnitten. Die Dateien stellt der Nutzer bereit, sie sind gitignored. Preset `audio-mixing.json → music.default_playlist`, Musik ≈ 10 dB unter der Sprache plus Ducking. Fehlen die Dateien, greift der prozedurale Fallback `music.py`.
+  - SFX: prozedural, plus CC0
   - Bezahldienste (ElevenLabs, Higgsfield, Nixly, Video-KI) nur mit ausdrücklicher Freigabe des Nutzers.
 - **Export:** 1080×1920, 30 fps, −14 LUFS / −1 dBTP. Die Referenz liegt bei −19 LUFS, wir mastern bewusst plattformgerecht.
 - **Repo ist öffentlich:**
@@ -41,7 +42,7 @@ python3 $S/pipeline.py produce $P
 Der aktuelle Stand steht in `productions/*/quality-control/qa_report.md` und im Abschnitt „Offen“ unten.
 - ✅ Referenzanalyse (technisch, Bild, Kamera, Audio, Stimmen, Story), Querschnitt, Style Bible, Presets
 - ✅ GitHub-Recherche, installierte und getestete Tools (`documentation/github-research.md`, Abschnitt 4)
-- ✅ Skill und Pipeline (15 Phasen, Caches), Selbsttests `tests/` (17 grün)
+- ✅ Skill und Pipeline (15 Phasen, Caches), Selbsttests `tests/` (22 grün)
 - ✅ 10 Ideen → 3 Konzepte → PROTOTYP (`stories/01-story-ideen.md`), Drehbuch, Storyboard, Prompts
 - ⏳ Episode 001: Plates, Bild, Mix, Export, QA (siehe `productions/episode-001/`)
 

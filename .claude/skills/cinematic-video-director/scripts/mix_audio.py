@@ -95,28 +95,64 @@ def group_of(spec):
     return "interior"
 
 
-def load_music_file(path, dur, cues, offset=0.0):
-    """Externe Musikdatei laden (wav/mp3/flac), auf 48 kHz stereo bringen, auf Länge schneiden und
-    die dramaturgische Stille aus den Cues hart einsetzen ('silence' = Musik fällt 30 dB, 60 ms Rampen),
-    damit auch fertige Tracks den Referenz-Kniff 'Stille vor der Pointe' behalten."""
+def resolve_music(prod, plan):
+    """Reihenfolge: plan.json music_file (str oder Liste, "procedural" = music.py) → Preset default_playlist.
+    Pfade: relativ zur Produktion oder zum Repo-Root. Fehlende Dateien → Warnung + prozeduraler Fallback."""
+    spec = plan.get("music_file", MIX["music"].get("default_playlist"))
+    if not spec or spec == "procedural":
+        return []
+    spec = [spec] if isinstance(spec, str) else spec
+    root = SKILL.parents[2]
+    out = []
+    for f in spec:
+        cand = [prod / f, root / f]
+        hit = next((c for c in cand if c.exists()), None)
+        if hit is None:
+            print(f"WARNUNG: Musikdatei fehlt: {f} → prozeduraler Score")
+            return []
+        out.append(hit)
+    return out
+
+
+def _decode(path, offset=0.0):
     import subprocess
     import tempfile
     with tempfile.NamedTemporaryFile(suffix=".wav") as tmp:
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(offset), "-i", str(path), "-ar", str(SR), "-ac", "2", tmp.name], check=True)
         x, _ = sf.read(tmp.name, dtype="float32", always_2d=True)
+    return x
+
+
+def load_music_file(paths, dur, cues, offset=0.0, silence_cue=True):
+    """Musikdateien nacheinander (kurze Überblendung, damit kein Klick entsteht), jede Datei auf gleiche
+    Lautheit, auf Videolänge geschnitten; ist die Playlist zu kurz, wird die letzte Datei wiederholt.
+    Optional wird die dramaturgische Stille aus den Cues eingestanzt (−30 dB, 60-ms-Rampen). Ende: Fade 1,5 s."""
+    paths = [paths] if not isinstance(paths, (list, tuple)) else list(paths)
     n = int(dur * SR)
-    x = np.pad(x[:n], ((0, max(0, n - len(x))), (0, 0)))
+    xf = int(MIX["music"].get("playlist_xfade", 0.25) * SR)
+    parts = [set_lufs(_decode(p, offset if i == 0 else 0.0), MIX["music"].get("playlist_lufs_raw", -19)) for i, p in enumerate(paths)]
+    x = parts[0]
+    k = 1
+    while len(x) < n + xf:
+        y = parts[min(k, len(parts) - 1)]
+        if xf and len(x) > xf and len(y) > xf:
+            r = np.linspace(0, 1, xf, dtype=np.float32)[:, None]
+            x = np.concatenate([x[:-xf], x[-xf:] * (1 - r) + y[:xf] * r, y[xf:]])
+        else:
+            x = np.concatenate([x, y])
+        k += 1
+    x = x[:n]
     g = np.ones(n, np.float32)
     cs = sorted(cues)
     for i, (t0, kind) in enumerate(cs):
-        if kind != "silence":
+        if kind != "silence" or not silence_cue:
             continue
         t1 = cs[i + 1][0] if i + 1 < len(cs) else dur
         a, b, r = int(t0 * SR), int(t1 * SR), int(0.06 * SR)
         g[a:b] = 10 ** (-30 / 20)
         g[max(0, a - r):a] = np.linspace(1, g[a], len(g[max(0, a - r):a]))
         g[b:b + r] = np.linspace(g[min(b, n - 1)], 1, len(g[b:b + r]))
-    fo = int(1.5 * SR)  # Ausklang statt hartem Ende
+    fo = int(1.5 * SR)
     g[-fo:] *= np.linspace(1, 0, fo)
     return x * g[:, None]
 
@@ -150,10 +186,11 @@ def main(prod):
         cues.insert(0, (0.0, "intro"))
     mpath = out_dir / "score.wav"
     plan = load_json(prod / "screenplay/plan.json")
-    ext = plan.get("music_file")  # optional: lizenzierte/generierte Musik statt prozeduralem Score
-    if ext and (prod / ext).exists():
-        mus = load_music_file(prod / ext, dur, cues, plan.get("music_offset", 0.0))
+    files = resolve_music(prod, plan)
+    if files:  # Nutzer-Playlist / lizenzierte Musik statt prozeduralem Score
+        mus = load_music_file(files, dur, cues, plan.get("music_offset", 0.0), plan.get("music_silence_cue", True))
         sf.write(mpath, mus, SR)
+        print("Musik:", " → ".join(f.name for f in files))
     else:
         M.render(cues, dur, str(mpath), stems_dir=out_dir / "music_stems")
     mus, _ = sf.read(mpath, dtype="float32", always_2d=True)

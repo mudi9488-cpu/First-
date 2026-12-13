@@ -117,3 +117,10 @@ Jede Zeile: **Befund → Ursache → Lösung → Beleg**. Neue Erkenntnisse komm
 - Die Musik liegt jetzt 2 dB lauter (lufs_raw −19, im Mix ≈ −23,9 LUFS). Der Dialog bleibt bei −14, das Ducking bleibt aktiv.
 - mix_audio.py liest optional `music_file` (und `music_offset`) aus plan.json, etwa für ElevenLabs Music oder einen lizenzierten Track. Die dramaturgische Stille aus den Cues wird automatisch eingestanzt (−30 dB, 60-ms-Rampen), am Ende folgt ein Fade von 1,5 s.
 - ElevenLabs Music (eleven_music_v2_5, 90 s, instrumental): Schätzung 2.475 Credits ≈ 0,45 $ für 2 Varianten. Der Node liegt im Flow bereit (`j4OxU4hYEGIwMgCwri0K`). Er wird nur nach Freigabe gestartet, weil eine Musik-Generierung eine neue kostenpflichtige Aktion ist.
+
+## Runde 7 – Feste Nutzer-Musik
+- Der Nutzer will in **jeder** Folge seine eigene Hintergrundmusik: Musik 4 (60,0 s), direkt danach Musik 5 (65,9 s), auf Videolänge gekürzt.
+- Lautstärke „nicht zu laut, nicht zu leise“ heißt: Beide Dateien werden auf −19 LUFS angeglichen. Im Mix liegt die Musik bei ≈ −24 LUFS, die Sprache bei −14. Das entspricht dem Referenzabstand von etwa 10 dB, unter der Sprache ducked die Musik zusätzlich um 7 dB.
+- Der Übergang hat 0,25 s Überblendung (gegen Klicks), am Ende kommt ein Fade-out von 1,5 s. Ist die Playlist zu kurz, wiederholt sich die letzte Datei.
+- Die dramaturgische Stille vor dem Twist bleibt im Standard erhalten. Abschalten mit `plan.json → "music_silence_cue": false`.
+- Spotify kommt als Musikquelle nicht in Frage: Die Dateien sind DRM-geschützt, und das Abo deckt keine Nutzung im Video. Lizenzierte Plattform-Sounds fügt man in der TikTok-App hinzu.
