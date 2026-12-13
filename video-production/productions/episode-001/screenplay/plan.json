@@ -183,7 +183,8 @@
      "id": "whoosh",
      "at": -0.1
     }
-   ]
+   ],
+   "beat": "Masken-Stakkato (Figur 2)"
   },
   {
    "id": "s06",
@@ -210,7 +211,8 @@
      "id": "hit_soft",
      "at": 0.1
     }
-   ]
+   ],
+   "beat": "Masken-Stakkato (Figur 3) + Versprechen"
   },
   {
    "id": "s07",
@@ -326,7 +328,8 @@
      "at": 0
     }
    ],
-   "silence_after": 0.25
+   "silence_after": 0.25,
+   "beat": "Ortsmarke, Spannung vor dem Reveal"
   },
   {
    "id": "s11",
@@ -398,7 +401,8 @@
      "who": "N",
      "text": "Es gibt nur ein einziges."
     }
-   ]
+   ],
+   "beat": "Einzigartigkeit = Fallhöhe"
   },
   {
    "id": "s14",
@@ -438,7 +442,8 @@
      "who": "SOL",
      "text": "Und wessen Gesicht?"
     }
-   ]
+   ],
+   "beat": "Frage, die den Twist vorbereitet (Setup)"
   },
   {
    "id": "s16",
@@ -513,23 +518,27 @@
     "NOTRUF · 110",
     "»Einbruch im VANTEK-Werk. Halle 4.«",
     "STREIFE 14/2 · ANFAHRT 3 MIN"
-   ]
+   ],
+   "beat": "Uhr läuft: Polizei alarmiert"
   },
   {
    "id": "s19",
-   "plate": "cu_sol_hall",
+   "plate": "crew_by_car",
    "grade": "interior_dark",
    "cam": {
-    "zoom0": 1.12,
-    "zoom1": 1.2,
-    "shake": 1.6
+    "preset": "handheld_alarm",
+    "zoom0": 1.1,
+    "zoom1": 1.16,
+    "x0": -0.05,
+    "x1": -0.06
    },
    "lines": [
     {
      "who": "SOL",
      "text": "Wir müssen raus. Sofort!"
     }
-   ]
+   ],
+   "beat": "Fluchtimpuls – Gruppe kippt"
   },
   {
    "id": "s20",
@@ -572,7 +581,8 @@
      "id": "scan",
      "at": 0
     }
-   ]
+   ],
+   "beat": "Auto „öffnet das Auge“"
   },
   {
    "id": "s22",
@@ -619,7 +629,8 @@
      "who": "SOL",
      "text": "Es kennt dich?"
     }
-   ]
+   ],
+   "beat": "Reaktion: Unglaube"
   },
   {
    "id": "s24",
