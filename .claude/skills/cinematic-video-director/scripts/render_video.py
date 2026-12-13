@@ -297,6 +297,19 @@ def render_shot(args):
     return shot["id"], ff.returncode
 
 
+SUBTITLE_ONLY = {"split_phrases", "subtitle"}  # werden erst in render_final (ASS) benutzt -> kein Shot-Re-Render
+
+
+def code_fingerprint(path):
+    """Quelltext ohne Funktionen, die das Shot-Bild nicht beeinflussen."""
+    import ast
+    src = path.read_text()
+    tree = ast.parse(src)
+    keep = [ast.get_source_segment(src, n) or "" for n in tree.body
+            if not (isinstance(n, ast.FunctionDef) and n.name in SUBTITLE_ONLY)]
+    return "\n".join(keep)
+
+
 def shot_hash(prod, shot, tl):
     s = shot["spec"]
     h = hashlib.sha1()
@@ -312,7 +325,7 @@ def shot_hash(prod, shot, tl):
             if p.exists():
                 h.update(str(p.stat().st_mtime).encode())
     for f in ("overlays.py", "post.py"):
-        h.update((Path(__file__).parent / f).read_bytes())
+        h.update(code_fingerprint(Path(__file__).parent / f).encode())
     h.update(json.dumps(P.GRADES.get(s.get("grade", ""), {}), sort_keys=True).encode())
     return h.hexdigest()[:12]
 

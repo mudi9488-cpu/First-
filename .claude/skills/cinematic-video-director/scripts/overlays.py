@@ -124,18 +124,36 @@ def subtitle(words, t_now, highlight=True):
 
 
 def split_phrases(words, max_chars=None, max_words=None):
-    """Wörter (mit Zeiten) zu Untertitel-Phrasen gruppieren – an Satzzeichen und Längengrenze."""
+    """Wörter (mit Zeiten) zu Untertitel-Phrasen: erst an Satzenden trennen, dann jeden zu langen Satz in
+    k ausgewogene Teile (k = kleinste Anzahl, bei der jeder Teil ≤ max_chars/max_words bleibt) – keine Waisen."""
     c = CFG["subtitle"]
     max_chars = max_chars or c["max_chars"]
     max_words = max_words or c["max_words"]
-    out, cur = [], []
+    sents, cur = [], []
     for w in words:
         cur.append(w)
-        n = len(" ".join(x[0] for x in cur))
-        if w[0][-1] in ".?!" or n >= max_chars or len(cur) >= max_words or (w[0][-1] in ",:–" and n > max_chars * 0.55):
-            out.append(cur); cur = []
+        if w[0][-1] in ".?!":
+            sents.append(cur); cur = []
     if cur:
-        out.append(cur)
+        sents.append(cur)
+    out = []
+    for sn in sents:
+        n = len(sn)
+        for k in range(1, n + 1):
+            # Gleichmäßig nach Zeichen teilen (DP-frei: greedy auf Zielbreite total/k), Kommas bevorzugt
+            total = len(" ".join(x[0] for x in sn))
+            target = total / k
+            parts, cur, acc = [], [], 0
+            for i, w in enumerate(sn):
+                cur.append(w); acc = len(" ".join(x[0] for x in cur))
+                left = n - i - 1
+                if len(parts) < k - 1 and left > 0 and (acc >= target or (w[0][-1] in ",:–" and acc >= 0.6 * target)):
+                    parts.append(cur); cur = []
+            if cur:
+                parts.append(cur)
+            if all(len(" ".join(x[0] for x in p)) <= max_chars and len(p) <= max_words for p in parts):
+                break
+        out += parts
     return out
 
 
