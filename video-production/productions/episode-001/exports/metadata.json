@@ -9,8 +9,8 @@
   "prototyp_teil1_master.mp4": {
    "file": "exports/prototyp_teil1_master.mp4",
    "duration": 87.6,
-   "size_bytes": 696892876,
-   "bitrate_total": 63643185,
+   "size_bytes": 696775059,
+   "bitrate_total": 63632425,
    "width": 1080,
    "height": 1920,
    "fps": 30.0,
@@ -24,13 +24,13 @@
    "acodec": "aac",
    "sample_rate": 48000,
    "channels": 2,
-   "abitrate": 304137
+   "abitrate": 293380
   },
   "prototyp_teil1_nosubs.mp4": {
    "file": "exports/prototyp_teil1_nosubs.mp4",
    "duration": 87.6,
-   "size_bytes": 704479818,
-   "bitrate_total": 64336056,
+   "size_bytes": 704362001,
+   "bitrate_total": 64325296,
    "width": 1080,
    "height": 1920,
    "fps": 30.0,
@@ -44,13 +44,13 @@
    "acodec": "aac",
    "sample_rate": 48000,
    "channels": 2,
-   "abitrate": 304137
+   "abitrate": 293380
   },
-  "prototyp_teil1_social.mp4": {
-   "file": "exports/prototyp_teil1_social.mp4",
+  "prototyp_teil1_social_ohne_musik.mp4": {
+   "file": "exports/prototyp_teil1_social_ohne_musik.mp4",
    "duration": 87.6,
-   "size_bytes": 112567213,
-   "bitrate_total": 10280110,
+   "size_bytes": 113230483,
+   "bitrate_total": 10340683,
    "width": 1080,
    "height": 1920,
    "fps": 30.0,
@@ -64,16 +64,36 @@
    "acodec": "aac",
    "sample_rate": 48000,
    "channels": 2,
-   "abitrate": 196744
+   "abitrate": 257305
+  },
+  "prototyp_teil1_social.mp4": {
+   "file": "exports/prototyp_teil1_social.mp4",
+   "duration": 87.6,
+   "size_bytes": 112619203,
+   "bitrate_total": 10284858,
+   "width": 1080,
+   "height": 1920,
+   "fps": 30.0,
+   "frames": 2628,
+   "vcodec": "h264",
+   "profile": "High",
+   "pix_fmt": "yuv420p",
+   "color_space": "bt709",
+   "color_transfer": "bt709",
+   "vbitrate": 10081019,
+   "acodec": "aac",
+   "sample_rate": 48000,
+   "channels": 2,
+   "abitrate": 194971
   }
  },
  "mix": {
-  "lufs": -14.06,
-  "true_peak_db": -1.07,
-  "dialog_lufs": -14.05,
-  "music_lufs": -23.9,
-  "sfx_lufs": -21.18,
-  "ambience_lufs": -35.13,
+  "lufs": -14.14,
+  "true_peak_db": -1.05,
+  "dialog_lufs": -14.12,
+  "music_lufs": -24.0,
+  "sfx_lufs": -21.26,
+  "ambience_lufs": -35.2,
   "music_cues": [
    [
     0.0,
