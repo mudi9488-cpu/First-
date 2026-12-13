@@ -144,3 +144,10 @@ def test_wer_numbers_as_digits():
     assert T.wer("Zwölf Kameras.", "12 Kameras") == 0.0
     assert T.wer("Vierzehnhundert PS.", "1400 PS.") == 0.0
     assert T.wer("Testhalle vier.", "Testteil 4.") == pytest.approx(0.5)
+
+
+def test_spec_overlay_stays_in_frame():
+    import overlays as O
+    a = np.asarray(O.spec("ONYX · PROTOTYP", "1.400 PS · 0–100 IN 1,9 S · 4 E-MOTOREN", 1.5))[..., 3]
+    xs = np.where(a.max(0) > 20)[0]
+    assert xs.min() >= 60 and xs.max() <= 1080 - 60

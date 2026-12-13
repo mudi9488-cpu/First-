@@ -12,6 +12,7 @@ Elemente
 Jede Funktion bekommt t (Sekunden seit Einblendung) und liefert ein RGBA-Bild (Animation eingebaut).
 """
 import json
+import re
 import math
 from functools import lru_cache
 from pathlib import Path
@@ -179,12 +180,25 @@ def comment_cta(t, text="Schreib's in die Kommentare"):
 
 
 # ---------------------------------------------------------------- Datenkarte Fahrzeug
+def fit(d, text, key, size, trk, max_w=W - 180):
+    """Schriftgröße/Sperrung verkleinern, bis der Text in die Safe-Breite passt."""
+    while size > 18:
+        f = font(key, size)
+        if sum(d.textlength(ch, font=f) for ch in text) + trk * (len(text) - 1) <= max_w:
+            break
+        size -= 1; trk *= 0.95
+    return size, trk
+
+
 def spec(name, sub, t, dur=4.0):
     c = CFG["spec"]
     im = canvas()
     d = ImageDraw.Draw(im)
-    spaced(d, (W / 2, c["y"]), name, font("title", c["size"]), rgba(c["color"]), c["tracking"])
-    spaced(d, (W / 2, c["y"] + c["sub_dy"]), sub, font("label", c["sub_size"]), rgba(c["gold"]), c["sub_tracking"])
+    ts, tt = fit(d, name, "title", c["size"], c["tracking"])
+    spaced(d, (W / 2, c["y"]), name, font("title", ts), rgba(c["color"]), tt)
+    # Unterzeile automatisch auf die Safe-Breite (W − 2·90 px) verkleinern statt abzuschneiden
+    size, trk = fit(d, sub, "label", c["sub_size"], c["sub_tracking"])
+    spaced(d, (W / 2, c["y"] + c["sub_dy"]), sub, font("label", size), rgba(c["gold"]), trk)
     return with_alpha(shadowed(im, 10, 0.6), fade(t, 0.3, 0.3, dur))
 
 
@@ -285,7 +299,17 @@ def document(lines, t):
         tt = t - 0.25 - k * 0.35
         if tt < 0:
             continue
-        d.text((220, y0 + 30 + k * 78), ln, font=font("mono", 50), fill=rgba("#E6E2D8", fade(tt, 0.2)), anchor="lm")
+        # '█' fehlt in der Mono-Schrift -> Schwärzung als echte Balken zeichnen
+        fnt, col, x, y = font("mono", 50), rgba("#E6E2D8", fade(tt, 0.2)), 220, y0 + 30 + k * 78
+        for seg in re.split(r"(█+)", ln):
+            if not seg:
+                continue
+            w = d.textlength("M" * len(seg), font=fnt) if seg[0] == "█" else d.textlength(seg, font=fnt)
+            if seg[0] == "█":
+                d.rectangle((x, y - 22, x + w, y + 22), fill=col)
+            else:
+                d.text((x, y), seg, font=fnt, fill=col, anchor="lm")
+            x += w
     return im
 
 

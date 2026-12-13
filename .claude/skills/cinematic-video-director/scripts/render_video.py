@@ -304,7 +304,7 @@ def shot_hash(prod, shot, tl):
     h.update(json.dumps(s, sort_keys=True).encode())
     h.update(json.dumps(resolve_cam(s.get("cam", {})), sort_keys=True).encode())
     h.update(f"{shot['start']:.3f}{shot['dur']:.3f}".encode())
-    ovs = [o for o in tl["events"]["overlays"]]
+    ovs = [o for o in tl["events"]["overlays"] if o.get("shot") == shot["id"]]  # nur eigene Overlays
     h.update(json.dumps(ovs, sort_keys=True).encode())
     for k in ("plate", "plate_b"):
         if s.get(k):
