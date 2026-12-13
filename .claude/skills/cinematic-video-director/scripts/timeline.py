@@ -31,6 +31,14 @@ def norm_words(s):
     return [w for w in re.sub(r"[^\wäöüÄÖÜß\- ]", " ", s.lower()).split() if w and w != "-"]
 
 
+NUM_STEM = re.compile(r"(null|eins?|zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn|elf|zwölf|zwanzig|ßig|hundert|tausend|komma)")
+
+
+def _num_equal(r, h):
+    """Whisper schreibt Zahlen als Ziffern ('12', '1400'), das Skript als Wort ('zwölf', 'vierzehnhundert')."""
+    return h.replace(",", "").replace(".", "").isdigit() and bool(NUM_STEM.search(r))
+
+
 def wer(ref, hyp):
     r, h = norm_words(ref), norm_words(hyp)
     d = [[0] * (len(h) + 1) for _ in range(len(r) + 1)]
@@ -40,7 +48,8 @@ def wer(ref, hyp):
         d[0][j] = j
     for i in range(1, len(r) + 1):
         for j in range(1, len(h) + 1):
-            d[i][j] = min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (r[i - 1] != h[j - 1]))
+            sub = 0 if (r[i - 1] == h[j - 1] or _num_equal(r[i - 1], h[j - 1])) else 1
+            d[i][j] = min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + sub)
     return d[-1][-1] / max(1, len(r))
 
 
@@ -75,7 +84,9 @@ def word_timings(lines, voice_dir, cache_path, use_whisper=True):
         if key.startswith("_"):
             continue
         if key in cache and cache[key].get("hash") == ln["hash"] and \
-                (cache[key].get("method") == "whisper" or not use_whisper):
+                (cache[key].get("method", "").startswith("whisper") or not use_whisper):
+            if cache[key].get("heard") is not None:  # WER mit aktueller Normalisierung neu rechnen (kein neuer Whisper-Lauf)
+                cache[key]["wer"] = round(wer(ln["text"], cache[key]["heard"]), 3)
             continue  # proportionale Einträge werden bei Whisper-Lauf nachgeprüft
         wav = Path(voice_dir) / f"{key}.wav"
         tokens = ln["text"].split()
@@ -152,7 +163,8 @@ def build(prod, use_whisper=True):
         last = events["lines"][-1]
         events["music"].append([round(last["start"] + last["dur"] + 0.05, 3), "outro_hit"])
     tl = {"fps": fps, "size": plan.get("size", [1080, 1920]), "duration": total, "shots": shots, "events": events,
-          "qa": {"lines": {k: {"wer": v["wer"], "heard": v["heard"], "method": v["method"]} for k, v in words.items()}}}
+          "qa": {"lines": {k: {"wer": v["wer"], "heard": v["heard"], "method": v["method"]} for k, v in words.items()
+                           if k in lines}}}
     save_json(tl, prod / "edit/timeline.json")
     return tl
 

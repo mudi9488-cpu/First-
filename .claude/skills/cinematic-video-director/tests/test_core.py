@@ -137,3 +137,10 @@ def test_no_secrets_in_skill():
     for f in SKILL.rglob("*"):
         if f.is_file() and f.suffix in {".py", ".md", ".json", ".txt", ".example"}:
             assert not pat.search(f.read_text(errors="ignore")), f
+
+
+def test_wer_numbers_as_digits():
+    import timeline as T
+    assert T.wer("Zwölf Kameras.", "12 Kameras") == 0.0
+    assert T.wer("Vierzehnhundert PS.", "1400 PS.") == 0.0
+    assert T.wer("Testhalle vier.", "Testteil 4.") == pytest.approx(0.5)
