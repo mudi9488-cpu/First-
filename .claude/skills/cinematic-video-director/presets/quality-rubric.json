@@ -1,0 +1,18 @@
+{
+ "_doc": "Gewichtung laut Auftrag (Summe 100). Schlüssel werden in manual_review.json verwendet ({key: {score, why}}).",
+ "target": 95,
+ "categories": {
+  "stil":      {"label": "Visuelle Stiltreue", "max": 15},
+  "visuell":   {"label": "Visuelle Qualität", "max": 12},
+  "konsistenz":{"label": "Charakterkonsistenz", "max": 12},
+  "animation": {"label": "Animationsqualität", "max": 10},
+  "story":     {"label": "Storytelling", "max": 12},
+  "emotion":   {"label": "Emotionale Wirkung", "max": 8},
+  "kamera":    {"label": "Kameraführung", "max": 6},
+  "schnitt":   {"label": "Schnitt und Timing", "max": 7},
+  "musik":     {"label": "Musik", "max": 5},
+  "stimmen":   {"label": "Stimmen", "max": 5},
+  "sound":     {"label": "Sounddesign", "max": 4},
+  "technik":   {"label": "Technische Fehlerfreiheit", "max": 4}
+ }
+}

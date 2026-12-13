@@ -1,0 +1,50 @@
+{
+ "_doc": "Abgeleitet aus analysis/music/audio-ref-*.json. key: D-Moll (6/9 Referenzen, conf 0.51-0.83). Tempo-Schätzer: 161-167 BPM (7/9) -> Puls in Achteln bei Halbzeit 82 BPM. Spektrum: Bass 60-250 Hz 44-54 %, Air <3 %.",
+ "key": "D minor",
+ "bpm_half": 82,
+ "progressions": {
+  "intro": [
+   "Dm",
+   "Dm",
+   "Bb",
+   "A"
+  ],
+  "pulse": [
+   "Dm",
+   "Bb",
+   "Dm",
+   "A"
+  ],
+  "main": [
+   "Dm",
+   "Bb",
+   "Gm",
+   "A"
+  ],
+  "drop": [
+   "Dm",
+   "Bb"
+  ],
+  "silence": [
+   "Dm"
+  ],
+  "swell": [
+   "D"
+  ],
+  "outro": [
+   "Dm",
+   "Bb",
+   "Gm",
+   "A"
+  ]
+ },
+ "stem_gain_db": {
+  "pad": 1,
+  "bass": -3,
+  "perc": -4,
+  "arp": -1,
+  "fx": 0
+ },
+ "mix_under_speech_db": -10,
+ "music_level_lufs_no_speech": -20
+}

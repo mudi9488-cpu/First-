@@ -1,0 +1,64 @@
+# Wissensbasis – Erkenntnisse pro Produktion
+
+Jede Zeile: **Befund → Ursache → Lösung → Beleg**. Neue Erkenntnisse kommen nach oben. Bewährte Einstellungen stehen in den Presets. Eine Einstellung wird nur ersetzt, wenn die neue messbar besser ist.
+
+## Episode 001 „PROTOTYP“ (Dezember 2026)
+
+### Stimmen
+- **Maskenstimme unverständlich.** Whisper hörte „Es gibt keinen“ als „Sleept HTW!“ (WER 1,0).
+  - Ursache: Pitch −6 HT plus harter Tiefpass bei 3,4 kHz plus Verzerrung.
+  - Lösung: `mask_deep` v2 mit −3 HT, Präsenz +4 dB bei 2,6 kHz und Tiefpass erst bei 6 kHz.
+  - Beleg: Ø WER über 3 Testsätze 0,75 → 0,00 (`generate_voice.py`, Kommentar).
+- **Erzähler zu dunkel.** Thorsten-VITS hat ab Werk nur ≈ 1 % Energie bei 1–4 kHz, der Referenz-Mix 8–18 %.
+  - Lösung: Erzähler-EQ v2 (Bass −3 dB, Präsenz +4,5 dB, Luft +2,5 dB).
+  - Beleg: 1–4 kHz steigt von 1,1 % auf 4,1 %.
+  - Offen: Der Rest ist eine Grenze des TTS-Modells.
+- **Erzähler zu schnell.** Bei Tempo 1,12 ergaben sich 197 WPM, die Referenz liegt bei 131–172.
+  - Lösung: Tempo 1,0.
+- **Regel:** Jede neue Stimme bekommt vor der Produktion eine Whisper-Gegenprobe. Grenzwerte: WER ≤ 0,10 je Zeile, Spektrum im Referenzband.
+
+### Audio-Mix
+- **`pedalboard.Limiter` fügt Makeup-Gain hinzu** (Test: +5,25 dB). Ergebnis waren −12,1 LUFS statt −14.
+  - Lösung: eigener Lookahead-Limiter (Minimum-Filter plus Glättung) und iterative Lautheitsregelung.
+  - Beleg: −14,08 LUFS / −1,26 dBTP.
+- **Stereo-Breite in `music.py` war invertiert** (Seite/Mitte 0,77).
+  - Lösung: Formel korrigiert. Jetzt 0,002, die Referenz ist fast mono.
+- **Musik-Synthese trifft das Referenzprofil:** Der Analyzer misst 161,5 BPM und D-Moll (Konfidenz 0,88), identisch mit den Referenzschätzern.
+
+### 3D / Plates
+- **Rückwand-Text gespiegelt.**
+  - Ursache: Rotation `(π/2, 0, π)` bei einer Wand, die nach −Y zeigt.
+  - Lösung: `(π/2, 0, 0)`.
+- **Laserstrahlen in allen Plates.** Sie verursachten rote Unschärfe-Schleier im Vordergrund und einen weißen Balken.
+  - Lösung: Laser nur in den Einbruchs-Plates (`laser=True`).
+- **Außen-Close-ups im Gegenlicht.** Die Masken waren unlesbar.
+  - Lösung: Key-Light (Laterne, warm) und Rim-Light (kühl) je Close-up.
+  - Achtung: Zu viel warmes Key-Light macht schwarze Hoodies braun (Leistung 55 → 26).
+- **Fassade zu hell und flach** (Albedo 0,42). Lösung: Albedo 0,16, Flutlicht halbiert.
+- **Cycles CPU, 1296×2304 bei 40 spp:**
+  - ≈ 2,5 min pro Plate ohne Last, ≈ 5 min mit parallelen Whisper/Coqui-Jobs.
+  - Regel: Schwere Analysejobs nicht parallel zu finalen Renders starten.
+
+### Pipeline
+- Die Whisper-Wortzeiten dienen gleichzeitig als Verständlichkeits-QA. Die Skript-Schreibweise bleibt maßgeblich für die Untertitel.
+- **Shot-Cache per Hash** (Spec + Plate-mtime + Code). Nur geänderte Shots werden neu gerendert.
+
+### Stimmen (Runde 2)
+- **Erzähler-Engine gewechselt: Coqui thorsten-vits → Piper pavoque-low.**
+  - Thorsten (alt): von Haus aus zu dunkel, 1–4 kHz ≈ 1,6 % statt 9–18 %.
+  - pavoque-low (gemessen): Band-Balance 0,14/0,56/0,26/0,04, f0 124 Hz, Tonhöhen-Spread 5,1 HT (Referenz 5,2), 173 WPM bei speed 1,0, WER 0.
+  - Neue Kette `narrator_v3` mit nur sanftem EQ.
+  - speed 0,93 → ≈ 160 WPM. Referenz-Median 149, Spanne 131–172.
+- **Drehbuchdichte ist eine Serienkonstante.**
+  - Referenzen (gemessen): Sprachanteil 39–61 % (Median 54 %), Sprechtempo in der Sprache 131–172 WPM.
+  - Unser erster Entwurf: 171 Wörter / 71 s Sprache bei ~90 s, das ist zu dicht.
+  - Regel: **≤ 150 Wörter pro 85 s**. Fakten, die ein Overlay schon zeigt (PS, 0–100), NICHT zusätzlich sprechen.
+- Kurze Masken-Sätze ohne Kontext werden falsch verstanden („Es erkennt Gesichter“ → „aus erkennter Sichter“, WER 1,0).
+  - Regel: Subjekt mit Kontext („Der Wagen erkennt Gesichter.“) oder Anrede („…, Kuno?“) einbauen.
+- `timeline.py`-Bug: Proportionale Cache-Einträge (aus `--no-whisper`) wurden beim Whisper-Lauf nicht nachgeprüft. Behoben.
+- `generate_voice.py`: Zeilen, die nicht mehr im Plan stehen, landen jetzt in `_obsolete/` statt die Sprachsumme zu verfälschen.
+
+### Referenz-Querschnitt (compare_references.py)
+- Serienkonstanten sind 1024p, 30 fps, Weiß p99 ≈ 226, LUFS ≈ −19, Sprachanteil ≈ 54 % und WPM ≈ 149.
+- Pro Story variabel sind Helligkeit, Farbtemperatur, Anteil Push-in/Tracking und Anteil sehr kurzer Shots.
+- **Lautheit:** Die Referenzen liegen bei −19 LUFS (Plattform-Transcode). Wir mastern bewusst auf −14 LUFS / −1 dBTP (Plattformstandard). Die Plattform normalisiert ohnehin, so bleibt mehr Dynamik-Headroom kontrollierbar.

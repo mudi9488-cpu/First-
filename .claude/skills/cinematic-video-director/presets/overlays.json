@@ -1,0 +1,18 @@
+{
+  "_doc": "Text/HUD-Stil, gemessen an 576x1024-Referenzen und auf 1080x1920 skaliert (x1.875). Schriften OFL, Match-IoU siehe analysis/visual/fonts.",
+  "font_dir": "/home/user/First-/video-production/assets/fonts",
+  "fonts": {
+    "title":    {"file": "Cinzel.ttf", "wght": 900},
+    "label":    {"file": "Cinzel.ttf", "wght": 700},
+    "subtitle": {"file": "Lato-Medium.ttf"},
+    "hud":      {"file": "Rajdhani-Bold.ttf"},
+    "mono":     {"file": "ShareTechMono-Regular.ttf"}
+  },
+  "title":    {"y": 300, "size": 118, "tracking": 10, "color": "#EDE3CC", "gold": "#C9A45C", "line_w": 520, "line_dy": 82, "part_dy": 132, "part_size": 40, "part_tracking": 14},
+  "subtitle": {"y": 1462, "size": 54, "color_spoken": "#FFFFFF", "color_upcoming": "#9A9A9A", "shadow_blur": 7, "shadow_opacity": 0.75, "max_chars": 30, "max_words": 6},
+  "choice":   {"y": 700, "dx": 230, "r": 92, "letter_size": 104, "gold": "#C9A45C", "label_dy": 62, "label_size": 36, "label_color": "#EDE3CC", "label_tracking": 3},
+  "cta":      {"y": 330, "size": 62, "color": "#EDE3CC"},
+  "spec":     {"y": 330, "size": 130, "tracking": 22, "color": "#EDE3CC", "gold": "#C9A45C", "sub_dy": 112, "sub_size": 40, "sub_tracking": 8},
+  "hud":      {"timer_y": 860, "small_timer_y": 220, "alert_y": 420, "scan_y": 1330, "welcome_y": 820, "doc_y": 620,
+               "green": "#3FD07A", "green_bright": "#7CFFB0", "red": "#FF3B3B", "amber": "#FFB020", "cyan": "#5FE3FF"}
+}

@@ -1,0 +1,162 @@
+{
+ "tech": {
+  "file": "references/original-videos/ref-05.mp4",
+  "duration": 75.2,
+  "size_bytes": 5301094,
+  "bitrate_total": 563946,
+  "width": 576,
+  "height": 1024,
+  "fps": 30.0,
+  "frames": 2256,
+  "vcodec": "h264",
+  "profile": "High",
+  "pix_fmt": "yuv420p",
+  "color_space": "bt709",
+  "color_transfer": "bt709",
+  "vbitrate": 427035,
+  "acodec": "aac",
+  "sample_rate": 44100,
+  "channels": 2,
+  "abitrate": 128078
+ },
+ "stats": {
+  "n_shots": 21,
+  "mean": 3.581,
+  "median": 2.4,
+  "min": 0.633,
+  "max": 16.667,
+  "stdev": 3.421,
+  "cuts_per_min": 16.0,
+  "share_under_1s": 0.095,
+  "share_1_to_3s": 0.476,
+  "share_over_3s": 0.429
+ },
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 5.133,
+   "dur": 5.133
+  },
+  {
+   "i": 1,
+   "start": 5.133,
+   "end": 6.633,
+   "dur": 1.5
+  },
+  {
+   "i": 2,
+   "start": 6.633,
+   "end": 9.633,
+   "dur": 3.0
+  },
+  {
+   "i": 3,
+   "start": 9.633,
+   "end": 10.7,
+   "dur": 1.067
+  },
+  {
+   "i": 4,
+   "start": 10.7,
+   "end": 13.033,
+   "dur": 2.333
+  },
+  {
+   "i": 5,
+   "start": 13.033,
+   "end": 15.667,
+   "dur": 2.633
+  },
+  {
+   "i": 6,
+   "start": 15.667,
+   "end": 19.3,
+   "dur": 3.633
+  },
+  {
+   "i": 7,
+   "start": 19.3,
+   "end": 23.633,
+   "dur": 4.333
+  },
+  {
+   "i": 8,
+   "start": 23.633,
+   "end": 25.467,
+   "dur": 1.833
+  },
+  {
+   "i": 9,
+   "start": 25.467,
+   "end": 28.467,
+   "dur": 3.0
+  },
+  {
+   "i": 10,
+   "start": 28.467,
+   "end": 29.1,
+   "dur": 0.633
+  },
+  {
+   "i": 11,
+   "start": 29.1,
+   "end": 29.933,
+   "dur": 0.833
+  },
+  {
+   "i": 12,
+   "start": 29.933,
+   "end": 32.333,
+   "dur": 2.4
+  },
+  {
+   "i": 13,
+   "start": 32.333,
+   "end": 34.133,
+   "dur": 1.8
+  },
+  {
+   "i": 14,
+   "start": 34.133,
+   "end": 41.8,
+   "dur": 7.667
+  },
+  {
+   "i": 15,
+   "start": 41.8,
+   "end": 44.2,
+   "dur": 2.4
+  },
+  {
+   "i": 16,
+   "start": 44.2,
+   "end": 50.867,
+   "dur": 6.667
+  },
+  {
+   "i": 17,
+   "start": 50.867,
+   "end": 52.867,
+   "dur": 2.0
+  },
+  {
+   "i": 18,
+   "start": 52.867,
+   "end": 54.533,
+   "dur": 1.667
+  },
+  {
+   "i": 19,
+   "start": 54.533,
+   "end": 71.2,
+   "dur": 16.667
+  },
+  {
+   "i": 20,
+   "start": 71.2,
+   "end": 75.2,
+   "dur": 4.0
+  }
+ ]
+}

@@ -1,0 +1,759 @@
+{
+ "series": "PROTOTYP",
+ "part": 1,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "target_duration": [
+  80,
+  95
+ ],
+ "attribution": [
+  "3D-Auto 'CarConcept' von Eric Chadwick / Darmstadt Graphics Group, CC-BY 4.0 (KhronosGroup glTF-Sample-Assets)",
+  "Soundeffekte: wyzowl/sfx-kit, CC0",
+  "Schriften: Cinzel, Lato, Rajdhani, Share Tech Mono – SIL Open Font License",
+  "Stimmen: Piper (pavoque, karlsson), Coqui-TTS (thorsten, css10) – lokal synthetisiert; Musik: prozedural (eigener Code)"
+ ],
+ "cast": {
+  "N": {
+   "name": "Erzähler",
+   "engine": "piper",
+   "model": "pavoque-low",
+   "speed": 0.93,
+   "fx": "narrator_v3"
+  },
+  "KUNO": {
+   "name": "Kuno",
+   "engine": "coqui",
+   "model": "tts_models/de/thorsten/vits",
+   "speed": 1.02,
+   "fx": "mask_deep",
+   "pitch": -3,
+   "fxv": 2
+  },
+  "SOL": {
+   "name": "Sol",
+   "engine": "piper",
+   "model": "karlsson-low",
+   "speed": 1.0,
+   "fx": "mask_deep",
+   "pitch": -2,
+   "fxv": 2
+  },
+  "MARA": {
+   "name": "Mara",
+   "engine": "coqui",
+   "model": "tts_models/de/css10/vits-neon",
+   "speed": 0.95,
+   "fx": "mask_chrome",
+   "pitch": -2
+  }
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "plate": "hall_cover_wide",
+   "grade": "interior_dark",
+   "cam": {
+    "zoom0": 1.07,
+    "zoom1": 1.18,
+    "y0": 0.02,
+    "y1": 0.03,
+    "ease": "out"
+   },
+   "overlays": [
+    {
+     "type": "title",
+     "series": "PROTOTYP",
+     "part": "TEIL 1",
+     "out": 2.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "N",
+     "text": "Dieses Auto gibt es offiziell noch nicht."
+    }
+   ],
+   "sfx": [
+    {
+     "id": "hum_hall",
+     "at": 0
+    },
+    {
+     "id": "sub_drop",
+     "at": 0
+    }
+   ],
+   "music": "intro",
+   "beat": "Hook: verbotene Neugier"
+  },
+  {
+   "id": "s02",
+   "plate": "ext_factory",
+   "grade": "night_blue",
+   "rain": true,
+   "cam": {
+    "zoom0": 1.05,
+    "zoom1": 1.0,
+    "y0": 0.02,
+    "y1": 0
+   },
+   "lines": [
+    {
+     "who": "N",
+     "text": "Morgen sieht es die Welt."
+    },
+    {
+     "who": "N",
+     "text": "Heute Nacht steht es noch hier."
+    }
+   ],
+   "sfx": [
+    {
+     "id": "rain",
+     "at": 0
+    }
+   ],
+   "beat": "Ort + Zeitdruck"
+  },
+  {
+   "id": "s03",
+   "plate": "crew_walk",
+   "anim": true,
+   "grade": "night_blue",
+   "rain": true,
+   "cam": {
+    "zoom0": 1.0,
+    "zoom1": 1.06
+   },
+   "lines": [
+    {
+     "who": "N",
+     "text": "Kuno, Sol und Mara."
+    }
+   ],
+   "sfx": [
+    {
+     "id": "steps_wet",
+     "at": 0
+    }
+   ],
+   "beat": "Crew"
+  },
+  {
+   "id": "s04",
+   "plate": "cu_kuno_ext",
+   "grade": "night_blue",
+   "rain": true,
+   "min_dur": 0.9,
+   "cam": {
+    "zoom0": 1.0,
+    "zoom1": 1.08
+   },
+   "lines": [
+    {
+     "who": "N",
+     "text": "Drei Masken."
+    }
+   ],
+   "sfx": [
+    {
+     "id": "whoosh",
+     "at": -0.1
+    }
+   ],
+   "beat": "Masken-Stakkato"
+  },
+  {
+   "id": "s05",
+   "plate": "cu_sol_ext",
+   "grade": "night_blue",
+   "rain": true,
+   "min_dur": 0.8,
+   "cam": {
+    "zoom0": 1.0,
+    "zoom1": 1.08
+   },
+   "lines": [],
+   "sfx": [
+    {
+     "id": "whoosh",
+     "at": -0.1
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "plate": "cu_mara_ext",
+   "grade": "night_blue",
+   "rain": true,
+   "min_dur": 1.0,
+   "cam": {
+    "zoom0": 1.0,
+    "zoom1": 1.08
+   },
+   "lines": [
+    {
+     "who": "N",
+     "text": "Ein Plan."
+    }
+   ],
+   "sfx": [
+    {
+     "id": "whoosh",
+     "at": -0.1
+    },
+    {
+     "id": "hit_soft",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "plate": "hud_cameras",
+   "hud": "cameras",
+   "grade": "hud_dark",
+   "cam": {
+    "zoom0": 1.0,
+    "zoom1": 1.04
+   },
+   "lines": [
+    {
+     "who": "N",
+     "text": "Zwölf Kameras."
+    },
+    {
+     "who": "KUNO",
+     "text": "Ausschalten fällt auf."
+    },
+    {
+     "who": "KUNO",
+     "text": "Wir spielen ihnen die letzten vier Minuten nochmal vor."
+    }
+   ],
+   "sfx": [
+    {
+     "id": "ui_beep",
+     "at": 0.2
+    },
+    {
+     "id": "ui_glitch",
+     "at": "line:2"
+    }
+   ],
+   "beat": "Clever statt Gewalt"
+  },
+  {
+   "id": "s08",
+   "plate": "hall_door",
+   "grade": "interior_dark",
+   "cam": {
+    "zoom0": 1.0,
+    "zoom1": 1.1
+   },
+   "overlays": [
+    {
+     "type": "timer",
+     "from": 240,
+     "label": "SCHLEIFE"
+    }
+   ],
+   "lines": [
+    {
+     "who": "N",
+     "text": "Vier Minuten. Dann merkt es jemand."
+    },
+    {
+     "who": "SOL",
+     "text": "Uhr läuft."
+    }
+   ],
+   "sfx": [
+    {
+     "id": "door_metal",
+     "at": 0.3
+    },
+    {
+     "id": "tick",
+     "at": 0
+    }
+   ],
+   "music": "pulse",
+   "beat": "Ticking clock"
+  },
+  {
+   "id": "s09",
+   "plate": "laser_floor",
+   "grade": "interior_dark",
+   "min_dur": 1.6,
+   "cam": {
+    "zoom0": 1.0,
+    "zoom1": 1.05,
+    "x0": -0.01,
+    "x1": 0.01
+   },
+   "lines": [],
+   "sfx": [
+    {
+     "id": "laser_hum",
+     "at": 0
+    }
+   ],
+   "beat": "Spannung"
+  },
+  {
+   "id": "s10",
+   "plate": "hall_cover_close",
+   "grade": "interior_dark",
+   "cam": {
+    "zoom0": 1.0,
+    "zoom1": 1.15,
+    "ease": "in"
+   },
+   "lines": [
+    {
+     "who": "N",
+     "text": "Testhalle vier."
+    }
+   ],
+   "sfx": [
+    {
+     "id": "riser",
+     "at": 0
+    }
+   ],
+   "silence_after": 0.25
+  },
+  {
+   "id": "s11",
+   "plate": "car_reveal",
+   "grade": "interior_dark",
+   "cam": {
+    "zoom0": 1.08,
+    "zoom1": 1.0,
+    "ease": "out"
+   },
+   "lines": [
+    {
+     "who": "N",
+     "text": "Onyx."
+    }
+   ],
+   "min_dur": 2.2,
+   "sfx": [
+    {
+     "id": "cloth_whoosh",
+     "at": -0.15
+    },
+    {
+     "id": "impact_big",
+     "at": 0
+    }
+   ],
+   "music": "main",
+   "beat": "Reveal Auto"
+  },
+  {
+   "id": "s12",
+   "plate": "car_wheel",
+   "grade": "interior_dark",
+   "cam": {
+    "zoom0": 1.0,
+    "zoom1": 1.06,
+    "x0": 0.01,
+    "x1": -0.01
+   },
+   "overlays": [
+    {
+     "type": "spec",
+     "title": "ONYX · PROTOTYP",
+     "sub": "1.400 PS · 0–100 IN 1,9 S · 4 E-MOTOREN"
+    }
+   ],
+   "lines": [
+    {
+     "who": "N",
+     "text": "Vierzehnhundert PS."
+    }
+   ],
+   "beat": "Auto-Fan-Fakten"
+  },
+  {
+   "id": "s13",
+   "plate": "car_side",
+   "grade": "interior_dark",
+   "cam": {
+    "zoom0": 1.0,
+    "zoom1": 1.0,
+    "x0": 0.03,
+    "x1": -0.03,
+    "ease": "linear"
+   },
+   "lines": [
+    {
+     "who": "N",
+     "text": "Es gibt nur ein einziges."
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "plate": "crew_by_car",
+   "grade": "interior_dark",
+   "cam": {
+    "zoom0": 1.0,
+    "zoom1": 1.05
+   },
+   "lines": [
+    {
+     "who": "SOL",
+     "text": "Wo ist der Schlüssel, Kuno?"
+    },
+    {
+     "who": "KUNO",
+     "text": "Es gibt keinen."
+    },
+    {
+     "who": "KUNO",
+     "text": "Der Wagen erkennt Gesichter."
+    }
+   ],
+   "beat": "Problem"
+  },
+  {
+   "id": "s15",
+   "plate": "cu_sol_hall",
+   "grade": "interior_dark",
+   "cam": {
+    "zoom0": 1.0,
+    "zoom1": 1.1,
+    "shake": 1.0
+   },
+   "lines": [
+    {
+     "who": "SOL",
+     "text": "Und wessen Gesicht?"
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "plate": "hud_monitor",
+   "hud": "monitor_rain",
+   "grade": "hud_dark",
+   "cam": {
+    "zoom0": 1.0,
+    "zoom1": 1.12
+   },
+   "overlays": [
+    {
+     "type": "timer_show",
+     "value": 132
+    }
+   ],
+   "lines": [
+    {
+     "who": "N",
+     "text": "Im Wachraum schaut einer genauer hin."
+    },
+    {
+     "who": "N",
+     "text": "Auf dem Monitor regnet es."
+    }
+   ],
+   "music": "drop",
+   "beat": "Fehler im Plan (Setup)"
+  },
+  {
+   "id": "s17",
+   "plate": "ext_factory",
+   "grade": "night_blue",
+   "rain": false,
+   "cam": {
+    "zoom0": 1.0,
+    "zoom1": 1.08
+   },
+   "lines": [
+    {
+     "who": "N",
+     "text": "Draußen hat es vor zwei Minuten aufgehört."
+    }
+   ],
+   "sfx": [
+    {
+     "id": "drip",
+     "at": 0
+    }
+   ],
+   "beat": "Payoff: Regen"
+  },
+  {
+   "id": "s18",
+   "plate": "hud_radio",
+   "hud": "radio",
+   "grade": "hud_dark",
+   "lines": [
+    {
+     "who": "N",
+     "text": "Er ruft die Polizei."
+    }
+   ],
+   "sfx": [
+    {
+     "id": "radio_squelch",
+     "at": 0
+    }
+   ],
+   "music": "main",
+   "hud_lines": [
+    "NOTRUF · 110",
+    "»Einbruch im VANTEK-Werk. Halle 4.«",
+    "STREIFE 14/2 · ANFAHRT 3 MIN"
+   ]
+  },
+  {
+   "id": "s19",
+   "plate": "cu_sol_hall",
+   "grade": "interior_dark",
+   "cam": {
+    "zoom0": 1.12,
+    "zoom1": 1.2,
+    "shake": 1.6
+   },
+   "lines": [
+    {
+     "who": "SOL",
+     "text": "Wir müssen raus. Sofort!"
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "plate": "mara_approach",
+   "grade": "interior_dark",
+   "min_dur": 2.3,
+   "cam": {
+    "zoom0": 1.0,
+    "zoom1": 1.12,
+    "ease": "in"
+   },
+   "lines": [],
+   "sfx": [
+    {
+     "id": "steps_hall",
+     "at": 0.2
+    }
+   ],
+   "music": "silence",
+   "beat": "Stille vor dem Höhepunkt"
+  },
+  {
+   "id": "s21",
+   "plate": "car_eye",
+   "grade": "interior_dark",
+   "min_dur": 1.7,
+   "cam": {
+    "zoom0": 1.0,
+    "zoom1": 1.1
+   },
+   "overlays": [
+    {
+     "type": "scan",
+     "text": "GESICHT WIRD GEPRÜFT"
+    }
+   ],
+   "lines": [],
+   "sfx": [
+    {
+     "id": "scan",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "plate": "car_wake",
+   "plate_b": "car_wake_on",
+   "grade": "interior_dark",
+   "min_dur": 2.6,
+   "cam": {
+    "zoom0": 1.04,
+    "zoom1": 1.0,
+    "ease": "out"
+   },
+   "overlays": [
+    {
+     "type": "welcome",
+     "text": "WILLKOMMEN ZURÜCK, MARA.",
+     "at": 0.5
+    }
+   ],
+   "lines": [],
+   "sfx": [
+    {
+     "id": "chime",
+     "at": 0.45
+    },
+    {
+     "id": "impact_big",
+     "at": 0.45
+    }
+   ],
+   "music": "swell",
+   "beat": "TWIST"
+  },
+  {
+   "id": "s23",
+   "plate": "cu_sol_hall",
+   "grade": "interior_dark",
+   "cam": {
+    "zoom0": 1.0,
+    "zoom1": 1.05
+   },
+   "lines": [
+    {
+     "who": "SOL",
+     "text": "Es kennt dich?"
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "plate": "cu_mara_hall",
+   "grade": "interior_dark",
+   "min_dur": 2.4,
+   "cam": {
+    "zoom0": 1.0,
+    "zoom1": 1.14,
+    "ease": "linear"
+   },
+   "lines": [
+    {
+     "who": "MARA",
+     "text": "Ich hab es gebaut."
+    }
+   ],
+   "beat": "Emotionaler Höhepunkt"
+  },
+  {
+   "id": "s25",
+   "plate": "car_side_lit",
+   "grade": "interior_dark",
+   "cam": {
+    "zoom0": 1.0,
+    "zoom1": 1.0,
+    "x0": -0.03,
+    "x1": 0.03,
+    "ease": "linear"
+   },
+   "overlays": [
+    {
+     "type": "document",
+     "lines": [
+      "VANTEK · ONYX",
+      "KONSTRUKTION:",
+      "M. ████████"
+     ],
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "N",
+     "text": "Drei Jahre Arbeit."
+    },
+    {
+     "who": "N",
+     "text": "Dann warf Vantek sie raus – und löschte ihren Namen."
+    }
+   ],
+   "beat": "Motivation"
+  },
+  {
+   "id": "s26",
+   "plate": "hall_police",
+   "plate_b": "hall_police_on",
+   "strobe": true,
+   "grade": "interior_dark",
+   "cam": {
+    "zoom0": 1.0,
+    "zoom1": 1.06,
+    "shake": 0.6
+   },
+   "overlays": [
+    {
+     "type": "alert",
+     "text": "TOR SCHLIESST · 0:40",
+     "at": 1.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "N",
+     "text": "Die Polizei ist da."
+    },
+    {
+     "who": "N",
+     "text": "Und das Hallentor schließt sich."
+    }
+   ],
+   "sfx": [
+    {
+     "id": "sirens",
+     "at": 0
+    },
+    {
+     "id": "gate_motor",
+     "at": 1.0
+    }
+   ],
+   "beat": "Eskalation"
+  },
+  {
+   "id": "s27",
+   "plate": "final_ab",
+   "plate_b": "final_ab_on",
+   "strobe": true,
+   "grade": "interior_dark",
+   "min_dur": 3.5,
+   "cam": {
+    "zoom0": 1.0,
+    "zoom1": 1.08,
+    "ease": "linear"
+   },
+   "overlays": [
+    {
+     "type": "choice",
+     "a": "MIT ONYX DURCHS TOR",
+     "b": "ERST DEN TRACKER RAUS",
+     "at": 0.2
+    },
+    {
+     "type": "comment_cta",
+     "at": "line:2"
+    }
+   ],
+   "lines": [
+    {
+     "who": "N",
+     "text": "Sofort losfahren – und Vantek sieht jeden Meter?"
+    },
+    {
+     "who": "N",
+     "text": "Oder erst den Tracker ausbauen – und das Tor ist vielleicht zu?"
+    },
+    {
+     "who": "N",
+     "text": "Entscheide."
+    }
+   ],
+   "tail": 2.0,
+   "music": "outro",
+   "beat": "Wahl A/B (Cliffhanger)"
+  }
+ ]
+}

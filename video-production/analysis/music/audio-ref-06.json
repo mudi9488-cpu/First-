@@ -1,0 +1,82 @@
+{
+ "audio": "references/extracted-audio/ref-06.wav",
+ "duration": 17.37,
+ "lufs_integrated": -20.6,
+ "peak_dbfs": -7.3,
+ "lra_approx": 6.3,
+ "stereo_side_mid_ratio": 0.0335,
+ "speech_share": 0.482,
+ "words": 24,
+ "wpm_in_speech": 172,
+ "wpm_overall": 83,
+ "pause_median": 0.0,
+ "pauses_over_1s": 2,
+ "music_tempo_bpm": 161.5,
+ "music_key": "D Moll",
+ "key_conf": 0.51,
+ "impacts": [
+  {
+   "t": 10.98,
+   "low_ratio": 0.37,
+   "db": -17.7
+  }
+ ],
+ "whoosh_candidates": [
+  {
+   "t": 2.93,
+   "centroid": 4294
+  },
+  {
+   "t": 4.89,
+   "centroid": 4408
+  },
+  {
+   "t": 5.26,
+   "centroid": 4226
+  },
+  {
+   "t": 5.49,
+   "centroid": 4433
+  },
+  {
+   "t": 7.81,
+   "centroid": 4865
+  },
+  {
+   "t": 10.38,
+   "centroid": 4089
+  },
+  {
+   "t": 11.71,
+   "centroid": 4741
+  }
+ ],
+ "silences": [],
+ "spectral_balance": {
+  "sub_20_60": 0.3301,
+  "bass_60_250": 0.3139,
+  "low_mid_250_1k": 0.2571,
+  "mid_1k_4k": 0.0735,
+  "presence_4k_8k": 0.0076,
+  "air_8k_plus": 0.0038
+ },
+ "rms_db_per_second": [
+  -26.9,
+  -36.2,
+  -30.1,
+  -28.7,
+  -20.1,
+  -19.6,
+  -19.5,
+  -22.6,
+  -22.7,
+  -23.3,
+  -21.2,
+  -20.9,
+  -21.9,
+  -24.2,
+  -24.2,
+  -28.9,
+  -34.3
+ ]
+}

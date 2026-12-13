@@ -1,0 +1,2 @@
+# Musik-Prompt (externes Modell, optional – Standard ist scripts/music.py)
+Dark cinematic underscore, {KEY=D minor}, {BPM_HALF=82} BPM half-time with steady eighth-note pulse, warm sustained pad, low organ/string line, sub drone, sparse ticking percussion, near-mono, heavy low end, no vocals. Structure: {SEKTIONEN mit Sekunden aus edit/timeline.json → events.music}. Drop to silence at {TWIST-ZEIT} s, swell, final low impact at {ENDE} s.

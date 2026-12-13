@@ -1,0 +1,19 @@
+# Getestet mit Python 3.13 (CPU-only, Linux). Versionen = in dieser Umgebung verifiziert.
+numpy==2.5.3
+scipy==1.18.1
+pillow==13.0.0.post1
+opencv-python-headless==5.1.0.95  # Frame-/Bewegungsanalyse, Post
+scenedetect==0.7.4            # Shot-Erkennung
+librosa==1.0.1                # Tempo, Tonart, Spektrum
+soundfile==0.14.0
+pyloudnorm==0.2.0             # LUFS (ITU-R BS.1770)
+scikit-learn==1.10.0          # k-means-Paletten
+matplotlib==3.11.2            # Vergleichs-Charts
+openai-whisper==20250625      # Transkription, Wortzeiten, WER-Prüfung
+pedalboard==0.9.26            # Stimm-FX, Reverb
+piper-tts==1.9.1              # Erzähler (pavoque-low), SOL (karlsson-low)
+coqui-tts==0.28.0             # KUNO/MARA (VITS); torchaudio mit --no-deps installieren
+torch==2.15.0
+bpy==5.3.1                    # Blender als Python-Modul (Cycles CPU, headless; braucht libegl1)
+pytest==9.1.1
+# System: ffmpeg >= 6 mit libass (Untertitel), libegl1, espeak-ng-Daten kommen mit piper/gruut

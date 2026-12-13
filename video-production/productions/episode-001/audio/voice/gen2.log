@@ -1,0 +1,29 @@
+Dataset `` has no language specified.
+ʔaʊ̯sʃaltn fɛlt aʊ̯f.
+Character '̯' not found in the vocabulary. Discarding it.
+/usr/local/lib/python3.13/site-packages/numba/np/ufunc/dufunc.py:303: RuntimeWarning: invalid value encountered in cast
+  return super().__call__(*args, **kws)
+s07_1 KUNO   1.26s  Ausschalten fällt auf.
+/usr/local/lib/python3.13/site-packages/numba/np/ufunc/dufunc.py:303: RuntimeWarning: invalid value encountered in cast
+  return super().__call__(*args, **kws)
+s07_2 KUNO   3.27s  Wir spielen ihnen einfach die letzten vier Minuten nochmal vor.
+/home/user/First-/.claude/skills/cinematic-video-director/scripts/generate_voice.py:61: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+/usr/local/lib/python3.13/site-packages/numba/np/ufunc/dufunc.py:303: RuntimeWarning: invalid value encountered in cast
+  return super().__call__(*args, **kws)
+s08_1 SOL    0.61s  Uhr läuft.
+/usr/local/lib/python3.13/site-packages/numba/np/ufunc/dufunc.py:303: RuntimeWarning: invalid value encountered in cast
+  return super().__call__(*args, **kws)
+s14_0 SOL    1.02s  Wo ist der Schlüssel?
+s14_1 KUNO   1.05s  Es gibt keinen.
+s14_2 KUNO   1.12s  Es erkennt Gesichter.
+Missing phoneme from id map: ̧
+/usr/local/lib/python3.13/site-packages/numba/np/ufunc/dufunc.py:303: RuntimeWarning: invalid value encountered in cast
+  return super().__call__(*args, **kws)
+s15_0 SOL    1.23s  Und wessen Gesicht?
+s19_0 SOL    1.77s  Wir müssen raus. Sofort!
+Missing phoneme from id map: ̧
+/usr/local/lib/python3.13/site-packages/numba/np/ufunc/dufunc.py:303: RuntimeWarning: invalid value encountered in cast
+  return super().__call__(*args, **kws)
+s23_0 SOL    0.84s  Es kennt dich?
+fertig: 36 Zeilen, 55.9 s Sprache

@@ -1,0 +1,372 @@
+{
+ "model": "generic",
+ "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+ "style": "photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text",
+ "shots": [
+  {
+   "id": "s01",
+   "plate": "hall_cover_wide",
+   "beat": "Hook: verbotene Neugier",
+   "palette_category": "interior_mid",
+   "image": "a sports car shape hidden under a grey cover in the middle of a dark test hall, thin red security laser beams across the floor. Environment: concrete test hall 4, single overhead spot, red VANTEK logo on back wall, faint haze. Lighting: motivated practical lighting, strong contrast, soft volumetric haze. Color palette: #06050C, #625D64, #222B3E, #4A302E, #9F969A. Camera: wide, slightly high. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "a sports car shape hidden under a grey cover in the middle of a dark test hall, thin red security laser beams across the floor. Camera: slow push-in that eases out. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 3.33 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 3.33,
+   "start_frame": "scenes/plates/hall_cover_wide.png",
+   "seed": 1649681007,
+   "characters": []
+  },
+  {
+   "id": "s02",
+   "plate": "ext_factory",
+   "beat": "Ort + Zeitdruck",
+   "palette_category": "night_exterior",
+   "image": "brutalist car factory facade at night with a glowing red VANTEK sign, closed rolling gate, empty wet parking lot. Environment: industrial estate, rain, sodium flood lights. Lighting: motivated practical lighting, strong contrast, soft volumetric haze. Color palette: #04030C, #060726, #222B3B, #4C5059, #81878B. Camera: wide establishing, low angle. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "brutalist car factory facade at night with a glowing red VANTEK sign, closed rolling gate, empty wet parking lot. Camera: slow pull-out. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 5.0 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 5.0,
+   "start_frame": "scenes/plates/ext_factory.png",
+   "seed": 1753873614,
+   "characters": []
+  },
+  {
+   "id": "s03",
+   "plate": "crew_walk",
+   "beat": "Crew",
+   "palette_category": "night_exterior",
+   "image": "three hooded figures in black hoodies walking side by side toward camera across wet asphalt. KUNO: 1.75 m slim athletic figure, black hoodie #030304 with deep hood, faceted ivory origami mask #EBE8E0 with black triangle eyes and a centre fold; SOL: 1.75 m slim athletic figure, black hoodie #030304 with deep hood, orange knitted mask #F2470A with black visor band and glowing cyan LED eye bar; MARA: 1.75 m slim athletic figure, black hoodie #030304 with deep hood, mirror-chrome mask with narrow slit eyes, carries a small black tool bag. Environment: factory forecourt at night, rain. Lighting: motivated practical lighting, strong contrast, soft volumetric haze. Color palette: #04030C, #060726, #222B3B, #4C5059, #81878B. Camera: medium-wide, camera at hip height, figures approaching. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "three hooded figures in black hoodies walking side by side toward camera across wet asphalt. Camera: slow push-in. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 2.43 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 2.43,
+   "start_frame": "scenes/plates/crew_walk.png",
+   "seed": 883792970,
+   "characters": [
+    "kuno",
+    "sol",
+    "mara"
+   ]
+  },
+  {
+   "id": "s04",
+   "plate": "cu_kuno_ext",
+   "beat": "Masken-Stakkato",
+   "palette_category": "night_exterior",
+   "image": "close-up of a hooded figure wearing a faceted white origami mask with black triangle eyes. KUNO: 1.75 m slim athletic figure, black hoodie #030304 with deep hood, faceted ivory origami mask #EBE8E0 with black triangle eyes and a centre fold. Environment: night exterior, rain, warm street-lamp key from left, cool rim light. Lighting: motivated practical lighting, strong contrast, soft volumetric haze. Color palette: #04030C, #060726, #222B3B, #4C5059, #81878B. Camera: close-up, eye level. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "close-up of a hooded figure wearing a faceted white origami mask with black triangle eyes. Camera: slow push-in. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 1.43 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 1.43,
+   "start_frame": "scenes/plates/cu_kuno_ext.png",
+   "seed": 1753947293,
+   "characters": [
+    "kuno"
+   ]
+  },
+  {
+   "id": "s05",
+   "plate": "cu_sol_ext",
+   "beat": "",
+   "palette_category": "night_exterior",
+   "image": "close-up of a hooded figure wearing an orange knitted mask with a black visor band and glowing cyan LED eye bar. SOL: 1.75 m slim athletic figure, black hoodie #030304 with deep hood, orange knitted mask #F2470A with black visor band and glowing cyan LED eye bar. Environment: night exterior, rain, warm key, cool rim. Lighting: motivated practical lighting, strong contrast, soft volumetric haze. Color palette: #04030C, #060726, #222B3B, #4C5059, #81878B. Camera: close-up, eye level. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "close-up of a hooded figure wearing an orange knitted mask with a black visor band and glowing cyan LED eye bar. Camera: slow push-in. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 0.8 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 0.8,
+   "start_frame": "scenes/plates/cu_sol_ext.png",
+   "seed": 2054425956,
+   "characters": [
+    "sol"
+   ]
+  },
+  {
+   "id": "s06",
+   "plate": "cu_mara_ext",
+   "beat": "",
+   "palette_category": "night_exterior",
+   "image": "close-up of a hooded figure wearing a mirror-chrome mask with narrow slit eyes reflecting street lights. MARA: 1.75 m slim athletic figure, black hoodie #030304 with deep hood, mirror-chrome mask with narrow slit eyes, carries a small black tool bag. Environment: night exterior, rain, warm key, cool rim. Lighting: motivated practical lighting, strong contrast, soft volumetric haze. Color palette: #04030C, #060726, #222B3B, #4C5059, #81878B. Camera: close-up, eye level. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "close-up of a hooded figure wearing a mirror-chrome mask with narrow slit eyes reflecting street lights. Camera: slow push-in. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 1.27 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 1.27,
+   "start_frame": "scenes/plates/cu_mara_ext.png",
+   "seed": 1985073478,
+   "characters": [
+    "mara"
+   ]
+  },
+  {
+   "id": "s07",
+   "plate": "hud_cameras",
+   "skip": "HUD/Grafik – lokal (overlays.py)"
+  },
+  {
+   "id": "s08",
+   "plate": "hall_door",
+   "beat": "Ticking clock",
+   "palette_category": "interior_mid",
+   "image": "masked crew entering the dark hall through a side door, silhouettes against a cold doorway. KUNO: 1.75 m slim athletic figure, black hoodie #030304 with deep hood, faceted ivory origami mask #EBE8E0 with black triangle eyes and a centre fold; SOL: 1.75 m slim athletic figure, black hoodie #030304 with deep hood, orange knitted mask #F2470A with black visor band and glowing cyan LED eye bar; MARA: 1.75 m slim athletic figure, black hoodie #030304 with deep hood, mirror-chrome mask with narrow slit eyes, carries a small black tool bag. Environment: test hall entrance, faint haze. Lighting: motivated practical lighting, strong contrast, soft volumetric haze. Color palette: #06050C, #625D64, #222B3E, #4A302E, #9F969A. Camera: medium wide from inside. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "masked crew entering the dark hall through a side door, silhouettes against a cold doorway. Camera: slow push-in. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 3.57 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 3.57,
+   "start_frame": "scenes/plates/hall_door.png",
+   "seed": 1060220332,
+   "characters": [
+    "kuno",
+    "sol",
+    "mara"
+   ]
+  },
+  {
+   "id": "s09",
+   "plate": "laser_floor",
+   "beat": "Spannung",
+   "palette_category": "interior_mid",
+   "image": "orange-masked figure stepping carefully between red laser beams near the floor. SOL: 1.75 m slim athletic figure, black hoodie #030304 with deep hood, orange knitted mask #F2470A with black visor band and glowing cyan LED eye bar. Environment: dark test hall, faint haze. Lighting: motivated practical lighting, strong contrast, soft volumetric haze. Color palette: #06050C, #625D64, #222B3E, #4A302E, #9F969A. Camera: low angle medium. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "orange-masked figure stepping carefully between red laser beams near the floor. Camera: slow push-in. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 1.6 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 1.6,
+   "start_frame": "scenes/plates/laser_floor.png",
+   "seed": 536990081,
+   "characters": [
+    "sol"
+   ]
+  },
+  {
+   "id": "s10",
+   "plate": "hall_cover_close",
+   "beat": "",
+   "palette_category": "interior_mid",
+   "image": "folds of a grey car cover lit by a hard overhead spotlight, red laser beams in front. Environment: dark test hall, faint haze. Lighting: motivated practical lighting, strong contrast, soft volumetric haze. Color palette: #06050C, #625D64, #222B3E, #4A302E, #9F969A. Camera: medium close, low angle. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "folds of a grey car cover lit by a hard overhead spotlight, red laser beams in front. Camera: slow push-in that accelerates. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 1.7 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 1.7,
+   "start_frame": "scenes/plates/hall_cover_close.png",
+   "seed": 13027831,
+   "characters": []
+  },
+  {
+   "id": "s11",
+   "plate": "car_reveal",
+   "beat": "Reveal Auto",
+   "palette_category": "interior_mid",
+   "image": "sleek black electric hypercar prototype, front three-quarter view. Environment: dark test hall, overhead spot, glossy concrete reflections, faint haze. Lighting: motivated practical lighting, strong contrast, soft volumetric haze. Color palette: #06050C, #625D64, #222B3E, #4A302E, #9F969A. Camera: low angle hero shot. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "sleek black electric hypercar prototype, front three-quarter view. Camera: slow pull-out. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 2.2 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 2.2,
+   "start_frame": "scenes/plates/car_reveal.png",
+   "seed": 104372408,
+   "characters": []
+  },
+  {
+   "id": "s12",
+   "plate": "car_wheel",
+   "beat": "Auto-Fan-Fakten",
+   "palette_category": "interior_mid",
+   "image": "detail of a black hypercar front wheel and carbon aero, rim light along the fender. Environment: dark test hall, faint haze. Lighting: motivated practical lighting, strong contrast, soft volumetric haze. Color palette: #06050C, #625D64, #222B3E, #4A302E, #9F969A. Camera: macro-ish detail, low angle. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "detail of a black hypercar front wheel and carbon aero, rim light along the fender. Camera: slow push-in. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 5.2 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 5.2,
+   "start_frame": "scenes/plates/car_wheel.png",
+   "seed": 1048259235,
+   "characters": []
+  },
+  {
+   "id": "s13",
+   "plate": "car_side",
+   "beat": "",
+   "palette_category": "interior_mid",
+   "image": "black hypercar in pure side profile. Environment: dark test hall, soft top light, faint haze. Lighting: motivated practical lighting, strong contrast, soft volumetric haze. Color palette: #06050C, #625D64, #222B3E, #4A302E, #9F969A. Camera: side profile, lens 40mm. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "black hypercar in pure side profile. Camera: lateral tracking move to the left. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 2.9 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 2.9,
+   "start_frame": "scenes/plates/car_side.png",
+   "seed": 1760235289,
+   "characters": []
+  },
+  {
+   "id": "s14",
+   "plate": "crew_by_car",
+   "beat": "Problem",
+   "palette_category": "interior_mid",
+   "image": "three masked figures standing around the black hypercar. KUNO: 1.75 m slim athletic figure, black hoodie #030304 with deep hood, faceted ivory origami mask #EBE8E0 with black triangle eyes and a centre fold; SOL: 1.75 m slim athletic figure, black hoodie #030304 with deep hood, orange knitted mask #F2470A with black visor band and glowing cyan LED eye bar; MARA: 1.75 m slim athletic figure, black hoodie #030304 with deep hood, mirror-chrome mask with narrow slit eyes, carries a small black tool bag. Environment: dark test hall, overhead spot, faint haze. Lighting: motivated practical lighting, strong contrast, soft volumetric haze. Color palette: #06050C, #625D64, #222B3E, #4A302E, #9F969A. Camera: wide, eye level. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "three masked figures standing around the black hypercar. Camera: slow push-in. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 4.07 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 4.07,
+   "start_frame": "scenes/plates/crew_by_car.png",
+   "seed": 522051032,
+   "characters": [
+    "kuno",
+    "sol",
+    "mara"
+   ]
+  },
+  {
+   "id": "s15",
+   "plate": "cu_sol_hall",
+   "beat": "",
+   "palette_category": "interior_mid",
+   "image": "close-up of the orange-masked figure with cyan LED eyes, turned toward the car. SOL: 1.75 m slim athletic figure, black hoodie #030304 with deep hood, orange knitted mask #F2470A with black visor band and glowing cyan LED eye bar. Environment: dark test hall, red rim from logo, faint haze. Lighting: motivated practical lighting, strong contrast, soft volumetric haze. Color palette: #06050C, #625D64, #222B3E, #4A302E, #9F969A. Camera: close-up. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "close-up of the orange-masked figure with cyan LED eyes, turned toward the car. Camera: slow push-in, light handheld shake. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 1.57 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 1.57,
+   "start_frame": "scenes/plates/cu_sol_hall.png",
+   "seed": 1067830217,
+   "characters": [
+    "sol"
+   ]
+  },
+  {
+   "id": "s16",
+   "plate": "hud_monitor",
+   "skip": "HUD/Grafik – lokal (overlays.py)"
+  },
+  {
+   "id": "s17",
+   "plate": "ext_factory",
+   "beat": "Payoff: Regen",
+   "palette_category": "night_exterior",
+   "image": "brutalist car factory facade at night with a glowing red VANTEK sign, closed rolling gate, empty wet parking lot. Environment: industrial estate, rain, sodium flood lights. Lighting: motivated practical lighting, strong contrast, soft volumetric haze. Color palette: #04030C, #060726, #222B3B, #4C5059, #81878B. Camera: wide establishing, low angle. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "brutalist car factory facade at night with a glowing red VANTEK sign, closed rolling gate, empty wet parking lot. Camera: slow push-in. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 3.4 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 3.4,
+   "start_frame": "scenes/plates/ext_factory.png",
+   "seed": 1753873614,
+   "characters": []
+  },
+  {
+   "id": "s18",
+   "plate": "hud_radio",
+   "skip": "HUD/Grafik – lokal (overlays.py)"
+  },
+  {
+   "id": "s19",
+   "plate": "cu_sol_hall",
+   "beat": "",
+   "palette_category": "interior_mid",
+   "image": "close-up of the orange-masked figure with cyan LED eyes, turned toward the car. SOL: 1.75 m slim athletic figure, black hoodie #030304 with deep hood, orange knitted mask #F2470A with black visor band and glowing cyan LED eye bar. Environment: dark test hall, red rim from logo, faint haze. Lighting: motivated practical lighting, strong contrast, soft volumetric haze. Color palette: #06050C, #625D64, #222B3E, #4A302E, #9F969A. Camera: close-up. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "close-up of the orange-masked figure with cyan LED eyes, turned toward the car. Camera: slow push-in, light handheld shake. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 2.1 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 2.1,
+   "start_frame": "scenes/plates/cu_sol_hall.png",
+   "seed": 1067830217,
+   "characters": [
+    "sol"
+   ]
+  },
+  {
+   "id": "s20",
+   "plate": "mara_approach",
+   "beat": "Stille vor dem Höhepunkt",
+   "palette_category": "interior_mid",
+   "image": "chrome-masked figure walking slowly toward the black hypercar. MARA: 1.75 m slim athletic figure, black hoodie #030304 with deep hood, mirror-chrome mask with narrow slit eyes, carries a small black tool bag. Environment: dark test hall, faint haze. Lighting: motivated practical lighting, strong contrast, soft volumetric haze. Color palette: #06050C, #625D64, #222B3E, #4A302E, #9F969A. Camera: medium wide. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "chrome-masked figure walking slowly toward the black hypercar. Camera: slow push-in that accelerates. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 2.3 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 2.3,
+   "start_frame": "scenes/plates/mara_approach.png",
+   "seed": 523013938,
+   "characters": [
+    "mara"
+   ]
+  },
+  {
+   "id": "s21",
+   "plate": "car_eye",
+   "beat": "",
+   "palette_category": "interior_mid",
+   "image": "extreme close-up of a slim LED headlight of a black hypercar. Environment: dark, faint haze. Lighting: motivated practical lighting, strong contrast, soft volumetric haze. Color palette: #06050C, #625D64, #222B3E, #4A302E, #9F969A. Camera: extreme close-up, 70mm. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "extreme close-up of a slim LED headlight of a black hypercar. Camera: slow push-in. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 1.7 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 1.7,
+   "start_frame": "scenes/plates/car_eye.png",
+   "seed": 2044700417,
+   "characters": []
+  },
+  {
+   "id": "s22",
+   "plate": "car_wake",
+   "beat": "TWIST",
+   "palette_category": "interior_mid",
+   "image": "chrome-masked figure standing in front of the black hypercar, headlights about to wake. MARA: 1.75 m slim athletic figure, black hoodie #030304 with deep hood, mirror-chrome mask with narrow slit eyes, carries a small black tool bag. Environment: dark test hall, faint haze. Lighting: motivated practical lighting, strong contrast, soft volumetric haze. Color palette: #06050C, #625D64, #222B3E, #4A302E, #9F969A. Camera: medium, behind the car nose. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "chrome-masked figure standing in front of the black hypercar, headlights about to wake. Camera: slow pull-out. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 2.6 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 2.6,
+   "start_frame": "scenes/plates/car_wake.png",
+   "seed": 1845679417,
+   "characters": [
+    "mara"
+   ]
+  },
+  {
+   "id": "s23",
+   "plate": "cu_sol_hall",
+   "beat": "",
+   "palette_category": "interior_mid",
+   "image": "close-up of the orange-masked figure with cyan LED eyes, turned toward the car. SOL: 1.75 m slim athletic figure, black hoodie #030304 with deep hood, orange knitted mask #F2470A with black visor band and glowing cyan LED eye bar. Environment: dark test hall, red rim from logo, faint haze. Lighting: motivated practical lighting, strong contrast, soft volumetric haze. Color palette: #06050C, #625D64, #222B3E, #4A302E, #9F969A. Camera: close-up. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "close-up of the orange-masked figure with cyan LED eyes, turned toward the car. Camera: slow push-in. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 1.17 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 1.17,
+   "start_frame": "scenes/plates/cu_sol_hall.png",
+   "seed": 1067830217,
+   "characters": [
+    "sol"
+   ]
+  },
+  {
+   "id": "s24",
+   "plate": "cu_mara_hall",
+   "beat": "Emotionaler Höhepunkt",
+   "palette_category": "interior_mid",
+   "image": "close-up of the chrome-masked figure lit by car headlights. MARA: 1.75 m slim athletic figure, black hoodie #030304 with deep hood, mirror-chrome mask with narrow slit eyes, carries a small black tool bag. Environment: dark test hall, faint haze. Lighting: motivated practical lighting, strong contrast, soft volumetric haze. Color palette: #06050C, #625D64, #222B3E, #4A302E, #9F969A. Camera: close-up. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "close-up of the chrome-masked figure lit by car headlights. Camera: slow push-in. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 2.4 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 2.4,
+   "start_frame": "scenes/plates/cu_mara_hall.png",
+   "seed": 1791602673,
+   "characters": [
+    "mara"
+   ]
+  },
+  {
+   "id": "s25",
+   "plate": "car_side_lit",
+   "beat": "Motivation",
+   "palette_category": "interior_mid",
+   "image": "black hypercar in side profile with headlights on. Environment: dark test hall, faint haze. Lighting: motivated practical lighting, strong contrast, soft volumetric haze. Color palette: #06050C, #625D64, #222B3E, #4A302E, #9F969A. Camera: side profile. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "black hypercar in side profile with headlights on. Camera: lateral tracking move to the right. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 6.83 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 6.83,
+   "start_frame": "scenes/plates/car_side_lit.png",
+   "seed": 631670818,
+   "characters": []
+  },
+  {
+   "id": "s26",
+   "plate": "hall_police",
+   "beat": "Eskalation",
+   "palette_category": "interior_mid",
+   "image": "chrome-masked figure next to the black hypercar as the big hall gate half-closes. MARA: 1.75 m slim athletic figure, black hoodie #030304 with deep hood, mirror-chrome mask with narrow slit eyes, carries a small black tool bag. Environment: test hall, blue police strobes outside the gate, faint haze. Lighting: blue-red police strobes alternating, strong contrast, soft volumetric haze. Color palette: #06050C, #625D64, #222B3E, #4A302E, #9F969A. Camera: wide. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "chrome-masked figure next to the black hypercar as the big hall gate half-closes. Camera: slow push-in, light handheld shake. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 4.5 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 4.5,
+   "start_frame": "scenes/plates/hall_police.png",
+   "seed": 42274623,
+   "characters": [
+    "mara"
+   ]
+  },
+  {
+   "id": "s27",
+   "plate": "final_ab",
+   "beat": "Wahl A/B (Cliffhanger)",
+   "palette_category": "interior_mid",
+   "image": "three masked figures and the black hypercar with headlights on facing a closing hall gate, police lights behind it. KUNO: 1.75 m slim athletic figure, black hoodie #030304 with deep hood, faceted ivory origami mask #EBE8E0 with black triangle eyes and a centre fold; SOL: 1.75 m slim athletic figure, black hoodie #030304 with deep hood, orange knitted mask #F2470A with black visor band and glowing cyan LED eye bar; MARA: 1.75 m slim athletic figure, black hoodie #030304 with deep hood, mirror-chrome mask with narrow slit eyes, carries a small black tool bag. Environment: test hall, blue and red strobes, faint haze. Lighting: blue-red police strobes alternating, strong contrast, soft volumetric haze. Color palette: #06050C, #625D64, #222B3E, #4A302E, #9F969A. Camera: wide, symmetrical, eye level. photoreal CG night thriller, glossy reflective surfaces, sodium practicals and cold blue ambient, deep blacks with slightly lifted shadows, one saturated accent color, anamorphic-feel 35mm, shallow depth of field, subtle film grain, vertical 9:16 composition with the subject in the upper-middle third, clean frame without text.",
+   "video": "three masked figures and the black hypercar with headlights on facing a closing hall gate, police lights behind it. Camera: slow push-in. Motion: subtle environmental motion only (rain, haze, light flicker); characters keep identical masks and proportions throughout. Duration 13.0 s, 30 fps.",
+   "negative": "inconsistent character identity, deformed anatomy, extra fingers, missing limbs, distorted face, unnatural eyes, morphing, flickering, temporal inconsistency, floating objects, incorrect physics, texture instability, background warping, unintended camera shake, blurry details, compression artifacts, random text, logos, watermark, sudden style change, visible human face under the mask",
+   "duration": 13.0,
+   "start_frame": "scenes/plates/final_ab.png",
+   "seed": 846083088,
+   "characters": [
+    "kuno",
+    "sol",
+    "mara"
+   ]
+  }
+ ]
+}

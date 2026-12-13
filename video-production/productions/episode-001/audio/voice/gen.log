@@ -1,0 +1,50 @@
+Dataset `` has no language specified.
+s02_0 N      2.13s  Morgen früh wird es der Welt gezeigt.
+hɔʏ̯tə naχt ʃteːt ʔeːs nɔx hiːɐ.
+Character '̯' not found in the vocabulary. Discarding it.
+s02_1 N      1.52s  Heute Nacht steht es noch hier.
+s03_0 N      1.67s  Kuno, Sol und Mara.
+s04_0 N      0.77s  Drei Masken.
+s06_0 N      0.72s  Ein Plan.
+s07_0 N      1.16s  Zwölf Kameras.
+/usr/local/lib/python3.13/site-packages/numba/np/ufunc/dufunc.py:303: RuntimeWarning: invalid value encountered in cast
+  return super().__call__(*args, **kws)
+s07_1 KUNO   1.20s  Ausschalten fällt auf.
+s07_2 KUNO   3.32s  Wir spielen ihnen einfach die letzten vier Minuten nochmal vor.
+s08_0 N      2.84s  Vier Minuten. Dann merkt es jemand.
+/home/user/First-/.claude/skills/cinematic-video-director/scripts/generate_voice.py:61: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+/usr/local/lib/python3.13/site-packages/numba/np/ufunc/dufunc.py:303: RuntimeWarning: invalid value encountered in cast
+  return super().__call__(*args, **kws)
+s08_1 SOL    0.61s  Uhr läuft.
+s10_0 N      1.01s  Testhalle vier.
+s11_0 N      0.56s  Onyx.
+s12_0 N      1.01s  Vierzehnhundert PS.
+s12_1 N      2.24s  Null auf hundert in eins Komma neun Sekunden.
+s13_0 N      1.97s  Und es gibt genau ein einziges davon.
+Missing phoneme from id map: ̧
+/usr/local/lib/python3.13/site-packages/numba/np/ufunc/dufunc.py:303: RuntimeWarning: invalid value encountered in cast
+  return super().__call__(*args, **kws)
+s15_0 SOL    1.16s  Und wessen Gesicht?
+s16_0 N      1.92s  Im Wachraum schaut einer genauer hin.
+s16_1 N      1.59s  Auf dem Monitor regnet es.
+dʁaoːszən hat ʔeːs foːɐ t͡svaɪ̯ miːnuːtn ʔaoːfɡəhœʁt.
+Character '͡' not found in the vocabulary. Discarding it.
+s17_0 N      2.37s  Draußen hat es vor zwei Minuten aufgehört.
+s18_0 N      1.16s  Er ruft die Polizei.
+/usr/local/lib/python3.13/site-packages/numba/np/ufunc/dufunc.py:303: RuntimeWarning: invalid value encountered in cast
+  return super().__call__(*args, **kws)
+s19_0 SOL    1.71s  Wir müssen raus. Sofort!
+Missing phoneme from id map: ̧
+s23_0 SOL    0.79s  Es kennt dich?
+s24_0 MARA   1.10s  Ich hab es gebaut.
+s25_0 N      1.13s  Drei Jahre Arbeit.
+s25_1 N      1.73s  Dann hat Vantek sie rausgeworfen.
+s25_2 N      1.90s  Und ihren Namen aus den Plänen gelöscht.
+s26_0 N      1.39s  Jetzt ist die Polizei da.
+s26_1 N      1.63s  Und das Hallentor schließt sich.
+s27_0 N      1.27s  Fahrt ihr sofort los?
+s27_1 N      1.64s  Dann sieht Vantek jeden Meter.
+s27_2 N      4.05s  Oder baut Mara zuerst den Tracker aus – auch wenn das Tor dann vielleicht zu ist?
+s27_3 N      0.69s  Entscheide.
+fertig: 36 Zeilen, 55.8 s Sprache

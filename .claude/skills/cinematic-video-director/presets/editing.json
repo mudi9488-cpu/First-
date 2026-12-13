@@ -1,0 +1,12 @@
+{
+ "_doc": "Schnitt-Profil aus analysis/technical/scenes-ref-*.json + Transkript-Pausen. Referenz: Ø Shot 1,5-4,3 s, Median 1,2-3,5 s, 13-36 Schnitte/min, Pausen-Median 0 s (Sprache fast lückenlos), Stille vor der Schlusspointe.",
+ "lead": 0.12,
+ "gap": 0.14,
+ "trail": 0.22,
+ "min_shot": 0.8,
+ "target_cuts_per_min": [16, 30],
+ "target_mean_shot": [2.0, 3.6],
+ "whisper_model": "small",
+ "crossfade_frames": 0,
+ "transitions": "harte Schnitte; Akzente durch Whoosh/Impact statt Blenden (Referenz: 0 Blenden gemessen)"
+}

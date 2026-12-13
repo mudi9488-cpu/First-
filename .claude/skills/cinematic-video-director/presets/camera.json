@@ -1,0 +1,19 @@
+{
+ "_doc": "Kamera-Bibliothek (2,5D auf 1,2×-Overscan-Plates). Abgeleitet aus analysis/cinematic/motion-ref-*.json: statisch 40–86 %, Push-in 3–38 % (Zoom-Rate gemessen 1–4 %/s), Tracking 4–21 %, Handheld ≈1 %. Verwendung im plan.json: \"cam\": \"push_reveal\" oder {\"preset\": \"push_reveal\", ...Overrides}. Werte: zoom0/zoom1 (Skalierung), x/y (Bildanteil-Offset), ease (in|out|inout|linear), shake (px-Amplitude bei 1080 p), parallax (Tiefen-Verschiebung).",
+ "static_breath": {"zoom0": 1.00, "zoom1": 1.02, "ease": "linear", "use": "Dialog, Fakten – 'statisch' mit kaum sichtbarem Leben (Referenz: statische Shots driften 0,1–0,2 %/s)"},
+ "push_slow":     {"zoom0": 1.00, "zoom1": 1.08, "ease": "inout", "use": "wichtiger Satz, Bedrohung (≈2–3 %/s bei 3 s)"},
+ "push_reveal":   {"zoom0": 1.06, "zoom1": 1.16, "ease": "out", "use": "Reveal / Hook: schnell an, weich aus"},
+ "push_tension":  {"zoom0": 1.00, "zoom1": 1.12, "ease": "in", "use": "vor dem Twist: beschleunigt in die Stille"},
+ "pull_out":      {"zoom0": 1.12, "zoom1": 1.00, "ease": "out", "use": "Kontext/Einsamkeit, Ort zeigen"},
+ "truck_left":    {"zoom0": 1.04, "zoom1": 1.04, "x0": 0.03, "x1": -0.03, "ease": "linear", "use": "seitliche Fahrt am Objekt entlang (Tracking-Ersatz)"},
+ "truck_right":   {"zoom0": 1.04, "zoom1": 1.04, "x0": -0.03, "x1": 0.03, "ease": "linear", "use": "dto. Gegenrichtung (Blickrichtung beachten)"},
+ "tilt_up":       {"zoom0": 1.06, "zoom1": 1.10, "y0": 0.03, "y1": -0.02, "ease": "inout", "use": "Größe/Macht (Gebäude, Figur)"},
+ "handheld_alarm":{"zoom0": 1.00, "zoom1": 1.06, "shake": 0.6, "ease": "linear", "use": "Alarm/Eskalation – sparsam (Referenz ≈1 %)"},
+ "impact_shake":  {"zoom0": 1.02, "zoom1": 1.02, "shake": 2.0, "shake_freq": 3.0, "ease": "linear", "use": "nur auf Impact-Frames (≤0,5 s)"},
+ "rules": [
+  "Nie Zoom und schneller Schwenk gleichzeitig.",
+  "Push-in-Richtung folgt dem Blick bzw. dem Subjekt; kein Push-in auf leere Fläche.",
+  "Shake nur mit Ton-Ereignis (Sirene, Impact, Tor).",
+  "Zoom > 1,18 vermeiden: Overscan 1,2× + Unschärfe-Sichtbarkeit."
+ ]
+}

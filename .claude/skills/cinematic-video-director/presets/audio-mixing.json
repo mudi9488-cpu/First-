@@ -1,0 +1,21 @@
+{
+ "_doc": "Mix-Profil. Referenz: -17..-21 LUFS integriert (TikTok-Export), Peak -5..-9 dBFS, fast mono, Musik ~10 dB unter Sprache, Bass-lastig. Ziel hier: plattformgerecht -14 LUFS / -1 dBTP (TikTok/Reels/Shorts normalisieren ohnehin), Verhältnisse wie Referenz.",
+ "dialog": {
+  "gain_db": 0,
+  "hall_wet": 0.07
+ },
+ "music": {
+  "lufs_raw": -21,
+  "duck_db": 7,
+  "duck_threshold": 0.05
+ },
+ "sfx": {
+  "gain_db": -5
+ },
+ "master": {
+  "lufs": -14.0,
+  "true_peak_db": -1.0,
+  "limiter_db": -1.5
+ },
+ "end_pad": 0.6
+}

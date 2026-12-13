@@ -4,3 +4,21 @@ __pycache__/
 szenario-projekt.zip
 videos/*/renders/work-*/
 videos/*/renders/.*hf-transaction*
+# Drittinhalte (Referenzvideos, abgeleitete Frames/Audio) nicht ins öffentliche Repo
+video-production/references/original-videos/
+video-production/references/extracted-frames/
+video-production/references/extracted-audio/
+video-production/references/channel-profile.png
+video-production/references/contact-sheets/
+video-production/**/work/
+.env
+# Volltranskripte/Stimmsegmente der Referenzen (Drittinhalt)
+video-production/analysis/voices/
+video-production/analysis/reports/*-transkript.md
+# Regenerierbare Großdateien (Plates/Tiefen/Shots/Entwürfe) – per pipeline.py neu erzeugbar
+video-production/productions/*/scenes/plates/
+video-production/productions/*/scenes/drafts*/
+video-production/productions/*/scenes/*.log
+video-production/productions/*/edit/shots/
+video-production/productions/*/edit/picture.mp4
+video-production/productions/*/logs/
