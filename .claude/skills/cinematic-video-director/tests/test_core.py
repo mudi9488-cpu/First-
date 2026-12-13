@@ -151,3 +151,9 @@ def test_spec_overlay_stays_in_frame():
     a = np.asarray(O.spec("ONYX · PROTOTYP", "1.400 PS · 0–100 IN 1,9 S · 4 E-MOTOREN", 1.5))[..., 3]
     xs = np.where(a.max(0) > 20)[0]
     assert xs.min() >= 60 and xs.max() <= 1080 - 60
+
+
+def test_adsr_short_note():
+    import music as M
+    e = M.adsr(1000, 1.2, 0.5, 0.8, 0.3)  # Attack (1,2 s) länger als Note
+    assert len(e) == 1000 and np.isfinite(e).all() and e.max() <= 1.0

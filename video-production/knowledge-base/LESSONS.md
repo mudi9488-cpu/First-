@@ -82,3 +82,11 @@ Jede Zeile: **Befund → Ursache → Lösung → Beleg**. Neue Erkenntnisse komm
   - Regel: Spiegelnde Masken nie unter Rauigkeit 0,15. Augen müssen in Close-ups immer eine Lichtquelle oder einen Kontrast haben.
 - **Konsistenzregel umgesetzt:** Eine Figur-Änderung bedeutet ALLE Plates mit dieser Figur neu rendern (hier 11 Standbilder + Gehszene). Die alten Plates liegen in `plates/_v1/`.
   - Shots werden über die Plate-mtime automatisch invalidiert.
+
+### Mix (Runde 3)
+- **`music.adsr` stürzte ab**, wenn ein Musik-Abschnitt kürzer war als die Attack-Zeit. Behoben (Attack ≤ Notenlänge, Test ergänzt).
+- **Impacts waren zu leise:** Sie lagen 5–7 dB unter dem 80-%-RMS-Perzentil, der Referenz-Analyzer erkannte 0 statt 3–8 Impacts.
+  - Lösung: `impact_big` +7 dB mit lauterem Sub-Layer, `sub_drop` +4 dB, `hit_soft` +3 dB.
+  - Jetzt liegen die Reveal-Impacts bei −14 dB RMS (p80 = −15,2) mit Tiefbass-Anteil 0,39–0,56 und werden erkannt. Lautheit und Peak des Masters bleiben unverändert.
+  - Regel: **Reveal-Impacts müssen das p80 des Mixes überragen.** Nach jedem Mix mit `analyze_audio.py` prüfen.
+- **Spektrum nach Stimmwechsel:** Mitten 1–4 kHz 0,128 (vorher 0,042), Bass 0,37. Beides liegt im Referenzkorridor.

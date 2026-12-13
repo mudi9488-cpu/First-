@@ -54,6 +54,7 @@ def saw(f, t, phase=0.0):
 
 def adsr(n, a, d, s, r, sr=SR):
     a, d, r = int(a * sr), int(d * sr), int(r * sr)
+    a = min(a, n)  # kurze Noten/Abschnitte: Attack darf nicht länger als die Note sein
     env = np.full(n, s, np.float32)
     env[:a] = np.linspace(0, 1, a) if a else 1
     if d:
