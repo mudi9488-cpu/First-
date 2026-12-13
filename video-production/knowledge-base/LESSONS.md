@@ -74,3 +74,11 @@ Jede Zeile: **Befund → Ursache → Lösung → Beleg**. Neue Erkenntnisse komm
 - **Ein isolierter Eigenname als ganzer Satz („Onyx.“) ist unverständlich.** In einen Satz einbetten: „Sie nennen ihn Onyx.“
   - Fantasienamen (Vantek, Onyx) bleiben bei Whisper mit WER 0,2–0,33. Für Menschen sind sie lesbar, weil Untertitel und Overlay den Namen zeigen.
 - Die WER-Messung zählt Ziffern jetzt als Zahlwörter („12 Kameras“ = „Zwölf Kameras“). Vorher war der Mittelwert künstlich schlecht (0,27).
+
+### Charakter-Look (Runde 3)
+- **Die Chrom-Maske (Rauigkeit 0,06) las sich im fertigen Shot wie ein schwarzer Bildschirm.**
+  - Ursache: Ein perfekter Spiegel zeigt nur das dunkle Kapuzeninnere.
+  - Lösung v2: Rauigkeit 0,2 und leuchtende Schlitzaugen (Emission 2,5). Der A/B-Draft ist deutlich lesbarer.
+  - Regel: Spiegelnde Masken nie unter Rauigkeit 0,15. Augen müssen in Close-ups immer eine Lichtquelle oder einen Kontrast haben.
+- **Konsistenzregel umgesetzt:** Eine Figur-Änderung bedeutet ALLE Plates mit dieser Figur neu rendern (hier 11 Standbilder + Gehszene). Die alten Plates liegen in `plates/_v1/`.
+  - Shots werden über die Plate-mtime automatisch invalidiert.

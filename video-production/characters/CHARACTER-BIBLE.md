@@ -46,7 +46,7 @@ Gemeinsame Basis (alle drei):
 ## MARA – die Ingenieurin
 | | |
 |---|---|
-| Maske | **Chrom**: verspiegelt (Metall 1,0, Rauigkeit 0,06), schmale Schlitzaugen; spiegelt die Umgebung, also auch das Auto |
+| Maske | **Chrom (v2)**: gebürstetes Chrom (Metall 1,0, Rauigkeit 0,2), schmale, schwach kalt-weiß leuchtende Schlitzaugen (Emission 2,5, `#BFE0FF`); fängt Lichter als Fläche und spiegelt die Umgebung weich |
 | Persönlichkeit | schweigsam, präzise, kontrolliert, darunter tiefe Kränkung |
 | Hintergrund | Chefkonstrukteurin von ONYX bei VANTEK; drei Jahre Arbeit, dann entlassen, Name aus den Plänen gelöscht |
 | Motivation | holt sich zurück, was sie gebaut hat. Das ist kein Diebstahl, sondern eine Rückholung (Staffel-Frage) |

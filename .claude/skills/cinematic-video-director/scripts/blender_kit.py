@@ -296,7 +296,10 @@ MASKS = {
     "origami": {"color": (0.92, 0.91, 0.88), "rough": 0.45, "facet": True, "eyes": "triangle", "eye_emit": 0.0},
     "signal": {"color": (0.95, 0.28, 0.03), "rough": 0.9, "facet": False, "eyes": "led", "eye_emit": 18.0,
                "eye_color": (0.1, 0.95, 1.0), "knit": True},
-    "chrome": {"color": (0.9, 0.9, 0.92), "rough": 0.06, "metal": 1.0, "facet": False, "eyes": "slit", "eye_emit": 0.0},
+    # v2: rough 0.06 spiegelte nur das schwarze Kapuzeninnere ("schwarzer Bildschirm") -> gebürstetes Chrom fängt
+    # Lichter als Fläche + schwach leuchtende Schlitzaugen
+    "chrome": {"color": (0.9, 0.9, 0.92), "rough": 0.2, "metal": 1.0, "facet": False, "eyes": "slit", "eye_emit": 2.5,
+               "eye_color": (0.75, 0.88, 1.0)},
 }
 
 
@@ -408,7 +411,10 @@ def _mask(name, kind, M, neck):
         else:
             bpy.ops.mesh.primitive_cube_add(size=1, location=(ex, fy + 0.01, ez))
             o = bpy.context.object; o.scale = (0.05, 0.012, 0.007)
-            assign(o, mat("eye_black", (0.003, 0.003, 0.003), 0.6))
+            if M.get("eye_emit", 0) > 0:
+                assign(o, mat("eye_slit", M.get("eye_color", (1, 1, 1)), 0.3, emit=M["eye_emit"]))
+            else:
+                assign(o, mat("eye_black", (0.003, 0.003, 0.003), 0.6))
         eyes.append(o)
     if kind == "signal":     # schwarzes Visier-Band hinter den LED-Augen
         bpy.ops.mesh.primitive_cylinder_add(radius=0.116, depth=0.045, location=(hx, hy - 0.048, ez), vertices=48)
