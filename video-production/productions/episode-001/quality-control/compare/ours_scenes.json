@@ -1,192 +1,192 @@
 {
  "tech": {
   "file": "exports/prototyp_teil1_nosubs.mp4",
-  "duration": 86.9,
-  "size_bytes": 698155069,
-  "bitrate_total": 64272043,
+  "duration": 87.6,
+  "size_bytes": 704343860,
+  "bitrate_total": 64323640,
   "width": 1080,
   "height": 1920,
   "fps": 30.0,
-  "frames": 2607,
+  "frames": 2628,
   "vcodec": "h264",
   "profile": "High",
   "pix_fmt": "yuv420p",
   "color_space": "bt709",
   "color_transfer": "bt709",
-  "vbitrate": 63962596,
+  "vbitrate": 64023280,
   "acodec": "aac",
   "sample_rate": 48000,
   "channels": 2,
-  "abitrate": 300858
+  "abitrate": 291723
  },
  "stats": {
   "n_shots": 26,
-  "mean": 3.342,
-  "median": 2.317,
+  "mean": 3.369,
+  "median": 2.35,
   "min": 0.8,
-  "max": 16.467,
-  "stdev": 3.033,
-  "cuts_per_min": 17.3,
+  "max": 15.133,
+  "stdev": 2.825,
+  "cuts_per_min": 17.1,
   "share_under_1s": 0.038,
-  "share_1_to_3s": 0.615,
-  "share_over_3s": 0.346
+  "share_1_to_3s": 0.654,
+  "share_over_3s": 0.308
  },
  "shots": [
   {
    "i": 0,
    "start": 0.0,
-   "end": 3.367,
-   "dur": 3.367
+   "end": 2.8,
+   "dur": 2.8
   },
   {
    "i": 1,
-   "start": 3.367,
-   "end": 7.967,
-   "dur": 4.6
+   "start": 2.8,
+   "end": 7.233,
+   "dur": 4.433
   },
   {
    "i": 2,
-   "start": 7.967,
-   "end": 10.633,
-   "dur": 2.667
+   "start": 7.233,
+   "end": 10.067,
+   "dur": 2.833
   },
   {
    "i": 3,
-   "start": 10.633,
-   "end": 12.1,
-   "dur": 1.467
+   "start": 10.067,
+   "end": 11.6,
+   "dur": 1.533
   },
   {
    "i": 4,
-   "start": 12.1,
-   "end": 12.9,
+   "start": 11.6,
+   "end": 12.4,
    "dur": 0.8
   },
   {
    "i": 5,
-   "start": 12.9,
-   "end": 14.067,
-   "dur": 1.167
+   "start": 12.4,
+   "end": 13.533,
+   "dur": 1.133
   },
   {
    "i": 6,
-   "start": 14.067,
-   "end": 21.133,
-   "dur": 7.067
+   "start": 13.533,
+   "end": 20.2,
+   "dur": 6.667
   },
   {
    "i": 7,
-   "start": 21.133,
-   "end": 25.267,
-   "dur": 4.133
+   "start": 20.2,
+   "end": 24.767,
+   "dur": 4.567
   },
   {
    "i": 8,
-   "start": 25.267,
-   "end": 26.867,
+   "start": 24.767,
+   "end": 26.367,
    "dur": 1.6
   },
   {
    "i": 9,
-   "start": 26.867,
-   "end": 28.433,
+   "start": 26.367,
+   "end": 27.933,
    "dur": 1.567
   },
   {
    "i": 10,
-   "start": 28.433,
-   "end": 30.633,
-   "dur": 2.2
+   "start": 27.933,
+   "end": 30.167,
+   "dur": 2.233
   },
   {
    "i": 11,
-   "start": 30.633,
-   "end": 32.8,
-   "dur": 2.167
+   "start": 30.167,
+   "end": 32.7,
+   "dur": 2.533
   },
   {
    "i": 12,
-   "start": 32.8,
-   "end": 35.133,
-   "dur": 2.333
+   "start": 32.7,
+   "end": 35.0,
+   "dur": 2.3
   },
   {
    "i": 13,
-   "start": 35.133,
-   "end": 39.8,
-   "dur": 4.667
+   "start": 35.0,
+   "end": 40.833,
+   "dur": 5.833
   },
   {
    "i": 14,
-   "start": 39.8,
-   "end": 41.4,
-   "dur": 1.6
+   "start": 40.833,
+   "end": 42.9,
+   "dur": 2.067
   },
   {
    "i": 15,
-   "start": 41.4,
-   "end": 46.767,
-   "dur": 5.367
+   "start": 42.9,
+   "end": 48.533,
+   "dur": 5.633
   },
   {
    "i": 16,
-   "start": 46.767,
-   "end": 50.3,
-   "dur": 3.533
+   "start": 48.533,
+   "end": 51.867,
+   "dur": 3.333
   },
   {
    "i": 17,
-   "start": 50.3,
-   "end": 52.333,
-   "dur": 2.033
+   "start": 51.867,
+   "end": 53.6,
+   "dur": 1.733
   },
   {
    "i": 18,
-   "start": 52.333,
-   "end": 54.433,
-   "dur": 2.1
+   "start": 53.6,
+   "end": 55.733,
+   "dur": 2.133
   },
   {
    "i": 19,
-   "start": 54.433,
-   "end": 56.733,
+   "start": 55.733,
+   "end": 58.033,
    "dur": 2.3
   },
   {
    "i": 20,
-   "start": 56.733,
-   "end": 58.433,
+   "start": 58.033,
+   "end": 59.733,
    "dur": 1.7
   },
   {
    "i": 21,
-   "start": 58.433,
-   "end": 61.033,
+   "start": 59.733,
+   "end": 62.333,
    "dur": 2.6
   },
   {
    "i": 22,
-   "start": 61.033,
-   "end": 62.5,
-   "dur": 1.467
+   "start": 62.333,
+   "end": 64.267,
+   "dur": 1.933
   },
   {
    "i": 23,
-   "start": 62.5,
-   "end": 64.9,
+   "start": 64.267,
+   "end": 66.667,
    "dur": 2.4
   },
   {
    "i": 24,
-   "start": 64.9,
-   "end": 70.433,
-   "dur": 5.533
+   "start": 66.667,
+   "end": 72.467,
+   "dur": 5.8
   },
   {
    "i": 25,
-   "start": 70.433,
-   "end": 86.9,
-   "dur": 16.467
+   "start": 72.467,
+   "end": 87.6,
+   "dur": 15.133
   }
  ]
 }

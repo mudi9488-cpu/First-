@@ -1,45 +1,45 @@
 {
- "lufs": -14.09,
- "true_peak_db": -1.35,
- "dialog_lufs": -14.04,
- "music_lufs": -25.5,
- "sfx_lufs": -20.97,
- "ambience_lufs": -34.63,
+ "lufs": -14.05,
+ "true_peak_db": -1.18,
+ "dialog_lufs": -14.01,
+ "music_lufs": -25.79,
+ "sfx_lufs": -21.14,
+ "ambience_lufs": -35.09,
  "music_cues": [
   [
    0.0,
    "intro"
   ],
   [
-   21.134,
+   20.2,
    "pulse"
   ],
   [
-   28.434,
+   27.933,
    "main"
   ],
   [
-   41.367,
+   42.9,
    "drop"
   ],
   [
-   50.267,
+   51.866,
    "main"
   ],
   [
-   54.4,
+   55.733,
    "silence"
   ],
   [
-   58.4,
+   59.733,
    "swell"
   ],
   [
-   74.7,
+   76.566,
    "outro"
   ],
   [
-   84.702,
+   85.436,
    "outro_hit"
   ]
  ],
@@ -56,114 +56,114 @@
   },
   {
    "id": "rain",
-   "t": 3.367,
-   "start": 3.367
+   "t": 2.8,
+   "start": 2.8
   },
   {
    "id": "steps_wet",
-   "t": 7.967,
-   "start": 7.967
+   "t": 7.233,
+   "start": 7.233
   },
   {
    "id": "whoosh",
-   "t": 10.533,
-   "start": 10.304
+   "t": 9.967,
+   "start": 9.738
   },
   {
    "id": "whoosh",
-   "t": 12.0,
-   "start": 11.771
+   "t": 11.5,
+   "start": 11.271
   },
   {
    "id": "whoosh",
-   "t": 12.8,
-   "start": 12.571
+   "t": 12.3,
+   "start": 12.071
   },
   {
    "id": "hit_soft",
-   "t": 13.0,
-   "start": 12.969
+   "t": 12.5,
+   "start": 12.469
   },
   {
    "id": "ui_beep",
-   "t": 14.267,
-   "start": 14.256
+   "t": 13.733,
+   "start": 13.722
   },
   {
    "id": "ui_glitch",
-   "t": 17.973,
-   "start": 17.955
+   "t": 17.374,
+   "start": 17.356
   },
   {
    "id": "door_metal",
-   "t": 21.434,
-   "start": 21.356
+   "t": 20.5,
+   "start": 20.422
   },
   {
    "id": "tick",
-   "t": 21.134,
-   "start": 21.134
+   "t": 20.2,
+   "start": 20.2
   },
   {
    "id": "laser_hum",
-   "t": 25.267,
-   "start": 25.267
+   "t": 24.767,
+   "start": 24.767
   },
   {
    "id": "riser",
-   "t": 28.434,
-   "start": 26.44
+   "t": 27.933,
+   "start": 25.939
   },
   {
    "id": "cloth_whoosh",
-   "t": 28.284,
-   "start": 27.832
+   "t": 27.783,
+   "start": 27.331
   },
   {
    "id": "impact_big",
-   "t": 28.434,
-   "start": 28.404
+   "t": 27.933,
+   "start": 27.903
   },
   {
    "id": "drip",
-   "t": 46.734,
-   "start": 46.734
+   "t": 48.533,
+   "start": 48.533
   },
   {
    "id": "radio_squelch",
-   "t": 50.267,
-   "start": 50.267
+   "t": 51.866,
+   "start": 51.866
   },
   {
    "id": "steps_hall",
-   "t": 54.6,
-   "start": 54.6
+   "t": 55.933,
+   "start": 55.933
   },
   {
    "id": "scan",
-   "t": 56.7,
-   "start": 56.7
+   "t": 58.033,
+   "start": 58.033
   },
   {
    "id": "chime",
-   "t": 58.85,
-   "start": 58.85
+   "t": 60.183,
+   "start": 60.183
   },
   {
    "id": "impact_big",
-   "t": 58.85,
-   "start": 58.82
+   "t": 60.183,
+   "start": 60.153
   },
   {
    "id": "sirens",
-   "t": 70.4,
-   "start": 70.4
+   "t": 72.466,
+   "start": 72.466
   },
   {
    "id": "gate_motor",
-   "t": 71.4,
-   "start": 71.4
+   "t": 73.466,
+   "start": 73.466
   }
  ],
- "duration": 87.47
+ "duration": 88.2
 }
