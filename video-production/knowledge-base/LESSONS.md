@@ -62,3 +62,15 @@ Jede Zeile: **Befund → Ursache → Lösung → Beleg**. Neue Erkenntnisse komm
 - Serienkonstanten sind 1024p, 30 fps, Weiß p99 ≈ 226, LUFS ≈ −19, Sprachanteil ≈ 54 % und WPM ≈ 149.
 - Pro Story variabel sind Helligkeit, Farbtemperatur, Anteil Push-in/Tracking und Anteil sehr kurzer Shots.
 - **Lautheit:** Die Referenzen liegen bei −19 LUFS (Plattform-Transcode). Wir mastern bewusst auf −14 LUFS / −1 dBTP (Plattformstandard). Die Plattform normalisiert ohnehin, so bleibt mehr Dynamik-Headroom kontrollierbar.
+
+### Verständlichkeit (Whisper-Gegenprobe, Runde 3)
+- **Masken-Figuren mit 2–3 Wörtern scheitern ohne Kontext.**
+  - „Ausschalten fällt auf.“ wurde zu „Aufschalten, Fick auf!“ (WER 0,67). „Abschalten fällt sofort auf.“ hat WER 0.
+  - „Uhr läuft.“ wurde zu „odoise“. „Die Uhr läuft.“ hat WER 0.
+  - „Es kennt dich?“ wurde zu „Es klingt wie“. „Der Wagen kennt dich?“ hat WER 0.
+  - Regel: Artikel bzw. Subjekt immer mitsprechen, mindestens 4 Wörter.
+- **Piper pavoque verschluckt Satzanfänge mit „Morgen“ und Komposita wie „Testhalle“.**
+  - „Morgen früh …“ und „Halle vier.“ haben WER 0.
+- **Ein isolierter Eigenname als ganzer Satz („Onyx.“) ist unverständlich.** In einen Satz einbetten: „Sie nennen ihn Onyx.“
+  - Fantasienamen (Vantek, Onyx) bleiben bei Whisper mit WER 0,2–0,33. Für Menschen sind sie lesbar, weil Untertitel und Overlay den Namen zeigen.
+- Die WER-Messung zählt Ziffern jetzt als Zahlwörter („12 Kameras“ = „Zwölf Kameras“). Vorher war der Mittelwert künstlich schlecht (0,27).

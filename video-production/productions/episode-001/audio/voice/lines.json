@@ -24,10 +24,10 @@
   "dur": 1.382
  },
  "s02_0": {
-  "hash": "e80876b6ae24",
+  "hash": "a5e4f967520b",
   "who": "N",
-  "text": "Morgen sieht es die Welt.",
-  "dur": 1.728
+  "text": "Morgen früh sieht es die Welt.",
+  "dur": 2.032
  },
  "s02_1": {
   "hash": "b89f80e260b6",
@@ -60,10 +60,10 @@
   "dur": 1.76
  },
  "s07_1": {
-  "hash": "45e429b0fe10",
+  "hash": "17997214a5be",
   "who": "KUNO",
-  "text": "Ausschalten fällt auf.",
-  "dur": 1.259
+  "text": "Abschalten fällt sofort auf.",
+  "dur": 1.746
  },
  "s07_2": {
   "hash": "c59631e4e1b6",
@@ -78,22 +78,22 @@
   "dur": 2.752
  },
  "s08_1": {
-  "hash": "4d109abca894",
+  "hash": "fc0cf91796d3",
   "who": "SOL",
-  "text": "Uhr läuft.",
-  "dur": 0.611
+  "text": "Die Uhr läuft.",
+  "dur": 0.894
  },
  "s10_0": {
-  "hash": "2cbc7e4a3aac",
+  "hash": "3f3f520a12d8",
   "who": "N",
-  "text": "Testhalle vier.",
-  "dur": 1.2
+  "text": "Halle vier.",
+  "dur": 0.96
  },
  "s11_0": {
-  "hash": "a28ebeb06bc3",
+  "hash": "e3f7fc1c7282",
   "who": "N",
-  "text": "Onyx.",
-  "dur": 0.816
+  "text": "Sie nennen ihn Onyx.",
+  "dur": 1.712
  },
  "s12_0": {
   "hash": "b76646760dd7",
@@ -144,10 +144,10 @@
   "dur": 1.773
  },
  "s23_0": {
-  "hash": "6676e5fc72c3",
+  "hash": "7cec9b185fb1",
   "who": "SOL",
-  "text": "Es kennt dich?",
-  "dur": 0.839
+  "text": "Der Wagen kennt dich?",
+  "dur": 1.14
  },
  "s24_0": {
   "hash": "35891c09676a",

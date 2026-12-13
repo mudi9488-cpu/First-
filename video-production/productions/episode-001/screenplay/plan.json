@@ -104,7 +104,7 @@
    "lines": [
     {
      "who": "N",
-     "text": "Morgen sieht es die Welt."
+     "text": "Morgen früh sieht es die Welt."
     },
     {
      "who": "N",
@@ -230,7 +230,7 @@
     },
     {
      "who": "KUNO",
-     "text": "Ausschalten fällt auf."
+     "text": "Abschalten fällt sofort auf."
     },
     {
      "who": "KUNO",
@@ -271,7 +271,7 @@
     },
     {
      "who": "SOL",
-     "text": "Uhr läuft."
+     "text": "Die Uhr läuft."
     }
    ],
    "sfx": [
@@ -319,7 +319,7 @@
    "lines": [
     {
      "who": "N",
-     "text": "Testhalle vier."
+     "text": "Halle vier."
     }
    ],
    "sfx": [
@@ -343,7 +343,7 @@
    "lines": [
     {
      "who": "N",
-     "text": "Onyx."
+     "text": "Sie nennen ihn Onyx."
     }
    ],
    "min_dur": 2.2,
@@ -627,7 +627,7 @@
    "lines": [
     {
      "who": "SOL",
-     "text": "Es kennt dich?"
+     "text": "Der Wagen kennt dich?"
     }
    ],
    "beat": "Reaktion: Unglaube"
