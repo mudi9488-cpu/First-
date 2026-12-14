@@ -38,3 +38,6 @@ video-production/assets/music/*.mp3
 video-production/assets/music/*.wav
 video-production/productions/*/audio/mix/*.wav
 video-production/productions/*/audio/mix/music_stems/
+video-production/branding/**/aura_raw*
+video-production/branding/**/render.log
+video-production/branding/**/profilbild_aura.png
