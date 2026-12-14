@@ -111,3 +111,15 @@ Alles projektlokal bzw. im Python-Userspace des Containers. Kein Fremdcode lief 
 - Ohne GPU nicht sinnvoll: Real-ESRGAN, RIFE.
 - Remotion: Das Overlay- und Schnittsystem wurde in Python (PIL + ffmpeg/libass) gebaut. So gibt es eine Sprache, keinen Headless-Chrome, und Remotion-Lizenzfragen entfallen.
 - Fremde Claude-Skills (claude-animated-shorts, ffmpeg-skill u. a.) nur als Ideenquelle gelesen. Ihr Code wurde **nicht** ausgeführt.
+
+## Nachtrag: HyperFrames (installiert 2026-12-14)
+| Feld | Wert |
+|---|---|
+| Repo | https://github.com/heygen-com/hyperframes, Commit `fb5002c8319a74858971c3a4f3c1989df4294f74` |
+| Version | Plugin 0.10.43. Die CLI lädt `hyperframes@0.10.43` per npx von npm. |
+| Lizenz | Apache-2.0 |
+| Installation | `claude plugin marketplace add heygen-com/hyperframes` + `claude plugin install hyperframes@hyperframes --scope project`, eingetragen in `.claude/settings.json` |
+| Sicherheitsprüfung | Keine Hooks und keine MCP-Server im Plugin. Die CLI ruft nur `npx` mit fester Version auf und verweigert unsichere npm-Cache-Rechte. Telemetrie-Beacon (`hyperframes events`) nicht gesendet, er ist optional und bräuchte die Zustimmung des Nutzers. |
+| Test | `doctor` besteht die Pflichtprüfungen (Chrome, FFmpeg, Fonts). Test-Endkarte 1080×1920, 4 s: `check` ohne Fehler, `render` in 10 s. |
+| Zweck | Animierte Grafiken: A/B-Endkarte, Cover und Einblendungen ab Episode 002. Der `check` prüft auch die Safe-Zones für TikTok, Reels und Shorts. |
+| Stolperstein | Das Template lädt GSAP von `cdn.jsdelivr.net`, das im Container nicht erreichbar ist. Deshalb GSAP per `npm pack gsap@3.15.0` lokal nach `assets/` kopieren und relativ einbinden. |

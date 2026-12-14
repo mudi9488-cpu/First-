@@ -124,3 +124,8 @@ Jede Zeile: **Befund → Ursache → Lösung → Beleg**. Neue Erkenntnisse komm
 - Der Übergang hat 0,25 s Überblendung (gegen Klicks), am Ende kommt ein Fade-out von 1,5 s. Ist die Playlist zu kurz, wiederholt sich die letzte Datei.
 - Die dramaturgische Stille vor dem Twist bleibt im Standard erhalten. Abschalten mit `plan.json → "music_silence_cue": false`.
 - Spotify kommt als Musikquelle nicht in Frage: Die Dateien sind DRM-geschützt, und das Abo deckt keine Nutzung im Video. Lizenzierte Plattform-Sounds fügt man in der TikTok-App hinzu.
+
+## Runde 8 – HyperFrames
+- GSAP nie vom CDN laden, sondern lokal in `assets/gsap.min.js` (npm pack). Das CDN ist im Container gesperrt.
+- `hyperframes check` meldet die Safe-Zones für TikTok, Reels und Shorts strenger als unsere Style Bible. Für die Endkarte liegen die Optionen deshalb bei y ≈ 1110 statt 1380, unterhalb von etwa 1500 px steht nichts Lesbares.
+- Ein Render mit 4 s bei 1080×1920 dauert etwa 10 s, damit ist es deutlich schneller als PIL-Overlays mit Animation.
