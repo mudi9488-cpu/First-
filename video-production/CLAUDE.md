@@ -47,5 +47,6 @@ Der aktuelle Stand steht in `productions/*/quality-control/qa_report.md` und im 
 - ⏳ Episode 001: Plates, Bild, Mix, Export, QA (siehe `productions/episode-001/`)
 
 ## Offen
+- **Ab Episode 002:** Kanal-Branding in jede Folge einbauen: Marken-Endkarte, einheitliches Cover und Upload-Paket mit Beschreibung, Hashtags und angepinntem Kommentar. Das Markenwort ist bewusst nicht im öffentlichen Repo, es steht im Claude-Code-Memory (Notiz „branding-ab-folge2“).
 - Episode 001 fertig rendern und QA/Vergleich iterieren (Ziel 95 Punkte, ehrlich bewertet).
 - Optional mit Freigabe: ElevenLabs-Stimmen (der Connector muss neu verbunden werden), Bild→Video-KI auf unseren Plates.
