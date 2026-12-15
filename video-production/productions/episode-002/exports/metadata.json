@@ -9,8 +9,8 @@
   "prototyp_teil2_master.mp4": {
    "file": "exports/prototyp_teil2_master.mp4",
    "duration": 81.9,
-   "size_bytes": 667250399,
-   "bitrate_total": 65177084,
+   "size_bytes": 675023419,
+   "bitrate_total": 65936353,
    "width": 1080,
    "height": 1920,
    "fps": 30.0,
@@ -20,17 +20,17 @@
    "pix_fmt": "yuv420p",
    "color_space": "bt709",
    "color_transfer": "bt709",
-   "vbitrate": 64874644,
+   "vbitrate": 65633269,
    "acodec": "aac",
    "sample_rate": 48000,
    "channels": 2,
-   "abitrate": 293660
+   "abitrate": 294303
   },
   "prototyp_teil2_social.mp4": {
    "file": "exports/prototyp_teil2_social.mp4",
    "duration": 81.9,
-   "size_bytes": 105395617,
-   "bitrate_total": 10295054,
+   "size_bytes": 105241171,
+   "bitrate_total": 10279967,
    "width": 1080,
    "height": 1920,
    "fps": 30.0,
@@ -40,17 +40,17 @@
    "pix_fmt": "yuv420p",
    "color_space": "bt709",
    "color_transfer": "bt709",
-   "vbitrate": 10090922,
+   "vbitrate": 10076428,
    "acodec": "aac",
    "sample_rate": 48000,
    "channels": 2,
-   "abitrate": 195376
+   "abitrate": 194783
   },
   "prototyp_teil2_nosubs.mp4": {
    "file": "exports/prototyp_teil2_nosubs.mp4",
    "duration": 81.9,
-   "size_bytes": 677057335,
-   "bitrate_total": 66135026,
+   "size_bytes": 683752686,
+   "bitrate_total": 66789029,
    "width": 1080,
    "height": 1920,
    "fps": 30.0,
@@ -60,20 +60,20 @@
    "pix_fmt": "yuv420p",
    "color_space": "bt709",
    "color_transfer": "bt709",
-   "vbitrate": 65833269,
+   "vbitrate": 66486681,
    "acodec": "aac",
    "sample_rate": 48000,
    "channels": 2,
-   "abitrate": 293660
+   "abitrate": 294303
   }
  },
  "mix": {
   "lufs": -14.04,
-  "true_peak_db": -1.31,
-  "dialog_lufs": -13.76,
-  "music_lufs": -24.04,
-  "sfx_lufs": -20.39,
-  "ambience_lufs": -40.37,
+  "true_peak_db": -1.18,
+  "dialog_lufs": -13.57,
+  "music_lufs": -23.85,
+  "sfx_lufs": -22.1,
+  "ambience_lufs": -40.18,
   "music_cues": [
    [
     0.0,
@@ -110,9 +110,9 @@
   ],
   "sfx": [
    {
-    "id": "engine_rev",
+    "id": "exhaust_launch",
     "t": 0.0,
-    "start": -0.021
+    "start": 0.0
    },
    {
     "id": "sirens",
@@ -130,6 +130,11 @@
     "start": 4.233
    },
    {
+    "id": "exhaust_far",
+    "t": 7.567,
+    "start": 7.567
+   },
+   {
     "id": "scrape",
     "t": 12.8,
     "start": 12.8
@@ -140,9 +145,9 @@
     "start": 12.92
    },
    {
-    "id": "engine_pass",
+    "id": "exhaust_chase",
     "t": 15.6,
-    "start": 14.61
+    "start": 15.6
    },
    {
     "id": "rain",
@@ -155,6 +160,11 @@
     "start": 20.438
    },
    {
+    "id": "exhaust_cruise",
+    "t": 20.667,
+    "start": 20.667
+   },
+   {
     "id": "ui_beep",
     "t": 23.167,
     "start": 23.156
@@ -165,14 +175,24 @@
     "start": 28.967
    },
    {
+    "id": "exhaust_far",
+    "t": 28.967,
+    "start": 28.967
+   },
+   {
     "id": "whoosh",
     "t": 30.933,
     "start": 30.704
    },
    {
-    "id": "engine_pass",
+    "id": "exhaust_far",
+    "t": 32.633,
+    "start": 32.633
+   },
+   {
+    "id": "exhaust_cruise",
     "t": 37.9,
-    "start": 36.91
+    "start": 37.9
    },
    {
     "id": "chime",
@@ -190,12 +210,17 @@
     "start": 44.97
    },
    {
-    "id": "brake",
-    "t": 53.133,
-    "start": 53.133
+    "id": "exhaust_brake",
+    "t": 52.933,
+    "start": 52.933
    },
    {
     "id": "rain",
+    "t": 55.633,
+    "start": 55.633
+   },
+   {
+    "id": "exhaust_idle",
     "t": 55.633,
     "start": 55.633
    },
