@@ -372,3 +372,78 @@ def plate_radio(t, lines=("FUNK  ·  WERKSSCHUTZ", "»Halle 4. Bitte kommen.«",
     d.text((W / 2, 1160), lines[1], font=font("subtitle", 54), fill=rgba("#E8E8E8"), anchor="mm")
     d.text((W / 2, 1260), lines[2], font=font("hud", 46), fill=rgba(c["red"]), anchor="mm")
     return im
+
+
+def plate_map(t, dur=3.0):
+    """Tracking-Karte (VANTEK-Leitstand): Straßenraster, roter Punkt fährt die Route ab, Fadenkreuz folgt."""
+    import random
+    c = CFG["hud"]
+    im = Image.new("RGBA", (W, H), (4, 7, 12, 255))
+    d = ImageDraw.Draw(im)
+    rnd = random.Random(12)
+    for k in range(-2, 16):                     # Straßenraster leicht gedreht
+        y = 300 + k * 110 + rnd.randint(-20, 20)
+        d.line((0, y, W, y - 180), fill=(40, 90, 110, 255), width=rnd.choice((2, 2, 4)))
+    for k in range(-2, 12):
+        x = 60 + k * 120 + rnd.randint(-20, 20)
+        d.line((x, 200, x + 160, H - 200), fill=(40, 90, 110, 255), width=rnd.choice((2, 2, 5)))
+    d.line((0, 1040, W, 860), fill=(70, 150, 170, 255), width=9)      # Hauptstraße
+    u = min(1.0, t / max(0.5, dur))
+    x = 120 + u * 820
+    y = 1040 - (x / W) * 180
+    for k in range(1, 12):                                              # Spur
+        xx = x - k * 22
+        d.ellipse((xx - 5, 1040 - (xx / W) * 180 - 5, xx + 5, 1040 - (xx / W) * 180 + 5), fill=(255, 60, 50, max(0, 200 - k * 17)))
+    r = 16 + 8 * abs(math.sin(t * 6))
+    d.ellipse((x - r * 2.4, y - r * 2.4, x + r * 2.4, y + r * 2.4), outline=rgba(c["red"], 0.6), width=3)
+    d.ellipse((x - r, y - r, x + r, y + r), fill=rgba(c["red"]))
+    for a in (0, 1, 2, 3):                                              # Fadenkreuz
+        dx, dy = [(1, 0), (-1, 0), (0, 1), (0, -1)][a]
+        d.line((x + dx * 70, y + dy * 70, x + dx * 120, y + dy * 120), fill=rgba(c["red"]), width=4)
+    spaced(d, (W / 2, 250), "VANTEK  ·  ORTUNG", font("hud", 64), rgba("#F21F1A"), 8)
+    spaced(d, (W / 2, 330), "ONYX  ·  SIGNAL AKTIV", font("mono", 38), rgba(c["red"]), 4)
+    d.text((80, H - 330), "SEKTOR 7  ·  RING NORD  ·  %02d:%02d" % (2, 41 + int(t) % 10), font=font("mono", 34), fill=rgba("#9FB8C8"))
+    d.text((80, H - 280), "%3d KM/H" % (176 + int(6 * math.sin(t * 3))), font=font("mono", 34), fill=rgba("#9FB8C8"))
+    return im
+
+
+def plate_car_screen(t, stage=1):
+    """Fahrzeug-Display. stage 1: Fernzugriff angefordert (amber). stage 2: Steuerung übernommen (rot, Glitch)."""
+    import random
+    c = CFG["hud"]
+    im = Image.new("RGBA", (W, H), (2, 3, 5, 255))
+    d = ImageDraw.Draw(im)
+    box = (70, 520, W - 70, 1400)
+    d.rounded_rectangle(box, 38, fill=(8, 12, 18, 255), outline=(60, 70, 80, 255), width=3)
+    spaced(d, (W / 2, 610), "ONYX", font("hud", 52), rgba("#5FE3FF" if stage == 1 else c["red"]), 14)
+    if stage == 1:
+        blink = int(t * 2.5) % 2 == 0
+        spaced(d, (W / 2, 820), "NACHRICHT VON", font("mono", 40), rgba("#9FB8C8"), 4)
+        spaced(d, (W / 2, 900), "VANTEK", font("hud", 110), rgba("#F21F1A"), 10)
+        spaced(d, (W / 2, 1060), "FERNZUGRIFF ANGEFORDERT", font("hud", 50), rgba(c["amber"], 1.0 if blink else 0.45), 4)
+        p = min(1.0, t / 2.2)
+        d.rounded_rectangle((180, 1180, 180 + int(720 * p), 1210), 12, fill=rgba(c["amber"]))
+        d.rounded_rectangle((180, 1180, 900, 1210), 12, outline=rgba(c["amber"], 0.5), width=2)
+    else:
+        rnd = random.Random(int(t * 24))
+        spaced(d, (W / 2, 820), "STEUERUNG", font("hud", 66), rgba("#E8E8E8"), 8)
+        spaced(d, (W / 2, 930), "VANTEK", font("hud", 130), rgba(c["red"]), 12)
+        for k, lab in enumerate(("LENKUNG", "BREMSE", "ANTRIEB")):
+            on = t > 0.35 + k * 0.3
+            y = 1090 + k * 80
+            d.text((260, y), lab, font=font("mono", 44), fill=rgba("#9FB8C8"), anchor="lm")
+            d.text((820, y), "EXTERN" if on else "...", font=font("mono", 44), fill=rgba(c["red"] if on else "#9FB8C8"), anchor="rm")
+        if rnd.random() < 0.35:                                         # Glitch-Streifen
+            for _ in range(3):
+                y = rnd.randint(540, 1380)
+                d.rectangle((70, y, W - 70, y + rnd.randint(4, 18)), fill=(255, 40, 40, rnd.randint(60, 160)))
+    return im
+
+
+def brand_header(text, t):
+    """Markenzeile über der A/B-Wahl (Endkarte). Text kommt aus der lokalen, nicht versionierten Branding-Datei."""
+    im = canvas()
+    d = ImageDraw.Draw(im)
+    spaced(d, (W / 2, 440), text, font("hud", 72), rgba("#B48CFF"), 12)
+    spaced(d, (W / 2, 520), "A ODER B?", font("label", 40), rgba(CFG["choice"]["gold"]), 10)
+    return with_alpha(shadowed(im, 14, 0.8), fade(t, 0.35))

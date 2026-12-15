@@ -154,6 +154,17 @@ def write_wav(path, x):
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(a.tobytes())
 
 
+def atempo(x, factor):
+    import subprocess, tempfile
+    with tempfile.TemporaryDirectory() as td:
+        a, b = Path(td) / "a.wav", Path(td) / "b.wav"
+        write_wav(a, x)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(a), "-af", f"atempo={factor}", "-ar", str(SR), str(b)], check=True)
+        import soundfile as sf
+        y, _ = sf.read(str(b), dtype="float32")
+    return y if y.ndim == 1 else y.mean(1)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("plan"); ap.add_argument("out")
@@ -189,6 +200,8 @@ def main():
             else:
                 sys.exit(f"unbekannte Engine {c['engine']}")
             x = trim(resample(x, sr))
+            if c.get("tempo", 1.0) != 1.0:   # Sprechtempo ohne Tonhöhenänderung (ffmpeg atempo, WSOLA)
+                x = atempo(x, c["tempo"])
             x = fx_chain(x, c.get("fx", "none"), c.get("pitch", 0))
             x = loudnorm(x, -19 if ln["who"] == "N" else -20)
             write_wav(f, x)

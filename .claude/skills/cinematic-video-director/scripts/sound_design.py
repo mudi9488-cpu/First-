@@ -7,7 +7,8 @@ Jede SFX-ID aus plan.json wird über presets/sfx-library.json aufgelöst:
 Mehrere Schichten: {"layers": [ {...}, {...} ]}.
 
 Prozedurale Generatoren (48 kHz, mono float32):
-  room_tone, rain, steps(wet|hall), laser_hum, siren_de (Martinshorn a1/d2), gate_motor, heartbeat, tick
+  room_tone, rain, steps(wet|hall), laser_hum, siren_de (Martinshorn a1/d2), gate_motor, heartbeat, tick,
+  ev_motor, ev_pass (Doppler), metal_scrape, tire_brake  (Episode 2)
 CLI: python3 sound_design.py preview <id> out.wav   – rendert eine ID zum Anhören/Prüfen
 """
 import json
@@ -171,8 +172,63 @@ def heartbeat(dur=4.0, bpm=72):
     return _norm(out)
 
 
+def ev_motor(dur=2.5, f0=180, f1=900, seed=7, curve=0.6):
+    """E-Motor-Hochlauf (Hypercar): zwei inharmonische Sinus-Sweeps + Inverter-Pfeifen + Reifenrauschen."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    u = (t / dur) ** curve
+    f = f0 + (f1 - f0) * u
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.sin(ph) * 0.6 + np.sin(ph * 2.37) * 0.25 + np.sin(ph * 4.1) * 0.08
+    x += _bp(rng.standard_normal(n), 300, 2500) * (0.15 + 0.35 * u)
+    sub = np.sin(2 * np.pi * np.cumsum(38 + 30 * u) / SR) * 0.5 * np.exp(-t * 1.5)
+    return _fade(_norm(x * (0.4 + 0.6 * u) + sub), 0.03, 0.25)
+
+
+def ev_pass(dur=2.2, seed=8):
+    """Vorbeifahrt mit Doppler: Tonhöhe fällt, Lautstärke-Peak in der Mitte, Gischt vom nassen Asphalt."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    c = dur * 0.45
+    f = 620 * (1 + 0.25 * np.tanh(-(t - c) * 5))
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    env = 1 / (1 + ((t - c) / 0.28) ** 2)
+    x = (np.sin(ph) * 0.5 + np.sin(ph * 2.37) * 0.2) * env
+    x += _bp(rng.standard_normal(n), 500, 6000) * env * 0.7
+    return _fade(_norm(x), 0.05, 0.2)
+
+
+def metal_scrape(dur=1.6, seed=9):
+    """Dach schrammt am Tor: breitbandiges Schaben + quietschende Resonanzen + Funken-Knistern."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    x = _bp(rng.standard_normal(n), 800, 7000) * (0.6 + 0.4 * np.sin(2 * np.pi * 23 * t))
+    for fr in (1830, 2710, 4120):
+        x += np.sin(2 * np.pi * fr * t * (1 + 0.01 * np.sin(2 * np.pi * 7 * t))) * 0.25
+    crack = (rng.random(n) > 0.9985) * rng.standard_normal(n) * 3
+    x += _hp(crack, 2000)
+    env = np.exp(-t * 1.2) * np.clip(t / 0.02, 0, 1)
+    return _fade(_norm(x * env), 0.005, 0.3)
+
+
+def tire_brake(dur=1.8, seed=10):
+    """Bremsen auf nassem Asphalt: Reifenquietschen (fallend) + Wasserrauschen + Motor fällt ab."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    sq = np.sin(2 * np.pi * np.cumsum(1300 - 250 * t / dur) / SR) * (0.3 + 0.2 * rng.standard_normal(n).cumsum() / np.sqrt(n))
+    hiss = _bp(rng.standard_normal(n), 1500, 8000) * 0.6
+    motor = np.sin(2 * np.pi * np.cumsum(600 * np.exp(-t * 1.4) + 80) / SR) * 0.3
+    env = np.clip(t / 0.05, 0, 1) * np.exp(-t * 1.1)
+    return _fade(_norm((sq * 0.5 + hiss + motor) * env), 0.01, 0.4)
+
+
 GENS = dict(room_tone=room_tone, rain=rain, steps=steps, laser_hum=laser_hum, siren_de=siren_de,
-            gate_motor=gate_motor, heartbeat=heartbeat)
+            gate_motor=gate_motor, heartbeat=heartbeat, ev_motor=ev_motor, ev_pass=ev_pass,
+            metal_scrape=metal_scrape, tire_brake=tire_brake)
 
 
 # ---------------------------------------------------------------- Auflösung

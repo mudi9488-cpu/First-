@@ -166,6 +166,7 @@ def build(prod, use_whisper=True):
         last = events["lines"][-1]
         events["music"].append([round(last["start"] + last["dur"] + 0.05, 3), "outro_hit"])
     tl = {"fps": fps, "size": plan.get("size", [1080, 1920]), "duration": total, "shots": shots, "events": events,
+          "name_labels": {k: c.get("name", k) for k, c in plan.get("cast", {}).items() if k != "N"} if plan.get("name_labels") else {},
           "qa": {"lines": {k: {"wer": v["wer"], "heard": v["heard"], "method": v["method"]} for k, v in words.items()
                            if k in lines}}}
     save_json(tl, prod / "edit/timeline.json")

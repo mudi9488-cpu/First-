@@ -177,10 +177,18 @@ def hud_base(kind, t, shot, tl, plates_dir):
             d.ellipse((W - 210, 132, W - 180, 162), fill=(255, 50, 50, 255))
         d.text((W - 170, 147), "LIVE", font=O.font("mono", 46), fill=(255, 80, 80, 255), anchor="lm")
         return np.asarray(pil.convert("RGB"), np.float32) / 255
+    if kind == "map":
+        return np.asarray(O.plate_map(t, shot["dur"]).convert("RGB"), np.float32) / 255
+    if kind == "car_screen":
+        return np.asarray(O.plate_car_screen(t, shot["spec"].get("hud_stage", 1)).convert("RGB"), np.float32) / 255
     raise ValueError(kind)
 
 
 # ---------------------------------------------------------------- Story-Overlays
+# Kanal-Branding liegt bewusst NICHT im öffentlichen Repo: video-production/branding/local/brand.json (gitignored)
+_BF = Path("/home/user/First-/video-production/branding/local/brand.json")
+BRAND = json.loads(_BF.read_text()) if _BF.exists() else {}
+
 def timer_value(tl, t_abs):
     sh = {s["id"]: s for s in tl["shots"]}
     t0 = next((o["t"] for o in tl["events"]["overlays"] if o["type"] == "timer"), None)
@@ -223,6 +231,8 @@ def overlay_layers(tl, shot, t_abs):
             out.append(O.alert(o["text"], t))
         elif typ == "choice":
             out.append(O.choice(o["a"], o["b"], t))
+            if o.get("brand") and BRAND.get("endcard"):
+                out.append(O.brand_header(BRAND["endcard"], t))
         elif typ == "comment_cta":
             out.append(O.comment_cta(t))
     v = timer_value(tl, t_abs)

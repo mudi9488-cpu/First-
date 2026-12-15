@@ -60,6 +60,11 @@ def phrases(tl):
     return res
 
 
+NAME = {"size": 44, "tracking": 7, "dy": 112, "color": "#EDE3CC", "min_dur": 1.0, "max_dur": 1.6,
+        "colors": {"KUNO": "#EDE3CC", "SOL": "#FF7A2E", "MARA": "#BFD7EA"}}
+NAME.update(O.CFG.get("name_label", {}))
+
+
 def write_ass(tl, path):
     size = SUB["size"]
     margin_v = 1920 - SUB["y"] - int(size * 0.5)
@@ -72,6 +77,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Name,Cinzel,{NAME['size']},{ass_color(NAME['color'])},{ass_color(NAME['color'])},{ass_color('#000000', 0x60)},{ass_color('#000000', 0x80)},1,0,0,0,100,100,{NAME['tracking']},0,1,1.6,1.0,2,60,60,{margin_v + NAME['dy']},1
 Style: Ref,Lato Medium,{int(size * 1.22)},{ass_color(SUB['color_spoken'])},{ass_color(SUB['color_upcoming'])},{ass_color('#000000', 0x70)},{ass_color('#000000', 0x80)},0,0,0,0,100,100,0,0,1,2.2,1.2,2,60,60,{margin_v},1
 
 [Events]
@@ -89,6 +95,17 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             cur = b
         text = "{\\blur3}" + "".join(parts).rstrip()
         ev.append(f"Dialogue: 0,{ass_time(t0)},{ass_time(t1)},Ref,,0,0,0,,{text}")
+    # Namens-Label: kurz über dem Untertitel, sobald eine Figur zu sprechen beginnt (plan.json "name_labels": true)
+    labels = tl.get("name_labels") or {}
+    prev = None
+    for ln in tl["events"]["lines"]:
+        who = ln["who"]
+        if who in labels and who != prev:   # nur beim Sprecherwechsel, nicht bei jeder Zeile derselben Figur
+            col = NAME["colors"].get(who, NAME["color"])
+            t0 = ln["start"] - 0.05
+            t1 = t0 + max(NAME["min_dur"], min(NAME["max_dur"], ln["dur"] + 0.1))
+            ev.append(f"Dialogue: 1,{ass_time(t0)},{ass_time(t1)},Name,,0,0,0,,{{\\fad(120,220)\\1c&H{col[5:7]}{col[3:5]}{col[1:3]}&\\blur1.5}}{labels[who].upper()}")
+        prev = who
     write_if_changed(path, hdr + "\n".join(ev) + "\n")
     return len(ev)
 

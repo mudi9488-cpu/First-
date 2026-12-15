@@ -2,33 +2,225 @@
  "_doc": "SFX-ID -> Sample (CC0 sfx-kit, sync = Treffpunkt in s laut sfx-kit/sounds.json) oder Generator (sound_design.py). gain_db relativ; Mixer normalisiert Busse. Ambience-Betten werden automatisch nach Plate-Typ gesetzt (ambience-Block).",
  "sfx_dir": "/home/user/First-/video-production/assets/sound-effects/sfx-kit",
  "sounds": {
-  "hum_hall":     {"gen": "room_tone", "dur": 4.0, "gain_db": -6},
-  "sub_drop":     {"file": "bass-sub-drop-medium.wav", "sync": 0.021, "gain_db": 6},
-  "rain":         {"gen": "rain", "dur": 6.0, "gain_db": -8},
-  "steps_wet":    {"gen": "steps", "kind": "wet", "dur": 3.4, "gain_db": -9},
-  "steps_hall":   {"gen": "steps", "kind": "hall", "dur": 2.4, "people": 1, "rate": 1.4, "gain_db": -8},
-  "whoosh":       {"file": "whoosh-medium-soft.wav", "sync": 0.229, "gain_db": -1},
-  "hit_soft":     {"file": "boom-hit-soft.wav", "sync": 0.031, "gain_db": 5},
-  "ui_beep":      {"file": "digital-blip-subtle.wav", "sync": 0.011, "gain_db": -2},
-  "ui_glitch":    {"file": "digital-glitch-clear.wav", "sync": 0.018, "gain_db": -3},
-  "door_metal":   {"layers": [{"file": "mechanical-latch-heavy.wav", "sync": 0.078}, {"file": "cinematic-slam-big.wav", "sync": 0.011, "gain_db": -14}], "gain_db": -3},
-  "tick":         {"file": "time-clock.wav", "sync": 0.0, "gain_db": -6},
-  "laser_hum":    {"gen": "laser_hum", "dur": 2.2, "gain_db": -16},
-  "riser":        {"file": "riser-2s-soft.wav", "sync": 1.994, "align": "next_cut", "gain_db": 0},
-  "cloth_whoosh": {"layers": [{"file": "foley-fabric-slide.wav", "sync": 0.006}, {"file": "whoosh-slow-soft.wav", "sync": 0.452, "gain_db": -3}], "gain_db": 0},
-  "impact_big":   {"layers": [{"file": "cinematic-metal-big.wav", "sync": 0.03}, {"file": "bass-sub-drop-medium.wav", "sync": 0.021, "gain_db": 2}], "gain_db": 7},
-  "drip":         {"file": "props-drip.wav", "sync": 0.0, "gain_db": -2},
-  "radio_squelch":{"layers": [{"file": "digital-radio.wav", "sync": 0.0}, {"file": "digital-static.wav", "sync": 0.0, "gain_db": -10}], "gain_db": -2},
-  "scan":         {"file": "digital-scan-clear.wav", "sync": 0.0, "gain_db": -2},
-  "chime":        {"layers": [{"file": "tone-ding-low.wav", "sync": 0.0}, {"file": "digital-power-up.wav", "sync": 0.0, "gain_db": -6}], "gain_db": -1},
-  "sirens":       {"gen": "siren_de", "dur": 7.0, "distance": 0.65, "gain_db": -9},
-  "gate_motor":   {"gen": "gate_motor", "dur": 5.0, "gain_db": -11}
+  "hum_hall": {
+   "gen": "room_tone",
+   "dur": 4.0,
+   "gain_db": -6
+  },
+  "sub_drop": {
+   "file": "bass-sub-drop-medium.wav",
+   "sync": 0.021,
+   "gain_db": 6
+  },
+  "rain": {
+   "gen": "rain",
+   "dur": 6.0,
+   "gain_db": -8
+  },
+  "steps_wet": {
+   "gen": "steps",
+   "kind": "wet",
+   "dur": 3.4,
+   "gain_db": -9
+  },
+  "steps_hall": {
+   "gen": "steps",
+   "kind": "hall",
+   "dur": 2.4,
+   "people": 1,
+   "rate": 1.4,
+   "gain_db": -8
+  },
+  "whoosh": {
+   "file": "whoosh-medium-soft.wav",
+   "sync": 0.229,
+   "gain_db": -1
+  },
+  "hit_soft": {
+   "file": "boom-hit-soft.wav",
+   "sync": 0.031,
+   "gain_db": 5
+  },
+  "ui_beep": {
+   "file": "digital-blip-subtle.wav",
+   "sync": 0.011,
+   "gain_db": -2
+  },
+  "ui_glitch": {
+   "file": "digital-glitch-clear.wav",
+   "sync": 0.018,
+   "gain_db": -3
+  },
+  "door_metal": {
+   "layers": [
+    {
+     "file": "mechanical-latch-heavy.wav",
+     "sync": 0.078
+    },
+    {
+     "file": "cinematic-slam-big.wav",
+     "sync": 0.011,
+     "gain_db": -14
+    }
+   ],
+   "gain_db": -3
+  },
+  "tick": {
+   "file": "time-clock.wav",
+   "sync": 0.0,
+   "gain_db": -6
+  },
+  "laser_hum": {
+   "gen": "laser_hum",
+   "dur": 2.2,
+   "gain_db": -16
+  },
+  "riser": {
+   "file": "riser-2s-soft.wav",
+   "sync": 1.994,
+   "align": "next_cut",
+   "gain_db": 0
+  },
+  "cloth_whoosh": {
+   "layers": [
+    {
+     "file": "foley-fabric-slide.wav",
+     "sync": 0.006
+    },
+    {
+     "file": "whoosh-slow-soft.wav",
+     "sync": 0.452,
+     "gain_db": -3
+    }
+   ],
+   "gain_db": 0
+  },
+  "impact_big": {
+   "layers": [
+    {
+     "file": "cinematic-metal-big.wav",
+     "sync": 0.03
+    },
+    {
+     "file": "bass-sub-drop-medium.wav",
+     "sync": 0.021,
+     "gain_db": 2
+    }
+   ],
+   "gain_db": 7
+  },
+  "drip": {
+   "file": "props-drip.wav",
+   "sync": 0.0,
+   "gain_db": -2
+  },
+  "radio_squelch": {
+   "layers": [
+    {
+     "file": "digital-radio.wav",
+     "sync": 0.0
+    },
+    {
+     "file": "digital-static.wav",
+     "sync": 0.0,
+     "gain_db": -10
+    }
+   ],
+   "gain_db": -2
+  },
+  "scan": {
+   "file": "digital-scan-clear.wav",
+   "sync": 0.0,
+   "gain_db": -2
+  },
+  "chime": {
+   "layers": [
+    {
+     "file": "tone-ding-low.wav",
+     "sync": 0.0
+    },
+    {
+     "file": "digital-power-up.wav",
+     "sync": 0.0,
+     "gain_db": -6
+    }
+   ],
+   "gain_db": -1
+  },
+  "sirens": {
+   "gen": "siren_de",
+   "dur": 7.0,
+   "distance": 0.65,
+   "gain_db": -9
+  },
+  "gate_motor": {
+   "gen": "gate_motor",
+   "dur": 5.0,
+   "gain_db": -11
+  },
+  "engine_rev": {
+   "layers": [
+    {
+     "gen": "ev_motor",
+     "dur": 2.6
+    },
+    {
+     "file": "bass-sub-drop-medium.wav",
+     "sync": 0.021,
+     "gain_db": -4
+    }
+   ],
+   "gain_db": -3
+  },
+  "engine_pass": {
+   "gen": "ev_pass",
+   "dur": 2.2,
+   "sync": 0.99,
+   "gain_db": -2
+  },
+  "scrape": {
+   "layers": [
+    {
+     "gen": "metal_scrape",
+     "dur": 1.6
+    },
+    {
+     "file": "mechanical-shutter-heavy.wav",
+     "sync": 0.0,
+     "gain_db": -6
+    }
+   ],
+   "gain_db": -2
+  },
+  "brake": {
+   "gen": "tire_brake",
+   "dur": 1.8,
+   "gain_db": -4
+  },
+  "heartbeat": {
+   "gen": "heartbeat",
+   "dur": 2.6,
+   "bpm": 64,
+   "gain_db": -4
+  }
  },
  "ambience": {
   "_doc": "Durchgehende Betten je Plate-Gruppe (Reference: leise Raumatmo unter allem, nie komplette digitale Stille außer bewusst)",
-  "interior": {"gen": "room_tone", "gain_db": -20},
-  "exterior_rain": {"gen": "rain", "gain_db": -17},
-  "exterior_dry": {"gen": "room_tone", "gain_db": -24},
-  "hud": {"gen": "room_tone", "gain_db": -26}
+  "interior": {
+   "gen": "room_tone",
+   "gain_db": -20
+  },
+  "exterior_rain": {
+   "gen": "rain",
+   "gain_db": -17
+  },
+  "exterior_dry": {
+   "gen": "room_tone",
+   "gain_db": -24
+  },
+  "hud": {
+   "gen": "room_tone",
+   "gain_db": -26
+  }
  }
 }

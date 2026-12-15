@@ -1,0 +1,2083 @@
+{
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "duration": 81.9,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "dur": 2.6,
+   "frames": 78,
+   "spec": {
+    "id": "s01",
+    "plate": "gate_charge",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Ihr habt entschieden: durchs Tor.",
+      "tag": "angespannt, schnell"
+     }
+    ],
+    "grade": "interior_dark",
+    "strobe": true,
+    "plate_b": "gate_charge",
+    "cam": {
+     "zoom0": 1.12,
+     "zoom1": 1.02,
+     "ease": "out"
+    },
+    "overlays": [
+     {
+      "type": "title",
+      "series": "PROTOTYP",
+      "part": "TEIL 2",
+      "out": 2.6
+     }
+    ],
+    "sfx": [
+     {
+      "id": "engine_rev",
+      "at": 0
+     },
+     {
+      "id": "sirens",
+      "at": 0
+     },
+     {
+      "id": "sub_drop",
+      "at": 0
+     }
+    ],
+    "music": "main",
+    "beat": "Hook: Wahl der Zuschauer + volle Fahrt",
+    "min_dur": 2.6
+   }
+  },
+  {
+   "id": "s02",
+   "start": 2.6,
+   "dur": 1.6333,
+   "frames": 49,
+   "spec": {
+    "id": "s02",
+    "plate": "cockpit_sol",
+    "lines": [
+     {
+      "who": "SOL",
+      "text": "Festhalten!",
+      "tag": "schreit"
+     }
+    ],
+    "grade": "interior_dark",
+    "min_dur": 1.0,
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.08,
+     "shake": 1.2
+    },
+    "beat": "Fahrer"
+   }
+  },
+  {
+   "id": "s03",
+   "start": 4.2333,
+   "dur": 3.3333,
+   "frames": 100,
+   "spec": {
+    "id": "s03",
+    "plate": "gate_charge",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Das Tor schließt sich. Noch ein Meter vierzig.",
+      "tag": "atemlos"
+     }
+    ],
+    "grade": "interior_dark",
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.2,
+     "ease": "in",
+     "shake": 0.8
+    },
+    "overlays": [
+     {
+      "type": "alert",
+      "text": "TOR · 1,40 M",
+      "at": 0.4
+     }
+    ],
+    "sfx": [
+     {
+      "id": "gate_motor",
+      "at": 0
+     }
+    ],
+    "beat": "Ticking clock in Metern"
+   }
+  },
+  {
+   "id": "s04",
+   "start": 7.5666,
+   "dur": 1.5,
+   "frames": 45,
+   "spec": {
+    "id": "s04",
+    "plate": "cockpit_kuno",
+    "lines": [
+     {
+      "who": "KUNO",
+      "text": "Der Wagen ist höher.",
+      "tag": "nüchtern, schnell"
+     }
+    ],
+    "grade": "interior_dark",
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.06,
+     "shake": 0.8
+    },
+    "beat": "Zweifel"
+   }
+  },
+  {
+   "id": "s05",
+   "start": 9.0666,
+   "dur": 3.7333,
+   "frames": 112,
+   "spec": {
+    "id": "s05",
+    "plate": "cockpit_mara",
+    "lines": [
+     {
+      "who": "MARA",
+      "text": "Eins sechsunddreißig. Ich kenne jeden Millimeter.",
+      "tag": "ruhig, sicher"
+     }
+    ],
+    "grade": "interior_dark",
+    "min_dur": 2.6,
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.1,
+     "ease": "linear"
+    },
+    "beat": "Callback: sie hat ihn gebaut"
+   }
+  },
+  {
+   "id": "s06",
+   "start": 12.7999,
+   "dur": 2.8,
+   "frames": 84,
+   "spec": {
+    "id": "s06",
+    "plate": "gate_under",
+    "lines": [],
+    "grade": "interior_dark",
+    "min_dur": 2.8,
+    "cam": {
+     "zoom0": 1.08,
+     "zoom1": 1.0,
+     "ease": "out",
+     "shake": 1.5
+    },
+    "sfx": [
+     {
+      "id": "scrape",
+      "at": 0
+     },
+     {
+      "id": "impact_big",
+      "at": 0.15
+     }
+    ],
+    "silence_before": 0.3,
+    "music": "swell",
+    "beat": "Durchbruch: 4 cm Luft"
+   }
+  },
+  {
+   "id": "s07",
+   "start": 15.5999,
+   "dur": 5.0667,
+   "frames": 152,
+   "spec": {
+    "id": "s07",
+    "plate": "street_chase",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Vier Zentimeter Luft.",
+      "tag": "triumphierend"
+     },
+     {
+      "who": "N",
+      "text": "Und dann: Regen, Asphalt, Stadt."
+     }
+    ],
+    "grade": "night_blue",
+    "rain": true,
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.1
+    },
+    "sfx": [
+     {
+      "id": "engine_pass",
+      "at": 0
+     },
+     {
+      "id": "rain",
+      "at": 0
+     }
+    ],
+    "music": "main",
+    "beat": "Befreiung"
+   }
+  },
+  {
+   "id": "s08",
+   "start": 20.6666,
+   "dur": 2.3,
+   "frames": 69,
+   "spec": {
+    "id": "s08",
+    "plate": "street_side",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Null auf hundert in eins Komma neun.",
+      "tag": "stolz, schnell"
+     }
+    ],
+    "grade": "night_blue",
+    "rain": true,
+    "min_dur": 2.2,
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.0,
+     "x0": 0.04,
+     "x1": -0.04,
+     "ease": "linear"
+    },
+    "sfx": [
+     {
+      "id": "whoosh",
+      "at": 0
+     }
+    ],
+    "beat": "Tempo-Akzent"
+   }
+  },
+  {
+   "id": "s09",
+   "start": 22.9666,
+   "dur": 6.0,
+   "frames": 180,
+   "spec": {
+    "id": "s09",
+    "plate": "hud_map",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Aber Vantek sieht jede Straße.",
+      "tag": "leise, bedrohlich"
+     },
+     {
+      "who": "N",
+      "text": "Jeder Prototyp sendet seine Position. Alle zwei Sekunden.",
+      "tag": "nüchtern"
+     }
+    ],
+    "hud": "map",
+    "grade": "hud_dark",
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.1
+    },
+    "sfx": [
+     {
+      "id": "ui_beep",
+      "at": 0.2
+     }
+    ],
+    "beat": "Gegenspieler: Überwachung"
+   }
+  },
+  {
+   "id": "s10",
+   "start": 28.9666,
+   "dur": 2.0667,
+   "frames": 62,
+   "spec": {
+    "id": "s10",
+    "plate": "street_police",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Drei Streifen. Zwei Kreuzungen.",
+      "tag": "schnell"
+     }
+    ],
+    "plate_b": "street_police_on",
+    "strobe": true,
+    "grade": "night_blue",
+    "rain": true,
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.08,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "id": "sirens",
+      "at": 0
+     }
+    ],
+    "beat": "Verfolgung"
+   }
+  },
+  {
+   "id": "s10b",
+   "start": 31.0333,
+   "dur": 1.6,
+   "frames": 48,
+   "spec": {
+    "id": "s10b",
+    "plate": "street_police_on",
+    "plate_b": "street_police",
+    "strobe": true,
+    "grade": "night_blue",
+    "rain": true,
+    "min_dur": 1.6,
+    "lines": [],
+    "cam": {
+     "zoom0": 1.15,
+     "zoom1": 1.25,
+     "shake": 1.0
+    },
+    "sfx": [
+     {
+      "id": "whoosh",
+      "at": -0.1
+     }
+    ],
+    "beat": "Blaulicht-Akzent"
+   }
+  },
+  {
+   "id": "s11",
+   "start": 32.6333,
+   "dur": 2.7333,
+   "frames": 82,
+   "spec": {
+    "id": "s11",
+    "plate": "cockpit_sol",
+    "lines": [
+     {
+      "who": "SOL",
+      "text": "Die kriegen uns nie.",
+      "tag": "lacht, übermütig"
+     }
+    ],
+    "grade": "interior_dark",
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.06,
+     "shake": 1.0
+    },
+    "beat": "Übermut (Fallhöhe)"
+   }
+  },
+  {
+   "id": "s12",
+   "start": 35.3666,
+   "dur": 2.5333,
+   "frames": 76,
+   "spec": {
+    "id": "s12",
+    "plate": "cockpit_kuno",
+    "lines": [
+     {
+      "who": "KUNO",
+      "text": "Die Polizei ist nicht das Problem.",
+      "tag": "ernst, leise"
+     }
+    ],
+    "grade": "interior_dark",
+    "min_dur": 2.0,
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.08
+    },
+    "beat": "Vorahnung"
+   }
+  },
+  {
+   "id": "s12b",
+   "start": 37.8999,
+   "dur": 1.8,
+   "frames": 54,
+   "spec": {
+    "id": "s12b",
+    "plate": "street_chase",
+    "grade": "night_blue",
+    "rain": true,
+    "min_dur": 1.8,
+    "lines": [],
+    "cam": {
+     "zoom0": 1.12,
+     "zoom1": 1.0,
+     "ease": "out",
+     "shake": 0.8
+    },
+    "sfx": [
+     {
+      "id": "engine_pass",
+      "at": 0
+     }
+    ],
+    "beat": "Tempo vor dem Twist"
+   }
+  },
+  {
+   "id": "s13",
+   "start": 39.6999,
+   "dur": 2.8,
+   "frames": 84,
+   "spec": {
+    "id": "s13",
+    "plate": "hud_screen",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Auf dem Display: eine Nachricht.",
+      "tag": "flüsternd"
+     }
+    ],
+    "hud": "car_screen",
+    "hud_stage": 1,
+    "grade": "hud_dark",
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.1,
+     "ease": "in"
+    },
+    "sfx": [
+     {
+      "id": "chime",
+      "at": 0.3
+     }
+    ],
+    "music": "silence",
+    "beat": "Pattern Interrupt",
+    "min_dur": 2.8
+   }
+  },
+  {
+   "id": "s14",
+   "start": 42.4999,
+   "dur": 2.4,
+   "frames": 72,
+   "spec": {
+    "id": "s14",
+    "plate": "cockpit_mara",
+    "lines": [
+     {
+      "who": "MARA",
+      "text": "Nein. Nicht jetzt.",
+      "tag": "erschrocken, leise"
+     }
+    ],
+    "grade": "interior_dark",
+    "min_dur": 1.6,
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.12,
+     "ease": "in"
+    },
+    "beat": "Mara erkennt es"
+   }
+  },
+  {
+   "id": "s15",
+   "start": 44.8999,
+   "dur": 2.5333,
+   "frames": 76,
+   "spec": {
+    "id": "s15",
+    "plate": "hud_screen",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Vantek übernimmt den Wagen.",
+      "tag": "dunkel, langsam"
+     }
+    ],
+    "hud": "car_screen",
+    "hud_stage": 2,
+    "grade": "hud_dark",
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.06
+    },
+    "sfx": [
+     {
+      "id": "ui_glitch",
+      "at": 0
+     },
+     {
+      "id": "impact_big",
+      "at": 0.1
+     }
+    ],
+    "music": "drop",
+    "beat": "TWIST: Fernsteuerung"
+   }
+  },
+  {
+   "id": "s15b",
+   "start": 47.4332,
+   "dur": 2.4,
+   "frames": 72,
+   "spec": {
+    "id": "s15b",
+    "plate": "cockpit_mara_red",
+    "grade": "interior_dark",
+    "min_dur": 2.4,
+    "lines": [
+     {
+      "who": "MARA",
+      "text": "Das war nicht in meinen Plänen.",
+      "tag": "fassungslos, leise"
+     }
+    ],
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.1,
+     "ease": "linear"
+    },
+    "beat": "Verrat: Hintertür ohne ihr Wissen"
+   }
+  },
+  {
+   "id": "s16",
+   "start": 49.8332,
+   "dur": 1.8,
+   "frames": 54,
+   "spec": {
+    "id": "s16",
+    "plate": "cockpit_sol",
+    "lines": [
+     {
+      "who": "SOL",
+      "text": "Ich lenke nicht mehr!",
+      "tag": "panisch"
+     }
+    ],
+    "plate_b": "cockpit_sol_red",
+    "b_at": 0.15,
+    "grade": "interior_dark",
+    "cam": {
+     "preset": "handheld_alarm",
+     "zoom0": 1.04,
+     "zoom1": 1.1
+    },
+    "beat": "Kontrollverlust"
+   }
+  },
+  {
+   "id": "s16b",
+   "start": 51.6332,
+   "dur": 1.3,
+   "frames": 39,
+   "spec": {
+    "id": "s16b",
+    "plate": "cockpit_kuno_red",
+    "grade": "interior_dark",
+    "min_dur": 1.3,
+    "lines": [],
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.06,
+     "shake": 0.6
+    },
+    "beat": "Reaktion Kuno"
+   }
+  },
+  {
+   "id": "s17",
+   "start": 52.9332,
+   "dur": 2.7,
+   "frames": 81,
+   "spec": {
+    "id": "s17",
+    "plate": "street_side",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Onyx bremst. Ganz von allein.",
+      "tag": "ungläubig",
+      "say": "Onüx bremst. Ganz von allein."
+     }
+    ],
+    "grade": "night_blue",
+    "rain": true,
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.06,
+     "x0": 0.02,
+     "x1": 0.0,
+     "ease": "out"
+    },
+    "sfx": [
+     {
+      "id": "brake",
+      "at": 0.2
+     }
+    ],
+    "beat": "Auto gehorcht dem Feind"
+   }
+  },
+  {
+   "id": "s18",
+   "start": 55.6332,
+   "dur": 3.7,
+   "frames": 111,
+   "spec": {
+    "id": "s18",
+    "plate": "bridge_stop",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Mitten auf der Brücke."
+     }
+    ],
+    "grade": "night_blue",
+    "rain": true,
+    "min_dur": 3.4,
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.08,
+     "ease": "linear"
+    },
+    "sfx": [
+     {
+      "id": "rain",
+      "at": 0
+     }
+    ],
+    "silence_after": 0.3,
+    "beat": "Falle schnappt zu"
+   }
+  },
+  {
+   "id": "s19",
+   "start": 59.3332,
+   "dur": 2.0667,
+   "frames": 62,
+   "spec": {
+    "id": "s19",
+    "plate": "bridge_stop",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Hinter ihnen: Blaulicht.",
+      "tag": "angespannt"
+     }
+    ],
+    "plate_b": "bridge_stop_on",
+    "strobe": true,
+    "grade": "night_blue",
+    "rain": true,
+    "cam": {
+     "zoom0": 1.08,
+     "zoom1": 1.14,
+     "shake": 0.4
+    },
+    "sfx": [
+     {
+      "id": "sirens",
+      "at": 0
+     }
+    ],
+    "music": "main",
+    "beat": "Eskalation"
+   }
+  },
+  {
+   "id": "s20",
+   "start": 61.3999,
+   "dur": 4.6,
+   "frames": 138,
+   "spec": {
+    "id": "s20",
+    "plate": "cockpit_mara_red",
+    "lines": [
+     {
+      "who": "MARA",
+      "text": "Ich kann ihn abschalten.",
+      "tag": "entschlossen"
+     },
+     {
+      "who": "MARA",
+      "text": "Aber dann ist er tot. Für immer.",
+      "tag": "leise, traurig"
+     }
+    ],
+    "grade": "interior_dark",
+    "min_dur": 3.4,
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.14,
+     "ease": "linear"
+    },
+    "beat": "Emotionaler Höhepunkt: Opfer"
+   }
+  },
+  {
+   "id": "s20b",
+   "start": 65.9999,
+   "dur": 2.8,
+   "frames": 84,
+   "spec": {
+    "id": "s20b",
+    "plate": "bridge_stop",
+    "grade": "night_blue",
+    "rain": true,
+    "min_dur": 2.8,
+    "lines": [],
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.05,
+     "ease": "linear"
+    },
+    "sfx": [
+     {
+      "id": "heartbeat",
+      "at": 0
+     }
+    ],
+    "beat": "Stille: Gewicht der Entscheidung"
+   }
+  },
+  {
+   "id": "s21",
+   "start": 68.7999,
+   "dur": 2.7,
+   "frames": 81,
+   "spec": {
+    "id": "s21",
+    "plate": "cockpit_kuno",
+    "lines": [
+     {
+      "who": "KUNO",
+      "text": "Drei Jahre Arbeit, Mara.",
+      "tag": "sanft"
+     }
+    ],
+    "grade": "interior_dark",
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.05
+    },
+    "beat": "Gewicht der Entscheidung"
+   }
+  },
+  {
+   "id": "s22",
+   "start": 71.4999,
+   "dur": 10.4,
+   "frames": 312,
+   "spec": {
+    "id": "s22",
+    "plate": "bridge_stop",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Onyx abschalten – und ihr eigenes Werk zerstören?",
+      "tag": "eindringlich",
+      "say": "Onüx abschalten – und ihr eigenes Werk zerstören?"
+     },
+     {
+      "who": "N",
+      "text": "Oder sich fahren lassen – und sehen, wohin Vantek sie bringt?"
+     },
+     {
+      "who": "N",
+      "text": "Entscheide.",
+      "tag": "leise"
+     }
+    ],
+    "plate_b": "bridge_stop_on",
+    "strobe": true,
+    "grade": "night_blue",
+    "rain": true,
+    "min_dur": 3.5,
+    "tail": 2.6,
+    "cam": {
+     "zoom0": 1.14,
+     "zoom1": 1.24,
+     "ease": "linear"
+    },
+    "overlays": [
+     {
+      "type": "choice",
+      "a": "MARA SCHALTET ONYX AB",
+      "b": "SIE LASSEN SICH FAHREN",
+      "at": 0.2,
+      "brand": true
+     },
+     {
+      "type": "comment_cta",
+      "at": "line:2"
+     }
+    ],
+    "music": "outro",
+    "beat": "Wahl A/B (Cliffhanger) + Marken-Endkarte"
+   }
+  }
+ ],
+ "events": {
+  "lines": [
+   {
+    "key": "s01_0",
+    "who": "N",
+    "text": "Ihr habt entschieden: durchs Tor.",
+    "start": 0.12,
+    "dur": 1.72,
+    "words": [
+     [
+      "Ihr",
+      0.12,
+      0.32
+     ],
+     [
+      "habt",
+      0.32,
+      0.5
+     ],
+     [
+      "entschieden:",
+      0.5,
+      0.94
+     ],
+     [
+      "durchs",
+      1.22,
+      1.52
+     ],
+     [
+      "Tor.",
+      1.52,
+      1.68
+     ]
+    ]
+   },
+   {
+    "key": "s02_0",
+    "who": "SOL",
+    "text": "Festhalten!",
+    "start": 2.72,
+    "dur": 1.285,
+    "words": [
+     [
+      "Festhalten!",
+      2.72,
+      3.82
+     ]
+    ]
+   },
+   {
+    "key": "s03_0",
+    "who": "N",
+    "text": "Das Tor schließt sich. Noch ein Meter vierzig.",
+    "start": 4.353,
+    "dur": 2.98,
+    "words": [
+     [
+      "Das",
+      4.353,
+      4.793
+     ],
+     [
+      "Tor",
+      4.793,
+      5.013
+     ],
+     [
+      "schließt",
+      5.013,
+      5.453
+     ],
+     [
+      "sich.",
+      5.453,
+      5.753
+     ],
+     [
+      "Noch",
+      6.173,
+      6.353
+     ],
+     [
+      "ein",
+      6.353,
+      6.553
+     ],
+     [
+      "Meter",
+      6.553,
+      7.033
+     ],
+     [
+      "vierzig.",
+      7.033,
+      7.033
+     ]
+    ]
+   },
+   {
+    "key": "s04_0",
+    "who": "KUNO",
+    "text": "Der Wagen ist höher.",
+    "start": 7.687,
+    "dur": 1.162,
+    "words": [
+     [
+      "Der",
+      7.687,
+      7.927
+     ],
+     [
+      "Wagen",
+      7.927,
+      8.187
+     ],
+     [
+      "ist",
+      8.187,
+      8.407
+     ],
+     [
+      "höher.",
+      8.407,
+      8.627
+     ]
+    ]
+   },
+   {
+    "key": "s05_0",
+    "who": "MARA",
+    "text": "Eins sechsunddreißig. Ich kenne jeden Millimeter.",
+    "start": 9.187,
+    "dur": 3.398,
+    "words": [
+     [
+      "Eins",
+      9.187,
+      9.547
+     ],
+     [
+      "sechsunddreißig.",
+      9.547,
+      10.267
+     ],
+     [
+      "Ich",
+      10.767,
+      11.087
+     ],
+     [
+      "kenne",
+      11.087,
+      11.427
+     ],
+     [
+      "jeden",
+      11.427,
+      11.807
+     ],
+     [
+      "Millimeter.",
+      11.807,
+      12.407
+     ]
+    ]
+   },
+   {
+    "key": "s07_0",
+    "who": "N",
+    "text": "Vier Zentimeter Luft.",
+    "start": 15.72,
+    "dur": 1.639,
+    "words": [
+     [
+      "Vier",
+      15.72,
+      16.24
+     ],
+     [
+      "Zentimeter",
+      16.24,
+      16.82
+     ],
+     [
+      "Luft.",
+      16.82,
+      17.14
+     ]
+    ]
+   },
+   {
+    "key": "s07_1",
+    "who": "N",
+    "text": "Und dann: Regen, Asphalt, Stadt.",
+    "start": 17.499,
+    "dur": 2.962,
+    "words": [
+     [
+      "Und",
+      17.499,
+      17.779
+     ],
+     [
+      "dann:",
+      17.779,
+      18.399
+     ],
+     [
+      "Regen,",
+      18.399,
+      19.179
+     ],
+     [
+      "Asphalt,",
+      19.179,
+      19.959
+     ],
+     [
+      "Stadt.",
+      19.959,
+      20.299
+     ]
+    ]
+   },
+   {
+    "key": "s08_0",
+    "who": "N",
+    "text": "Null auf hundert in eins Komma neun.",
+    "start": 20.787,
+    "dur": 1.975,
+    "words": [
+     [
+      "Null",
+      20.787,
+      21.029
+     ],
+     [
+      "auf",
+      21.029,
+      21.228
+     ],
+     [
+      "hundert",
+      21.228,
+      21.602
+     ],
+     [
+      "in",
+      21.602,
+      21.756
+     ],
+     [
+      "eins",
+      21.756,
+      21.998
+     ],
+     [
+      "Komma",
+      21.998,
+      22.285
+     ],
+     [
+      "neun.",
+      22.285,
+      22.527
+     ]
+    ]
+   },
+   {
+    "key": "s09_0",
+    "who": "N",
+    "text": "Aber Vantek sieht jede Straße.",
+    "start": 23.087,
+    "dur": 2.232,
+    "words": [
+     [
+      "Aber",
+      23.087,
+      23.507
+     ],
+     [
+      "Vantek",
+      23.507,
+      24.007
+     ],
+     [
+      "sieht",
+      24.007,
+      24.267
+     ],
+     [
+      "jede",
+      24.267,
+      24.687
+     ],
+     [
+      "Straße.",
+      24.687,
+      25.147
+     ]
+    ]
+   },
+   {
+    "key": "s09_1",
+    "who": "N",
+    "text": "Jeder Prototyp sendet seine Position. Alle zwei Sekunden.",
+    "start": 25.459,
+    "dur": 3.284,
+    "words": [
+     [
+      "Jeder",
+      25.459,
+      25.799
+     ],
+     [
+      "Prototyp",
+      25.799,
+      26.379
+     ],
+     [
+      "sendet",
+      26.379,
+      26.679
+     ],
+     [
+      "seine",
+      26.679,
+      26.819
+     ],
+     [
+      "Position.",
+      26.819,
+      27.419
+     ],
+     [
+      "Alle",
+      27.939,
+      28.039
+     ],
+     [
+      "zwei",
+      28.039,
+      28.279
+     ],
+     [
+      "Sekunden.",
+      28.279,
+      28.659
+     ]
+    ]
+   },
+   {
+    "key": "s10_0",
+    "who": "N",
+    "text": "Drei Streifen. Zwei Kreuzungen.",
+    "start": 29.087,
+    "dur": 1.723,
+    "words": [
+     [
+      "Drei",
+      29.087,
+      29.447
+     ],
+     [
+      "Streifen.",
+      29.447,
+      29.907
+     ],
+     [
+      "Zwei",
+      30.167,
+      30.287
+     ],
+     [
+      "Kreuzungen.",
+      30.287,
+      30.707
+     ]
+    ]
+   },
+   {
+    "key": "s11_0",
+    "who": "SOL",
+    "text": "Die kriegen uns nie.",
+    "start": 32.753,
+    "dur": 2.377,
+    "words": [
+     [
+      "Die",
+      32.753,
+      33.207
+     ],
+     [
+      "kriegen",
+      33.207,
+      34.065
+     ],
+     [
+      "uns",
+      34.065,
+      34.519
+     ],
+     [
+      "nie.",
+      34.519,
+      34.973
+     ]
+    ]
+   },
+   {
+    "key": "s12_0",
+    "who": "KUNO",
+    "text": "Die Polizei ist nicht das Problem.",
+    "start": 35.487,
+    "dur": 2.2,
+    "words": [
+     [
+      "Die",
+      35.487,
+      35.787
+     ],
+     [
+      "Polizei",
+      35.787,
+      36.227
+     ],
+     [
+      "ist",
+      36.227,
+      36.647
+     ],
+     [
+      "nicht",
+      36.647,
+      36.847
+     ],
+     [
+      "das",
+      36.847,
+      37.107
+     ],
+     [
+      "Problem.",
+      37.107,
+      37.467
+     ]
+    ]
+   },
+   {
+    "key": "s13_0",
+    "who": "N",
+    "text": "Auf dem Display: eine Nachricht.",
+    "start": 39.82,
+    "dur": 2.062,
+    "words": [
+     [
+      "Auf",
+      39.82,
+      40.06
+     ],
+     [
+      "dem",
+      40.06,
+      40.28
+     ],
+     [
+      "Display:",
+      40.28,
+      40.8
+     ],
+     [
+      "eine",
+      40.8,
+      41.32
+     ],
+     [
+      "Nachricht.",
+      41.32,
+      41.8
+     ]
+    ]
+   },
+   {
+    "key": "s14_0",
+    "who": "MARA",
+    "text": "Nein. Nicht jetzt.",
+    "start": 42.62,
+    "dur": 2.046,
+    "words": [
+     [
+      "Nein.",
+      42.62,
+      43.16
+     ],
+     [
+      "Nicht",
+      43.98,
+      44.12
+     ],
+     [
+      "jetzt.",
+      44.12,
+      44.48
+     ]
+    ]
+   },
+   {
+    "key": "s15_0",
+    "who": "N",
+    "text": "Vantek übernimmt den Wagen.",
+    "start": 45.02,
+    "dur": 2.197,
+    "words": [
+     [
+      "Vantek",
+      45.02,
+      45.96
+     ],
+     [
+      "übernimmt",
+      45.96,
+      46.44
+     ],
+     [
+      "den",
+      46.44,
+      46.66
+     ],
+     [
+      "Wagen.",
+      46.66,
+      47.06
+     ]
+    ]
+   },
+   {
+    "key": "s15b_0",
+    "who": "MARA",
+    "text": "Das war nicht in meinen Plänen.",
+    "start": 47.553,
+    "dur": 1.97,
+    "words": [
+     [
+      "Das",
+      47.553,
+      47.873
+     ],
+     [
+      "war",
+      47.873,
+      48.133
+     ],
+     [
+      "nicht",
+      48.133,
+      48.453
+     ],
+     [
+      "in",
+      48.453,
+      48.653
+     ],
+     [
+      "meinen",
+      48.653,
+      48.933
+     ],
+     [
+      "Plänen.",
+      48.933,
+      49.453
+     ]
+    ]
+   },
+   {
+    "key": "s16_0",
+    "who": "SOL",
+    "text": "Ich lenke nicht mehr!",
+    "start": 49.953,
+    "dur": 1.472,
+    "words": [
+     [
+      "Ich",
+      49.953,
+      50.353
+     ],
+     [
+      "lenke",
+      50.353,
+      50.753
+     ],
+     [
+      "nicht",
+      50.753,
+      50.993
+     ],
+     [
+      "mehr!",
+      50.993,
+      51.213
+     ]
+    ]
+   },
+   {
+    "key": "s17_0",
+    "who": "N",
+    "text": "Onyx bremst. Ganz von allein.",
+    "start": 53.053,
+    "dur": 2.36,
+    "words": [
+     [
+      "Onyx",
+      53.053,
+      53.673
+     ],
+     [
+      "bremst.",
+      53.673,
+      54.333
+     ],
+     [
+      "Ganz",
+      54.493,
+      54.713
+     ],
+     [
+      "von",
+      54.713,
+      54.953
+     ],
+     [
+      "allein.",
+      54.953,
+      55.213
+     ]
+    ]
+   },
+   {
+    "key": "s18_0",
+    "who": "N",
+    "text": "Mitten auf der Brücke.",
+    "start": 55.753,
+    "dur": 1.304,
+    "words": [
+     [
+      "Mitten",
+      55.753,
+      56.273
+     ],
+     [
+      "auf",
+      56.273,
+      56.473
+     ],
+     [
+      "der",
+      56.473,
+      56.653
+     ],
+     [
+      "Brücke.",
+      56.653,
+      56.913
+     ]
+    ]
+   },
+   {
+    "key": "s19_0",
+    "who": "N",
+    "text": "Hinter ihnen: Blaulicht.",
+    "start": 59.453,
+    "dur": 1.727,
+    "words": [
+     [
+      "Hinter",
+      59.453,
+      59.813
+     ],
+     [
+      "ihnen:",
+      59.813,
+      60.353
+     ],
+     [
+      "Blaulicht.",
+      60.353,
+      61.073
+     ]
+    ]
+   },
+   {
+    "key": "s20_0",
+    "who": "MARA",
+    "text": "Ich kann ihn abschalten.",
+    "start": 61.52,
+    "dur": 1.566,
+    "words": [
+     [
+      "Ich",
+      61.52,
+      61.76
+     ],
+     [
+      "kann",
+      61.76,
+      62.0
+     ],
+     [
+      "ihn",
+      62.0,
+      62.26
+     ],
+     [
+      "abschalten.",
+      62.26,
+      62.82
+     ]
+    ]
+   },
+   {
+    "key": "s20_1",
+    "who": "MARA",
+    "text": "Aber dann ist er tot. Für immer.",
+    "start": 63.226,
+    "dur": 2.561,
+    "words": [
+     [
+      "Aber",
+      63.226,
+      63.606
+     ],
+     [
+      "dann",
+      63.606,
+      63.806
+     ],
+     [
+      "ist",
+      63.806,
+      63.986
+     ],
+     [
+      "er",
+      63.986,
+      64.206
+     ],
+     [
+      "tot.",
+      64.206,
+      64.766
+     ],
+     [
+      "Für",
+      65.226,
+      65.386
+     ],
+     [
+      "immer.",
+      65.386,
+      65.666
+     ]
+    ]
+   },
+   {
+    "key": "s21_0",
+    "who": "KUNO",
+    "text": "Drei Jahre Arbeit, Mara.",
+    "start": 68.92,
+    "dur": 2.37,
+    "words": [
+     [
+      "Drei",
+      68.92,
+      69.44
+     ],
+     [
+      "Jahre",
+      69.44,
+      69.82
+     ],
+     [
+      "Arbeit,",
+      69.82,
+      70.78
+     ],
+     [
+      "Mara.",
+      70.84,
+      71.22
+     ]
+    ]
+   },
+   {
+    "key": "s22_0",
+    "who": "N",
+    "text": "Onyx abschalten – und ihr eigenes Werk zerstören?",
+    "start": 71.62,
+    "dur": 3.045,
+    "words": [
+     [
+      "Onyx",
+      71.62,
+      71.919
+     ],
+     [
+      "abschalten",
+      71.919,
+      72.544
+     ],
+     [
+      "–",
+      72.544,
+      72.68
+     ],
+     [
+      "und",
+      72.68,
+      72.924
+     ],
+     [
+      "ihr",
+      72.924,
+      73.169
+     ],
+     [
+      "eigenes",
+      73.169,
+      73.631
+     ],
+     [
+      "Werk",
+      73.631,
+      73.929
+     ],
+     [
+      "zerstören?",
+      73.929,
+      74.5
+     ]
+    ]
+   },
+   {
+    "key": "s22_1",
+    "who": "N",
+    "text": "Oder sich fahren lassen – und sehen, wohin Vantek sie bringt?",
+    "start": 74.805,
+    "dur": 3.302,
+    "words": [
+     [
+      "Oder",
+      74.805,
+      75.072
+     ],
+     [
+      "sich",
+      75.072,
+      75.339
+     ],
+     [
+      "fahren",
+      75.339,
+      75.703
+     ],
+     [
+      "lassen",
+      75.703,
+      76.067
+     ],
+     [
+      "–",
+      76.067,
+      76.189
+     ],
+     [
+      "und",
+      76.189,
+      76.407
+     ],
+     [
+      "sehen,",
+      76.407,
+      76.723
+     ],
+     [
+      "wohin",
+      76.723,
+      77.038
+     ],
+     [
+      "Vantek",
+      77.038,
+      77.402
+     ],
+     [
+      "sie",
+      77.402,
+      77.621
+     ],
+     [
+      "bringt?",
+      77.621,
+      77.985
+     ]
+    ]
+   },
+   {
+    "key": "s22_2",
+    "who": "N",
+    "text": "Entscheide.",
+    "start": 78.247,
+    "dur": 0.837,
+    "words": [
+     [
+      "Entscheide.",
+      78.247,
+      78.987
+     ]
+    ]
+   }
+  ],
+  "sfx": [
+   {
+    "id": "engine_rev",
+    "t": 0.0,
+    "shot": "s01"
+   },
+   {
+    "id": "sirens",
+    "t": 0.0,
+    "shot": "s01"
+   },
+   {
+    "id": "sub_drop",
+    "t": 0.0,
+    "shot": "s01"
+   },
+   {
+    "id": "gate_motor",
+    "t": 4.233,
+    "shot": "s03"
+   },
+   {
+    "id": "scrape",
+    "t": 12.8,
+    "shot": "s06"
+   },
+   {
+    "id": "impact_big",
+    "t": 12.95,
+    "shot": "s06"
+   },
+   {
+    "id": "engine_pass",
+    "t": 15.6,
+    "shot": "s07"
+   },
+   {
+    "id": "rain",
+    "t": 15.6,
+    "shot": "s07"
+   },
+   {
+    "id": "whoosh",
+    "t": 20.667,
+    "shot": "s08"
+   },
+   {
+    "id": "ui_beep",
+    "t": 23.167,
+    "shot": "s09"
+   },
+   {
+    "id": "sirens",
+    "t": 28.967,
+    "shot": "s10"
+   },
+   {
+    "id": "whoosh",
+    "t": 30.933,
+    "shot": "s10b"
+   },
+   {
+    "id": "engine_pass",
+    "t": 37.9,
+    "shot": "s12b"
+   },
+   {
+    "id": "chime",
+    "t": 40.0,
+    "shot": "s13"
+   },
+   {
+    "id": "ui_glitch",
+    "t": 44.9,
+    "shot": "s15"
+   },
+   {
+    "id": "impact_big",
+    "t": 45.0,
+    "shot": "s15"
+   },
+   {
+    "id": "brake",
+    "t": 53.133,
+    "shot": "s17"
+   },
+   {
+    "id": "rain",
+    "t": 55.633,
+    "shot": "s18"
+   },
+   {
+    "id": "sirens",
+    "t": 59.333,
+    "shot": "s19"
+   },
+   {
+    "id": "heartbeat",
+    "t": 66.0,
+    "shot": "s20b"
+   }
+  ],
+  "music": [
+   [
+    0.0,
+    "main"
+   ],
+   [
+    12.8,
+    "swell"
+   ],
+   [
+    15.6,
+    "main"
+   ],
+   [
+    39.7,
+    "silence"
+   ],
+   [
+    44.9,
+    "drop"
+   ],
+   [
+    59.333,
+    "main"
+   ],
+   [
+    71.5,
+    "outro"
+   ],
+   [
+    79.134,
+    "outro_hit"
+   ]
+  ],
+  "overlays": [
+   {
+    "type": "title",
+    "series": "PROTOTYP",
+    "part": "TEIL 2",
+    "out": 2.6,
+    "t": 0.0,
+    "shot": "s01",
+    "shot_end": 2.6
+   },
+   {
+    "type": "alert",
+    "text": "TOR · 1,40 M",
+    "at": 0.4,
+    "t": 4.633,
+    "shot": "s03",
+    "shot_end": 7.567
+   },
+   {
+    "type": "choice",
+    "a": "MARA SCHALTET ONYX AB",
+    "b": "SIE LASSEN SICH FAHREN",
+    "at": 0.2,
+    "brand": true,
+    "t": 71.7,
+    "shot": "s22",
+    "shot_end": 81.9
+   },
+   {
+    "type": "comment_cta",
+    "at": "line:2",
+    "t": 78.247,
+    "shot": "s22",
+    "shot_end": 81.9
+   }
+  ]
+ },
+ "name_labels": {
+  "KUNO": "Kuno",
+  "SOL": "Sol",
+  "MARA": "Mara"
+ },
+ "qa": {
+  "lines": {
+   "s01_0": {
+    "wer": 0.0,
+    "heard": "Ihr habt entschieden! Durchs Tor!",
+    "method": "whisper"
+   },
+   "s02_0": {
+    "wer": 0.0,
+    "heard": "FESTHALTEN!",
+    "method": "whisper"
+   },
+   "s03_0": {
+    "wer": 0.25,
+    "heard": "Das Tor schließt sich. Noch 1,40 Meter.",
+    "method": "whisper"
+   },
+   "s04_0": {
+    "wer": 0.0,
+    "heard": "Der Wagen ist höher.",
+    "method": "whisper"
+   },
+   "s05_0": {
+    "wer": 0.0,
+    "heard": "1,36. Ich kenne jeden Millimeter.",
+    "method": "whisper"
+   },
+   "s07_0": {
+    "wer": 0.0,
+    "heard": "Vier Zentimeter Luft!",
+    "method": "whisper"
+   },
+   "s07_1": {
+    "wer": 0.0,
+    "heard": "Und dann Regen Asphalt Stadt.",
+    "method": "whisper"
+   },
+   "s09_0": {
+    "wer": 0.2,
+    "heard": "Aber Ventec sieht jede Straße.",
+    "method": "whisper"
+   },
+   "s10_0": {
+    "wer": 0.0,
+    "heard": "Drei Streifen, zwei Kreuzungen.",
+    "method": "whisper"
+   },
+   "s11_0": {
+    "wer": 0.25,
+    "heard": "Haha, die kriegen uns nie!",
+    "method": "whisper_span"
+   },
+   "s12_0": {
+    "wer": 0.0,
+    "heard": "Die Polizei ist nicht das Problem.",
+    "method": "whisper"
+   },
+   "s13_0": {
+    "wer": 0.0,
+    "heard": "Auf dem Display eine Nachricht.",
+    "method": "whisper"
+   },
+   "s14_0": {
+    "wer": 0.0,
+    "heard": "Nein, nicht jetzt!",
+    "method": "whisper"
+   },
+   "s15_0": {
+    "wer": 0.25,
+    "heard": "Vantech übernimmt den Wagen.",
+    "method": "whisper"
+   },
+   "s16_0": {
+    "wer": 0.0,
+    "heard": "Ich lenke nicht mehr!",
+    "method": "whisper"
+   },
+   "s17_0": {
+    "wer": 0.0,
+    "heard": "Onyx bremst! Ganz von allein!",
+    "method": "whisper"
+   },
+   "s18_0": {
+    "wer": 0.0,
+    "heard": "Mitten auf der Brücke.",
+    "method": "whisper"
+   },
+   "s19_0": {
+    "wer": 0.0,
+    "heard": "Hinter ihnen Blaulicht!",
+    "method": "whisper"
+   },
+   "s20_0": {
+    "wer": 0.0,
+    "heard": "Ich kann ihn abschalten.",
+    "method": "whisper"
+   },
+   "s20_1": {
+    "wer": 0.0,
+    "heard": "Aber dann ist er tot. Für immer.",
+    "method": "whisper"
+   },
+   "s21_0": {
+    "wer": 0.0,
+    "heard": "Drei Jahre Arbeit, Mara.",
+    "method": "whisper"
+   },
+   "s22_0": {
+    "wer": 0.0,
+    "heard": "Onyx abschalten und ihr eigenes Werk zerstören?",
+    "method": "whisper_span"
+   },
+   "s22_1": {
+    "wer": 0.1,
+    "heard": "oder sich fahren lassen und sehen, wohin Ventex sie bringt?",
+    "method": "whisper_span"
+   },
+   "s22_2": {
+    "wer": 0.0,
+    "heard": "Entscheide!",
+    "method": "whisper"
+   },
+   "s08_0": {
+    "wer": 0.143,
+    "heard": "0 auf 100 in 1,9.",
+    "method": "whisper_span"
+   },
+   "s09_1": {
+    "wer": 0.0,
+    "heard": "Jeder Prototyp sendet seine Position, alle zwei Sekunden.",
+    "method": "whisper"
+   },
+   "s15b_0": {
+    "wer": 0.0,
+    "heard": "Das war nicht in meinen Plänen.",
+    "method": "whisper"
+   }
+  }
+ }
+}

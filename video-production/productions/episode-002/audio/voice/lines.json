@@ -1,0 +1,164 @@
+{
+ "s01_0": {
+  "hash": "19d741015495",
+  "who": "N",
+  "text": "Ihr habt entschieden: durchs Tor.",
+  "dur": 1.72
+ },
+ "s02_0": {
+  "hash": "ebb40011cc7e",
+  "who": "SOL",
+  "text": "Festhalten!",
+  "dur": 1.285
+ },
+ "s03_0": {
+  "hash": "9121d82e44c2",
+  "who": "N",
+  "text": "Das Tor schließt sich. Noch ein Meter vierzig.",
+  "dur": 2.98
+ },
+ "s04_0": {
+  "hash": "b60d5e02f080",
+  "who": "KUNO",
+  "text": "Der Wagen ist höher.",
+  "dur": 1.162
+ },
+ "s05_0": {
+  "hash": "f7c42c2b623c",
+  "who": "MARA",
+  "text": "Eins sechsunddreißig. Ich kenne jeden Millimeter.",
+  "dur": 3.398
+ },
+ "s07_0": {
+  "hash": "29d16ef6c86e",
+  "who": "N",
+  "text": "Vier Zentimeter Luft.",
+  "dur": 1.639
+ },
+ "s07_1": {
+  "hash": "38b1c9ff44fe",
+  "who": "N",
+  "text": "Und dann: Regen, Asphalt, Stadt.",
+  "dur": 2.962
+ },
+ "s09_0": {
+  "hash": "75b37cfa7863",
+  "who": "N",
+  "text": "Aber Vantek sieht jede Straße.",
+  "dur": 2.232
+ },
+ "s10_0": {
+  "hash": "437af349b79e",
+  "who": "N",
+  "text": "Drei Streifen. Zwei Kreuzungen.",
+  "dur": 1.723
+ },
+ "s11_0": {
+  "hash": "eed001536862",
+  "who": "SOL",
+  "text": "Die kriegen uns nie.",
+  "dur": 2.377
+ },
+ "s12_0": {
+  "hash": "febab6f3a006",
+  "who": "KUNO",
+  "text": "Die Polizei ist nicht das Problem.",
+  "dur": 2.2
+ },
+ "s13_0": {
+  "hash": "f7df8a18d083",
+  "who": "N",
+  "text": "Auf dem Display: eine Nachricht.",
+  "dur": 2.062
+ },
+ "s14_0": {
+  "hash": "7d77ba462042",
+  "who": "MARA",
+  "text": "Nein. Nicht jetzt.",
+  "dur": 2.046
+ },
+ "s15_0": {
+  "hash": "cb7d1b56c997",
+  "who": "N",
+  "text": "Vantek übernimmt den Wagen.",
+  "dur": 2.197
+ },
+ "s16_0": {
+  "hash": "09fe2f78787b",
+  "who": "SOL",
+  "text": "Ich lenke nicht mehr!",
+  "dur": 1.472
+ },
+ "s17_0": {
+  "hash": "8f424ff34a65",
+  "who": "N",
+  "text": "Onyx bremst. Ganz von allein.",
+  "dur": 2.36
+ },
+ "s18_0": {
+  "hash": "4a623acee4db",
+  "who": "N",
+  "text": "Mitten auf der Brücke.",
+  "dur": 1.304
+ },
+ "s19_0": {
+  "hash": "d5c7f8df981f",
+  "who": "N",
+  "text": "Hinter ihnen: Blaulicht.",
+  "dur": 1.727
+ },
+ "s20_0": {
+  "hash": "4e166599f828",
+  "who": "MARA",
+  "text": "Ich kann ihn abschalten.",
+  "dur": 1.566
+ },
+ "s20_1": {
+  "hash": "a70119251f13",
+  "who": "MARA",
+  "text": "Aber dann ist er tot. Für immer.",
+  "dur": 2.561
+ },
+ "s21_0": {
+  "hash": "fa9bc4fbb4ca",
+  "who": "KUNO",
+  "text": "Drei Jahre Arbeit, Mara.",
+  "dur": 2.37
+ },
+ "s22_0": {
+  "hash": "7522bc9b0394",
+  "who": "N",
+  "text": "Onyx abschalten – und ihr eigenes Werk zerstören?",
+  "dur": 3.045
+ },
+ "s22_1": {
+  "hash": "45c05ba26292",
+  "who": "N",
+  "text": "Oder sich fahren lassen – und sehen, wohin Vantek sie bringt?",
+  "dur": 3.302
+ },
+ "s22_2": {
+  "hash": "9a8cefb8a98c",
+  "who": "N",
+  "text": "Entscheide.",
+  "dur": 0.837
+ },
+ "s08_0": {
+  "hash": "e68fd36f4245",
+  "who": "N",
+  "text": "Null auf hundert in eins Komma neun.",
+  "dur": 1.975
+ },
+ "s09_1": {
+  "hash": "38fe729868dd",
+  "who": "N",
+  "text": "Jeder Prototyp sendet seine Position. Alle zwei Sekunden.",
+  "dur": 3.284
+ },
+ "s15b_0": {
+  "hash": "ca42f5b491a1",
+  "who": "MARA",
+  "text": "Das war nicht in meinen Plänen.",
+  "dur": 1.97
+ }
+}
