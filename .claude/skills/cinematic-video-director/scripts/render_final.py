@@ -60,7 +60,7 @@ def phrases(tl):
     return res
 
 
-NAME = {"size": 44, "tracking": 7, "dy": 112, "color": "#EDE3CC", "min_dur": 1.0, "max_dur": 1.6,
+NAME = {"size": 60, "tracking": 8, "dy": 118, "color": "#EDE3CC", "min_dur": 1.0, "max_dur": 1.6,
         "colors": {"KUNO": "#EDE3CC", "SOL": "#FF7A2E", "MARA": "#BFD7EA"}}
 NAME.update(O.CFG.get("name_label", {}))
 

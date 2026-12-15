@@ -44,9 +44,10 @@ Der aktuelle Stand steht in `productions/*/quality-control/qa_report.md` und im 
 - ✅ GitHub-Recherche, installierte und getestete Tools (`documentation/github-research.md`, Abschnitt 4)
 - ✅ Skill und Pipeline (15 Phasen, Caches), Selbsttests `tests/` (22 grün)
 - ✅ 10 Ideen → 3 Konzepte → PROTOTYP (`stories/01-story-ideen.md`), Drehbuch, Storyboard, Prompts
-- ⏳ Episode 001: Plates, Bild, Mix, Export, QA (siehe `productions/episode-001/`)
+- ✅ Episode 001 veröffentlicht (Umfrage: A 67 %)
+- ✅ Episode 002 exportiert (Erzähler Phil, Namens-Labels, Endkarte mit Marke, Cover über `branding/cover/make_cover.py`)
 
 ## Offen
-- **Ab Episode 002:** Kanal-Branding in jede Folge einbauen: Marken-Endkarte, einheitliches Cover und Upload-Paket mit Beschreibung, Hashtags und angepinntem Kommentar. Das Markenwort ist bewusst nicht im öffentlichen Repo, es steht im Claude-Code-Memory (Notiz „branding-ab-folge2“).
-- Episode 001 fertig rendern und QA/Vergleich iterieren (Ziel 95 Punkte, ehrlich bewertet).
-- Optional mit Freigabe: ElevenLabs-Stimmen (der Connector muss neu verbunden werden), Bild→Video-KI auf unseren Plates.
+- **Branding (seit Episode 002, aktiv):** Marken-Endkarte (`plan.json → final_choice.brand`), Cover (`branding/cover/make_cover.py`) und Upload-Paket in `branding/local/` (gitignored). Das Markenwort ist bewusst nicht im öffentlichen Repo, es steht im Claude-Code-Memory (Notiz „branding-ab-folge2“).
+- Folge 3: Kontrast/Spitzlichter anheben, weniger Push-ins, Akzentschnitte < 1 s (siehe LESSONS, Episode 002).
+- Optional mit Freigabe: Bild→Video-KI auf unseren Plates.

@@ -1,0 +1,99 @@
+{
+ "score": 0.0,
+ "checks": [
+  {
+   "check": "Auflösung 1080×1920",
+   "ok": true,
+   "detail": "1080×1920",
+   "category": "technik"
+  },
+  {
+   "check": "30 fps",
+   "ok": true,
+   "detail": "30.0",
+   "category": "technik"
+  },
+  {
+   "check": "Länge im Ziel",
+   "ok": true,
+   "detail": "81.9s (Ziel 80–95)",
+   "category": "schnitt"
+  },
+  {
+   "check": "Keine Schwarzbilder",
+   "ok": true,
+   "detail": "0 Bereiche []",
+   "category": "technik"
+  },
+  {
+   "check": "Keine eingefrorenen Bilder (> 0,6 s)",
+   "ok": true,
+   "detail": "0 []",
+   "category": "technik"
+  },
+  {
+   "check": "Lautheit −14 ±1 LUFS",
+   "ok": true,
+   "detail": "-14.04 LUFS",
+   "category": "sound"
+  },
+  {
+   "check": "True Peak ≤ −1 dBTP",
+   "ok": true,
+   "detail": "-1.31 dBTP",
+   "category": "technik"
+  },
+  {
+   "check": "Sprache ≥ 6 dB über Musik",
+   "ok": true,
+   "detail": "Dialog -13.76 / Musik -24.04 LUFS (Δ 10.3 dB)",
+   "category": "musik"
+  },
+  {
+   "check": "Verständlichkeit Ø WER ≤ 0,10 (Whisper-Gegenprobe)",
+   "ok": true,
+   "detail": "Ø WER 0.044",
+   "category": "stimmen"
+  },
+  {
+   "check": "Keine Zeile mit WER > 0,25",
+   "ok": true,
+   "detail": "{}",
+   "category": "stimmen"
+  },
+  {
+   "check": "Untertitel ≤ 36 Zeichen/Phrase",
+   "ok": true,
+   "detail": "max 30",
+   "category": "technik"
+  },
+  {
+   "check": "Lesetempo ≤ 22 Zeichen/s",
+   "ok": true,
+   "detail": "max 19.0 Z/s",
+   "category": "schnitt"
+  },
+  {
+   "check": "Untertitel im Safe-Bereich (y 1300–1700)",
+   "ok": true,
+   "detail": "y=1462",
+   "category": "technik"
+  },
+  {
+   "check": "Schnittfrequenz 13–36/min (Referenz)",
+   "ok": true,
+   "detail": "19.0/min, Ø 3.03s",
+   "category": "schnitt"
+  },
+  {
+   "check": "≥ 75 % der Stil-Metriken im Referenzbereich",
+   "ok": false,
+   "detail": "60 %",
+   "category": "stil"
+  }
+ ],
+ "caps": {
+  "stil": 12
+ },
+ "mean_wer": 0.044
+}

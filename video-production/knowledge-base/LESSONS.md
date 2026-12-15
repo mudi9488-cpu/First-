@@ -129,3 +129,12 @@ Jede Zeile: **Befund → Ursache → Lösung → Beleg**. Neue Erkenntnisse komm
 - GSAP nie vom CDN laden, sondern lokal in `assets/gsap.min.js` (npm pack). Das CDN ist im Container gesperrt.
 - `hyperframes check` meldet die Safe-Zones für TikTok, Reels und Shorts strenger als unsere Style Bible. Für die Endkarte liegen die Optionen deshalb bei y ≈ 1110 statt 1380, unterhalb von etwa 1500 px steht nichts Lesbares.
 - Ein Render mit 4 s bei 1080×1920 dauert etwa 10 s, damit ist es deutlich schneller als PIL-Overlays mit Animation.
+
+## Episode 002 „PROTOTYP – Teil 2“ (Dezember 2026)
+- **Namens-Labels:** Ein OCR-Scan (rapidocr) aller 9 Referenzen fand **keine** Sprecher-Labels. Namen tauchen dort nur im Untertitel-Text auf. Die Labels gibt es auf Nutzerwunsch trotzdem, in Referenz-Typo: Cinzel in Großbuchstaben, 60 px, Tracking 8, 118 px über dem Untertitel, in der Figurenfarbe. Sie stehen 1,0–1,6 s beim Sprecherwechsel. Steuerung über `plan.json → "name_labels": true`. Bei 44 px waren sie zu klein.
+- **Erzähler emotionaler und schneller:** ElevenLabs Phil mit `tempo: 1.12` (ffmpeg atempo nach dem Trim). Phil hatte unter den Testkandidaten den größten f0-Umfang (12 st) bei der besten WER, Jonathan aus Folge 1 kam auf 7 st.
+- **Aussprache:** „Onyx“ wurde als „Ohne nichts“ erkannt. Abhilfe: im `say`-Feld „Onüx“ schreiben, `text` bleibt „Onyx“ für den Untertitel.
+- **Cockpit-Licht:** Die Dash-Leiste mit 0,7 (Alarm 1,4) plus Seitenlicht 6 und Rim 3 reicht. Mehr Leistung ergibt einen türkisen Schleier über der Maske.
+- **Polizei bei Nacht:** Weiße Karosserien lesen sich als Kisten. Funktioniert hat: Karosserie dunkel (0,12/0,13/0,15), Lichtbalken emissiv 25 und Point-Lights mit 40 000 W blau im Wechsel mit Rot.
+- **Länge:** Der erste Schnitt war 63,7 s lang bei 79 % Sprachanteil. Stumme Atmo-Shots und längere min_durs brachten 81,9 s und 60 % Sprachanteil, also im Referenzbereich.
+- **Offen:** Kontrast und Weißwert liegen unter der Referenz (p99 182 statt 226), Push-in-Anteil 58 % statt ≤ 39 %, kaum Shots unter 1 s. Für Folge 3: hellere Spitzlichter, mehr statische Einstellungen, 3–4 Akzentschnitte unter 1 s.

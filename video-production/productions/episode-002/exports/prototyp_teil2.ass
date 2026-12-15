@@ -1,0 +1,69 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Name,Cinzel,60,&H00CCE3ED,&H00CCE3ED,&H60000000,&H80000000,1,0,0,0,100,100,8,0,1,1.6,1.0,2,60,60,549,1
+Style: Ref,Lato Medium,65,&H00FFFFFF,&H009A9A9A,&H70000000,&H80000000,0,0,0,0,100,100,0,0,1,2.2,1.2,2,60,60,431,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.07,0:00:01.20,Ref,,0,0,0,,{\blur3}{\k5}{\k20}Ihr {\k18}habt {\k44}entschieden:
+Dialogue: 0,0:00:01.17,0:00:02.28,Ref,,0,0,0,,{\blur3}{\k5}{\k30}durchs {\k16}Tor.
+Dialogue: 0,0:00:02.67,0:00:04.33,Ref,,0,0,0,,{\blur3}{\k5}{\k110}Festhalten!
+Dialogue: 0,0:00:04.30,0:00:06.15,Ref,,0,0,0,,{\blur3}{\k5}{\k44}Das {\k22}Tor {\k44}schließt {\k30}sich.
+Dialogue: 0,0:00:06.12,0:00:07.63,Ref,,0,0,0,,{\blur3}{\k5}{\k18}Noch {\k20}ein {\k48}Meter {\k1}vierzig.
+Dialogue: 0,0:00:07.64,0:00:09.17,Ref,,0,0,0,,{\blur3}{\k5}{\k24}Der {\k26}Wagen {\k22}ist {\k22}höher.
+Dialogue: 0,0:00:09.14,0:00:10.75,Ref,,0,0,0,,{\blur3}{\k5}{\k36}Eins {\k72}sechsunddreißig.
+Dialogue: 0,0:00:10.72,0:00:13.01,Ref,,0,0,0,,{\blur3}{\k5}{\k32}Ich {\k34}kenne {\k38}jeden {\k60}Millimeter.
+Dialogue: 0,0:00:15.67,0:00:17.48,Ref,,0,0,0,,{\blur3}{\k5}{\k52}Vier {\k58}Zentimeter {\k32}Luft.
+Dialogue: 0,0:00:17.45,0:00:19.16,Ref,,0,0,0,,{\blur3}{\k5}{\k28}Und {\k62}dann: {\k78}Regen,
+Dialogue: 0,0:00:19.13,0:00:20.77,Ref,,0,0,0,,{\blur3}{\k5}{\k78}Asphalt, {\k34}Stadt.
+Dialogue: 0,0:00:20.74,0:00:21.74,Ref,,0,0,0,,{\blur3}{\k5}{\k24}Null {\k20}auf {\k37}hundert {\k15}in
+Dialogue: 0,0:00:21.71,0:00:23.07,Ref,,0,0,0,,{\blur3}{\k5}{\k24}eins {\k29}Komma {\k24}neun.
+Dialogue: 0,0:00:23.04,0:00:25.44,Ref,,0,0,0,,{\blur3}{\k5}{\k42}Aber {\k50}Vantek {\k26}sieht {\k42}jede {\k46}Straße.
+Dialogue: 0,0:00:25.41,0:00:26.66,Ref,,0,0,0,,{\blur3}{\k5}{\k34}Jeder {\k58}Prototyp {\k30}sendet
+Dialogue: 0,0:00:26.63,0:00:27.92,Ref,,0,0,0,,{\blur3}{\k5}{\k14}seine {\k60}Position.
+Dialogue: 0,0:00:27.89,0:00:29.07,Ref,,0,0,0,,{\blur3}{\k5}{\k10}Alle {\k24}zwei {\k38}Sekunden.
+Dialogue: 0,0:00:29.04,0:00:30.15,Ref,,0,0,0,,{\blur3}{\k5}{\k36}Drei {\k46}Streifen.
+Dialogue: 0,0:00:30.12,0:00:31.31,Ref,,0,0,0,,{\blur3}{\k5}{\k12}Zwei {\k42}Kreuzungen.
+Dialogue: 0,0:00:32.70,0:00:35.47,Ref,,0,0,0,,{\blur3}{\k5}{\k45}Die {\k86}kriegen {\k45}uns {\k45}nie.
+Dialogue: 0,0:00:35.44,0:00:36.83,Ref,,0,0,0,,{\blur3}{\k5}{\k30}Die {\k44}Polizei {\k42}ist {\k20}nicht
+Dialogue: 0,0:00:36.80,0:00:38.07,Ref,,0,0,0,,{\blur3}{\k5}{\k26}das {\k36}Problem.
+Dialogue: 0,0:00:39.77,0:00:40.78,Ref,,0,0,0,,{\blur3}{\k5}{\k24}Auf {\k22}dem {\k52}Display:
+Dialogue: 0,0:00:40.75,0:00:42.40,Ref,,0,0,0,,{\blur3}{\k5}{\k52}eine {\k48}Nachricht.
+Dialogue: 0,0:00:42.57,0:00:43.76,Ref,,0,0,0,,{\blur3}{\k5}{\k54}Nein.
+Dialogue: 0,0:00:43.93,0:00:45.00,Ref,,0,0,0,,{\blur3}{\k5}{\k14}Nicht {\k36}jetzt.
+Dialogue: 0,0:00:44.97,0:00:47.53,Ref,,0,0,0,,{\blur3}{\k5}{\k94}Vantek {\k48}übernimmt {\k22}den {\k40}Wagen.
+Dialogue: 0,0:00:47.50,0:00:48.63,Ref,,0,0,0,,{\blur3}{\k5}{\k32}Das {\k26}war {\k32}nicht {\k20}in
+Dialogue: 0,0:00:48.60,0:00:49.93,Ref,,0,0,0,,{\blur3}{\k5}{\k28}meinen {\k52}Plänen.
+Dialogue: 0,0:00:49.90,0:00:51.81,Ref,,0,0,0,,{\blur3}{\k5}{\k40}Ich {\k40}lenke {\k24}nicht {\k22}mehr!
+Dialogue: 0,0:00:53.00,0:00:54.47,Ref,,0,0,0,,{\blur3}{\k5}{\k62}Onyx {\k66}bremst.
+Dialogue: 0,0:00:54.44,0:00:55.73,Ref,,0,0,0,,{\blur3}{\k5}{\k22}Ganz {\k24}von {\k26}allein.
+Dialogue: 0,0:00:55.70,0:00:57.51,Ref,,0,0,0,,{\blur3}{\k5}{\k52}Mitten {\k20}auf {\k18}der {\k26}Brücke.
+Dialogue: 0,0:00:59.40,0:01:01.50,Ref,,0,0,0,,{\blur3}{\k5}{\k36}Hinter {\k54}ihnen: {\k72}Blaulicht.
+Dialogue: 0,0:01:01.47,0:01:03.21,Ref,,0,0,0,,{\blur3}{\k5}{\k24}Ich {\k24}kann {\k26}ihn {\k56}abschalten.
+Dialogue: 0,0:01:03.18,0:01:05.21,Ref,,0,0,0,,{\blur3}{\k5}{\k38}Aber {\k20}dann {\k18}ist {\k22}er {\k56}tot.
+Dialogue: 0,0:01:05.18,0:01:06.27,Ref,,0,0,0,,{\blur3}{\k5}{\k16}Für {\k28}immer.
+Dialogue: 0,0:01:08.87,0:01:11.60,Ref,,0,0,0,,{\blur3}{\k5}{\k52}Drei {\k38}Jahre {\k96}Arbeit, {\k6}{\k38}Mara.
+Dialogue: 0,0:01:11.57,0:01:12.66,Ref,,0,0,0,,{\blur3}{\k5}{\k30}Onyx {\k62}abschalten {\k14}–
+Dialogue: 0,0:01:12.63,0:01:13.91,Ref,,0,0,0,,{\blur3}{\k5}{\k24}und {\k24}ihr {\k46}eigenes {\k30}Werk
+Dialogue: 0,0:01:13.88,0:01:14.79,Ref,,0,0,0,,{\blur3}{\k5}{\k57}zerstören?
+Dialogue: 0,0:01:14.76,0:01:16.05,Ref,,0,0,0,,{\blur3}{\k5}{\k27}Oder {\k27}sich {\k36}fahren {\k36}lassen
+Dialogue: 0,0:01:16.02,0:01:17.38,Ref,,0,0,0,,{\blur3}{\k5}{\k12}– {\k22}und {\k32}sehen, {\k31}wohin {\k36}Vantek
+Dialogue: 0,0:01:17.35,0:01:18.23,Ref,,0,0,0,,{\blur3}{\k5}{\k22}sie {\k36}bringt?
+Dialogue: 0,0:01:18.20,0:01:19.57,Ref,,0,0,0,,{\blur3}{\k5}{\k74}Entscheide.
+Dialogue: 1,0:00:02.67,0:00:04.06,Name,,0,0,0,,{\fad(120,220)\1c&H2E7AFF&\blur1.5}SOL
+Dialogue: 1,0:00:07.64,0:00:08.90,Name,,0,0,0,,{\fad(120,220)\1c&HCCE3ED&\blur1.5}KUNO
+Dialogue: 1,0:00:09.14,0:00:10.74,Name,,0,0,0,,{\fad(120,220)\1c&HEAD7BF&\blur1.5}MARA
+Dialogue: 1,0:00:32.70,0:00:34.30,Name,,0,0,0,,{\fad(120,220)\1c&H2E7AFF&\blur1.5}SOL
+Dialogue: 1,0:00:35.44,0:00:37.04,Name,,0,0,0,,{\fad(120,220)\1c&HCCE3ED&\blur1.5}KUNO
+Dialogue: 1,0:00:42.57,0:00:44.17,Name,,0,0,0,,{\fad(120,220)\1c&HEAD7BF&\blur1.5}MARA
+Dialogue: 1,0:00:47.50,0:00:49.10,Name,,0,0,0,,{\fad(120,220)\1c&HEAD7BF&\blur1.5}MARA
+Dialogue: 1,0:00:49.90,0:00:51.48,Name,,0,0,0,,{\fad(120,220)\1c&H2E7AFF&\blur1.5}SOL
+Dialogue: 1,0:01:01.47,0:01:03.07,Name,,0,0,0,,{\fad(120,220)\1c&HEAD7BF&\blur1.5}MARA
+Dialogue: 1,0:01:08.87,0:01:10.47,Name,,0,0,0,,{\fad(120,220)\1c&HCCE3ED&\blur1.5}KUNO

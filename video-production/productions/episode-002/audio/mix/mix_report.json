@@ -1,0 +1,145 @@
+{
+ "lufs": -14.04,
+ "true_peak_db": -1.31,
+ "dialog_lufs": -13.76,
+ "music_lufs": -24.04,
+ "sfx_lufs": -20.39,
+ "ambience_lufs": -40.37,
+ "music_cues": [
+  [
+   0.0,
+   "main"
+  ],
+  [
+   12.8,
+   "swell"
+  ],
+  [
+   15.6,
+   "main"
+  ],
+  [
+   39.7,
+   "silence"
+  ],
+  [
+   44.9,
+   "drop"
+  ],
+  [
+   59.333,
+   "main"
+  ],
+  [
+   71.5,
+   "outro"
+  ],
+  [
+   79.134,
+   "outro_hit"
+  ]
+ ],
+ "sfx": [
+  {
+   "id": "engine_rev",
+   "t": 0.0,
+   "start": -0.021
+  },
+  {
+   "id": "sirens",
+   "t": 0.0,
+   "start": 0.0
+  },
+  {
+   "id": "sub_drop",
+   "t": 0.0,
+   "start": -0.021
+  },
+  {
+   "id": "gate_motor",
+   "t": 4.233,
+   "start": 4.233
+  },
+  {
+   "id": "scrape",
+   "t": 12.8,
+   "start": 12.8
+  },
+  {
+   "id": "impact_big",
+   "t": 12.95,
+   "start": 12.92
+  },
+  {
+   "id": "engine_pass",
+   "t": 15.6,
+   "start": 14.61
+  },
+  {
+   "id": "rain",
+   "t": 15.6,
+   "start": 15.6
+  },
+  {
+   "id": "whoosh",
+   "t": 20.667,
+   "start": 20.438
+  },
+  {
+   "id": "ui_beep",
+   "t": 23.167,
+   "start": 23.156
+  },
+  {
+   "id": "sirens",
+   "t": 28.967,
+   "start": 28.967
+  },
+  {
+   "id": "whoosh",
+   "t": 30.933,
+   "start": 30.704
+  },
+  {
+   "id": "engine_pass",
+   "t": 37.9,
+   "start": 36.91
+  },
+  {
+   "id": "chime",
+   "t": 40.0,
+   "start": 40.0
+  },
+  {
+   "id": "ui_glitch",
+   "t": 44.9,
+   "start": 44.882
+  },
+  {
+   "id": "impact_big",
+   "t": 45.0,
+   "start": 44.97
+  },
+  {
+   "id": "brake",
+   "t": 53.133,
+   "start": 53.133
+  },
+  {
+   "id": "rain",
+   "t": 55.633,
+   "start": 55.633
+  },
+  {
+   "id": "sirens",
+   "t": 59.333,
+   "start": 59.333
+  },
+  {
+   "id": "heartbeat",
+   "t": 66.0,
+   "start": 66.0
+  }
+ ],
+ "duration": 82.5
+}

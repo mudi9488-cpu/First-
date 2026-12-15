@@ -1,0 +1,62 @@
+
+▶ Timeline: /usr/local/bin/python3 /home/user/First-/.claude/skills/cinematic-video-director/scripts/timeline.py /home/user/First-/video-production/productions/episode-002
+Dauer 81.9s · 27 Shots · Ø 3.03s · min 1.30 · max 10.40 · 19.0 Schnitte/min
+Zeilen mit WER>0.2: {
+"s03_0": {
+"wer": 0.25,
+"heard": "Das Tor schließt sich. Noch 1,40 Meter.",
+"method": "whisper"
+},
+"s11_0": {
+"wer": 0.25,
+"heard": "Haha, die kriegen uns nie!",
+"method": "whisper_span"
+},
+"s15_0": {
+"wer": 0.25,
+"heard": "Vantech übernimmt den Wagen.",
+"method": "whisper"
+}
+}
+✔ Timeline (0s)
+
+▶ Bild: /usr/local/bin/python3 /home/user/First-/.claude/skills/cinematic-video-director/scripts/render_video.py /home/user/First-/video-production/productions/episode-002
+27 Shots zu rendern
+s01 ok
+s02 ok
+s03 ok
+s04 ok
+s05 ok
+s06 ok
+s07 ok
+s08 ok
+s09 ok
+s10 ok
+s10b ok
+s11 ok
+s12 ok
+s12b ok
+s13 ok
+s14 ok
+s15 ok
+s15b ok
+s16 ok
+s16b ok
+s17 ok
+s18 ok
+s19 ok
+s20 ok
+s20b ok
+s21 ok
+s22 ok
+-> /home/user/First-/video-production/productions/episode-002/edit/picture.mp4
+✔ Bild (462s)
+
+▶ Mix: /usr/local/bin/python3 /home/user/First-/.claude/skills/cinematic-video-director/scripts/mix_audio.py /home/user/First-/video-production/productions/episode-002
+Musik: audio_music_4.mp3 → audio_music_5.mp3
+{"lufs": -14.04, "true_peak_db": -1.31, "dialog_lufs": -13.76, "music_lufs": -24.04, "sfx_lufs": -20.39, "ambience_lufs": -40.37, "duration": 82.5}
+✔ Mix (8s)
+
+▶ Export: /usr/local/bin/python3 /home/user/First-/.claude/skills/cinematic-video-director/scripts/render_final.py /home/user/First-/video-production/productions/episode-002
+Exporte: metadata.json, prototyp_teil2.ass, prototyp_teil2.srt, prototyp_teil2_master.mp4, prototyp_teil2_nosubs.mp4, prototyp_teil2_social.mp4, prototyp_teil2_thumb.jpg, stems
+✔ Export (949s)
