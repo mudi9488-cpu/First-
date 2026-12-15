@@ -138,3 +138,19 @@ Jede Zeile: **Befund → Ursache → Lösung → Beleg**. Neue Erkenntnisse komm
 - **Polizei bei Nacht:** Weiße Karosserien lesen sich als Kisten. Funktioniert hat: Karosserie dunkel (0,12/0,13/0,15), Lichtbalken emissiv 25 und Point-Lights mit 40 000 W blau im Wechsel mit Rot.
 - **Länge:** Der erste Schnitt war 63,7 s lang bei 79 % Sprachanteil. Stumme Atmo-Shots und längere min_durs brachten 81,9 s und 60 % Sprachanteil, also im Referenzbereich.
 - **Offen:** Kontrast und Weißwert liegen unter der Referenz (p99 182 statt 226), Push-in-Anteil 58 % statt ≤ 39 %, kaum Shots unter 1 s. Für Folge 3: hellere Spitzlichter, mehr statische Einstellungen, 3–4 Akzentschnitte unter 1 s.
+
+## Runde 9 – Auto fährt wirklich + Auspuff (Nutzerfeedback zu Teil 2)
+- **Schweben:** `import_car` hob den Wagen pauschal um 0,16 m an. Die Bounding-Box des glTF-Modells täuscht, die Reifen sitzen schon bei z = 0,16. Jetzt wird über die tiefste Vertex-Position geerdet, der Reifen berührt den Asphalt exakt. Kontaktspiegelung und Schatten schließen damit sauber an.
+- **Fahren statt Standbild mit Push-in:** Fahrszenen sind jetzt Bildfolgen (`DRIVES` in `episode-002/scenes/ep2.py`):
+  - Wagen und Kamera werden pro Frame gekeyt (Tracking) und linear interpoliert.
+  - Räder drehen mit v/r (`K.car_wheels`/`K.spin_wheels`, Bremssättel bleiben stehen).
+  - Cycles Motion Blur mit Shutter 0,5 zieht Asphalt, Mittelstreifen und Fenster in Streifen.
+  - Dazu Federungs-Wippen, Nicken beim Bremsen und Kamerawagen-Vibration.
+- **Fahrprofile:** cruise (24 m/s), brake (24 → 4 m/s), launch (2,4 s stehen, dann 3,4 m/s²), Polizei-Blitzer mit 3 Hz Wechsel.
+- **Renderzeit** im anim-Profil (14 Samples, 67 %) bei 1080×1920 auf 4 CPUs: Straße ≈ 16 s pro Frame. Ein 22-s-Satz Fahrten braucht damit ≈ 3 h. Lange Sequenzen per `anim_offset` mehrfach nutzen (s01/s03, s07/s12b, s10/s10b).
+- **Auspuff:** `sound_design.exhaust()` ist prozedural, aber physikalisch motiviert:
+  - V8-Zündimpulse mit Crossplane-Unregelmäßigkeit erzeugen das Blubbern.
+  - Topf-, Rohr- und Rassel-Resonatoren plus lastabhängige Sättigung.
+  - Pops & Bangs entstehen im Schub (Gas weg über 2500 U/min).
+  - Ein Soft-Limiter auf 3,5 × RMS sorgt dafür, dass einzelne Knaller den Pegel nicht drücken.
+  - SFX-IDs: exhaust_launch / chase / cruise / far / brake / idle.

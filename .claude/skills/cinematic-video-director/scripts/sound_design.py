@@ -9,6 +9,7 @@ Mehrere Schichten: {"layers": [ {...}, {...} ]}.
 Prozedurale Generatoren (48 kHz, mono float32):
   room_tone, rain, steps(wet|hall), laser_hum, siren_de (Martinshorn a1/d2), gate_motor, heartbeat, tick,
   ev_motor, ev_pass (Doppler), metal_scrape, tire_brake  (Episode 2)
+  exhaust (V8-Auspuff mit Pops & Bangs; Profile launch/chase/cruise/brake/idle)
 CLI: python3 sound_design.py preview <id> out.wav   – rendert eine ID zum Anhören/Prüfen
 """
 import json
@@ -226,9 +227,96 @@ def tire_brake(dur=1.8, seed=10):
     return _fade(_norm((sq * 0.5 + hiss + motor) * env), 0.01, 0.4)
 
 
+
+# ---------------------------------------------------------------- Verbrenner-Auspuff (Episode 2+)
+# Physikalisch motiviert: jede Zündung = Druckimpuls in der Abgasanlage. V8 Crossplane zündet
+# ungleichmäßig (Amplituden-/Timing-Muster je Zylinder) -> das typische Blubbern im Leerlauf.
+# Resonatoren (Rohr/Topf) + Sättigung geben Körper und Rasseln; Last (throttle) macht es heller und rauer.
+# Schubphasen (Gas weg bei hoher Drehzahl) erzeugen Fehlzündungs-Knaller („Pops & Bangs“).
+EXHAUST_PROFILES = {
+    # (t, rpm, throttle 0..1) Stützpunkte; dazwischen linear
+    "launch": [(0, 950, .15), (.25, 950, .15), (.32, 5200, 1), (.42, 5000, 0), (.75, 1300, 0), (.95, 1000, .15),
+               (1.03, 5800, 1), (1.13, 5600, 0), (1.5, 1400, 0), (1.62, 1000, .15), (1.68, 6200, 1), (1.8, 6000, 0), (2.15, 1500, 0), (2.3, 1700, .3),
+               (2.42, 3600, 1), (3.6, 7200, 1), (3.66, 5600, .2), (3.75, 5000, 1), (5.2, 7300, 1), (5.26, 5800, .15),
+               (5.34, 5800, 1), (6.6, 7200, 1), (6.66, 6000, .15), (6.74, 6000, 1), (8.0, 7000, 1)],
+    "chase": [(0, 5400, 1), (1.3, 7100, 1), (1.36, 5300, .15), (1.45, 5300, 1), (3.2, 7200, 1), (3.26, 5600, .15),
+              (3.35, 5600, 1), (5.2, 6900, 1)],
+    "cruise": [(0, 6200, .9), (1.2, 6900, 1), (1.26, 5600, .15), (1.34, 5600, .9), (3.0, 6600, .9)],
+    "brake": [(0, 6600, 1), (.15, 6600, 0), (.6, 4800, 0), (.66, 6000, .6), (.72, 4500, 0), (1.1, 3600, 0),
+              (1.16, 4900, .6), (1.22, 3400, 0), (1.9, 1800, 0), (2.4, 1100, .1), (3.0, 950, .15)],
+    "idle": [(0, 950, .15), (3, 950, .15)],
+}
+
+
+def _interp_profile(prof, t):
+    k = np.array(prof, float)
+    return np.interp(t, k[:, 0], k[:, 1]), np.interp(t, k[:, 0], k[:, 2])
+
+
+def exhaust(dur=3.0, profile="launch", seed=21, cyl=8, pops=1.0, tire=0.0):
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    prof = EXHAUST_PROFILES[profile]
+    rpm, thr = _interp_profile(prof, t)
+    rpm = _lp(rpm, 25, 1)                      # Drehzahl reagiert mit Trägheit
+    f_fire = rpm / 60.0 * cyl / 2.0            # Zündfrequenz (4-Takt)
+    ph = np.cumsum(f_fire) / SR
+    idx = np.nonzero(np.diff(np.floor(ph)) > 0)[0]
+    # Crossplane-Muster: ungleiche Abstände + Lautstärken je Zylinder
+    pat_a = np.array([1.0, .72, .93, .64, 1.08, .78, .88, .6])[:cyl]
+    pat_dt = np.array([0, .18, -.1, .22, -.05, .15, -.2, .1])[:cyl]
+    imp = np.zeros(n + 4000, np.float32)
+    # Impulskern: steile Flanke + gedämpfte Rohrschwingung
+    kt = np.arange(int(0.012 * SR)) / SR
+    for j, i in enumerate(idx):
+        c = j % cyl
+        per = SR / max(f_fire[i], 1)
+        pos = int(i + pat_dt[c] * per * 0.35 + rng.normal(0, 0.03) * per)
+        if pos < 0 or pos >= n:
+            continue
+        th = thr[i]
+        a = pat_a[c] * (0.35 + 0.65 * th) * (1 + rng.normal(0, 0.12))
+        fr = 95 + 60 * th + rng.normal(0, 6)
+        ker = np.exp(-kt * (260 - 120 * th)) * np.sin(2 * np.pi * fr * kt + 0.3) + 0.6 * np.exp(-kt * 1800)
+        imp[pos:pos + len(ker)] += a * ker
+    x = imp[:n]
+    # Abgasanlage: Körper (Topf), Rohr-Resonanz, Rasseln
+    body = _lp(x, 260, 2) * 1.4
+    pipe = _bp(x, 320, 900) * (0.25 + 0.9 * thr)
+    rasp = _bp(x * np.abs(x), 900, 3800) * (0.05 + 0.6 * thr ** 2)
+    y = body + pipe + rasp
+    y = np.tanh(y * (1.6 + 2.2 * thr)) * 0.8                 # Sättigung: Growl unter Last
+    # Ansaug-/Mechanikrauschen, an die Drehzahl gekoppelt
+    y += _bp(rng.standard_normal(n), 1200, 6000) * 0.035 * (rpm / 7000) * (0.4 + thr)
+    # Sub: halbe Zündfrequenz, fühlbarer Druck
+    y += np.sin(2 * np.pi * np.cumsum(f_fire / 2) / SR) * 0.18 * (0.3 + 0.7 * thr)
+    # Pops & Bangs im Schub: Drehzahl hoch, Gas weg
+    if pops > 0:
+        overrun = (thr < 0.25) & (rpm > 2500)
+        p_rate = 22.0 * pops * overrun * (rpm / 6000)            # Knaller pro Sekunde
+        hits = np.nonzero(rng.random(n) < p_rate / SR)[0]
+        for h in hits:
+            L = int(rng.uniform(0.004, 0.022) * SR)
+            if h + L >= n:
+                continue
+            e = np.exp(-np.arange(L) / (L / 4))
+            burst = rng.standard_normal(L) * e
+            burst = _bp(burst, 150, 5000) * rng.uniform(1.2, 3.2)
+            boom = np.sin(2 * np.pi * rng.uniform(55, 90) * np.arange(L * 3) / SR) * np.exp(-np.arange(L * 3) / (L * 0.9))
+            y[h:h + L] += burst
+            y[h:h + L * 3] += boom[: min(L * 3, n - h)] * rng.uniform(0.6, 1.3)
+    if tire > 0:                                                 # nasser Asphalt: Gischt-Rauschen
+        y += _bp(_pink(n, rng), 200, 5000) * tire * np.clip(rpm / 6000, 0.2, 1.2)
+    y = _hp(y, 28, 2)
+    r = np.sqrt(np.mean(y ** 2)) + 1e-9          # Knaller bleiben knackig, dominieren aber nicht die Normierung
+    y = np.tanh(y / (3.5 * r)) * 3.5 * r
+    return _fade(_norm(y, 0.95), 0.01, 0.08)
+
+
 GENS = dict(room_tone=room_tone, rain=rain, steps=steps, laser_hum=laser_hum, siren_de=siren_de,
             gate_motor=gate_motor, heartbeat=heartbeat, ev_motor=ev_motor, ev_pass=ev_pass,
-            metal_scrape=metal_scrape, tire_brake=tire_brake)
+            metal_scrape=metal_scrape, tire_brake=tire_brake, exhaust=exhaust)
 
 
 # ---------------------------------------------------------------- Auflösung

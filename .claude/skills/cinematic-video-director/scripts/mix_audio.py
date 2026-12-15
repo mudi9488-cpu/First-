@@ -216,6 +216,11 @@ def main(prod):
             x = np.stack([x * np.sqrt((1 - pan) / 2) * 1.414, x * np.sqrt((1 + pan) / 2) * 1.414], 1)
         place(buses["sfx"], x, t - sync, 10 ** (MIX["sfx"]["gain_db"] / 20))
         report_sfx.append({"id": e["id"], "t": round(t, 3), "start": round(t - sync, 3)})
+    # Sprache hat Vorrang: SFX (Motor, Auspuff-Knaller) unter Dialog leicht absenken, in Pausen voll
+    sd = MIX["sfx"].get("duck_db", 0)
+    if sd:
+        dsfx = 1 - (1 - 10 ** (-sd / 20)) * np.clip(env / thr, 0, 1)
+        buses["sfx"] = buses["sfx"] * dsfx[:, None]
 
     # ---------------- Atmo (Bett je Gruppe, 0,3 s Crossfade)
     amb_cache = {}

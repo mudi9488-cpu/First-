@@ -213,6 +213,107 @@ PLATES = {
 }
 
 
+# ---------------------------------------------------------------- Fahrten (echte Bewegung)
+# Wagen fährt Richtung -Y (Front zeigt nach -Y). Kamera fährt mit (Tracking) oder steht (Launch).
+# Räder drehen passend zur Geschwindigkeit, Motion Blur zieht Asphalt, Mittelstreifen und Lichter.
+WHEEL_R = 0.38
+
+
+def _drive_profile(kind, t, dur):
+    """Weg s(t) in m (positiv = vorwärts) und Geschwindigkeit v(t) in m/s."""
+    if kind == "cruise":           # konstante Hatz
+        v = 24.0
+        return v * t, v
+    if kind == "brake":            # 24 m/s -> 4 m/s, Gewicht nach vorn
+        v0, v1 = 24.0, 4.0
+        a = (v0 - v1) / dur
+        return v0 * t - 0.5 * a * t * t, v0 - a * t
+    if kind == "launch":           # steht 2,4 s (Gasstöße), dann voller Start
+        t0 = 2.4
+        if t < t0:
+            return 0.0, 0.0
+        a = 3.4   # Wagen erreicht das Tor (y=-16) gegen Ende von s03
+        return 0.5 * a * (t - t0) ** 2, a * (t - t0)
+    if kind == "burst":            # schießt mit 15 m/s unter dem Tor durch
+        return 15.0 * t, 15.0
+    raise ValueError(kind)
+
+
+DRIVES = {
+    # name: Szene, Kamera relativ zum Wagen (track) oder fest, Fahrprofil, Dauer
+    "drive_chase": dict(fn=street, args=dict(), cam=((1.7, -5.4, 0.42), (0.0, -0.6, 0.62), 26), track=True, kind="cruise", dur=7.0),
+    "drive_side": dict(fn=street, args=dict(), cam=((6.3, -0.4, 0.8), (0.0, -0.4, 0.62), 24), track=True, kind="cruise", dur=2.4),
+    "drive_brake": dict(fn=street, args=dict(), cam=((6.3, -0.4, 0.8), (0.0, -0.4, 0.62), 24), track=True, kind="brake", dur=2.8),
+    "drive_police": dict(fn=street, args=dict(police=2), cam=((-1.6, -13.5, 1.15), (0.0, 2.0, 0.8), 42), track=True, kind="cruise", dur=3.8, police=True),
+    "drive_gate": dict(fn=gate_scene, args=dict(car_y=-8.5), cam=((-1.3, 0.8, 1.05), (0.0, -16.0, 0.9), 32), track=False, kind="launch", dur=6.0),
+}
+
+
+def render_drive(name, profile="anim", fps=30):
+    spec = DRIVES[name]
+    outdir = OUT / name
+    outdir.mkdir(parents=True, exist_ok=True)
+    frames = int(round(spec["dur"] * fps))
+    todo = [f for f in range(frames) if not (outdir / f"f_{f + 1:04d}.png").exists() or os.environ.get("CVD_FORCE")]
+    if not todo:
+        print("skip", name)
+        return
+    bpy.context.preferences.edit.keyframe_new_interpolation_type = "LINEAR"
+    car = spec["fn"](**spec["args"])
+    loc, tgt, lens = spec["cam"]
+    cam = K.camera(loc, tgt, lens=lens)
+    car0, cam0 = car.location.copy(), cam.location.copy()
+    wheels = K.car_wheels(car)
+    sc = bpy.context.scene
+    K.setup_render(profile, overscan=1.0)
+    sc.render.use_motion_blur = True
+    sc.render.motion_blur_shutter = 0.5
+    sc.render.fps = fps
+    import random
+    rnd = random.Random(11)
+    # Polizei-Blitzer: Lichter/Emitter einsammeln
+    own = set(car.children_recursive)
+    lights = [o for o in bpy.data.objects if o.type == "LIGHT" and o not in own]
+    blues = [o for o in lights if o.data.color[2] > 0.9 and o.data.color[0] < 0.3]
+    reds = [o for o in lights if o.data.color[0] > 0.9 and o.data.color[1] < 0.2]
+    mb, mr = bpy.data.materials.get("pol_blue"), bpy.data.materials.get("pol_red")
+    # Keyframes für alle Frames (+1 Puffer für den Shutter)
+    ang = 0.0
+    for f in range(frames + 1):
+        t = f / fps
+        sdist, v = _drive_profile(spec["kind"], t, spec["dur"])
+        # Federung: leichtes Wippen + Nicken beim Bremsen/Anfahren
+        bob = 0.006 * math.sin(t * 13.0) + 0.004 * math.sin(t * 29.0 + 1.3) if v > 1 else 0.003 * math.sin(t * 40.0)
+        pitch = {"brake": -0.012, "launch": 0.01 if v > 0 else 0.0}.get(spec["kind"], 0.0)
+        car.location = (car0.x, car0.y - sdist, car0.z + bob)
+        car.rotation_euler.x = pitch
+        car.keyframe_insert("location", frame=f + 1)
+        car.keyframe_insert("rotation_euler", frame=f + 1)
+        if spec["track"]:
+            sh = 0.012 * (math.sin(t * 17.0) + 0.6 * math.sin(t * 31.0 + 0.7))  # Kamerawagen-Vibration
+            cam.location = (cam0.x + sh * 0.5, cam0.y - sdist, cam0.z + sh)
+        else:
+            cam.location = cam0
+        cam.keyframe_insert("location", frame=f + 1)
+        if f > 0:
+            ang += v / fps / WHEEL_R
+        K.spin_wheels(wheels, ang, f + 1, car)
+    K.linear_keys([car, cam] + [o for g, _ in wheels for o in g])
+    for f in todo:
+        t = f / fps
+        sc.frame_set(f + 1)
+        if spec.get("police"):
+            ph = int(t * 6) % 2  # 3 Hz Wechselblitz
+            for L in blues:
+                L.data.energy = 40000 if ph == 0 else 1500
+            for L in reds:
+                L.data.energy = 30000 if ph == 1 else 1500
+            if mb and mr:
+                mb.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"].default_value = 25 if ph == 0 else 2
+                mr.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"].default_value = 25 if ph == 1 else 2
+        K.render_still(outdir / f"f_{f + 1:04d}.png", depth=False)
+
+
 def render(name, profile):
     out = OUT / f"{name}.png"
     if out.exists() and not os.environ.get("CVD_FORCE"):
@@ -232,4 +333,7 @@ if __name__ == "__main__":
     prof = argv[1] if len(argv) > 1 else "still"
     names = list(PLATES) if which == "all" else which.split(",")
     for n in names:
-        render(n, prof)
+        if n in DRIVES:
+            render_drive(n, prof if len(argv) > 1 else "anim")
+        else:
+            render(n, prof)

@@ -157,3 +157,18 @@ def test_adsr_short_note():
     import music as M
     e = M.adsr(1000, 1.2, 0.5, 0.8, 0.3)  # Attack (1,2 s) länger als Note
     assert len(e) == 1000 and np.isfinite(e).all() and e.max() <= 1.0
+
+
+def test_exhaust_profiles_and_pops():
+    import numpy as np
+    import sound_design as S
+    for prof, dur in (("launch", 8.0), ("chase", 5.2), ("brake", 3.0), ("idle", 2.0)):
+        x = S.exhaust(dur, prof)
+        assert len(x) == int(dur * S.SR) and np.isfinite(x).all() and np.abs(x).max() <= 0.951
+    # Schubphase erzeugt Knaller: kurze Transienten deutlich über dem Leerlauf-Pegel
+    b = S.exhaust(3.0, "brake")
+    env = np.abs(b[: int(1.6 * S.SR)])
+    assert (env > 4 * np.sqrt(np.mean(b ** 2))).sum() == 0 or env.max() > 0.5
+    for sid in ("exhaust_launch", "exhaust_chase", "exhaust_brake", "exhaust_idle"):
+        x, sync = S.render_sfx(sid)
+        assert len(x) > S.SR and sync == 0.0

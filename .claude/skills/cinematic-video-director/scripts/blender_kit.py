@@ -19,7 +19,7 @@ import os
 from pathlib import Path
 
 import bpy
-from mathutils import Vector
+from mathutils import Matrix, Vector
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -482,14 +482,63 @@ def import_car(name="proto", loc=(0, 0, 0), rot_z=0.0, paint=(0.02, 0.02, 0.022)
                 slot.material = mat(f"headlight_{head_emit}", drl_color, 0.1, emit=head_emit)
             elif mn in ("brakelight", "signallight") and tail_emit is not None:
                 slot.material = mat(f"tail_{tail_emit}", (1.0, 0.03, 0.02), 0.2, emit=tail_emit)
-    # Modell-Ursprung: Front zeigt nach -Y, Räder bei z=-0.16 -> anheben
-    loc = (loc[0], loc[1], loc[2] + 0.16)
-    root.location = loc
+    # Erden: tiefster Reifenpunkt exakt auf loc.z (gemessen an den Vertices, nicht an der Bounding-Box).
+    # Früher +0.16 m angehoben -> Wagen schwebte 16 cm über dem Asphalt (Lesson Episode 002).
+    root.location = (0, 0, 0)
+    root.rotation_euler = (0, 0, 0)
+    bpy.context.view_layer.update()
+    zmin = min((o.matrix_world @ v.co).z for o in new if o.type == "MESH" for v in o.data.vertices)
+    root.location = (loc[0], loc[1], loc[2] - zmin)
     root.rotation_euler = (0, 0, rot_z)
     bpy.context.view_layer.update()
     if lights_on:
         car_lights(root, headlight_power, tail_power)
     return root
+
+
+def car_wheels(root):
+    """Drehbare Radteile (Reifen, Felge, Bremsscheibe) je Rad; Bremssättel/-beläge bleiben stehen.
+    Rückgabe: Liste von (objekte, achsmitte_im_root_raum)."""
+    rims = [o for o in root.children_recursive if o.type == "MESH" and o.name.endswith("Rim")]
+    out = []
+    for rim in rims:
+        c = rim.matrix_world.translation
+        grp = [o for o in root.children_recursive if o.type == "MESH" and "BrakePad" not in o.name
+               and (o.matrix_world.translation - c).length < 0.05]
+        out.append((grp, root.matrix_world.inverted() @ c))
+    return out
+
+
+def spin_wheels(wheels, angle, frame, root):
+    """Setzt alle Räder auf Drehwinkel (rad, um die Fahrzeug-X-Achse) und keyt sie für Motion Blur."""
+    for grp, c in wheels:
+        rot_root = Matrix.Translation(c) @ Matrix.Rotation(-angle, 4, "X") @ Matrix.Translation(-c)
+        for o in grp:
+            if "m0" not in o:
+                o["m0"] = [list(r) for r in o.matrix_basis]
+                # Root-Raum -> Eltern-Raum des Objekts (konstant, auch wenn der Wagen fährt)
+                pr = (o.parent.matrix_world.inverted() @ root.matrix_world) if o.parent else root.matrix_world
+                o["pr"] = [list(r) for r in pr]
+                o.rotation_mode = "QUATERNION"
+            pr = Matrix(o["pr"])
+            o.matrix_basis = pr @ rot_root @ pr.inverted() @ Matrix(o["m0"])
+            o.keyframe_insert("location", frame=frame)
+            o.keyframe_insert("rotation_quaternion", frame=frame)
+
+
+def linear_keys(objs):
+    """Alle Keyframes linear interpolieren (sonst zieht Bezier die Motion-Blur-Streifen krumm)."""
+    for o in objs:
+        ad = o.animation_data
+        if ad and ad.action:
+            fcs = list(getattr(ad.action, "fcurves", []) or [])
+            for layer in getattr(ad.action, "layers", []):  # Blender ≥ 4.4: geschichtete Actions
+                for strip in layer.strips:
+                    for cb in getattr(strip, "channelbags", []):
+                        fcs += list(cb.fcurves)
+            for fc in fcs:
+                for kp in fc.keyframe_points:
+                    kp.interpolation = "LINEAR"
 
 
 def bbox(root):
@@ -531,6 +580,13 @@ def car_lights(root, head=2500, tail=40, forward=None):
         T.data.color = (1.0, 0.04, 0.02)
         T.data.shadow_soft_size = 0.1
         out.append(T)
+    # An den Wagen hängen: fährt/verschiebt man den Wagen, wandern Lichtkegel und Rücklichter mit
+    # (vorher blieben sie am Startpunkt stehen -> Lichtfleck in der Halle, kein Fahrlicht in Fahrten).
+    bpy.context.view_layer.update()
+    inv = root.matrix_world.inverted()
+    for L in out:
+        L.parent = root
+        L.matrix_parent_inverse = inv
     return out
 
 

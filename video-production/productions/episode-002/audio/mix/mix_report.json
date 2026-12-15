@@ -1,10 +1,10 @@
 {
  "lufs": -14.04,
- "true_peak_db": -1.31,
- "dialog_lufs": -13.76,
- "music_lufs": -24.04,
- "sfx_lufs": -20.39,
- "ambience_lufs": -40.37,
+ "true_peak_db": -1.18,
+ "dialog_lufs": -13.57,
+ "music_lufs": -23.85,
+ "sfx_lufs": -22.1,
+ "ambience_lufs": -40.18,
  "music_cues": [
   [
    0.0,
@@ -41,9 +41,9 @@
  ],
  "sfx": [
   {
-   "id": "engine_rev",
+   "id": "exhaust_launch",
    "t": 0.0,
-   "start": -0.021
+   "start": 0.0
   },
   {
    "id": "sirens",
@@ -61,6 +61,11 @@
    "start": 4.233
   },
   {
+   "id": "exhaust_far",
+   "t": 7.567,
+   "start": 7.567
+  },
+  {
    "id": "scrape",
    "t": 12.8,
    "start": 12.8
@@ -71,9 +76,9 @@
    "start": 12.92
   },
   {
-   "id": "engine_pass",
+   "id": "exhaust_chase",
    "t": 15.6,
-   "start": 14.61
+   "start": 15.6
   },
   {
    "id": "rain",
@@ -86,6 +91,11 @@
    "start": 20.438
   },
   {
+   "id": "exhaust_cruise",
+   "t": 20.667,
+   "start": 20.667
+  },
+  {
    "id": "ui_beep",
    "t": 23.167,
    "start": 23.156
@@ -96,14 +106,24 @@
    "start": 28.967
   },
   {
+   "id": "exhaust_far",
+   "t": 28.967,
+   "start": 28.967
+  },
+  {
    "id": "whoosh",
    "t": 30.933,
    "start": 30.704
   },
   {
-   "id": "engine_pass",
+   "id": "exhaust_far",
+   "t": 32.633,
+   "start": 32.633
+  },
+  {
+   "id": "exhaust_cruise",
    "t": 37.9,
-   "start": 36.91
+   "start": 37.9
   },
   {
    "id": "chime",
@@ -121,12 +141,17 @@
    "start": 44.97
   },
   {
-   "id": "brake",
-   "t": 53.133,
-   "start": 53.133
+   "id": "exhaust_brake",
+   "t": 52.933,
+   "start": 52.933
   },
   {
    "id": "rain",
+   "t": 55.633,
+   "start": 55.633
+  },
+  {
+   "id": "exhaust_idle",
    "t": 55.633,
    "start": 55.633
   },

@@ -17,7 +17,9 @@
   "_playlist_note": "Nutzer-Standard ab Folge 1: Musik 4, direkt danach Musik 5, auf Videolänge geschnitten (Fade-out 1,5 s). Pfade relativ zum Repo-Root. plan.json → music_file überschreibt; music_file: \"procedural\" erzwingt music.py."
  },
  "sfx": {
-  "gain_db": -5
+  "gain_db": -5,
+  "duck_db": 5,
+  "_duck_note": "Seit Episode 002: SFX unter Sprache −5 dB (Auspuff-Knaller verdeckten sonst Wörter, Whisper-Check)."
  },
  "master": {
   "lufs": -14.0,

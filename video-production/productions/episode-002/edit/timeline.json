@@ -13,7 +13,7 @@
    "frames": 78,
    "spec": {
     "id": "s01",
-    "plate": "gate_charge",
+    "plate": "drive_gate",
     "lines": [
      {
       "who": "N",
@@ -23,10 +23,9 @@
     ],
     "grade": "interior_dark",
     "strobe": true,
-    "plate_b": "gate_charge",
     "cam": {
-     "zoom0": 1.12,
-     "zoom1": 1.02,
+     "zoom0": 1.08,
+     "zoom1": 1.0,
      "ease": "out"
     },
     "overlays": [
@@ -39,7 +38,7 @@
     ],
     "sfx": [
      {
-      "id": "engine_rev",
+      "id": "exhaust_launch",
       "at": 0
      },
      {
@@ -53,7 +52,8 @@
     ],
     "music": "main",
     "beat": "Hook: Wahl der Zuschauer + volle Fahrt",
-    "min_dur": 2.6
+    "min_dur": 2.6,
+    "anim": true
    }
   },
   {
@@ -88,7 +88,7 @@
    "frames": 100,
    "spec": {
     "id": "s03",
-    "plate": "gate_charge",
+    "plate": "drive_gate",
     "lines": [
      {
       "who": "N",
@@ -99,7 +99,7 @@
     "grade": "interior_dark",
     "cam": {
      "zoom0": 1.0,
-     "zoom1": 1.2,
+     "zoom1": 1.12,
      "ease": "in",
      "shake": 0.8
     },
@@ -116,7 +116,9 @@
       "at": 0
      }
     ],
-    "beat": "Ticking clock in Metern"
+    "beat": "Ticking clock in Metern",
+    "anim": true,
+    "anim_offset": 78
    }
   },
   {
@@ -140,7 +142,13 @@
      "zoom1": 1.06,
      "shake": 0.8
     },
-    "beat": "Zweifel"
+    "beat": "Zweifel",
+    "sfx": [
+     {
+      "id": "exhaust_far",
+      "at": 0
+     }
+    ]
    }
   },
   {
@@ -207,7 +215,7 @@
    "frames": 152,
    "spec": {
     "id": "s07",
-    "plate": "street_chase",
+    "plate": "drive_chase",
     "lines": [
      {
       "who": "N",
@@ -223,11 +231,11 @@
     "rain": true,
     "cam": {
      "zoom0": 1.0,
-     "zoom1": 1.1
+     "zoom1": 1.06
     },
     "sfx": [
      {
-      "id": "engine_pass",
+      "id": "exhaust_chase",
       "at": 0
      },
      {
@@ -236,7 +244,8 @@
      }
     ],
     "music": "main",
-    "beat": "Befreiung"
+    "beat": "Befreiung",
+    "anim": true
    }
   },
   {
@@ -246,7 +255,7 @@
    "frames": 69,
    "spec": {
     "id": "s08",
-    "plate": "street_side",
+    "plate": "drive_side",
     "lines": [
      {
       "who": "N",
@@ -258,19 +267,26 @@
     "rain": true,
     "min_dur": 2.2,
     "cam": {
-     "zoom0": 1.0,
-     "zoom1": 1.0,
-     "x0": 0.04,
-     "x1": -0.04,
-     "ease": "linear"
+     "zoom0": 1.02,
+     "zoom1": 1.02,
+     "shake": 0.3
     },
     "sfx": [
      {
       "id": "whoosh",
       "at": 0
+     },
+     {
+      "id": "exhaust_cruise",
+      "at": 0
      }
     ],
-    "beat": "Tempo-Akzent"
+    "beat": "Tempo-Akzent",
+    "anim": true,
+    "grade_overrides": {
+     "exposure": 1.2,
+     "gamma": 1.1
+    }
    }
   },
   {
@@ -315,7 +331,7 @@
    "frames": 62,
    "spec": {
     "id": "s10",
-    "plate": "street_police",
+    "plate": "drive_police",
     "lines": [
      {
       "who": "N",
@@ -323,22 +339,26 @@
       "tag": "schnell"
      }
     ],
-    "plate_b": "street_police_on",
     "strobe": true,
     "grade": "night_blue",
     "rain": true,
     "cam": {
      "zoom0": 1.0,
-     "zoom1": 1.08,
-     "shake": 0.6
+     "zoom1": 1.06,
+     "shake": 0.5
     },
     "sfx": [
      {
       "id": "sirens",
       "at": 0
+     },
+     {
+      "id": "exhaust_far",
+      "at": 0
      }
     ],
-    "beat": "Verfolgung"
+    "beat": "Verfolgung",
+    "anim": true
    }
   },
   {
@@ -348,17 +368,16 @@
    "frames": 48,
    "spec": {
     "id": "s10b",
-    "plate": "street_police_on",
-    "plate_b": "street_police",
+    "plate": "drive_police",
     "strobe": true,
     "grade": "night_blue",
     "rain": true,
     "min_dur": 1.6,
     "lines": [],
     "cam": {
-     "zoom0": 1.15,
-     "zoom1": 1.25,
-     "shake": 1.0
+     "zoom0": 1.12,
+     "zoom1": 1.2,
+     "shake": 0.8
     },
     "sfx": [
      {
@@ -366,7 +385,9 @@
       "at": -0.1
      }
     ],
-    "beat": "Blaulicht-Akzent"
+    "beat": "Blaulicht-Akzent",
+    "anim": true,
+    "anim_offset": 62
    }
   },
   {
@@ -390,7 +411,13 @@
      "zoom1": 1.06,
      "shake": 1.0
     },
-    "beat": "Übermut (Fallhöhe)"
+    "beat": "Übermut (Fallhöhe)",
+    "sfx": [
+     {
+      "id": "exhaust_far",
+      "at": 0
+     }
+    ]
    }
   },
   {
@@ -424,24 +451,26 @@
    "frames": 54,
    "spec": {
     "id": "s12b",
-    "plate": "street_chase",
+    "plate": "drive_chase",
     "grade": "night_blue",
     "rain": true,
     "min_dur": 1.8,
     "lines": [],
     "cam": {
-     "zoom0": 1.12,
+     "zoom0": 1.1,
      "zoom1": 1.0,
      "ease": "out",
-     "shake": 0.8
+     "shake": 0.6
     },
     "sfx": [
      {
-      "id": "engine_pass",
+      "id": "exhaust_cruise",
       "at": 0
      }
     ],
-    "beat": "Tempo vor dem Twist"
+    "beat": "Tempo vor dem Twist",
+    "anim": true,
+    "anim_offset": 152
    }
   },
   {
@@ -616,7 +645,7 @@
    "frames": 81,
    "spec": {
     "id": "s17",
-    "plate": "street_side",
+    "plate": "drive_brake",
     "lines": [
      {
       "who": "N",
@@ -628,19 +657,23 @@
     "grade": "night_blue",
     "rain": true,
     "cam": {
-     "zoom0": 1.0,
+     "zoom0": 1.02,
      "zoom1": 1.06,
-     "x0": 0.02,
-     "x1": 0.0,
-     "ease": "out"
+     "ease": "out",
+     "shake": 0.4
     },
     "sfx": [
      {
-      "id": "brake",
-      "at": 0.2
+      "id": "exhaust_brake",
+      "at": 0
      }
     ],
-    "beat": "Auto gehorcht dem Feind"
+    "beat": "Auto gehorcht dem Feind",
+    "anim": true,
+    "grade_overrides": {
+     "exposure": 1.2,
+     "gamma": 1.1
+    }
    }
   },
   {
@@ -668,6 +701,10 @@
     "sfx": [
      {
       "id": "rain",
+      "at": 0
+     },
+     {
+      "id": "exhaust_idle",
       "at": 0
      }
     ],
@@ -1765,7 +1802,7 @@
   ],
   "sfx": [
    {
-    "id": "engine_rev",
+    "id": "exhaust_launch",
     "t": 0.0,
     "shot": "s01"
    },
@@ -1785,6 +1822,11 @@
     "shot": "s03"
    },
    {
+    "id": "exhaust_far",
+    "t": 7.567,
+    "shot": "s04"
+   },
+   {
     "id": "scrape",
     "t": 12.8,
     "shot": "s06"
@@ -1795,7 +1837,7 @@
     "shot": "s06"
    },
    {
-    "id": "engine_pass",
+    "id": "exhaust_chase",
     "t": 15.6,
     "shot": "s07"
    },
@@ -1810,6 +1852,11 @@
     "shot": "s08"
    },
    {
+    "id": "exhaust_cruise",
+    "t": 20.667,
+    "shot": "s08"
+   },
+   {
     "id": "ui_beep",
     "t": 23.167,
     "shot": "s09"
@@ -1820,12 +1867,22 @@
     "shot": "s10"
    },
    {
+    "id": "exhaust_far",
+    "t": 28.967,
+    "shot": "s10"
+   },
+   {
     "id": "whoosh",
     "t": 30.933,
     "shot": "s10b"
    },
    {
-    "id": "engine_pass",
+    "id": "exhaust_far",
+    "t": 32.633,
+    "shot": "s11"
+   },
+   {
+    "id": "exhaust_cruise",
     "t": 37.9,
     "shot": "s12b"
    },
@@ -1845,12 +1902,17 @@
     "shot": "s15"
    },
    {
-    "id": "brake",
-    "t": 53.133,
+    "id": "exhaust_brake",
+    "t": 52.933,
     "shot": "s17"
    },
    {
     "id": "rain",
+    "t": 55.633,
+    "shot": "s18"
+   },
+   {
+    "id": "exhaust_idle",
     "t": 55.633,
     "shot": "s18"
    },

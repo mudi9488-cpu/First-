@@ -202,6 +202,67 @@
    "dur": 2.6,
    "bpm": 64,
    "gain_db": -4
+  },
+  "exhaust_launch": {
+   "layers": [
+    {
+     "gen": "exhaust",
+     "profile": "launch",
+     "dur": 8.0
+    },
+    {
+     "file": "bass-sub-drop-medium.wav",
+     "sync": 0.021,
+     "offset": 2.42,
+     "gain_db": -6
+    }
+   ],
+   "gain_db": -1
+  },
+  "exhaust_chase": {
+   "gen": "exhaust",
+   "profile": "chase",
+   "dur": 5.2,
+   "tire": 0.08,
+   "gain_db": -2
+  },
+  "exhaust_cruise": {
+   "gen": "exhaust",
+   "profile": "cruise",
+   "dur": 3.0,
+   "tire": 0.08,
+   "gain_db": -3
+  },
+  "exhaust_far": {
+   "gen": "exhaust",
+   "profile": "cruise",
+   "dur": 3.8,
+   "tire": 0.05,
+   "seed": 5,
+   "gain_db": -9
+  },
+  "exhaust_brake": {
+   "layers": [
+    {
+     "gen": "exhaust",
+     "profile": "brake",
+     "dur": 3.0,
+     "pops": 1.4
+    },
+    {
+     "gen": "tire_brake",
+     "dur": 1.8,
+     "offset": 0.15,
+     "gain_db": -5
+    }
+   ],
+   "gain_db": -1
+  },
+  "exhaust_idle": {
+   "gen": "exhaust",
+   "profile": "idle",
+   "dur": 3.7,
+   "gain_db": -10
   }
  },
  "ambience": {
