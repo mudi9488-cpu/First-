@@ -1,0 +1,1 @@
+Exporte: metadata.json, prototyp_teil2.ass, prototyp_teil2.srt, prototyp_teil2_master.mp4, prototyp_teil2_nosubs.mp4, prototyp_teil2_social.mp4, prototyp_teil2_thumb.jpg, stems

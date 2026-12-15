@@ -1,0 +1,29 @@
+
+▶ Timeline: /usr/local/bin/python3 /home/user/First-/.claude/skills/cinematic-video-director/scripts/timeline.py /home/user/First-/video-production/productions/episode-002
+Dauer 81.9s · 27 Shots · Ø 3.03s · min 1.30 · max 10.40 · 19.0 Schnitte/min
+Zeilen mit WER>0.2: {
+"s03_0": {
+"wer": 0.25,
+"heard": "Das Tor schließt sich. Noch 1,40 Meter.",
+"method": "whisper"
+},
+"s11_0": {
+"wer": 0.25,
+"heard": "Haha, die kriegen uns nie!",
+"method": "whisper_span"
+},
+"s15_0": {
+"wer": 0.25,
+"heard": "Vantech übernimmt den Wagen.",
+"method": "whisper"
+}
+}
+✔ Timeline (0s)
+
+▶ Bild: /usr/local/bin/python3 /home/user/First-/.claude/skills/cinematic-video-director/scripts/render_video.py /home/user/First-/video-production/productions/episode-002
+2 Shots zu rendern
+s08 ok
+s17 ok
+-> /home/user/First-/video-production/productions/episode-002/edit/picture.mp4
+✔ Bild (43s)
+Exporte: metadata.json, prototyp_teil2.ass, prototyp_teil2.srt, prototyp_teil2_master.mp4, prototyp_teil2_nosubs.mp4, prototyp_teil2_social.mp4, prototyp_teil2_thumb.jpg, stems
