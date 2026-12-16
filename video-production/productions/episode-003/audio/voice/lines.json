@@ -1,0 +1,170 @@
+{
+ "s01_0": {
+  "hash": "622ce184716f",
+  "who": "N",
+  "text": "Sie haben den Diebstahl angekündigt.",
+  "dur": 2.098
+ },
+ "s01_1": {
+  "hash": "46cc3812e77f",
+  "who": "N",
+  "text": "Schriftlich.",
+  "dur": 0.921
+ },
+ "s02_0": {
+  "hash": "e6a992faa053",
+  "who": "N",
+  "text": "Freitag, 23 Uhr.",
+  "dur": 3.046
+ },
+ "s03_0": {
+  "hash": "a38942fb76ae",
+  "who": "N",
+  "text": "Ziel: das Nachtauge. Achtundvierzig Millionen.",
+  "dur": 4.065
+ },
+ "s05_0": {
+  "hash": "acc0d3cfd993",
+  "who": "N",
+  "text": "Auktionshaus Halvorsen. Versteigerung in drei Tagen.",
+  "dur": 3.363
+ },
+ "s06_0": {
+  "hash": "541ceac1ac1d",
+  "who": "N",
+  "text": "Drei Diebe, die nie zusammen gesehen werden.",
+  "dur": 2.667
+ },
+ "s07_0": {
+  "hash": "bb5ec519acee",
+  "who": "KUNO",
+  "text": "Wer stiehlt, versteckt sich.",
+  "dur": 2.184
+ },
+ "s07_1": {
+  "hash": "d667793c7b44",
+  "who": "KUNO",
+  "text": "Wir nicht.",
+  "dur": 0.926
+ },
+ "s08_0": {
+  "hash": "78ca9113f5d1",
+  "who": "SOL",
+  "text": "Und wenn die einfach alles dichtmachen?",
+  "dur": 2.151
+ },
+ "s09_0": {
+  "hash": "ad10f7fa4fbd",
+  "who": "KUNO",
+  "text": "Genau darauf wette ich.",
+  "dur": 1.951
+ },
+ "s10_0": {
+  "hash": "0a3ac16d9941",
+  "who": "N",
+  "text": "Zwölf Wachen. Drucksensoren im Boden.",
+  "dur": 2.644
+ },
+ "s10_1": {
+  "hash": "34b4190ca588",
+  "who": "N",
+  "text": "Und Glas, das jedem Hammer standhält.",
+  "dur": 2.699
+ },
+ "s11_0": {
+  "hash": "701280262ca8",
+  "who": "N",
+  "text": "An diese Vitrine kommt kein Mensch.",
+  "dur": 2.049
+ },
+ "s12_0": {
+  "hash": "b528572fc8e3",
+  "who": "MARA",
+  "text": "Muss auch keiner.",
+  "dur": 1.124
+ },
+ "s13_0": {
+  "hash": "e9f282ef4938",
+  "who": "N",
+  "text": "Am nächsten Morgen liegt die Karte beim Direktor.",
+  "dur": 2.48
+ },
+ "s14_0": {
+  "hash": "8cb6337269bd",
+  "who": "N",
+  "text": "Und er tut, was jeder tun würde.",
+  "dur": 2.146
+ },
+ "s15_0": {
+  "hash": "0595dbe983d9",
+  "who": "N",
+  "text": "Das Collier kommt in Sicherheit. Heute Nacht.",
+  "dur": 2.641
+ },
+ "s16_0": {
+  "hash": "32a325673bd3",
+  "who": "KUNO",
+  "text": "Dann ist es draußen.",
+  "dur": 1.666
+ },
+ "s16_1": {
+  "hash": "5f433264059e",
+  "who": "KUNO",
+  "text": "Unterwegs. Und angreifbar.",
+  "dur": 2.492
+ },
+ "s17_0": {
+  "hash": "913c0c86a556",
+  "who": "N",
+  "text": "Die Karte war kein Versprechen.",
+  "dur": 2.705
+ },
+ "s17_1": {
+  "hash": "fa168eab2523",
+  "who": "N",
+  "text": "Sie war ein Köder.",
+  "dur": 1.437
+ },
+ "s18_0": {
+  "hash": "84f37233cb12",
+  "who": "N",
+  "text": "Ein Panzerwagen. Zwei Streifen als Begleitschutz.",
+  "dur": 3.034
+ },
+ "s19_0": {
+  "hash": "a8c8b9951fe0",
+  "who": "SOL",
+  "text": "Zwei Streifen? Die häng ich ab.",
+  "dur": 3.323
+ },
+ "s20_0": {
+  "hash": "2ee9dc6abb18",
+  "who": "MARA",
+  "text": "Oder wir warten dort, wo er hinfährt.",
+  "dur": 2.453
+ },
+ "s21_0": {
+  "hash": "865996920735",
+  "who": "N",
+  "text": "Zwei Pläne. Eine Nacht.",
+  "dur": 2.043
+ },
+ "s21_1": {
+  "hash": "6c239f56935c",
+  "who": "N",
+  "text": "Nur ein Versuch.",
+  "dur": 1.069
+ },
+ "s22_0": {
+  "hash": "61d1782a0d30",
+  "who": "N",
+  "text": "Den Panzerwagen überfallen – oder im Tresor auf ihn warten?",
+  "dur": 3.104
+ },
+ "s22_1": {
+  "hash": "9a8cefb8a98c",
+  "who": "N",
+  "text": "Entscheide.",
+  "dur": 0.965
+ }
+}

@@ -181,7 +181,38 @@ def hud_base(kind, t, shot, tl, plates_dir):
         return np.asarray(O.plate_map(t, shot["dur"]).convert("RGB"), np.float32) / 255
     if kind == "car_screen":
         return np.asarray(O.plate_car_screen(t, shot["spec"].get("hud_stage", 1)).convert("RGB"), np.float32) / 255
+    if kind == "floorplan":
+        return floorplan_hud(t, shot, plates_dir)
     raise ValueError(kind)
+
+
+def floorplan_hud(t, shot, plates_dir):
+    """Grundriss-HUD: Bauplan (scenes/textures/blueprint.png) hochkant, Scanlinie, Zähler, Warnmarken.
+    hud_lines im Shot überschreiben die Beschriftung (max. 3 Zeilen)."""
+    from PIL import Image, ImageDraw
+    bp = Path(plates_dir).parent / "textures" / "blueprint.png"
+    im = Image.open(bp).convert("RGB").rotate(90, expand=True)
+    sc = max(W / im.width, H * 0.72 / im.height)
+    im = im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS)
+    base = Image.new("RGB", (W, H), (3, 14, 26))
+    oy = int(H * 0.16)
+    base.paste(im, ((W - im.width) // 2, oy))
+    a = np.asarray(base, np.float32) / 255
+    y = int(oy + (t * 0.45 % 1.0) * im.height)  # Scanlinie
+    band = np.exp(-((np.arange(H) - y) / 18.0) ** 2)[:, None, None]
+    a = np.clip(a + band * np.array([0.1, 0.45, 0.6]), 0, 1)
+    pil = Image.fromarray((a * 255).astype(np.uint8)).convert("RGBA")
+    d = ImageDraw.Draw(pil)
+    lines = shot["spec"].get("hud_lines") or ["WACHEN · 12", "DRUCKSENSOREN · AKTIV", "GLAS · P8B"]
+    d.text((60, 110), "HALVORSEN · GRUNDRISS", font=O.font("mono", 44), fill=(140, 225, 255, 255))
+    for i, txt in enumerate(lines):
+        if t > 0.35 + i * 0.6:
+            col = (255, 110, 100, 255) if i == len(lines) - 1 else (230, 240, 245, 255)
+            d.text((60, H - 520 + i * 70), "> " + txt, font=O.font("mono", 52), fill=col)
+    if int(t * 2.5) % 2 == 0:  # blinkende Vitrinenmarke
+        cx, cy = W // 2, oy + int(im.height * 0.5)
+        d.ellipse((cx - 48, cy - 48, cx + 48, cy + 48), outline=(255, 80, 80, 255), width=6)
+    return np.asarray(pil.convert("RGB"), np.float32) / 255
 
 
 # ---------------------------------------------------------------- Story-Overlays

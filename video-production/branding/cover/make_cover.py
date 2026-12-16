@@ -1,6 +1,6 @@
 """Einheitliches Folgen-Cover (1080x1920): Szenen-Plate + PROTOTYP-Titel + große Teilnummer + Teaser + Kanalmarke.
 
-Usage: python3 make_cover.py <plate.png> <teil> "<Teaser-Frage>" <out.jpg>
+Usage: python3 make_cover.py <plate.png> <teil> "<Teaser-Frage>" <out.jpg> [Serientitel, Standard PROTOTYP]
 Die Kanalmarke kommt aus branding/local/brand.json (nicht versioniert). Ohne Datei bleibt die Markenzeile weg.
 """
 import json
@@ -16,7 +16,7 @@ import overlays as O  # noqa: E402
 BRAND = Path(__file__).resolve().parents[1] / "local/brand.json"
 
 
-def main(plate, part, teaser, out):
+def main(plate, part, teaser, out, series="PROTOTYP"):
     W, H = 1080, 1920
     im = Image.open(plate).convert("RGB")
     s = max(W / im.width, H / im.height)
@@ -34,7 +34,7 @@ def main(plate, part, teaser, out):
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
     gold, paper = O.rgba("#C9A45C"), O.rgba("#EDE3CC")
-    O.spaced(d, (W / 2, 250), "PROTOTYP", O.font("title", 120), paper, 10)
+    O.spaced(d, (W / 2, 250), series, O.font("title", 120 if len(series) <= 9 else 100), paper, 10)
     d.line((W / 2 - 260, 330, W / 2 + 260, 330), fill=gold, width=3)
     O.spaced(d, (W / 2, 560), f"TEIL {part}", O.font("title", 230), paper, 8)
     words, lines, cur = teaser.split(), [], ""
@@ -55,4 +55,4 @@ def main(plate, part, teaser, out):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4])
+    main(*sys.argv[1:6])

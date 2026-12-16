@@ -154,3 +154,14 @@ Jede Zeile: **Befund → Ursache → Lösung → Beleg**. Neue Erkenntnisse komm
   - Pops & Bangs entstehen im Schub (Gas weg über 2500 U/min).
   - Ein Soft-Limiter auf 3,5 × RMS sorgt dafür, dass einzelne Knaller den Pegel nicht drücken.
   - SFX-IDs: exhaust_launch / chase / cruise / far / brake / idle.
+
+## Episode 003 – neue Serie „DAS COLLIER“ (Gentleman-Dieb, eigene Geschichte)
+- **Rechte:** Kein Netflix-„Lupin“ (Name, Figuren, Handlung geschützt). Nur gemeinfreie Motive aus Maurice Leblancs Romanen (angekündigter Diebstahl, Ablenkung, Köder) mit eigener Crew und eigener Handlung.
+- **Glas in Cycles (ohne Kaustik):** Glasvitrine schluckt Licht → `visible_shadow = False` am Glas. Flächenlichter erscheinen durch das Glas als weiße Rechtecke → `visible_transmission = False` an allen Lichtern, Deckel der Vitrine löschen.
+- **Edelsteine:** Emission ≤ 0,7, sonst brennt der Stein nach dem Grade aus. Glanzpunkte über kleine Flächenlichter mit `visible_diffuse = False`.
+- **Dunkle Matt-Stoffe (Samt):** `Specular IOR Level` ≈ 0,04, sonst wirken sie unter Spots grau.
+- **Hochformat-Brennweite:** Der 36-mm-Sensor gilt für die Höhe; horizontal ≈ 20 mm. Drei Figuren nebeneinander brauchen 20 mm Brennweite.
+- **Helle Requisiten (weiße Karte):** Der Grade `interior_dark` hebt sie aus. Schrift auf Papier bleibt erst mit `grade_overrides.exposure` ≈ −1,3 bis −1,5 und höherer Bloom-Schwelle (0,92) lesbar. Immer die Kontaktabzüge der fertigen Shots prüfen, nicht nur die Plates.
+- **Länge/Rhythmus:** Das erste Drehbuch kam auf 75 s und 16,7 Schnitte/min. Sechs stumme Akzentschnitte (0,8 s, Zoom 1,3–1,75 auf ein Detail bereits vorhandener Plates) plus `min_dur`-Atempausen ergaben 84,8 s und 19,1 Schnitte/min, ohne einen einzigen neuen Render.
+- **Grundriss-HUD:** neue HUD-Art `floorplan` in `render_video.py`. Sie nutzt `scenes/textures/blueprint.png` der Produktion, mit Scanlinie, Zählern (`hud_lines`) und blinkender Zielmarke.
+- **ElevenLabs-Regie-Tags:** Englische Tags in eckigen Klammern (`[quietly, intense]`) funktionieren mit eleven_v4 und werden nicht mitgesprochen. Kosten für 28 Zeilen ≈ 550 Credits (MCP-Rabatt).

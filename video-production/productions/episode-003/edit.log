@@ -1,0 +1,31 @@
+
+▶ Timeline: /usr/local/bin/python3 /home/user/First-/.claude/skills/cinematic-video-director/scripts/timeline.py /home/user/First-/video-production/productions/episode-003
+Dauer 84.8s · 28 Shots · Ø 3.03s · min 0.80 · max 7.53 · 19.1 Schnitte/min
+Zeilen mit WER>0.2: {
+"s06_0": {
+"wer": 0.286,
+"heard": "Drei Diebe, die nie zusammengesehen werden.",
+"method": "whisper_span"
+},
+"s08_0": {
+"wer": 0.333,
+"heard": "Und wenn die einfach alles dicht machen?",
+"method": "whisper_span"
+}
+}
+✔ Timeline (0s)
+
+▶ Bild: /usr/local/bin/python3 /home/user/First-/.claude/skills/cinematic-video-director/scripts/render_video.py /home/user/First-/video-production/productions/episode-003
+10 Shots zu rendern
+s01 ok
+s02 ok
+s04 ok
+s13 ok
+s14 ok
+s17 ok
+s17b ok
+s18 ok
+s18b ok
+s21 ok
+-> /home/user/First-/video-production/productions/episode-003/edit/picture.mp4
+✔ Bild (123s)

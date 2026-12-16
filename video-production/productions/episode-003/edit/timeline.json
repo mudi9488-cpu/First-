@@ -1,0 +1,2250 @@
+{
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "duration": 84.833,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "dur": 3.8,
+   "frames": 114,
+   "spec": {
+    "id": "s01",
+    "plate": "card_table",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Sie haben den Diebstahl angekündigt.",
+      "tag": "leise, eindringlich"
+     },
+     {
+      "who": "N",
+      "text": "Schriftlich.",
+      "tag": "trocken"
+     }
+    ],
+    "grade": "interior_dark",
+    "cam": {
+     "zoom0": 1.12,
+     "zoom1": 1.0,
+     "ease": "out"
+    },
+    "sfx": [
+     {
+      "id": "sub_drop",
+      "at": 0
+     },
+     {
+      "id": "cloth_whoosh",
+      "at": 0.2
+     }
+    ],
+    "overlays": [
+     {
+      "type": "title",
+      "series": "DAS COLLIER",
+      "part": "TEIL 1",
+      "out": 2.6
+     }
+    ],
+    "beat": "Hook: angekündigter Diebstahl",
+    "music": "main",
+    "min_dur": 3.8,
+    "grade_overrides": {
+     "exposure": -1.3,
+     "bloom_threshold": 0.92,
+     "bloom_strength": 0.3
+    }
+   }
+  },
+  {
+   "id": "s02",
+   "start": 3.8,
+   "dur": 3.4,
+   "frames": 102,
+   "spec": {
+    "id": "s02",
+    "plate": "card_close",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Freitag, 23 Uhr.",
+      "tag": "langsam",
+      "say": "Freitag. Dreiundzwanzig Uhr."
+     }
+    ],
+    "grade": "interior_dark",
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.1,
+     "ease": "in"
+    },
+    "sfx": [
+     {
+      "id": "tick",
+      "at": 0
+     }
+    ],
+    "overlays": [],
+    "beat": "Konkrete Frist",
+    "min_dur": 1.8,
+    "grade_overrides": {
+     "exposure": -1.5,
+     "bloom_threshold": 0.92,
+     "bloom_strength": 0.3
+    }
+   }
+  },
+  {
+   "id": "s02b",
+   "start": 7.2,
+   "dur": 0.8,
+   "frames": 24,
+   "spec": {
+    "id": "s02b",
+    "plate": "auction_ext",
+    "lines": [],
+    "grade": "night_blue",
+    "cam": {
+     "zoom0": 1.35,
+     "zoom1": 1.45,
+     "ease": "out",
+     "y0": -0.05
+    },
+    "sfx": [
+     {
+      "id": "hit_soft",
+      "at": 0
+     }
+    ],
+    "overlays": [],
+    "beat": "Akzent: Ziel-Ort",
+    "min_dur": 0.8
+   }
+  },
+  {
+   "id": "s03",
+   "start": 8.0,
+   "dur": 4.8,
+   "frames": 144,
+   "spec": {
+    "id": "s03",
+    "plate": "vitrine_hero",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Ziel: das Nachtauge. Achtundvierzig Millionen.",
+      "tag": "ehrfürchtig"
+     }
+    ],
+    "grade": "interior_dark",
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.08,
+     "ease": "in"
+    },
+    "sfx": [
+     {
+      "id": "chime",
+      "at": 0.3
+     }
+    ],
+    "overlays": [
+     {
+      "type": "spec",
+      "title": "DAS NACHTAUGE",
+      "sub": "BLAUER DIAMANT · 61 KARAT · 48 MIO. €"
+     }
+    ],
+    "beat": "Objekt der Begierde",
+    "min_dur": 4.8
+   }
+  },
+  {
+   "id": "s04",
+   "start": 12.8,
+   "dur": 0.8,
+   "frames": 24,
+   "spec": {
+    "id": "s04",
+    "plate": "vitrine_macro",
+    "lines": [],
+    "grade": "interior_dark",
+    "cam": {
+     "zoom0": 1.06,
+     "zoom1": 1.12,
+     "ease": "out"
+    },
+    "sfx": [
+     {
+      "id": "whoosh",
+      "at": -0.1
+     }
+    ],
+    "overlays": [],
+    "beat": "Akzentschnitt",
+    "min_dur": 0.8,
+    "grade_overrides": {
+     "exposure": -0.6,
+     "bloom_threshold": 0.85,
+     "bloom_strength": 0.35
+    }
+   }
+  },
+  {
+   "id": "s05",
+   "start": 13.6,
+   "dur": 4.2,
+   "frames": 126,
+   "spec": {
+    "id": "s05",
+    "plate": "auction_ext",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Auktionshaus Halvorsen. Versteigerung in drei Tagen."
+     }
+    ],
+    "grade": "night_blue",
+    "cam": {
+     "zoom0": 1.02,
+     "zoom1": 1.04,
+     "ease": "linear"
+    },
+    "sfx": [
+     {
+      "id": "rain",
+      "at": 0
+     }
+    ],
+    "overlays": [],
+    "beat": "Ort + Uhr tickt",
+    "min_dur": 4.2,
+    "rain": true
+   }
+  },
+  {
+   "id": "s06",
+   "start": 17.8,
+   "dur": 3.4,
+   "frames": 102,
+   "spec": {
+    "id": "s06",
+    "plate": "hideout_wide",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Drei Diebe, die nie zusammen gesehen werden."
+     }
+    ],
+    "grade": "interior_cool",
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.06
+    },
+    "sfx": [
+     {
+      "id": "hum_hall",
+      "at": 0
+     }
+    ],
+    "overlays": [],
+    "beat": "Crew",
+    "min_dur": 3.4
+   }
+  },
+  {
+   "id": "s07",
+   "start": 21.2,
+   "dur": 3.6,
+   "frames": 108,
+   "spec": {
+    "id": "s07",
+    "plate": "hideout_kuno",
+    "lines": [
+     {
+      "who": "KUNO",
+      "text": "Wer stiehlt, versteckt sich.",
+      "tag": "ruhig, überlegen"
+     },
+     {
+      "who": "KUNO",
+      "text": "Wir nicht."
+     }
+    ],
+    "grade": "interior_cool",
+    "cam": {
+     "zoom0": 1.02,
+     "zoom1": 1.04,
+     "ease": "linear"
+    },
+    "sfx": [],
+    "overlays": [],
+    "beat": "Haltung Gentleman-Dieb"
+   }
+  },
+  {
+   "id": "s08",
+   "start": 24.8,
+   "dur": 2.5,
+   "frames": 75,
+   "spec": {
+    "id": "s08",
+    "plate": "hideout_sol",
+    "lines": [
+     {
+      "who": "SOL",
+      "text": "Und wenn die einfach alles dichtmachen?",
+      "tag": "skeptisch"
+     }
+    ],
+    "grade": "interior_cool",
+    "cam": {
+     "zoom0": 1.02,
+     "zoom1": 1.04,
+     "ease": "linear"
+    },
+    "sfx": [],
+    "overlays": [],
+    "beat": "Einwand"
+   }
+  },
+  {
+   "id": "s09",
+   "start": 27.3,
+   "dur": 2.3,
+   "frames": 69,
+   "spec": {
+    "id": "s09",
+    "plate": "hideout_kuno",
+    "lines": [
+     {
+      "who": "KUNO",
+      "text": "Genau darauf wette ich.",
+      "tag": "leise lächelnd"
+     }
+    ],
+    "grade": "interior_cool",
+    "cam": {
+     "zoom0": 1.04,
+     "zoom1": 1.1,
+     "ease": "in"
+    },
+    "sfx": [],
+    "overlays": [],
+    "beat": "Geheimnis angedeutet"
+   }
+  },
+  {
+   "id": "s09b",
+   "start": 29.6,
+   "dur": 0.8,
+   "frames": 24,
+   "spec": {
+    "id": "s09b",
+    "plate": "hideout_wide",
+    "lines": [],
+    "grade": "interior_cool",
+    "cam": {
+     "zoom0": 1.6,
+     "zoom1": 1.75,
+     "ease": "in",
+     "y0": 0.08
+    },
+    "sfx": [
+     {
+      "id": "whoosh",
+      "at": -0.1
+     }
+    ],
+    "overlays": [],
+    "beat": "Akzent: Plan auf dem Tisch",
+    "min_dur": 0.8
+   }
+  },
+  {
+   "id": "s10",
+   "start": 30.4,
+   "dur": 6.2,
+   "frames": 186,
+   "spec": {
+    "id": "s10",
+    "plate": "hud_floorplan",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Zwölf Wachen. Drucksensoren im Boden."
+     },
+     {
+      "who": "N",
+      "text": "Und Glas, das jedem Hammer standhält."
+     }
+    ],
+    "grade": "hud_dark",
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.06
+    },
+    "sfx": [
+     {
+      "id": "ui_beep",
+      "at": 0.2
+     },
+     {
+      "id": "scan",
+      "at": 1.0
+     }
+    ],
+    "overlays": [],
+    "beat": "Hindernisse",
+    "min_dur": 6.2,
+    "hud": "floorplan"
+   }
+  },
+  {
+   "id": "s11",
+   "start": 36.6,
+   "dur": 2.4,
+   "frames": 72,
+   "spec": {
+    "id": "s11",
+    "plate": "vitrine_laser",
+    "lines": [
+     {
+      "who": "N",
+      "text": "An diese Vitrine kommt kein Mensch.",
+      "tag": "bestimmt"
+     }
+    ],
+    "grade": "interior_dark",
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.07,
+     "ease": "in"
+    },
+    "sfx": [
+     {
+      "id": "laser_hum",
+      "at": 0
+     }
+    ],
+    "overlays": [],
+    "beat": "Unmöglich",
+    "min_dur": 2.4
+   }
+  },
+  {
+   "id": "s12",
+   "start": 39.0,
+   "dur": 1.4667,
+   "frames": 44,
+   "spec": {
+    "id": "s12",
+    "plate": "hideout_mara",
+    "lines": [
+     {
+      "who": "MARA",
+      "text": "Muss auch keiner.",
+      "tag": "kühl"
+     }
+    ],
+    "grade": "interior_cool",
+    "cam": {
+     "zoom0": 1.02,
+     "zoom1": 1.04,
+     "ease": "linear"
+    },
+    "sfx": [
+     {
+      "id": "sub_drop",
+      "at": 0
+     }
+    ],
+    "overlays": [],
+    "beat": "Wendung angedeutet",
+    "music": "drop",
+    "silence_before": 0.4
+   }
+  },
+  {
+   "id": "s13",
+   "start": 40.4667,
+   "dur": 3.4,
+   "frames": 102,
+   "spec": {
+    "id": "s13",
+    "plate": "auction_int",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Am nächsten Morgen liegt die Karte beim Direktor."
+     }
+    ],
+    "grade": "interior_dark",
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.08,
+     "ease": "in"
+    },
+    "sfx": [
+     {
+      "id": "steps_hall",
+      "at": 0.2
+     }
+    ],
+    "overlays": [],
+    "beat": "Gegner reagiert",
+    "music": "swell",
+    "min_dur": 3.4,
+    "grade_overrides": {
+     "exposure": 1.4,
+     "gamma": 1.1
+    }
+   }
+  },
+  {
+   "id": "s14",
+   "start": 43.8667,
+   "dur": 2.5,
+   "frames": 75,
+   "spec": {
+    "id": "s14",
+    "plate": "auction_int",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Und er tut, was jeder tun würde."
+     }
+    ],
+    "grade": "interior_dark",
+    "cam": {
+     "zoom0": 1.15,
+     "zoom1": 1.2
+    },
+    "sfx": [
+     {
+      "id": "radio_squelch",
+      "at": 0
+     }
+    ],
+    "overlays": [
+     {
+      "type": "alert",
+      "text": "POLIZEI ALARMIERT",
+      "at": 0.2
+     }
+    ],
+    "beat": "Erwartbare Reaktion",
+    "min_dur": 2.2,
+    "grade_overrides": {
+     "exposure": 1.4,
+     "gamma": 1.1
+    }
+   }
+  },
+  {
+   "id": "s14b",
+   "start": 46.3667,
+   "dur": 0.8,
+   "frames": 24,
+   "spec": {
+    "id": "s14b",
+    "plate": "vitrine_laser",
+    "lines": [],
+    "grade": "interior_dark",
+    "cam": {
+     "zoom0": 1.3,
+     "zoom1": 1.45,
+     "ease": "out"
+    },
+    "sfx": [
+     {
+      "id": "ui_glitch",
+      "at": 0
+     }
+    ],
+    "overlays": [],
+    "beat": "Akzent: Alarm",
+    "min_dur": 0.8
+   }
+  },
+  {
+   "id": "s15",
+   "start": 47.1667,
+   "dur": 3.8,
+   "frames": 114,
+   "spec": {
+    "id": "s15",
+    "plate": "vitrine_hero",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Das Collier kommt in Sicherheit. Heute Nacht.",
+      "tag": "angespannt"
+     }
+    ],
+    "grade": "interior_dark",
+    "cam": {
+     "zoom0": 1.1,
+     "zoom1": 1.14
+    },
+    "sfx": [],
+    "overlays": [
+     {
+      "type": "document",
+      "lines": [
+       "DIREKTION HALVORSEN",
+       "COLLIER HEUTE NACHT",
+       "IN BANKTRESOR VERLEGEN"
+      ],
+      "at": 0.2
+     }
+    ],
+    "beat": "Gegner macht Zug",
+    "min_dur": 3.8
+   }
+  },
+  {
+   "id": "s16",
+   "start": 50.9667,
+   "dur": 4.6333,
+   "frames": 139,
+   "spec": {
+    "id": "s16",
+    "plate": "hideout_kuno",
+    "lines": [
+     {
+      "who": "KUNO",
+      "text": "Dann ist es draußen.",
+      "tag": "zufrieden"
+     },
+     {
+      "who": "KUNO",
+      "text": "Unterwegs. Und angreifbar."
+     }
+    ],
+    "grade": "interior_cool",
+    "cam": {
+     "zoom0": 1.02,
+     "zoom1": 1.08,
+     "ease": "in"
+    },
+    "sfx": [],
+    "overlays": [],
+    "beat": "Plan offenbart"
+   }
+  },
+  {
+   "id": "s17",
+   "start": 55.6,
+   "dur": 4.6333,
+   "frames": 139,
+   "spec": {
+    "id": "s17",
+    "plate": "card_close",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Die Karte war kein Versprechen.",
+      "tag": "langsam"
+     },
+     {
+      "who": "N",
+      "text": "Sie war ein Köder.",
+      "tag": "leise, triumphierend"
+     }
+    ],
+    "grade": "interior_dark",
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.12,
+     "ease": "in"
+    },
+    "sfx": [
+     {
+      "id": "impact_big",
+      "at": 2.0
+     }
+    ],
+    "overlays": [],
+    "beat": "Twist: Köder",
+    "min_dur": 3.4,
+    "silence_before": 0.6,
+    "grade_overrides": {
+     "exposure": -1.5,
+     "bloom_threshold": 0.92,
+     "bloom_strength": 0.3
+    }
+   }
+  },
+  {
+   "id": "s17b",
+   "start": 60.2333,
+   "dur": 0.8,
+   "frames": 24,
+   "spec": {
+    "id": "s17b",
+    "plate": "card_table",
+    "lines": [],
+    "grade": "interior_dark",
+    "cam": {
+     "zoom0": 1.5,
+     "zoom1": 1.7,
+     "ease": "in",
+     "x0": 0.08,
+     "x1": 0.08
+    },
+    "sfx": [
+     {
+      "id": "sub_drop",
+      "at": 0
+     }
+    ],
+    "overlays": [],
+    "beat": "Akzent: Siegel",
+    "min_dur": 0.8,
+    "grade_overrides": {
+     "exposure": -1.3,
+     "bloom_threshold": 0.92,
+     "bloom_strength": 0.3
+    }
+   }
+  },
+  {
+   "id": "s18",
+   "start": 61.0333,
+   "dur": 4.0,
+   "frames": 120,
+   "spec": {
+    "id": "s18",
+    "plate": "transport",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Ein Panzerwagen. Zwei Streifen als Begleitschutz."
+     }
+    ],
+    "grade": "night_blue",
+    "cam": {
+     "zoom0": 1.02,
+     "zoom1": 1.04,
+     "ease": "linear"
+    },
+    "sfx": [
+     {
+      "id": "rain",
+      "at": 0
+     },
+     {
+      "id": "exhaust_far",
+      "at": 0
+     }
+    ],
+    "overlays": [],
+    "beat": "Neues Hindernis",
+    "min_dur": 4.0,
+    "rain": true,
+    "strobe": true,
+    "grade_overrides": {
+     "exposure": -0.6,
+     "bloom_threshold": 0.85
+    }
+   }
+  },
+  {
+   "id": "s18b",
+   "start": 65.0333,
+   "dur": 0.8,
+   "frames": 24,
+   "spec": {
+    "id": "s18b",
+    "plate": "transport",
+    "lines": [],
+    "grade": "night_blue",
+    "cam": {
+     "zoom0": 1.4,
+     "zoom1": 1.55,
+     "ease": "out",
+     "x0": 0.1,
+     "x1": 0.1
+    },
+    "sfx": [
+     {
+      "id": "sirens",
+      "at": 0
+     }
+    ],
+    "overlays": [],
+    "beat": "Akzent: Begleitschutz",
+    "min_dur": 0.8,
+    "grade_overrides": {
+     "exposure": -0.6,
+     "bloom_threshold": 0.85
+    }
+   }
+  },
+  {
+   "id": "s19",
+   "start": 65.8333,
+   "dur": 3.6667,
+   "frames": 110,
+   "spec": {
+    "id": "s19",
+    "plate": "hideout_sol",
+    "lines": [
+     {
+      "who": "SOL",
+      "text": "Zwei Streifen? Die häng ich ab.",
+      "tag": "grinsend, selbstsicher"
+     }
+    ],
+    "grade": "interior_cool",
+    "cam": {
+     "zoom0": 1.02,
+     "zoom1": 1.04,
+     "ease": "linear"
+    },
+    "sfx": [],
+    "overlays": [],
+    "beat": "Option A"
+   }
+  },
+  {
+   "id": "s20",
+   "start": 69.5,
+   "dur": 2.8,
+   "frames": 84,
+   "spec": {
+    "id": "s20",
+    "plate": "hideout_mara",
+    "lines": [
+     {
+      "who": "MARA",
+      "text": "Oder wir warten dort, wo er hinfährt.",
+      "tag": "ruhig"
+     }
+    ],
+    "grade": "interior_cool",
+    "cam": {
+     "zoom0": 1.02,
+     "zoom1": 1.08,
+     "ease": "in"
+    },
+    "sfx": [],
+    "overlays": [],
+    "beat": "Option B"
+   }
+  },
+  {
+   "id": "s21",
+   "start": 72.3,
+   "dur": 4.2,
+   "frames": 126,
+   "spec": {
+    "id": "s21",
+    "plate": "vitrine_macro",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Zwei Pläne. Eine Nacht.",
+      "tag": "leise"
+     },
+     {
+      "who": "N",
+      "text": "Nur ein Versuch."
+     }
+    ],
+    "grade": "interior_dark",
+    "cam": {
+     "zoom0": 1.0,
+     "zoom1": 1.1,
+     "ease": "in"
+    },
+    "sfx": [
+     {
+      "id": "heartbeat",
+      "at": 0
+     }
+    ],
+    "overlays": [],
+    "beat": "Einsatz",
+    "music": "silence",
+    "min_dur": 4.2,
+    "grade_overrides": {
+     "exposure": -0.6,
+     "bloom_threshold": 0.85,
+     "bloom_strength": 0.35
+    }
+   }
+  },
+  {
+   "id": "s21b",
+   "start": 76.5,
+   "dur": 0.8,
+   "frames": 24,
+   "spec": {
+    "id": "s21b",
+    "plate": "hideout_kuno",
+    "lines": [],
+    "grade": "interior_cool",
+    "cam": {
+     "zoom0": 1.15,
+     "zoom1": 1.3,
+     "ease": "in"
+    },
+    "sfx": [
+     {
+      "id": "heartbeat",
+      "at": 0
+     }
+    ],
+    "overlays": [],
+    "beat": "Akzent: Blick",
+    "min_dur": 0.8
+   }
+  },
+  {
+   "id": "s22",
+   "start": 77.3,
+   "dur": 7.5333,
+   "frames": 226,
+   "spec": {
+    "id": "s22",
+    "plate": "hideout_wide",
+    "lines": [
+     {
+      "who": "N",
+      "text": "Den Panzerwagen überfallen – oder im Tresor auf ihn warten?",
+      "tag": "eindringlich"
+     },
+     {
+      "who": "N",
+      "text": "Entscheide.",
+      "tag": "leise"
+     }
+    ],
+    "grade": "interior_cool",
+    "cam": {
+     "zoom0": 1.1,
+     "zoom1": 1.18,
+     "ease": "linear"
+    },
+    "sfx": [],
+    "overlays": [
+     {
+      "type": "choice",
+      "a": "DEN PANZERWAGEN ÜBERFALLEN",
+      "b": "IM TRESOR WARTEN",
+      "at": 0.2,
+      "brand": true
+     },
+     {
+      "type": "comment_cta",
+      "at": "line:1"
+     }
+    ],
+    "beat": "Wahl A/B + Marken-Endkarte",
+    "music": "outro",
+    "min_dur": 3.5,
+    "tail": 3.0
+   }
+  }
+ ],
+ "events": {
+  "lines": [
+   {
+    "key": "s01_0",
+    "who": "N",
+    "text": "Sie haben den Diebstahl angekündigt.",
+    "start": 0.12,
+    "dur": 2.098,
+    "words": [
+     [
+      "Sie",
+      0.12,
+      0.38
+     ],
+     [
+      "haben",
+      0.38,
+      0.62
+     ],
+     [
+      "den",
+      0.62,
+      0.86
+     ],
+     [
+      "Diebstahl",
+      0.86,
+      1.34
+     ],
+     [
+      "angekündigt.",
+      1.34,
+      2.14
+     ]
+    ]
+   },
+   {
+    "key": "s01_1",
+    "who": "N",
+    "text": "Schriftlich.",
+    "start": 2.358,
+    "dur": 0.921,
+    "words": [
+     [
+      "Schriftlich.",
+      2.358,
+      3.118
+     ]
+    ]
+   },
+   {
+    "key": "s02_0",
+    "who": "N",
+    "text": "Freitag, 23 Uhr.",
+    "start": 3.92,
+    "dur": 3.046,
+    "words": [
+     [
+      "Freitag,",
+      3.92,
+      5.44
+     ],
+     [
+      "23",
+      5.64,
+      6.42
+     ],
+     [
+      "Uhr.",
+      6.42,
+      6.86
+     ]
+    ]
+   },
+   {
+    "key": "s03_0",
+    "who": "N",
+    "text": "Ziel: das Nachtauge. Achtundvierzig Millionen.",
+    "start": 8.12,
+    "dur": 4.065,
+    "words": [
+     [
+      "Ziel:",
+      8.12,
+      8.66
+     ],
+     [
+      "das",
+      9.24,
+      9.56
+     ],
+     [
+      "Nachtauge.",
+      9.56,
+      10.42
+     ],
+     [
+      "Achtundvierzig",
+      10.72,
+      11.46
+     ],
+     [
+      "Millionen.",
+      11.46,
+      12.06
+     ]
+    ]
+   },
+   {
+    "key": "s05_0",
+    "who": "N",
+    "text": "Auktionshaus Halvorsen. Versteigerung in drei Tagen.",
+    "start": 13.72,
+    "dur": 3.363,
+    "words": [
+     [
+      "Auktionshaus",
+      13.72,
+      14.52
+     ],
+     [
+      "Halvorsen.",
+      14.52,
+      15.142
+     ],
+     [
+      "Versteigerung",
+      15.142,
+      16.001
+     ],
+     [
+      "in",
+      16.001,
+      16.209
+     ],
+     [
+      "drei",
+      16.209,
+      16.535
+     ],
+     [
+      "Tagen.",
+      16.535,
+      16.92
+     ]
+    ]
+   },
+   {
+    "key": "s06_0",
+    "who": "N",
+    "text": "Drei Diebe, die nie zusammen gesehen werden.",
+    "start": 17.92,
+    "dur": 2.667,
+    "words": [
+     [
+      "Drei",
+      17.92,
+      18.216
+     ],
+     [
+      "Diebe,",
+      18.216,
+      18.565
+     ],
+     [
+      "die",
+      18.565,
+      18.807
+     ],
+     [
+      "nie",
+      18.807,
+      19.049
+     ],
+     [
+      "zusammen",
+      19.049,
+      19.56
+     ],
+     [
+      "gesehen",
+      19.56,
+      20.017
+     ],
+     [
+      "werden.",
+      20.017,
+      20.42
+     ]
+    ]
+   },
+   {
+    "key": "s07_0",
+    "who": "KUNO",
+    "text": "Wer stiehlt, versteckt sich.",
+    "start": 21.32,
+    "dur": 2.184,
+    "words": [
+     [
+      "Wer",
+      21.32,
+      21.72
+     ],
+     [
+      "stiehlt,",
+      21.72,
+      22.46
+     ],
+     [
+      "versteckt",
+      22.76,
+      23.04
+     ],
+     [
+      "sich.",
+      23.04,
+      23.36
+     ]
+    ]
+   },
+   {
+    "key": "s07_1",
+    "who": "KUNO",
+    "text": "Wir nicht.",
+    "start": 23.644,
+    "dur": 0.926,
+    "words": [
+     [
+      "Wir",
+      23.644,
+      24.024
+     ],
+     [
+      "nicht.",
+      24.024,
+      24.384
+     ]
+    ]
+   },
+   {
+    "key": "s08_0",
+    "who": "SOL",
+    "text": "Und wenn die einfach alles dichtmachen?",
+    "start": 24.92,
+    "dur": 2.151,
+    "words": [
+     [
+      "Und",
+      24.92,
+      25.134
+     ],
+     [
+      "wenn",
+      25.134,
+      25.396
+     ],
+     [
+      "die",
+      25.396,
+      25.61
+     ],
+     [
+      "einfach",
+      25.61,
+      26.015
+     ],
+     [
+      "alles",
+      26.015,
+      26.325
+     ],
+     [
+      "dichtmachen?",
+      26.325,
+      26.92
+     ]
+    ]
+   },
+   {
+    "key": "s09_0",
+    "who": "KUNO",
+    "text": "Genau darauf wette ich.",
+    "start": 27.42,
+    "dur": 1.951,
+    "words": [
+     [
+      "Genau",
+      27.42,
+      28.24
+     ],
+     [
+      "darauf",
+      28.24,
+      28.62
+     ],
+     [
+      "wette",
+      28.62,
+      29.02
+     ],
+     [
+      "ich.",
+      29.02,
+      29.24
+     ]
+    ]
+   },
+   {
+    "key": "s10_0",
+    "who": "N",
+    "text": "Zwölf Wachen. Drucksensoren im Boden.",
+    "start": 30.52,
+    "dur": 2.644,
+    "words": [
+     [
+      "Zwölf",
+      30.52,
+      30.945
+     ],
+     [
+      "Wachen.",
+      30.945,
+      31.436
+     ],
+     [
+      "Drucksensoren",
+      31.436,
+      32.385
+     ],
+     [
+      "im",
+      32.385,
+      32.615
+     ],
+     [
+      "Boden.",
+      32.615,
+      33.04
+     ]
+    ]
+   },
+   {
+    "key": "s10_1",
+    "who": "N",
+    "text": "Und Glas, das jedem Hammer standhält.",
+    "start": 33.304,
+    "dur": 2.699,
+    "words": [
+     [
+      "Und",
+      33.304,
+      33.584
+     ],
+     [
+      "Glas,",
+      33.584,
+      34.024
+     ],
+     [
+      "das",
+      34.324,
+      34.524
+     ],
+     [
+      "jedem",
+      34.524,
+      34.904
+     ],
+     [
+      "Hammer",
+      34.904,
+      35.324
+     ],
+     [
+      "standhält.",
+      35.324,
+      35.864
+     ]
+    ]
+   },
+   {
+    "key": "s11_0",
+    "who": "N",
+    "text": "An diese Vitrine kommt kein Mensch.",
+    "start": 36.72,
+    "dur": 2.049,
+    "words": [
+     [
+      "An",
+      36.72,
+      37.02
+     ],
+     [
+      "diese",
+      37.02,
+      37.26
+     ],
+     [
+      "Vitrine",
+      37.26,
+      37.68
+     ],
+     [
+      "kommt",
+      37.68,
+      37.98
+     ],
+     [
+      "kein",
+      37.98,
+      38.3
+     ],
+     [
+      "Mensch.",
+      38.3,
+      38.62
+     ]
+    ]
+   },
+   {
+    "key": "s12_0",
+    "who": "MARA",
+    "text": "Muss auch keiner.",
+    "start": 39.12,
+    "dur": 1.124,
+    "words": [
+     [
+      "Muss",
+      39.12,
+      39.44
+     ],
+     [
+      "auch",
+      39.44,
+      39.64
+     ],
+     [
+      "keiner.",
+      39.64,
+      39.9
+     ]
+    ]
+   },
+   {
+    "key": "s13_0",
+    "who": "N",
+    "text": "Am nächsten Morgen liegt die Karte beim Direktor.",
+    "start": 40.587,
+    "dur": 2.48,
+    "words": [
+     [
+      "Am",
+      40.587,
+      40.807
+     ],
+     [
+      "nächsten",
+      40.807,
+      41.147
+     ],
+     [
+      "Morgen",
+      41.147,
+      41.527
+     ],
+     [
+      "liegt",
+      41.527,
+      41.787
+     ],
+     [
+      "die",
+      41.787,
+      42.007
+     ],
+     [
+      "Karte",
+      42.007,
+      42.227
+     ],
+     [
+      "beim",
+      42.227,
+      42.387
+     ],
+     [
+      "Direktor.",
+      42.387,
+      42.887
+     ]
+    ]
+   },
+   {
+    "key": "s14_0",
+    "who": "N",
+    "text": "Und er tut, was jeder tun würde.",
+    "start": 43.987,
+    "dur": 2.146,
+    "words": [
+     [
+      "Und",
+      43.987,
+      44.227
+     ],
+     [
+      "er",
+      44.227,
+      44.467
+     ],
+     [
+      "tut,",
+      44.467,
+      44.687
+     ],
+     [
+      "was",
+      44.927,
+      45.127
+     ],
+     [
+      "jeder",
+      45.127,
+      45.427
+     ],
+     [
+      "tun",
+      45.427,
+      45.687
+     ],
+     [
+      "würde.",
+      45.687,
+      45.967
+     ]
+    ]
+   },
+   {
+    "key": "s15_0",
+    "who": "N",
+    "text": "Das Collier kommt in Sicherheit. Heute Nacht.",
+    "start": 47.287,
+    "dur": 2.641,
+    "words": [
+     [
+      "Das",
+      47.287,
+      47.567
+     ],
+     [
+      "Collier",
+      47.567,
+      47.867
+     ],
+     [
+      "kommt",
+      47.867,
+      48.087
+     ],
+     [
+      "in",
+      48.087,
+      48.327
+     ],
+     [
+      "Sicherheit.",
+      48.327,
+      48.867
+     ],
+     [
+      "Heute",
+      48.867,
+      49.547
+     ],
+     [
+      "Nacht.",
+      49.547,
+      49.827
+     ]
+    ]
+   },
+   {
+    "key": "s16_0",
+    "who": "KUNO",
+    "text": "Dann ist es draußen.",
+    "start": 51.087,
+    "dur": 1.666,
+    "words": [
+     [
+      "Dann",
+      51.087,
+      51.487
+     ],
+     [
+      "ist",
+      51.487,
+      51.747
+     ],
+     [
+      "es",
+      51.747,
+      52.007
+     ],
+     [
+      "draußen.",
+      52.007,
+      52.427
+     ]
+    ]
+   },
+   {
+    "key": "s16_1",
+    "who": "KUNO",
+    "text": "Unterwegs. Und angreifbar.",
+    "start": 52.893,
+    "dur": 2.492,
+    "words": [
+     [
+      "Unterwegs.",
+      52.893,
+      53.633
+     ],
+     [
+      "Und",
+      53.633,
+      54.493
+     ],
+     [
+      "angreifbar.",
+      54.493,
+      55.293
+     ]
+    ]
+   },
+   {
+    "key": "s17_0",
+    "who": "N",
+    "text": "Die Karte war kein Versprechen.",
+    "start": 55.72,
+    "dur": 2.705,
+    "words": [
+     [
+      "Die",
+      55.72,
+      56.02
+     ],
+     [
+      "Karte",
+      56.02,
+      56.8
+     ],
+     [
+      "war",
+      56.8,
+      57.2
+     ],
+     [
+      "kein",
+      57.2,
+      57.56
+     ],
+     [
+      "Versprechen.",
+      57.56,
+      58.26
+     ]
+    ]
+   },
+   {
+    "key": "s17_1",
+    "who": "N",
+    "text": "Sie war ein Köder.",
+    "start": 58.565,
+    "dur": 1.437,
+    "words": [
+     [
+      "Sie",
+      58.565,
+      58.865
+     ],
+     [
+      "war",
+      58.865,
+      59.105
+     ],
+     [
+      "ein",
+      59.105,
+      59.465
+     ],
+     [
+      "Köder.",
+      59.465,
+      59.865
+     ]
+    ]
+   },
+   {
+    "key": "s18_0",
+    "who": "N",
+    "text": "Ein Panzerwagen. Zwei Streifen als Begleitschutz.",
+    "start": 61.153,
+    "dur": 3.034,
+    "words": [
+     [
+      "Ein",
+      61.153,
+      61.453
+     ],
+     [
+      "Panzerwagen.",
+      61.453,
+      62.233
+     ],
+     [
+      "Zwei",
+      62.513,
+      62.813
+     ],
+     [
+      "Streifen",
+      62.813,
+      63.213
+     ],
+     [
+      "als",
+      63.213,
+      63.433
+     ],
+     [
+      "Begleitschutz.",
+      63.433,
+      64.013
+     ]
+    ]
+   },
+   {
+    "key": "s19_0",
+    "who": "SOL",
+    "text": "Zwei Streifen? Die häng ich ab.",
+    "start": 65.953,
+    "dur": 3.323,
+    "words": [
+     [
+      "Zwei",
+      67.173,
+      67.613
+     ],
+     [
+      "Streifen?",
+      67.613,
+      68.053
+     ],
+     [
+      "Die",
+      68.253,
+      68.453
+     ],
+     [
+      "häng",
+      68.453,
+      68.693
+     ],
+     [
+      "ich",
+      68.693,
+      68.873
+     ],
+     [
+      "ab.",
+      68.873,
+      69.133
+     ]
+    ]
+   },
+   {
+    "key": "s20_0",
+    "who": "MARA",
+    "text": "Oder wir warten dort, wo er hinfährt.",
+    "start": 69.62,
+    "dur": 2.453,
+    "words": [
+     [
+      "Oder",
+      69.62,
+      70.12
+     ],
+     [
+      "wir",
+      70.12,
+      70.42
+     ],
+     [
+      "warten",
+      70.42,
+      70.68
+     ],
+     [
+      "dort,",
+      70.68,
+      71.06
+     ],
+     [
+      "wo",
+      71.06,
+      71.2
+     ],
+     [
+      "er",
+      71.2,
+      71.36
+     ],
+     [
+      "hinfährt.",
+      71.36,
+      71.9
+     ]
+    ]
+   },
+   {
+    "key": "s21_0",
+    "who": "N",
+    "text": "Zwei Pläne. Eine Nacht.",
+    "start": 72.42,
+    "dur": 2.043,
+    "words": [
+     [
+      "Zwei",
+      72.42,
+      72.92
+     ],
+     [
+      "Pläne.",
+      72.92,
+      73.7
+     ],
+     [
+      "Eine",
+      73.98,
+      74.04
+     ],
+     [
+      "Nacht.",
+      74.04,
+      74.36
+     ]
+    ]
+   },
+   {
+    "key": "s21_1",
+    "who": "N",
+    "text": "Nur ein Versuch.",
+    "start": 74.603,
+    "dur": 1.069,
+    "words": [
+     [
+      "Nur",
+      74.603,
+      74.903
+     ],
+     [
+      "ein",
+      74.903,
+      75.123
+     ],
+     [
+      "Versuch.",
+      75.123,
+      75.563
+     ]
+    ]
+   },
+   {
+    "key": "s22_0",
+    "who": "N",
+    "text": "Den Panzerwagen überfallen – oder im Tresor auf ihn warten?",
+    "start": 77.42,
+    "dur": 3.104,
+    "words": [
+     [
+      "Den",
+      77.42,
+      77.622
+     ],
+     [
+      "Panzerwagen",
+      77.622,
+      78.185
+     ],
+     [
+      "überfallen",
+      78.185,
+      78.702
+     ],
+     [
+      "–",
+      78.702,
+      78.815
+     ],
+     [
+      "oder",
+      78.815,
+      79.062
+     ],
+     [
+      "im",
+      79.062,
+      79.22
+     ],
+     [
+      "Tresor",
+      79.22,
+      79.558
+     ],
+     [
+      "auf",
+      79.558,
+      79.76
+     ],
+     [
+      "ihn",
+      79.76,
+      79.963
+     ],
+     [
+      "warten?",
+      79.963,
+      80.3
+     ]
+    ]
+   },
+   {
+    "key": "s22_1",
+    "who": "N",
+    "text": "Entscheide.",
+    "start": 80.664,
+    "dur": 0.965,
+    "words": [
+     [
+      "Entscheide.",
+      80.664,
+      81.524
+     ]
+    ]
+   }
+  ],
+  "sfx": [
+   {
+    "id": "sub_drop",
+    "t": 0.0,
+    "shot": "s01"
+   },
+   {
+    "id": "cloth_whoosh",
+    "t": 0.2,
+    "shot": "s01"
+   },
+   {
+    "id": "tick",
+    "t": 3.8,
+    "shot": "s02"
+   },
+   {
+    "id": "hit_soft",
+    "t": 7.2,
+    "shot": "s02b"
+   },
+   {
+    "id": "chime",
+    "t": 8.3,
+    "shot": "s03"
+   },
+   {
+    "id": "whoosh",
+    "t": 12.7,
+    "shot": "s04"
+   },
+   {
+    "id": "rain",
+    "t": 13.6,
+    "shot": "s05"
+   },
+   {
+    "id": "hum_hall",
+    "t": 17.8,
+    "shot": "s06"
+   },
+   {
+    "id": "whoosh",
+    "t": 29.5,
+    "shot": "s09b"
+   },
+   {
+    "id": "ui_beep",
+    "t": 30.6,
+    "shot": "s10"
+   },
+   {
+    "id": "scan",
+    "t": 31.4,
+    "shot": "s10"
+   },
+   {
+    "id": "laser_hum",
+    "t": 36.6,
+    "shot": "s11"
+   },
+   {
+    "id": "sub_drop",
+    "t": 39.0,
+    "shot": "s12"
+   },
+   {
+    "id": "steps_hall",
+    "t": 40.667,
+    "shot": "s13"
+   },
+   {
+    "id": "radio_squelch",
+    "t": 43.867,
+    "shot": "s14"
+   },
+   {
+    "id": "ui_glitch",
+    "t": 46.367,
+    "shot": "s14b"
+   },
+   {
+    "id": "impact_big",
+    "t": 57.6,
+    "shot": "s17"
+   },
+   {
+    "id": "sub_drop",
+    "t": 60.233,
+    "shot": "s17b"
+   },
+   {
+    "id": "rain",
+    "t": 61.033,
+    "shot": "s18"
+   },
+   {
+    "id": "exhaust_far",
+    "t": 61.033,
+    "shot": "s18"
+   },
+   {
+    "id": "sirens",
+    "t": 65.033,
+    "shot": "s18b"
+   },
+   {
+    "id": "heartbeat",
+    "t": 72.3,
+    "shot": "s21"
+   },
+   {
+    "id": "heartbeat",
+    "t": 76.5,
+    "shot": "s21b"
+   }
+  ],
+  "music": [
+   [
+    0.0,
+    "main"
+   ],
+   [
+    39.0,
+    "drop"
+   ],
+   [
+    40.467,
+    "swell"
+   ],
+   [
+    72.3,
+    "silence"
+   ],
+   [
+    77.3,
+    "outro"
+   ],
+   [
+    81.679,
+    "outro_hit"
+   ]
+  ],
+  "overlays": [
+   {
+    "type": "title",
+    "series": "DAS COLLIER",
+    "part": "TEIL 1",
+    "out": 2.6,
+    "t": 0.0,
+    "shot": "s01",
+    "shot_end": 3.8
+   },
+   {
+    "type": "spec",
+    "title": "DAS NACHTAUGE",
+    "sub": "BLAUER DIAMANT · 61 KARAT · 48 MIO. €",
+    "t": 8.0,
+    "shot": "s03",
+    "shot_end": 12.8
+   },
+   {
+    "type": "alert",
+    "text": "POLIZEI ALARMIERT",
+    "at": 0.2,
+    "t": 44.067,
+    "shot": "s14",
+    "shot_end": 46.367
+   },
+   {
+    "type": "document",
+    "lines": [
+     "DIREKTION HALVORSEN",
+     "COLLIER HEUTE NACHT",
+     "IN BANKTRESOR VERLEGEN"
+    ],
+    "at": 0.2,
+    "t": 47.367,
+    "shot": "s15",
+    "shot_end": 50.967
+   },
+   {
+    "type": "choice",
+    "a": "DEN PANZERWAGEN ÜBERFALLEN",
+    "b": "IM TRESOR WARTEN",
+    "at": 0.2,
+    "brand": true,
+    "t": 77.5,
+    "shot": "s22",
+    "shot_end": 84.833
+   },
+   {
+    "type": "comment_cta",
+    "at": "line:1",
+    "t": 80.664,
+    "shot": "s22",
+    "shot_end": 84.833
+   }
+  ]
+ },
+ "name_labels": {
+  "KUNO": "Kuno",
+  "SOL": "Sol",
+  "MARA": "Mara"
+ },
+ "qa": {
+  "lines": {
+   "s01_0": {
+    "wer": 0.0,
+    "heard": "Sie haben den Diebstahl angekündigt.",
+    "method": "whisper"
+   },
+   "s01_1": {
+    "wer": 0.0,
+    "heard": "Schriftlich.",
+    "method": "whisper"
+   },
+   "s02_0": {
+    "wer": 0.0,
+    "heard": "Freitag, 23 Uhr.",
+    "method": "whisper"
+   },
+   "s03_0": {
+    "wer": 0.0,
+    "heard": "Ziel, das Nachtauge, 48 Millionen.",
+    "method": "whisper"
+   },
+   "s05_0": {
+    "wer": 0.167,
+    "heard": "Auktionshaus Hallwossen – Versteigerung in drei Tagen",
+    "method": "whisper_span"
+   },
+   "s06_0": {
+    "wer": 0.286,
+    "heard": "Drei Diebe, die nie zusammengesehen werden.",
+    "method": "whisper_span"
+   },
+   "s07_0": {
+    "wer": 0.0,
+    "heard": "Wer stiehlt, versteckt sich.",
+    "method": "whisper"
+   },
+   "s07_1": {
+    "wer": 0.0,
+    "heard": "Wir nicht.",
+    "method": "whisper"
+   },
+   "s08_0": {
+    "wer": 0.333,
+    "heard": "Und wenn die einfach alles dicht machen?",
+    "method": "whisper_span"
+   },
+   "s09_0": {
+    "wer": 0.0,
+    "heard": "Genau darauf wette ich.",
+    "method": "whisper"
+   },
+   "s10_0": {
+    "wer": 0.0,
+    "heard": "ZWÖLF WACHEN – Drucksensoren im Boden",
+    "method": "whisper_span"
+   },
+   "s10_1": {
+    "wer": 0.0,
+    "heard": "Und Glas, das jedem Hammer standhält.",
+    "method": "whisper"
+   },
+   "s11_0": {
+    "wer": 0.0,
+    "heard": "An diese Vitrine kommt kein Mensch!",
+    "method": "whisper"
+   },
+   "s12_0": {
+    "wer": 0.0,
+    "heard": "Muss auch keiner.",
+    "method": "whisper"
+   },
+   "s13_0": {
+    "wer": 0.0,
+    "heard": "Am nächsten Morgen liegt die Karte beim Direktor.",
+    "method": "whisper"
+   },
+   "s14_0": {
+    "wer": 0.0,
+    "heard": "Und er tut, was jeder tun würde.",
+    "method": "whisper"
+   },
+   "s15_0": {
+    "wer": 0.0,
+    "heard": "Das Collier kommt in Sicherheit heute Nacht.",
+    "method": "whisper"
+   },
+   "s16_0": {
+    "wer": 0.0,
+    "heard": "Dann ist es draußen.",
+    "method": "whisper"
+   },
+   "s16_1": {
+    "wer": 0.0,
+    "heard": "unterwegs und angreifbar.",
+    "method": "whisper"
+   },
+   "s17_0": {
+    "wer": 0.0,
+    "heard": "Die Karte war kein Versprechen.",
+    "method": "whisper"
+   },
+   "s17_1": {
+    "wer": 0.0,
+    "heard": "Sie war ein Köder.",
+    "method": "whisper"
+   },
+   "s18_0": {
+    "wer": 0.0,
+    "heard": "Ein Panzerwagen. Zwei Streifen als Begleitschutz.",
+    "method": "whisper"
+   },
+   "s19_0": {
+    "wer": 0.0,
+    "heard": "Zwei Streifen, die häng ich ab.",
+    "method": "whisper"
+   },
+   "s20_0": {
+    "wer": 0.0,
+    "heard": "Oder wir warten dort, wo er hinfährt.",
+    "method": "whisper"
+   },
+   "s21_0": {
+    "wer": 0.0,
+    "heard": "Zwei Pläne, eine Nacht.",
+    "method": "whisper"
+   },
+   "s21_1": {
+    "wer": 0.0,
+    "heard": "Nur ein Versuch.",
+    "method": "whisper"
+   },
+   "s22_0": {
+    "wer": 0.111,
+    "heard": "Dem Panzerwagen überfallen oder im Tresor auf ihn warten?",
+    "method": "whisper_span"
+   },
+   "s22_1": {
+    "wer": 0.0,
+    "heard": "Entscheide!",
+    "method": "whisper"
+   }
+  }
+ }
+}

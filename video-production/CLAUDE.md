@@ -46,8 +46,10 @@ Der aktuelle Stand steht in `productions/*/quality-control/qa_report.md` und im 
 - ✅ 10 Ideen → 3 Konzepte → PROTOTYP (`stories/01-story-ideen.md`), Drehbuch, Storyboard, Prompts
 - ✅ Episode 001 veröffentlicht (Umfrage: A 67 %)
 - ✅ Episode 002 exportiert (Erzähler Phil, Namens-Labels, Endkarte mit Marke, Cover über `branding/cover/make_cover.py`)
+- ✅ Episode 003 = neue Serie „DAS COLLIER“ Teil 1 (Gentleman-Dieb-Heist, gleiche Crew; Szenen `episode-003/scenes/ep3.py`; Cover mit Serientitel: `make_cover.py … "DAS COLLIER"`)
 
 ## Offen
 - **Branding (seit Episode 002, aktiv):** Marken-Endkarte (`plan.json → final_choice.brand`), Cover (`branding/cover/make_cover.py`) und Upload-Paket in `branding/local/` (gitignored). Das Markenwort ist bewusst nicht im öffentlichen Repo, es steht im Claude-Code-Memory (Notiz „branding-ab-folge2“).
-- Folge 3: Kontrast/Spitzlichter anheben, weniger Push-ins, Akzentschnitte < 1 s (siehe LESSONS, Episode 002).
+- DAS COLLIER Teil 2: Wahl aus den Kommentaren (A Panzerwagen überfallen / B im Tresor warten) abwarten. Schauplätze Tresor/Panzerwagen neu bauen, Rest aus `ep3.py` wiederverwenden.
+- Offen aus Folge 2: Kontrast/Spitzlichter, weniger Push-ins (siehe LESSONS).
 - Optional mit Freigabe: Bild→Video-KI auf unseren Plates.
