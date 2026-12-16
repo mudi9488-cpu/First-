@@ -1,0 +1,198 @@
+{
+ "tech": {
+  "file": "exports/dascollier_teil1_nosubs.mp4",
+  "duration": 84.833,
+  "size_bytes": 708721592,
+  "bitrate_total": 66834256,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "frames": 2545,
+  "vcodec": "h264",
+  "profile": "High",
+  "pix_fmt": "yuv420p",
+  "color_space": "bt709",
+  "color_transfer": "bt709",
+  "vbitrate": 66529633,
+  "acodec": "aac",
+  "sample_rate": 48000,
+  "channels": 2,
+  "abitrate": 296602
+ },
+ "stats": {
+  "n_shots": 27,
+  "mean": 3.142,
+  "median": 3.4,
+  "min": 0.8,
+  "max": 7.533,
+  "stdev": 1.835,
+  "cuts_per_min": 18.4,
+  "share_under_1s": 0.259,
+  "share_1_to_3s": 0.185,
+  "share_over_3s": 0.556
+ },
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 3.8,
+   "dur": 3.8
+  },
+  {
+   "i": 1,
+   "start": 3.8,
+   "end": 7.2,
+   "dur": 3.4
+  },
+  {
+   "i": 2,
+   "start": 7.2,
+   "end": 8.0,
+   "dur": 0.8
+  },
+  {
+   "i": 3,
+   "start": 8.0,
+   "end": 12.8,
+   "dur": 4.8
+  },
+  {
+   "i": 4,
+   "start": 12.8,
+   "end": 13.6,
+   "dur": 0.8
+  },
+  {
+   "i": 5,
+   "start": 13.6,
+   "end": 17.8,
+   "dur": 4.2
+  },
+  {
+   "i": 6,
+   "start": 17.8,
+   "end": 21.2,
+   "dur": 3.4
+  },
+  {
+   "i": 7,
+   "start": 21.2,
+   "end": 24.8,
+   "dur": 3.6
+  },
+  {
+   "i": 8,
+   "start": 24.8,
+   "end": 27.3,
+   "dur": 2.5
+  },
+  {
+   "i": 9,
+   "start": 27.3,
+   "end": 29.6,
+   "dur": 2.3
+  },
+  {
+   "i": 10,
+   "start": 29.6,
+   "end": 30.4,
+   "dur": 0.8
+  },
+  {
+   "i": 11,
+   "start": 30.4,
+   "end": 36.6,
+   "dur": 6.2
+  },
+  {
+   "i": 12,
+   "start": 36.6,
+   "end": 39.0,
+   "dur": 2.4
+  },
+  {
+   "i": 13,
+   "start": 39.0,
+   "end": 40.467,
+   "dur": 1.467
+  },
+  {
+   "i": 14,
+   "start": 40.467,
+   "end": 46.367,
+   "dur": 5.9
+  },
+  {
+   "i": 15,
+   "start": 46.367,
+   "end": 47.167,
+   "dur": 0.8
+  },
+  {
+   "i": 16,
+   "start": 47.167,
+   "end": 50.967,
+   "dur": 3.8
+  },
+  {
+   "i": 17,
+   "start": 50.967,
+   "end": 55.6,
+   "dur": 4.633
+  },
+  {
+   "i": 18,
+   "start": 55.6,
+   "end": 60.233,
+   "dur": 4.633
+  },
+  {
+   "i": 19,
+   "start": 60.233,
+   "end": 61.033,
+   "dur": 0.8
+  },
+  {
+   "i": 20,
+   "start": 61.033,
+   "end": 65.033,
+   "dur": 4.0
+  },
+  {
+   "i": 21,
+   "start": 65.033,
+   "end": 65.833,
+   "dur": 0.8
+  },
+  {
+   "i": 22,
+   "start": 65.833,
+   "end": 69.5,
+   "dur": 3.667
+  },
+  {
+   "i": 23,
+   "start": 69.5,
+   "end": 72.3,
+   "dur": 2.8
+  },
+  {
+   "i": 24,
+   "start": 72.3,
+   "end": 76.5,
+   "dur": 4.2
+  },
+  {
+   "i": 25,
+   "start": 76.5,
+   "end": 77.3,
+   "dur": 0.8
+  },
+  {
+   "i": 26,
+   "start": 77.3,
+   "end": 84.833,
+   "dur": 7.533
+  }
+ ]
+}

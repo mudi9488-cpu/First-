@@ -195,7 +195,7 @@ def floorplan_hud(t, shot, plates_dir):
     sc = max(W / im.width, H * 0.72 / im.height)
     im = im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS)
     base = Image.new("RGB", (W, H), (3, 14, 26))
-    oy = int(H * 0.16)
+    oy = int(H * 0.25)  # oben Platz für Zeilen, unten frei für Untertitel
     base.paste(im, ((W - im.width) // 2, oy))
     a = np.asarray(base, np.float32) / 255
     y = int(oy + (t * 0.45 % 1.0) * im.height)  # Scanlinie
@@ -208,7 +208,7 @@ def floorplan_hud(t, shot, plates_dir):
     for i, txt in enumerate(lines):
         if t > 0.35 + i * 0.6:
             col = (255, 110, 100, 255) if i == len(lines) - 1 else (230, 240, 245, 255)
-            d.text((60, H - 520 + i * 70), "> " + txt, font=O.font("mono", 52), fill=col)
+            d.text((60, 200 + i * 66), "> " + txt, font=O.font("mono", 52), fill=col)
     if int(t * 2.5) % 2 == 0:  # blinkende Vitrinenmarke
         cx, cy = W // 2, oy + int(im.height * 0.5)
         d.ellipse((cx - 48, cy - 48, cx + 48, cy + 48), outline=(255, 80, 80, 255), width=6)

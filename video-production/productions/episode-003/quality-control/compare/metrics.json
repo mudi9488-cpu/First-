@@ -1,0 +1,164 @@
+{
+ "rows": [
+  [
+   "Ø Shot-Länge (s)",
+   3.142,
+   3.062,
+   1.538,
+   4.311,
+   "✅ im Referenzbereich"
+  ],
+  [
+   "Median Shot-Länge (s)",
+   3.4,
+   2.3,
+   1.167,
+   3.5,
+   "✅ im Referenzbereich"
+  ],
+  [
+   "Schnitte pro Minute",
+   18.4,
+   18.9,
+   13.3,
+   36.2,
+   "✅ im Referenzbereich"
+  ],
+  [
+   "Anteil Shots < 1 s",
+   0.259,
+   0.154,
+   0.045,
+   0.429,
+   "✅ im Referenzbereich"
+  ],
+  [
+   "Luma-Mittel (0–255)",
+   34.613,
+   35.555,
+   22.518,
+   89.202,
+   "✅ im Referenzbereich"
+  ],
+  [
+   "Schwarzwert p1",
+   1.088,
+   1.372,
+   0.0,
+   3.545,
+   "✅ im Referenzbereich"
+  ],
+  [
+   "Weißwert p99",
+   187.348,
+   226.229,
+   202.097,
+   240.476,
+   "❌ außerhalb"
+  ],
+  [
+   "Kontrast (Luma-Std)",
+   37.001,
+   54.326,
+   46.176,
+   73.347,
+   "❌ außerhalb"
+  ],
+  [
+   "Sättigung Ø",
+   111.217,
+   123.144,
+   97.002,
+   204.183,
+   "✅ im Referenzbereich"
+  ],
+  [
+   "Blau−Rot (Kühle)",
+   11.61,
+   5.776,
+   -13.386,
+   17.971,
+   "✅ im Referenzbereich"
+  ],
+  [
+   "Clipping-Anteil",
+   0.0,
+   0.013,
+   0.003,
+   0.03,
+   "✅ besser (weniger)"
+  ],
+  [
+   "Schärfe (Laplace-Var.)",
+   167.677,
+   573.472,
+   367.254,
+   669.275,
+   "⚠️ weicher"
+  ],
+  [
+   "Kamera statisch (Zeitanteil)",
+   0.592,
+   0.556,
+   0.401,
+   0.86,
+   "✅ im Referenzbereich"
+  ],
+  [
+   "Kamera Push-in (Zeitanteil)",
+   0.38,
+   0.251,
+   0.028,
+   0.385,
+   "✅ im Referenzbereich"
+  ],
+  [
+   "Lautheit (LUFS)",
+   -14.1,
+   -19.0,
+   -20.6,
+   -17.3,
+   "ℹ️ bewusst (Plattform-Norm −14 LUFS)"
+  ],
+  [
+   "Sprachanteil",
+   0.646,
+   0.542,
+   0.393,
+   0.609,
+   "❌ außerhalb"
+  ],
+  [
+   "Wörter/min (in Sprache)",
+   150,
+   149.0,
+   131,
+   172,
+   "✅ im Referenzbereich"
+  ],
+  [
+   "Musik-Tempo (BPM-Schätzer)",
+   161.5,
+   161.5,
+   99.4,
+   166.7,
+   "✅ im Referenzbereich"
+  ],
+  [
+   "Bass 60–250 Hz Anteil",
+   0.3823,
+   0.4832,
+   0.3139,
+   0.5435,
+   "✅ im Referenzbereich"
+  ],
+  [
+   "Stereo Seite/Mitte",
+   0.0048,
+   0.0108,
+   0.0036,
+   0.0335,
+   "✅ im Referenzbereich"
+  ]
+ ]
+}

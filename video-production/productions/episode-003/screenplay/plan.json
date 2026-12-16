@@ -400,7 +400,12 @@
    "overlays": [],
    "beat": "Hindernisse",
    "min_dur": 6.2,
-   "hud": "floorplan"
+   "hud": "floorplan",
+   "hud_lines": [
+    "WACHEN · 12",
+    "DRUCKSENSOREN · AKTIV",
+    "GLAS · P8B"
+   ]
   },
   {
    "id": "s11",

@@ -142,7 +142,7 @@ def main():
     prod = Path(a.prod)
     plan = load_json(prod / "screenplay/plan.json")
     tl = load_json(prod / "edit/timeline.json")
-    name = a.name or f"{plan['series'].lower()}_teil{plan['part']}"
+    name = a.name or f"{plan['series'].lower().replace(' ', '')}_teil{plan['part']}"
     ex = prod / "exports"
     (ex / "stems").mkdir(parents=True, exist_ok=True)
     pic, mix = prod / "edit/picture.mp4", prod / "audio/mix/mix.wav"

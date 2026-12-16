@@ -1,0 +1,69 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Name,Cinzel,60,&H00CCE3ED,&H00CCE3ED,&H60000000,&H80000000,1,0,0,0,100,100,8,0,1,1.6,1.0,2,60,60,549,1
+Style: Ref,Lato Medium,65,&H00FFFFFF,&H009A9A9A,&H70000000,&H80000000,0,0,0,0,100,100,0,0,1,2.2,1.2,2,60,60,431,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.07,0:00:01.32,Ref,,0,0,0,,{\blur3}{\k5}{\k26}Sie {\k24}haben {\k24}den {\k48}Diebstahl
+Dialogue: 0,0:00:01.29,0:00:02.34,Ref,,0,0,0,,{\blur3}{\k5}{\k80}angekündigt.
+Dialogue: 0,0:00:02.31,0:00:03.72,Ref,,0,0,0,,{\blur3}{\k5}{\k76}Schriftlich.
+Dialogue: 0,0:00:03.87,0:00:07.46,Ref,,0,0,0,,{\blur3}{\k5}{\k152}Freitag, {\k20}{\k78}23 {\k44}Uhr.
+Dialogue: 0,0:00:08.07,0:00:10.70,Ref,,0,0,0,,{\blur3}{\k5}{\k54}Ziel: {\k58}{\k32}das {\k86}Nachtauge.
+Dialogue: 0,0:00:10.67,0:00:12.66,Ref,,0,0,0,,{\blur3}{\k5}{\k74}Achtundvierzig {\k60}Millionen.
+Dialogue: 0,0:00:13.67,0:00:15.12,Ref,,0,0,0,,{\blur3}{\k5}{\k80}Auktionshaus {\k62}Halvorsen.
+Dialogue: 0,0:00:15.09,0:00:17.52,Ref,,0,0,0,,{\blur3}{\k5}{\k86}Versteigerung {\k21}in {\k33}drei {\k39}Tagen.
+Dialogue: 0,0:00:17.87,0:00:19.54,Ref,,0,0,0,,{\blur3}{\k5}{\k30}Drei {\k35}Diebe, {\k24}die {\k24}nie {\k51}zusammen
+Dialogue: 0,0:00:19.51,0:00:21.02,Ref,,0,0,0,,{\blur3}{\k5}{\k46}gesehen {\k40}werden.
+Dialogue: 0,0:00:21.27,0:00:23.62,Ref,,0,0,0,,{\blur3}{\k5}{\k40}Wer {\k74}stiehlt, {\k30}{\k28}versteckt {\k32}sich.
+Dialogue: 0,0:00:23.59,0:00:24.90,Ref,,0,0,0,,{\blur3}{\k5}{\k38}Wir {\k36}nicht.
+Dialogue: 0,0:00:24.87,0:00:26.00,Ref,,0,0,0,,{\blur3}{\k5}{\k21}Und {\k26}wenn {\k21}die {\k41}einfach
+Dialogue: 0,0:00:25.96,0:00:27.40,Ref,,0,0,0,,{\blur3}{\k5}{\k31}alles {\k60}dichtmachen?
+Dialogue: 0,0:00:27.37,0:00:29.84,Ref,,0,0,0,,{\blur3}{\k5}{\k82}Genau {\k38}darauf {\k40}wette {\k22}ich.
+Dialogue: 0,0:00:30.47,0:00:31.42,Ref,,0,0,0,,{\blur3}{\k5}{\k43}Zwölf {\k49}Wachen.
+Dialogue: 0,0:00:31.39,0:00:33.28,Ref,,0,0,0,,{\blur3}{\k5}{\k95}Drucksensoren {\k23}im {\k42}Boden.
+Dialogue: 0,0:00:33.25,0:00:34.88,Ref,,0,0,0,,{\blur3}{\k5}{\k28}Und {\k44}Glas, {\k30}{\k20}das {\k38}jedem
+Dialogue: 0,0:00:34.85,0:00:36.46,Ref,,0,0,0,,{\blur3}{\k5}{\k42}Hammer {\k54}standhält.
+Dialogue: 0,0:00:36.67,0:00:37.96,Ref,,0,0,0,,{\blur3}{\k5}{\k30}An {\k24}diese {\k42}Vitrine {\k30}kommt
+Dialogue: 0,0:00:37.93,0:00:39.10,Ref,,0,0,0,,{\blur3}{\k5}{\k32}kein {\k32}Mensch.
+Dialogue: 0,0:00:39.07,0:00:40.50,Ref,,0,0,0,,{\blur3}{\k5}{\k32}Muss {\k20}auch {\k26}keiner.
+Dialogue: 0,0:00:40.54,0:00:41.99,Ref,,0,0,0,,{\blur3}{\k5}{\k22}Am {\k34}nächsten {\k38}Morgen {\k26}liegt {\k22}die
+Dialogue: 0,0:00:41.96,0:00:43.49,Ref,,0,0,0,,{\blur3}{\k5}{\k22}Karte {\k16}beim {\k50}Direktor.
+Dialogue: 0,0:00:43.94,0:00:44.91,Ref,,0,0,0,,{\blur3}{\k5}{\k24}Und {\k24}er {\k22}tut,
+Dialogue: 0,0:00:44.88,0:00:46.57,Ref,,0,0,0,,{\blur3}{\k5}{\k20}was {\k30}jeder {\k26}tun {\k28}würde.
+Dialogue: 0,0:00:47.24,0:00:48.07,Ref,,0,0,0,,{\blur3}{\k5}{\k28}Das {\k30}Collier {\k22}kommt
+Dialogue: 0,0:00:48.04,0:00:48.85,Ref,,0,0,0,,{\blur3}{\k5}{\k24}in {\k54}Sicherheit.
+Dialogue: 0,0:00:48.82,0:00:50.43,Ref,,0,0,0,,{\blur3}{\k5}{\k68}Heute {\k28}Nacht.
+Dialogue: 0,0:00:51.04,0:00:52.87,Ref,,0,0,0,,{\blur3}{\k5}{\k40}Dann {\k26}ist {\k26}es {\k42}draußen.
+Dialogue: 0,0:00:52.84,0:00:53.61,Ref,,0,0,0,,{\blur3}{\k5}{\k74}Unterwegs.
+Dialogue: 0,0:00:53.58,0:00:55.70,Ref,,0,0,0,,{\blur3}{\k5}{\k86}Und {\k80}angreifbar.
+Dialogue: 0,0:00:55.67,0:00:57.54,Ref,,0,0,0,,{\blur3}{\k5}{\k30}Die {\k78}Karte {\k40}war {\k36}kein
+Dialogue: 0,0:00:57.51,0:00:58.54,Ref,,0,0,0,,{\blur3}{\k5}{\k70}Versprechen.
+Dialogue: 0,0:00:58.52,0:01:00.47,Ref,,0,0,0,,{\blur3}{\k5}{\k30}Sie {\k24}war {\k36}ein {\k40}Köder.
+Dialogue: 0,0:01:01.10,0:01:02.49,Ref,,0,0,0,,{\blur3}{\k5}{\k30}Ein {\k78}Panzerwagen.
+Dialogue: 0,0:01:02.46,0:01:03.41,Ref,,0,0,0,,{\blur3}{\k5}{\k30}Zwei {\k40}Streifen {\k22}als
+Dialogue: 0,0:01:03.38,0:01:04.61,Ref,,0,0,0,,{\blur3}{\k5}{\k58}Begleitschutz.
+Dialogue: 0,0:01:07.12,0:01:08.23,Ref,,0,0,0,,{\blur3}{\k5}{\k44}Zwei {\k44}Streifen?
+Dialogue: 0,0:01:08.20,0:01:09.60,Ref,,0,0,0,,{\blur3}{\k5}{\k20}Die {\k24}häng {\k18}ich {\k26}ab.
+Dialogue: 0,0:01:09.57,0:01:11.04,Ref,,0,0,0,,{\blur3}{\k5}{\k50}Oder {\k30}wir {\k26}warten {\k38}dort,
+Dialogue: 0,0:01:11.01,0:01:12.40,Ref,,0,0,0,,{\blur3}{\k5}{\k14}wo {\k16}er {\k54}hinfährt.
+Dialogue: 0,0:01:12.37,0:01:13.96,Ref,,0,0,0,,{\blur3}{\k5}{\k50}Zwei {\k78}Pläne.
+Dialogue: 0,0:01:13.93,0:01:14.58,Ref,,0,0,0,,{\blur3}{\k5}{\k6}Eine {\k32}Nacht.
+Dialogue: 0,0:01:14.55,0:01:16.16,Ref,,0,0,0,,{\blur3}{\k5}{\k30}Nur {\k22}ein {\k44}Versuch.
+Dialogue: 0,0:01:17.37,0:01:18.80,Ref,,0,0,0,,{\blur3}{\k5}{\k20}Den {\k56}Panzerwagen {\k52}überfallen {\k11}–
+Dialogue: 0,0:01:18.77,0:01:20.64,Ref,,0,0,0,,{\blur3}{\k5}{\k25}oder {\k16}im {\k34}Tresor {\k20}auf {\k20}ihn {\k34}warten?
+Dialogue: 0,0:01:20.61,0:01:22.10,Ref,,0,0,0,,{\blur3}{\k5}{\k86}Entscheide.
+Dialogue: 1,0:00:21.27,0:00:22.87,Name,,0,0,0,,{\fad(120,220)\1c&HCCE3ED&\blur1.5}KUNO
+Dialogue: 1,0:00:24.87,0:00:26.47,Name,,0,0,0,,{\fad(120,220)\1c&H2E7AFF&\blur1.5}SOL
+Dialogue: 1,0:00:27.37,0:00:28.97,Name,,0,0,0,,{\fad(120,220)\1c&HCCE3ED&\blur1.5}KUNO
+Dialogue: 1,0:00:39.07,0:00:40.29,Name,,0,0,0,,{\fad(120,220)\1c&HEAD7BF&\blur1.5}MARA
+Dialogue: 1,0:00:51.04,0:00:52.64,Name,,0,0,0,,{\fad(120,220)\1c&HCCE3ED&\blur1.5}KUNO
+Dialogue: 1,0:01:05.90,0:01:07.50,Name,,0,0,0,,{\fad(120,220)\1c&H2E7AFF&\blur1.5}SOL
+Dialogue: 1,0:01:09.57,0:01:11.17,Name,,0,0,0,,{\fad(120,220)\1c&HEAD7BF&\blur1.5}MARA

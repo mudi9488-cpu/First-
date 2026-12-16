@@ -1,0 +1,229 @@
+{
+ "name": "dascollier_teil1",
+ "series": "DAS COLLIER",
+ "part": 1,
+ "duration": 84.833,
+ "shots": 28,
+ "subtitle_events": 55,
+ "files": {
+  "dascollier_teil1_social.mp4": {
+   "file": "exports/dascollier_teil1_social.mp4",
+   "duration": 84.833,
+   "size_bytes": 109163199,
+   "bitrate_total": 10294368,
+   "width": 1080,
+   "height": 1920,
+   "fps": 30.0,
+   "frames": 2545,
+   "vcodec": "h264",
+   "profile": "High",
+   "pix_fmt": "yuv420p",
+   "color_space": "bt709",
+   "color_transfer": "bt709",
+   "vbitrate": 10090404,
+   "acodec": "aac",
+   "sample_rate": 48000,
+   "channels": 2,
+   "abitrate": 195438
+  },
+  "dascollier_teil1_nosubs.mp4": {
+   "file": "exports/dascollier_teil1_nosubs.mp4",
+   "duration": 84.833,
+   "size_bytes": 708721592,
+   "bitrate_total": 66834256,
+   "width": 1080,
+   "height": 1920,
+   "fps": 30.0,
+   "frames": 2545,
+   "vcodec": "h264",
+   "profile": "High",
+   "pix_fmt": "yuv420p",
+   "color_space": "bt709",
+   "color_transfer": "bt709",
+   "vbitrate": 66529633,
+   "acodec": "aac",
+   "sample_rate": 48000,
+   "channels": 2,
+   "abitrate": 296602
+  },
+  "dascollier_teil1_master.mp4": {
+   "file": "exports/dascollier_teil1_master.mp4",
+   "duration": 84.833,
+   "size_bytes": 698091180,
+   "bitrate_total": 65831781,
+   "width": 1080,
+   "height": 1920,
+   "fps": 30.0,
+   "frames": 2545,
+   "vcodec": "h264",
+   "profile": "High",
+   "pix_fmt": "yuv420p",
+   "color_space": "bt709",
+   "color_transfer": "bt709",
+   "vbitrate": 65526642,
+   "acodec": "aac",
+   "sample_rate": 48000,
+   "channels": 2,
+   "abitrate": 296602
+  }
+ },
+ "mix": {
+  "lufs": -14.11,
+  "true_peak_db": -1.05,
+  "dialog_lufs": -13.74,
+  "music_lufs": -24.32,
+  "sfx_lufs": -26.0,
+  "ambience_lufs": -37.76,
+  "music_cues": [
+   [
+    0.0,
+    "main"
+   ],
+   [
+    39.0,
+    "drop"
+   ],
+   [
+    40.467,
+    "swell"
+   ],
+   [
+    72.3,
+    "silence"
+   ],
+   [
+    77.3,
+    "outro"
+   ],
+   [
+    81.679,
+    "outro_hit"
+   ]
+  ],
+  "sfx": [
+   {
+    "id": "sub_drop",
+    "t": 0.0,
+    "start": -0.021
+   },
+   {
+    "id": "cloth_whoosh",
+    "t": 0.2,
+    "start": -0.252
+   },
+   {
+    "id": "tick",
+    "t": 3.8,
+    "start": 3.8
+   },
+   {
+    "id": "hit_soft",
+    "t": 7.2,
+    "start": 7.169
+   },
+   {
+    "id": "chime",
+    "t": 8.3,
+    "start": 8.3
+   },
+   {
+    "id": "whoosh",
+    "t": 12.7,
+    "start": 12.471
+   },
+   {
+    "id": "rain",
+    "t": 13.6,
+    "start": 13.6
+   },
+   {
+    "id": "hum_hall",
+    "t": 17.8,
+    "start": 17.8
+   },
+   {
+    "id": "whoosh",
+    "t": 29.5,
+    "start": 29.271
+   },
+   {
+    "id": "ui_beep",
+    "t": 30.6,
+    "start": 30.589
+   },
+   {
+    "id": "scan",
+    "t": 31.4,
+    "start": 31.4
+   },
+   {
+    "id": "laser_hum",
+    "t": 36.6,
+    "start": 36.6
+   },
+   {
+    "id": "sub_drop",
+    "t": 39.0,
+    "start": 38.979
+   },
+   {
+    "id": "steps_hall",
+    "t": 40.667,
+    "start": 40.667
+   },
+   {
+    "id": "radio_squelch",
+    "t": 43.867,
+    "start": 43.867
+   },
+   {
+    "id": "ui_glitch",
+    "t": 46.367,
+    "start": 46.349
+   },
+   {
+    "id": "impact_big",
+    "t": 57.6,
+    "start": 57.57
+   },
+   {
+    "id": "sub_drop",
+    "t": 60.233,
+    "start": 60.212
+   },
+   {
+    "id": "rain",
+    "t": 61.033,
+    "start": 61.033
+   },
+   {
+    "id": "exhaust_far",
+    "t": 61.033,
+    "start": 61.033
+   },
+   {
+    "id": "sirens",
+    "t": 65.033,
+    "start": 65.033
+   },
+   {
+    "id": "heartbeat",
+    "t": 72.3,
+    "start": 72.3
+   },
+   {
+    "id": "heartbeat",
+    "t": 76.5,
+    "start": 76.5
+   }
+  ],
+  "duration": 85.43
+ },
+ "attribution": [
+  "Gentleman-Dieb-Motiv nach Maurice Leblancs gemeinfreien Arsène-Lupin-Romanen; eigene Geschichte und Figuren",
+  "Soundeffekte: wyzowl/sfx-kit, CC0",
+  "Schriften: Cinzel, Cormorant SC, Lato, Rajdhani, Share Tech Mono – SIL Open Font License",
+  "Stimmen: ElevenLabs (eleven_v4)",
+  "Musik: vom Kanal bereitgestellt (Playlist-Standard)"
+ ]
+}
