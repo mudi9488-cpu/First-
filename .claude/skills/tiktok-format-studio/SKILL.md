@@ -11,7 +11,7 @@ nur fragen, wenn Material oder Zugriff fehlt. Alles auf Deutsch, kurze Zwischens
 
 | Format | Ordner | Klasse | Letzte Folge |
 |---|---|---|---|
-| Frau Zwirn | `formate/frau-zwirn/` | A, Look `ink` | `videos/19-schneckenrennen` (Folge 2) |
+| Frau Zwirn | `formate/frau-zwirn/` | A, Look `ink` | `videos/22-nachschlag` (Folge 3) |
 | Dicke Backe | `formate/dicke-backe/` | B, Look `matt` | `videos/20-dicke-backe-01` |
 | Kein Ding, Meister | `formate/kein-ding-meister/` | C, Look `clay` | `videos/21-kein-ding-meister-01` |
 
@@ -29,6 +29,7 @@ Ersetzt nach Rückmeldung des Creators: „Abendruh“ (→ Dicke Backe) und „
 8. **Erzähler sind immer Männerstimmen, tief und nah an den Referenzen.** Keine Erzählerin. Tonhöhe messen: Median deutlich unter 150 Hz.
 9. **Räume voll einrichten** (`kit/extra.js`): Muster, Möbel, Bilder, Kleinkram. Mehrere Orte oder Lichtstimmungen pro Folge. Leere Bühnen wirken billig.
 10. **Lustig vor niedlich:** etwa alle fünf Sekunden eine neue Wendung oder ein Gag, der auf dem vorigen aufbaut. Die größte Überraschung im letzten Drittel, danach noch ein Nachschlag.
+11. **Der Beat gehört zum Format.** Frau Zwirn: eigener, eingängiger Beat um 152 BPM mit kräftigem Bass. Er startet mit „… gehörte dieser Frau“, läuft durch, wird unter der Geschichte leiser, ist nur am Tiefpunkt ganz weg und kommt zur Auflösung voll zurück. Figuren, Lampe, Gegenstände und Kamera bewegen sich auf den Schlag. Themen wählen, die jeder kennt und die sofort lustig sind (Rückmeldung des Creators: Schnecken waren langweilig).
 
 ## B) Nächste Folge
 
@@ -55,9 +56,9 @@ Alle Befehle vom Repo-Wurzelordner. `S=.claude/skills/tiktok-format-studio`, `P=
 | Text | `lines.json` = `{"id": "Zeile"}`. Anfangsbuchstabe der id bestimmt die Figur (`who` in `schnitt.json`). |
 | Stimmen | ElevenLabs, Modell `eleven_v4`, Voice-IDs in `figuren.md`. **Pro Rolle eine Aufnahme** mit `[long pause]` zwischen den Zeilen, das klingt am gleichmäßigsten. |
 | Zerlegen | `scripts/split_voice.py aufnahme.mp3 $P/voice "id\|Text" …` |
-| Wortzeiten | `scripts/words.py $P/lines.json $P/voice $P/voice.json`. Prüft per Whisper, ob Text und Ton passen. `WARN` heißt: anhören oder neu aufnehmen. |
+| Wortzeiten | `scripts/words.py $P/lines.json $P/voice $P/voice.json`. Prüft per Whisper, ob Text und Ton passen. `WARN` heißt: anhören oder neu aufnehmen. Viele `WARN` hintereinander heißen meist: um eine Zeile versetzt zerlegt, dann nur die Dateien umbenennen. |
 | Straffen | `scripts/straffen.py $P 0.16 1.1 [ausgenommene,ids] [nur-präfixe]` kürzt Pausen in den Zeilen und zieht das Tempo an. Originale bleiben in `voice/roh`. Ab etwa 1,15 klingt es gehetzt. |
-| Schnitt + Ton | `schnitt.json` schreiben (Muster: letzte Folge), dann `scripts/schnitt.py $P`. Ergebnis: `timeline.js`, `mix.wav` (Ziel −14 LUFS), `untertitel.srt`, Länge in `index.html`. |
+| Schnitt + Ton | `schnitt.json` schreiben (Muster: letzte Folge), dann `scripts/schnitt.py $P`. Ergebnis: `timeline.js`, `mix.wav` (Ziel −14 LUFS), `untertitel.srt`, Länge in `index.html`. Musik mit Takt: Eintrag `"bpm": 76` schreibt `TL.beat` für die Szene (halbes Tempo, zum Nicken), `"weiter": true` führt denselben Titel nahtlos mit anderem Pegel fort. Geräusche mit `~` vor dem Anker rasten auf den nächsten Schlag ein. `n01#3` ist das vierte Wort. Danach prüfen, ob der Schlag vor dem nächsten Bildschnitt liegt. |
 | Bild | `$P/assets/szene.js`. Am besten von der letzten Folge kopieren: Welt und Figuren bleiben, Einstellungen sind neu. Alles hängt an Ankern wie `at('n01.Wort')`, nie an festen Sekunden. |
 | Prüfbilder | `NODE_PATH=$(npm root -g) node $S/scripts/bilder.js $P out.jpg alle:42 9` (rund 1 s je Bild). Ansehen, korrigieren, wiederholen. |
 | Drehbuch | `shots.json` schreiben, dann `scripts/drehbuch.py $P` für `drehbuch.md` mit echten Timecodes |

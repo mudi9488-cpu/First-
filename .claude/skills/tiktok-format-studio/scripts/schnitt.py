@@ -3,7 +3,9 @@
 Liest schnitt.json + voice.json, schreibt assets/timeline.js, assets/mix.wav, untertitel.srt.
 schnitt.json: order [[zeile, pause_davor, db?]], tail, who {präfix:figur}, fx {zeile/präfix:"telefon"}, keys [Schlüsselwörter],
  sfx [[datei, anker, versatz, db, (max_dauer)]], music [{file, from, to, db, offset, duck}], cap {max, gross}
-Anker: "n01" Start, "n01>" Ende, "n01.Wort" Wortstart, Zahl = Sekunden."""
+Anker: "n01" Start, "n01>" Ende, "n01.Wort" Wortstart, "n01#3" Start des 4. Worts, Zahl = Sekunden.
+Takt: music-Einträge mit "bpm" landen als TL.beat in timeline.js (Bild kann mitwippen). "weiter": true spielt die vorige Musik nahtlos weiter (anderer Pegel).
+ Anker "~n01" rundet auf den nächsten Schlag des laufenden Takts, damit Geräusche auf dem Beat sitzen."""
 import json, re, subprocess, sys
 from pathlib import Path
 import numpy as np
@@ -28,9 +30,23 @@ for it in C["order"]:
 dur = round(t + C["tail"], 2)
 def at(a):
     if isinstance(a, (int, float)): return a
+    if a.startswith("~"): return schlag(at(a[1:]))
+    if "#" in a: k, _, i = a.partition("#"); return V[k]["s"] + V[k]["w"][int(i)][1]
     if a.endswith(">"): return V[a[:-1]]["e"]
     k, _, w = a.partition(".")
     return V[k]["s"] + (next(q[1] for q in V[k]["w"] if w.lower() in q[0].lower()) if w else 0)
+beat = [[round(at(m["from"]), 3), round(min(at(m["to"]) if "to" in m else dur, dur), 3), m["bpm"]] for m in C.get("music", []) if "bpm" in m]
+for i, m in enumerate(C.get("music", [])):
+    if m.get("weiter"): v = C["music"][i - 1]; m["offset"] = v.get("offset", 0) + at(m["from"]) - at(v["from"])
+b2 = []
+for b, m in zip(beat, [m for m in C.get("music", []) if "bpm" in m]):
+    if m.get("weiter"): b2[-1][1] = b[1]
+    else: b2.append(b)
+beat = b2
+def schlag(t):
+    for a, b, bpm in beat:
+        if a - .01 <= t < b: p = 60 / bpm; return round(a + np.ceil((t - a) / p - .02) * p, 3)
+    return t
 N = int(dur * SR); voice = np.zeros(N); fx = np.zeros(N); mus = np.zeros(N)
 def put(buf, x, t0):
     i = int(t0 * SR); 
@@ -41,7 +57,7 @@ for s in C.get("sfx", []):
     x = load(P / "assets/ton" / f"{s[0]}.mp3")
     on = np.flatnonzero(np.abs(x) > np.abs(x).max() * .12); x = x[max(0, on[0] - 200):]
     if len(s) > 4: x = x[:int(s[4] * SR)]
-    f = min(len(x), int(.05 * SR)); x[-f:] *= np.linspace(1, 0, f); put(fx, x / np.abs(x).max() * db(s[3]), at(s[1]) + s[2])
+    f = min(len(x), int(.05 * SR)); x[-f:] *= np.linspace(1, 0, f); put(fx, x / np.abs(x).max() * db(s[3]), (schlag(at(s[1][1:]) + s[2]) if str(s[1]).startswith("~") else at(s[1]) + s[2]))
 def glatt(x, sek):   # gleitender Mittelwert über Summenfeld (schnell)
     k = int(sek * SR); c = np.cumsum(np.concatenate([np.zeros(k // 2 + 1), x, np.zeros(k - k // 2)])); return (c[k:k + len(x)] - c[:len(x)]) / k
 talk = glatt((glatt(np.abs(voice), .12) > .012).astype(float), .3)
@@ -71,7 +87,7 @@ for i, c in enumerate(cap):
     srt.append(f"{i + 1}\n{f(c['s'])} --> {f(c['e'])}\n{' '.join(w[0] for w in c['w'])}\n")
 (P / "untertitel.srt").write_text("\n".join(srt))
 for v in V.values(): v.pop("_x")
-(P / "assets/timeline.js").write_text("window.TL=" + json.dumps(dict(dur=dur, v=V, cap=cap), ensure_ascii=False) + ";")
+(P / "assets/timeline.js").write_text("window.TL=" + json.dumps(dict(dur=dur, v=V, cap=cap, **({"beat": beat} if beat else {})), ensure_ascii=False) + ";")
 h = P / "index.html"
 if h.exists(): h.write_text(re.sub(r'data-duration="[\d.]+"', f'data-duration="{dur}"', h.read_text()))
 print(f"Dauer {dur}s | vor Pegel {q['input_i']} LUFS"); print("  ".join(f"{k}@{v['s']:.1f}-{v['e']:.1f}" for k, v in V.items()))

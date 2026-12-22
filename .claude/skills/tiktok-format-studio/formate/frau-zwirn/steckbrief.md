@@ -22,6 +22,16 @@ Bild und Sprache vollständig ausgewertet. Musik und Geräusche nur über Messun
 ## Zusammenspiel
 Eine fast durchgehende Ich-Kamera, flache Farben mit schwarzer Kontur. Wecker oben links und PAIN-Anzeige oben rechts zeigen den Stand. Weiße Untertitel, ein gelbes Schlüsselwort. Trockener Erzähler, der Gegner spricht kaum.
 
+## Beat (nachgemessen am Bass 30–75 Hz, nicht angehört)
+| | Ref. 1 | Ref. 2 |
+|---|---|---|
+| Einsatz, zusammen mit „belongs to this guy“ | ≈ 0:01,3 | ≈ 0:01,3 |
+| Tempo | ≈ 152 BPM | ≈ 152 BPM |
+| Volle Lautstärke bis | ≈ 0:12 | ≈ 0:12 |
+| Danach unter der Geschichte | rund 10 dB leiser | rund 12 dB leiser |
+| Ganz weg am Tiefpunkt | ≈ 1:26–1:35 | ≈ 1:32–1:49 |
+| Voll zurück bei „Totally fine“ | ≈ 1:36 | ≈ 1:49 |
+
 ## Formatkern oder nur Beispiel?
 | Merkmal | Gesehen | Einordnung |
 |---|---|---|
@@ -30,14 +40,15 @@ Eine fast durchgehende Ich-Kamera, flache Farben mit schwarzer Kontur. Wecker ob
 | Echte Fakten mit Belegkarte | 2/2 | Kern |
 | Falsche Hoffnung, dann Verschlimmerung | 2/2 | Kern |
 | „Dem Opfer geht's gut“ + Motiv als Pointe | 2/2 | Kern |
+| Beat startet mit dem Besitzer-Satz und läuft durch | 2/2 | Kern |
 | Hund, Stuhl, Mann im roten Anzug | 2/2 | gehört dem Vorbild, nicht übernehmen |
 | Viele harte Schnitte | 1/2 | nur Beispiel |
 | Früh versteckte Hinweise belohnen Zweitsehen | 2/2 | Vermutung zur Wirkung |
 
 ## Produktionsregeln für unsere Fassung
 1. Satz 1: „Du hast gerade [Alltagsmissgeschick]. [Gegenstand/Wesen] gehört dieser Frau.“ Bis Sekunde 4 ist Frau Zwirn im Bild.
-2. Die Strafe ist immer **bürokratisch und schmerzfrei**. Keine Fesseln, keine Folter. HUD misst GEDULD von 10 auf 0.
+2. Die Strafe ist immer **bürokratisch und schmerzfrei**. Keine Fesseln, keine Folter. HUD misst einen Wert, der zur Strafe passt (Geduld, Hunger).
 3. 5 bis 6 Zeitstempel, 2 bis 3 geprüfte Fakten auf Tafeln, die sie selbst hochhält.
 4. Bei etwa 70 Prozent: Musik weg, volle Stille, falsche Hoffnung.
 5. Ende: Kamera findet etwas, das die ganze Zeit im Bild war. Dann „Und der/die …? Dem geht's blendend.“ Dann ihr eigentliches, einsames Motiv. Erst dort lächelt sie.
-6. 90 bis 105 s, eigene Warteschleifenmusik, Farbe verblasst mit der Zeit und kommt am Schluss zurück.
+6. 80 bis 105 s, eigener Beat (siehe oben), Farbe verblasst mit der Zeit und kommt am Schluss zurück.

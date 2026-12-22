@@ -12,11 +12,17 @@
 |---|---|---|---|---|---|
 | 1 | Kaktus Günther plattgesessen | Warteschleife | „Opus No. 1“ 1989 · Houston-Kofferband (laut NYT, unabhängig nicht belegt) · Kaugummi gegen Ohrwürmer, Reading 2015 | Platz 1, dann „Ich verbinde“ → Platz 12 | Sie ist die Hotline. Kaktus ist aus Plastik. Knopf: + FOLGEN → ✓ DRANGEBLIEBEN |
 | 2 | Schnecke überfahren (war ein Keks) | Warten, bis Gerd drei Meter läuft | Archie 33 cm in 2 min (laut Guinness, 1995) · Museumsschnecke 1846 bis 1850 | 2 cm vor dem Ziel riecht Gerd Salat | Die Schnecke saß drei Wochen auf deinem Kopf. Jemand sollte für Gerd jubeln. „Morgen ist Rückspiel“ |
+| 3 | Gartenzwerg überfahren | Essen, bis der Teller leer ist | 83 Hotdogs in 10 min (2024) · Stärkekleister · Dessertmagen im Gehirn, MPI Köln 2025 | Teller leer, dann „Nachschlag?“ | Zwerg mit Kloß geklebt. Sie wollte einmal „lecker“ hören. Wer es sagt, bekommt Nachschlag |
 
 ## Auswahl Folge 2
 1. **Gerd (gewählt).** Siehe oben. Gewählt, weil ein Schneckenrennen als Schicksalsspiel sofort verständlich ist und man wissen will, ob Gerd ankommt.
 2. **Der Hut.** Du setzt dich auf ihren Hut und musst das Orakel ihres Goldfischs abwarten. Der Fisch vergisst die Frage alle drei Sekunden.
 3. **Das Puzzle.** 5.000 Teile, alles Himmel. Ein Teil fehlt, sie hat es als Lesezeichen benutzt.
 
-## Offen für Folge 3
-Angekündigt: Rückspiel. Nicht noch einmal: Kabel als Spur, Plastik-Auflösung, „dranbleiben“, etwas auf dem Kopf, Keks statt Opfer.
+## Auswahl Folge 3
+1. **Nachschlag (gewählt).** Du überfährst ihren Gartenzwerg und musst essen, bis der Teller leer ist. Er wird nie leer. Gewählt, weil jeder die Verwandte kennt, die immer nachlegt, weil Klöße auf den Beat fallen können und weil der Kleister-Fakt am Ende den Zwerg repariert.
+2. **Kehrwoche.** Du putzt ihr Treppenhaus, jede saubere Stufe wird oben wieder schmutzig. Oben wohnt sie und lässt Krümel fallen, damit jemand bleibt.
+3. **Tanzstunde.** Du trittst ihr auf den Fuß und musst tanzen, bis der Schritt sitzt. Das Radio kennt nur ein Lied.
+
+## Offen für Folge 4
+Kein Rückspiel mit Gerd, das Schneckenthema kam nicht an. Nicht noch einmal: Kabel als Spur, Plastik-Auflösung, „dranbleiben“, etwas auf dem Kopf, Keks statt Opfer, Schnecke, Opfer mit dem Strafmittel geklebt, „Nachschlag“.

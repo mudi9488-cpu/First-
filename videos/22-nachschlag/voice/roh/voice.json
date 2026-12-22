@@ -1,0 +1,1021 @@
+{
+"n01": {
+"text": "Du hast gerade einen Gartenzwerg überfahren. Er gehörte dieser Frau.",
+"dur": 3.971,
+"words": [
+[
+"Du",
+0.0,
+0.14
+],
+[
+"hast",
+0.14,
+0.34
+],
+[
+"gerade",
+0.34,
+0.62
+],
+[
+"einen",
+0.62,
+0.86
+],
+[
+"Gartenzwerg",
+0.86,
+1.56
+],
+[
+"überfahren.",
+1.56,
+2.12
+],
+[
+"Er",
+2.66,
+2.8
+],
+[
+"gehörte",
+2.8,
+3.18
+],
+[
+"dieser",
+3.18,
+3.38
+],
+[
+"Frau.",
+3.38,
+3.68
+]
+]
+},
+"n02": {
+"text": "Also setzt sie dich an den Tisch. Und kocht.",
+"dur": 3.056,
+"words": [
+[
+"Also",
+0.0,
+0.32
+],
+[
+"setzt",
+0.32,
+0.64
+],
+[
+"sie",
+0.64,
+0.9
+],
+[
+"dich",
+0.9,
+1.02
+],
+[
+"an",
+1.02,
+1.18
+],
+[
+"den",
+1.18,
+1.3
+],
+[
+"Tisch.",
+1.3,
+1.68
+],
+[
+"Und",
+1.68,
+2.34
+],
+[
+"kocht.",
+2.34,
+2.8
+]
+]
+},
+"n03": {
+"text": "Klöße. Immer im Takt.",
+"dur": 2.064,
+"words": [
+[
+"Klöße.",
+0.0,
+0.52
+],
+[
+"Immer",
+0.84,
+1.1
+],
+[
+"im",
+1.1,
+1.42
+],
+[
+"Takt.",
+1.42,
+1.78
+]
+]
+},
+"n04": {
+"text": "Ist der Teller leer, darfst du gehen.",
+"dur": 1.985,
+"words": [
+[
+"Ist",
+0.0,
+0.14
+],
+[
+"der",
+0.14,
+0.3
+],
+[
+"Teller",
+0.3,
+0.6
+],
+[
+"leer,",
+0.6,
+0.82
+],
+[
+"darfst",
+1.12,
+1.42
+],
+[
+"du",
+1.42,
+1.5
+],
+[
+"gehen.",
+1.5,
+1.68
+]
+]
+},
+"n05": {
+"text": "Minute eins. Du lachst.",
+"dur": 2.194,
+"words": [
+[
+"Minute",
+0.0,
+0.22
+],
+[
+"eins.",
+0.22,
+0.68
+],
+[
+"Du",
+1.26,
+1.48
+],
+[
+"lachst.",
+1.48,
+1.96
+]
+]
+},
+"n06": {
+"text": "Der Weltrekord: dreiundachtzig Hotdogs in zehn Minuten.",
+"dur": 3.579,
+"words": [
+[
+"Der",
+0.0,
+0.12
+],
+[
+"Weltrekord:",
+0.12,
+0.78
+],
+[
+"dreiundachtzig",
+1.04,
+1.88
+],
+[
+"Hotdogs",
+1.88,
+2.3
+],
+[
+"in",
+2.3,
+2.56
+],
+[
+"zehn",
+2.56,
+2.88
+],
+[
+"Minuten.",
+2.88,
+3.18
+]
+]
+},
+"n07": {
+"text": "Aber nicht bei Frau Zwirn.",
+"dur": 1.698,
+"words": [
+[
+"Aber",
+0.0,
+0.24
+],
+[
+"nicht",
+0.24,
+0.5
+],
+[
+"bei",
+0.5,
+0.78
+],
+[
+"Frau",
+0.78,
+0.98
+],
+[
+"Zwirn.",
+0.98,
+1.52
+]
+]
+},
+"n08": {
+"text": "Letzter Bissen. Teller leer. Geschafft!",
+"dur": 3.03,
+"words": [
+[
+"Letzter",
+0.0,
+0.44
+],
+[
+"Bissen.",
+0.44,
+0.8
+],
+[
+"Teller",
+1.14,
+1.5
+],
+[
+"leer.",
+1.5,
+1.7
+],
+[
+"Geschafft!",
+2.16,
+2.72
+]
+]
+},
+"n09": {
+"text": "Das war keine Frage.",
+"dur": 1.28,
+"words": [
+[
+"Das",
+0.0,
+0.16
+],
+[
+"war",
+0.16,
+0.34
+],
+[
+"keine",
+0.34,
+0.56
+],
+[
+"Frage.",
+0.56,
+0.86
+]
+]
+},
+"n10": {
+"text": "Stunde eins. Dein Gürtel kündigt.",
+"dur": 2.612,
+"words": [
+[
+"Stunde",
+0.0,
+0.32
+],
+[
+"eins.",
+0.32,
+0.72
+],
+[
+"Dein",
+1.24,
+1.54
+],
+[
+"Gürtel",
+1.54,
+1.9
+],
+[
+"kündigt.",
+1.9,
+2.36
+]
+]
+},
+"n11": {
+"text": "Stunde drei. Du fütterst heimlich die Zimmerpflanze.",
+"dur": 3.5,
+"words": [
+[
+"Stunde",
+0.0,
+0.3
+],
+[
+"drei.",
+0.3,
+0.74
+],
+[
+"Du",
+1.22,
+1.44
+],
+[
+"fütterst",
+1.44,
+1.92
+],
+[
+"heimlich",
+1.92,
+2.3
+],
+[
+"die",
+2.3,
+2.46
+],
+[
+"Zimmerpflanze.",
+2.46,
+3.26
+]
+]
+},
+"n12": {
+"text": "Die Pflanze gibt ihn zurück.",
+"dur": 1.75,
+"words": [
+[
+"Die",
+0.0,
+0.12
+],
+[
+"Pflanze",
+0.12,
+0.66
+],
+[
+"gibt",
+0.66,
+0.88
+],
+[
+"ihn",
+0.88,
+1.08
+],
+[
+"zurück.",
+1.08,
+1.4
+]
+]
+},
+"n13": {
+"text": "Nacht eins. In Klößen steckt Stärke. Daraus kocht man Tapetenkleister.",
+"dur": 5.381,
+"words": [
+[
+"Nacht",
+0.0,
+0.24
+],
+[
+"eins.",
+0.24,
+0.7
+],
+[
+"In",
+1.26,
+1.44
+],
+[
+"Klößen",
+1.44,
+2.0
+],
+[
+"steckt",
+2.0,
+2.38
+],
+[
+"Stärke.",
+2.38,
+2.82
+],
+[
+"Daraus",
+3.22,
+3.64
+],
+[
+"kocht",
+3.64,
+3.98
+],
+[
+"man",
+3.98,
+4.12
+],
+[
+"Tapetenkleister.",
+4.12,
+5.06
+]
+]
+},
+"n14": {
+"text": "Du klebst jetzt von innen.",
+"dur": 1.515,
+"words": [
+[
+"Du",
+0.0,
+0.18
+],
+[
+"klebst",
+0.18,
+0.56
+],
+[
+"jetzt",
+0.56,
+0.72
+],
+[
+"von",
+0.72,
+1.0
+],
+[
+"innen.",
+1.0,
+1.34
+]
+]
+},
+"n15": {
+"text": "Tag zwei. Du sagst den verbotenen Satz.",
+"dur": 3.318,
+"words": [
+[
+"Tag",
+0.0,
+0.22
+],
+[
+"zwei.",
+0.22,
+0.6
+],
+[
+"Du",
+1.14,
+1.34
+],
+[
+"sagst",
+1.34,
+1.78
+],
+[
+"den",
+1.78,
+1.88
+],
+[
+"verbotenen",
+1.88,
+2.66
+],
+[
+"Satz.",
+2.66,
+3.12
+]
+]
+},
+"n16": {
+"text": "Ganz falsch.",
+"dur": 1.123,
+"words": [
+[
+"Ganz",
+0.0,
+0.24
+],
+[
+"falsch.",
+0.24,
+0.7
+]
+]
+},
+"n17": {
+"text": "Kölner Forscher sagen: Für Süßes macht dein Gehirn immer Platz.",
+"dur": 4.101,
+"words": [
+[
+"Kölner",
+0.0,
+0.34
+],
+[
+"Forscher",
+0.34,
+0.8
+],
+[
+"sagen:",
+0.8,
+1.08
+],
+[
+"Für",
+1.54,
+1.68
+],
+[
+"Süßes",
+1.68,
+2.22
+],
+[
+"macht",
+2.22,
+2.46
+],
+[
+"dein",
+2.46,
+2.64
+],
+[
+"Gehirn",
+2.64,
+3.18
+],
+[
+"immer",
+3.18,
+3.36
+],
+[
+"Platz.",
+3.36,
+3.68
+]
+]
+},
+"n18": {
+"text": "Der Nachtisch ist ein Kloß.",
+"dur": 2.038,
+"words": [
+[
+"Der",
+0.0,
+0.14
+],
+[
+"Nachtisch",
+0.14,
+0.76
+],
+[
+"ist",
+0.76,
+1.08
+],
+[
+"ein",
+1.08,
+1.28
+],
+[
+"Kloß.",
+1.28,
+1.8
+]
+]
+},
+"n19": {
+"text": "Da brichst du. Ein Wort.",
+"dur": 2.038,
+"words": [
+[
+"Da",
+0.0,
+0.18
+],
+[
+"brichst",
+0.18,
+0.6
+],
+[
+"du.",
+0.6,
+0.76
+],
+[
+"Ein",
+1.14,
+1.44
+],
+[
+"Wort.",
+1.44,
+1.68
+]
+]
+},
+"n20": {
+"text": "Ach, und der Zwerg? Dem geht's blendend.",
+"dur": 2.821,
+"words": [
+[
+"Ach,",
+0.0,
+0.22
+],
+[
+"und",
+0.22,
+0.58
+],
+[
+"der",
+0.58,
+0.68
+],
+[
+"Zwerg?",
+0.68,
+1.46
+],
+[
+"Dem",
+1.46,
+1.66
+],
+[
+"geht's",
+1.66,
+2.02
+],
+[
+"blendend.",
+2.02,
+2.54
+]
+]
+},
+"n21": {
+"text": "Sie hat ihn geklebt. Mit Kloß.",
+"dur": 2.351,
+"words": [
+[
+"Sie",
+0.0,
+0.16
+],
+[
+"hat",
+0.16,
+0.34
+],
+[
+"ihn",
+0.34,
+0.46
+],
+[
+"geklebt.",
+0.46,
+1.02
+],
+[
+"Mit",
+1.4,
+1.62
+],
+[
+"Kloß.",
+1.62,
+2.14
+]
+]
+},
+"n22": {
+"text": "Frau Zwirn wollte nur einmal hören, dass es schmeckt.",
+"dur": 3.109,
+"words": [
+[
+"Frau",
+0.0,
+0.22
+],
+[
+"Zwirn",
+0.22,
+0.74
+],
+[
+"wollte",
+0.74,
+0.94
+],
+[
+"nur",
+0.94,
+1.18
+],
+[
+"einmal",
+1.18,
+1.62
+],
+[
+"hören,",
+1.62,
+2.0
+],
+[
+"dass",
+2.14,
+2.3
+],
+[
+"es",
+2.3,
+2.44
+],
+[
+"schmeckt.",
+2.44,
+2.88
+]
+]
+},
+"n23": {
+"text": "Blöd nur: Wer lecker sagt...",
+"dur": 2.403,
+"words": [
+[
+"Blöd",
+0.0,
+0.36
+],
+[
+"nur:",
+0.36,
+0.56
+],
+[
+"Wer",
+1.04,
+1.3
+],
+[
+"lecker",
+1.3,
+1.68
+],
+[
+"sagt...",
+1.68,
+2.02
+]
+]
+},
+"d1": {
+"text": "Ist doch nur Essen!",
+"dur": 2.769,
+"words": [
+[
+"Ist",
+0.0,
+1.38
+],
+[
+"doch",
+1.38,
+1.62
+],
+[
+"nur",
+1.62,
+1.84
+],
+[
+"Essen!",
+1.84,
+2.28
+]
+]
+},
+"d2": {
+"text": "Ha!",
+"dur": 0.679,
+"words": [
+[
+"Ha!",
+0.0,
+0.36
+]
+]
+},
+"d3": {
+"text": "Ich komm nicht hoch!",
+"dur": 1.724,
+"words": [
+[
+"Ich",
+0.0,
+0.48
+],
+[
+"komm",
+0.48,
+0.72
+],
+[
+"nicht",
+0.72,
+0.94
+],
+[
+"hoch!",
+0.94,
+1.26
+]
+]
+},
+"d4": {
+"text": "Ich bin satt.",
+"dur": 1.097,
+"words": [
+[
+"Ich",
+0.0,
+0.2
+],
+[
+"bin",
+0.2,
+0.36
+],
+[
+"satt.",
+0.36,
+0.74
+]
+]
+},
+"d5": {
+"text": "Neeeein!",
+"dur": 1.567,
+"words": [
+[
+"Neeeein!",
+0.0,
+1.12
+]
+]
+},
+"d6": {
+"text": "Lecker.",
+"dur": 2.325,
+"words": [
+[
+"Lecker.",
+0.0,
+0.56
+]
+]
+},
+"d7": {
+"text": "Oh nein.",
+"dur": 1.123,
+"words": [
+[
+"Oh",
+0.0,
+0.22
+],
+[
+"nein.",
+0.22,
+0.58
+]
+]
+},
+"z1": {
+"text": "Nachschlag?",
+"dur": 0.94,
+"words": [
+[
+"Nachschlag?",
+0.0,
+0.6
+]
+]
+},
+"z2": {
+"text": "Satt?",
+"dur": 0.862,
+"words": [
+[
+"Satt?",
+0.0,
+0.56
+]
+]
+},
+"z3": {
+"text": "Nachtisch!",
+"dur": 1.176,
+"words": [
+[
+"Nachtisch!",
+0.0,
+0.88
+]
+]
+},
+"z4": {
+"text": "Nachschlag!",
+"dur": 1.228,
+"words": [
+[
+"Nachschlag!",
+0.0,
+0.86
+]
+]
+}
+}

@@ -1,0 +1,342 @@
+{
+ "titel": "Frau Zwirn, Folge 3: Nachschlag – Drehbuch",
+ "kopf": "Format: Frau Zwirn · Ich-Perspektive, Look „ink“. Erzähler: Robert Ranger. Beat: 152 BPM, startet bei „Er gehörte dieser Frau“.",
+ "namen": {
+  "erz": "Erzähler",
+  "du": "Du",
+  "zwirn": "Frau Zwirn"
+ },
+ "fuss": "\n**Fakten:** 83 Hotdogs in 10 Minuten, 2. September 2024 ([NPR](https://www.npr.org/2024/09/03/nx-s1-5098967/joey-chestnut-hot-dog-eating-world-record)). Kleister aus Kartoffelstärke ([Uni Köln](https://uni-koeln.de/math-nat-fak/didaktiken/chemie/material/fachdid_praktikum/28_kleisterherstellung.pdf)). „Dessertmagen“ entsteht im Gehirn, Max-Planck-Institut Köln 2025 ([MPG](https://www.mpg.de/24158273/dessertmagen-entsteht-im-gehirn)).",
+ "shots": [
+  [
+   0.0,
+   0.0,
+   "Ich-Perspektive auf dem Roller, der Gartenzwerg kommt näher.",
+   ""
+  ],
+  [
+   "n01.überfahren",
+   0.16,
+   "Standbild in Grau: Der Zwerg zerspringt.",
+   "KNACKS!"
+  ],
+  [
+   "n01.gehörte",
+   -0.3,
+   "Frau Zwirn steht riesig vor dir und nickt im Takt. Der Beat setzt ein.",
+   ""
+  ],
+  [
+   "n02",
+   -0.04,
+   "Du sitzt am gedeckten Tisch.",
+   ""
+  ],
+  [
+   "n02.Und",
+   -0.1,
+   "Sie rührt im Topf.",
+   ""
+  ],
+  [
+   "n03",
+   -0.1,
+   "Leerer Teller vor dir.",
+   ""
+  ],
+  [
+   "n03.Immer",
+   -0.1,
+   "Klöße klatschen auf den Schlag auf den Teller.",
+   "PLOPP"
+  ],
+  [
+   "n04",
+   -0.08,
+   "Frau Zwirn von vorn, die Kelle erhoben.",
+   ""
+  ],
+  [
+   "n04.darfst",
+   -0.1,
+   "Näher an ihr Gesicht.",
+   ""
+  ],
+  [
+   "n05",
+   -0.1,
+   "Du am Tisch, drei Klöße.",
+   "MINUTE 1, HUNGER 10"
+  ],
+  [
+   "d1",
+   -0.08,
+   "Du steckst dir einen Kloß in den Mund.",
+   ""
+  ],
+  [
+   "n06",
+   -0.08,
+   "Sie hält eine Tafel hoch.",
+   "WELTREKORD, 83 in 10 Minuten"
+  ],
+  [
+   "n06.zehn",
+   -0.25,
+   "Die Tafel näher.",
+   ""
+  ],
+  [
+   "n07",
+   -0.08,
+   "Ihr Gesicht, kein Muskel bewegt sich.",
+   ""
+  ],
+  [
+   "n08",
+   -0.08,
+   "Der letzte Bissen auf der Gabel.",
+   ""
+  ],
+  [
+   "n08.Teller",
+   -0.08,
+   "Blick auf den leeren Teller.",
+   "LEER!"
+  ],
+  [
+   "d2",
+   -0.06,
+   "Du reißt die Hände hoch.",
+   ""
+  ],
+  [
+   "z1",
+   -0.72,
+   "Ein neuer Kloß klatscht auf den Teller.",
+   "PLOPP"
+  ],
+  [
+   "z1",
+   -0.04,
+   "Sie hebt eine Augenbraue.",
+   ""
+  ],
+  [
+   "n09",
+   -0.06,
+   "Ihr Gesicht, wieder starr.",
+   ""
+  ],
+  [
+   "n10",
+   -0.12,
+   "Der Kloßberg wächst.",
+   "STUNDE 1"
+  ],
+  [
+   "n10.Dein",
+   -0.08,
+   "Dein Bauch, der Gürtel spannt.",
+   ""
+  ],
+  [
+   "n10.kündigt",
+   0.12,
+   "Die Schnalle schießt durchs Zimmer.",
+   "PENG!"
+  ],
+  [
+   "n10>",
+   0.22,
+   "Sie trifft das Porträt „Gast 1, Tag 9“.",
+   ""
+  ],
+  [
+   "n11",
+   -0.12,
+   "Der Berg ist noch höher.",
+   "STUNDE 3"
+  ],
+  [
+   "n11.fütterst",
+   -0.1,
+   "Du schiebst Horst, der Fliegenfalle, einen Kloß ins Maul.",
+   ""
+  ],
+  [
+   "n12",
+   -0.1,
+   "Horst mit dicken Backen.",
+   "HORST"
+  ],
+  [
+   "n12.zurück",
+   -0.1,
+   "Er spuckt den Kloß zurück auf deinen Teller.",
+   "PLOPP"
+  ],
+  [
+   "n13",
+   -0.14,
+   "Nacht im Esszimmer.",
+   "NACHT 1"
+  ],
+  [
+   "n13.In",
+   -0.1,
+   "Tafel: Kloß = Kleister.",
+   "STÄRKE, Klebt. Von innen."
+  ],
+  [
+   "n13.Daraus",
+   -0.05,
+   "Die Tafel näher.",
+   ""
+  ],
+  [
+   "n14",
+   -0.08,
+   "Du von vorn, kugelrund.",
+   ""
+  ],
+  [
+   "d3",
+   -0.06,
+   "Du reißt an der Tischkante, Kleisterfäden ziehen dich zurück.",
+   "KLEBT!"
+  ],
+  [
+   "n15",
+   -0.14,
+   "Morgen, der Berg füllt das Bild.",
+   "TAG 2"
+  ],
+  [
+   "n15.Du",
+   -0.08,
+   "Die Hausordnung an der Wand.",
+   "3. „Ich bin satt“ sagt man nicht."
+  ],
+  [
+   "d4",
+   -0.1,
+   "Du sagst es. Sie steht mit dem Rücken zu dir.",
+   ""
+  ],
+  [
+   "d4>",
+   0.06,
+   "Die Farbe verschwindet, sie dreht sich langsam um.",
+   ""
+  ],
+  [
+   "z2",
+   -0.3,
+   "Extrem nah: ihre Augen.",
+   ""
+  ],
+  [
+   "n16",
+   -0.12,
+   "Horst duckt sich in den Topf.",
+   ""
+  ],
+  [
+   "z3",
+   -0.06,
+   "Die Haube fliegt hoch, der Beat knallt zurück.",
+   "NACHTISCH!"
+  ],
+  [
+   "n17",
+   -0.1,
+   "Tafel: dein Gehirn.",
+   "Nachtisch immer frei, satt? egal."
+  ],
+  [
+   "n17.Für",
+   -0.06,
+   "Die Tafel näher.",
+   ""
+  ],
+  [
+   "n18",
+   -0.08,
+   "Ein Riesenkloß mit Sahne und Kirsche.",
+   "IST EIN KLOSS"
+  ],
+  [
+   "d5",
+   -0.05,
+   "Du kippst schreiend nach hinten.",
+   ""
+  ],
+  [
+   "n19",
+   -0.1,
+   "Stille. Sie beugt sich vor.",
+   ""
+  ],
+  [
+   "d6",
+   -0.35,
+   "Du sagst das Wort. Ihre Augen werden groß.",
+   ""
+  ],
+  [
+   "n20",
+   -0.02,
+   "Schwenk über den Tisch, die Farbe kommt zurück.",
+   ""
+  ],
+  [
+   "n20.Dem",
+   -0.06,
+   "Der Zwerg steht da, völlig schief geklebt.",
+   ""
+  ],
+  [
+   "n21",
+   -0.08,
+   "Kloßflicken in seinem Gesicht.",
+   ""
+  ],
+  [
+   "n21.Mit",
+   -0.1,
+   "Noch näher.",
+   "KLOSS-KLEBER"
+  ],
+  [
+   "n22",
+   -0.08,
+   "Zum ersten Mal lächelt sie, Hände am Herzen.",
+   ""
+  ],
+  [
+   "n23",
+   -0.08,
+   "Ihr Lächeln wird zu groß.",
+   ""
+  ],
+  [
+   "d7",
+   -0.08,
+   "Du ahnst es.",
+   ""
+  ],
+  [
+   "z4",
+   -0.06,
+   "Sie jubelt.",
+   ""
+  ],
+  [
+   "z4>",
+   -0.05,
+   "Klöße regnen, einer landet auf der Kamera.",
+   "NACHSCHLAG!"
+  ]
+ ]
+}
