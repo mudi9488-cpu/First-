@@ -13,6 +13,7 @@
 | 1 | Kaktus Günther plattgesessen | Warteschleife | „Opus No. 1“ 1989 · Houston-Kofferband (laut NYT, unabhängig nicht belegt) · Kaugummi gegen Ohrwürmer, Reading 2015 | Platz 1, dann „Ich verbinde“ → Platz 12 | Sie ist die Hotline. Kaktus ist aus Plastik. Knopf: + FOLGEN → ✓ DRANGEBLIEBEN |
 | 2 | Schnecke überfahren (war ein Keks) | Warten, bis Gerd drei Meter läuft | Archie 33 cm in 2 min (laut Guinness, 1995) · Museumsschnecke 1846 bis 1850 | 2 cm vor dem Ziel riecht Gerd Salat | Die Schnecke saß drei Wochen auf deinem Kopf. Jemand sollte für Gerd jubeln. „Morgen ist Rückspiel“ |
 | 3 | Gartenzwerg überfahren | Essen, bis der Teller leer ist | 83 Hotdogs in 10 min (2024) · Stärkekleister · Dessertmagen im Gehirn, MPI Köln 2025 | Teller leer, dann „Nachschlag?“ | Zwerg mit Kloß geklebt. Sie wollte einmal „lecker“ hören. Wer es sagt, bekommt Nachschlag |
+| 4 | Saugroboter plattgetreten | Kehrwoche, zwölf Stufen fegen | Stuttgarter Stadtrecht 1492 · Penrose-Treppe 1958 · Empire State Building 1.576 Stufen in 9:33 (2003) | „Kein Krümel. Nirgends.“, dann fällt einer | Dieter lebt, frisst oben Streuselkuchen und kleckert. Sie wollte, dass mal jemand hochkommt. Dein Bissen krümelt: „Kehrwoche!“ |
 
 ## Auswahl Folge 2
 1. **Gerd (gewählt).** Siehe oben. Gewählt, weil ein Schneckenrennen als Schicksalsspiel sofort verständlich ist und man wissen will, ob Gerd ankommt.
@@ -24,5 +25,10 @@
 2. **Kehrwoche.** Du putzt ihr Treppenhaus, jede saubere Stufe wird oben wieder schmutzig. Oben wohnt sie und lässt Krümel fallen, damit jemand bleibt.
 3. **Tanzstunde.** Du trittst ihr auf den Fuß und musst tanzen, bis der Schritt sitzt. Das Radio kennt nur ein Lied.
 
-## Offen für Folge 4
-Kein Rückspiel mit Gerd, das Schneckenthema kam nicht an. Nicht noch einmal: Kabel als Spur, Plastik-Auflösung, „dranbleiben“, etwas auf dem Kopf, Keks statt Opfer, Schnecke, Opfer mit dem Strafmittel geklebt, „Nachschlag“.
+## Auswahl Folge 4
+1. **Kehrwoche (gewählt).** Siehe oben. Gewählt, weil jeder Treppenhaus und Hausordnung kennt, weil man die Treppe ohne Ton versteht und weil die Krümel von Anfang an die Spur zur Auflösung sind.
+2. **Tanzstunde.** Siehe Auswahl Folge 3, noch frei.
+3. **Fundbüro.** Du verlierst ihren Regenschirm und musst jeden Schirm der Stadt anprobieren. Noch frei.
+
+## Offen für Folge 5
+„Tanzstunde“, „Fundbüro“, „Das Formular“ oder „Die Rolltreppe“ (nicht direkt nach der Treppe). Kein Rückspiel mit Gerd, das Schneckenthema kam nicht an. Nicht noch einmal: Kabel als Spur, Plastik-Auflösung, „dranbleiben“, etwas auf dem Kopf, Keks statt Opfer, Schnecke, Opfer mit dem Strafmittel geklebt, „Nachschlag“, Essen als Auslöser der nächsten Runde, Krümel, Opfer verursacht die Strafe selbst.

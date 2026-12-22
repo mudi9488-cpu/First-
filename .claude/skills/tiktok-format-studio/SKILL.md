@@ -11,7 +11,7 @@ nur fragen, wenn Material oder Zugriff fehlt. Alles auf Deutsch, kurze Zwischens
 
 | Format | Ordner | Klasse | Letzte Folge |
 |---|---|---|---|
-| Frau Zwirn | `formate/frau-zwirn/` | A, Look `ink` | `videos/22-nachschlag` (Folge 3) |
+| Frau Zwirn | `formate/frau-zwirn/` | A, Look `ink` | `videos/23-kehrwoche` (Folge 4) |
 | Dicke Backe | `formate/dicke-backe/` | B, Look `matt` | `videos/20-dicke-backe-01` |
 | Kein Ding, Meister | `formate/kein-ding-meister/` | C, Look `clay` | `videos/21-kein-ding-meister-01` |
 
@@ -65,6 +65,8 @@ Alle Befehle vom Repo-Wurzelordner. `S=.claude/skills/tiktok-format-studio`, `P=
 | Prüfen | im Projektordner `hf.sh lint` und `hf.sh check --json` |
 | Rendern | im Hintergrund, bei `matt` und `clay` mit `scripts/render_teile.sh <projekt> renders/<name>.mp4` (übersteht einen Container-Neustart), sonst `hf.sh render --quality delivery --workers 2 --no-best-effort -o renders/<name>.mp4`. Dauer für 60 bis 100 s Film bei 4 CPU-Kernen: Look `ink` rund 25 Minuten, `matt` und `clay` rund eine Stunde. Währenddessen keine Prüfbilder machen. |
 | Abnahme | `vorlagen/abnahme.md` mit /watch durchgehen, Fehler beheben, erneut prüfen |
+
+Ist ElevenLabs gestört: Bild mit Platzhalterzeiten vorbauen (`voice.json` aus Wortlängen schätzen), Stimmen später einsetzen. `words.py` in zwei Hälften parallel mit je 2 Threads laufen lassen.
 
 Voraussetzungen: Node, ffmpeg, Playwright-Chromium, Python mit `numpy`, `torch`, `openai-whisper` (Modell `small`). HyperFrames lädt `hf.sh` über npx nach.
 
