@@ -1,0 +1,322 @@
+{
+ "titel": "Dicke Backe, Folge 1: Die Flips – Drehbuch",
+ "kopf": "Format: Dicke Backe · Ganovenfilm mit Hamstern, Look „matt“. Erzähler: Rico selbst (Stimme Helmut).",
+ "namen": {
+  "rico": "Rico",
+  "kralle": "Kralle",
+  "bernd": "Bernd",
+  "mama": "Mama",
+  "papa": "Papa",
+  "arzt": "Tierarzt",
+  "tierarzt": "Tierarzt"
+ },
+ "fuss": "",
+ "shots": [
+  [
+   "r01",
+   -0.12,
+   "Verbrecherfoto: Rico mit Sonnenbrille vor der Messlatte.",
+   ""
+  ],
+  [
+   "r01.Hundert",
+   -0.04,
+   "Dasselbe im Profil.",
+   ""
+  ],
+  [
+   "r01.gesucht",
+   -0.16,
+   "Rico lässt die Brille rutschen.",
+   "GESUCHT"
+  ],
+  [
+   "r02",
+   -0.05,
+   "Nachts auf der Küchenplatte, Rico zeigt auf die Tüte.",
+   ""
+  ],
+  [
+   "r02.ganze",
+   -0.1,
+   "Zoom auf die riesige Flipstüte.",
+   ""
+  ],
+  [
+   "r03",
+   -0.08,
+   "Kralle auf Posten.",
+   ""
+  ],
+  [
+   "r04",
+   -0.12,
+   "Kralle läuft gegen das Glas.",
+   ""
+  ],
+  [
+   "k1",
+   -0.08,
+   "Kralle in Panik.",
+   ""
+  ],
+  [
+   "r05",
+   -0.05,
+   "Rico zwischen Bergen von Flips.",
+   ""
+  ],
+  [
+   "r06",
+   -0.05,
+   "Rico pumpt die Backen auf.",
+   ""
+  ],
+  [
+   "r06>",
+   -0.05,
+   "Die Backen wachsen Flip um Flip.",
+   "× 40, × 80, × 120"
+  ],
+  [
+   "m1",
+   -0.15,
+   "Licht an: Mama in der Tür, Rico starr mit Riesenbacken.",
+   ""
+  ],
+  [
+   "m1.wo",
+   -0.05,
+   "Mama wütend.",
+   ""
+  ],
+  [
+   "p1",
+   -0.06,
+   "Papa im Wohnzimmer, Hände hoch.",
+   ""
+  ],
+  [
+   "r07",
+   -0.05,
+   "Papa zieht den Bauch ein.",
+   ""
+  ],
+  [
+   "r07.dem",
+   -0.06,
+   "Mama glaubt kein Wort.",
+   ""
+  ],
+  [
+   "r08",
+   -0.05,
+   "Papa schläft auf dem Sofa.",
+   "Zzz"
+  ],
+  [
+   "r09",
+   -0.05,
+   "Papa vor der Fallwand mit roten Fäden.",
+   ""
+  ],
+  [
+   "r09.und",
+   -0.12,
+   "Tür auf: Bernd im Gegenlicht.",
+   ""
+  ],
+  [
+   "r10",
+   -0.06,
+   "Bernd von unten.",
+   ""
+  ],
+  [
+   "r10.Elf",
+   -0.05,
+   "Die Dienstmarke.",
+   ""
+  ],
+  [
+   "r10.Auge",
+   -0.28,
+   "Das eine Auge, ganz nah.",
+   ""
+  ],
+  [
+   "r10.Null",
+   -0.05,
+   "Bernd blinzelt nicht.",
+   ""
+  ],
+  [
+   "b1",
+   -0.12,
+   "Verhörraum: Lampe, Tisch, Hamster.",
+   ""
+  ],
+  [
+   "b1.gestern",
+   -0.05,
+   "Bernd beugt sich ins Licht.",
+   ""
+  ],
+  [
+   "r11",
+   -0.05,
+   "Rico schwitzt.",
+   ""
+  ],
+  [
+   "r12",
+   -0.05,
+   "Rico antwortet mit vollem Mund.",
+   ""
+  ],
+  [
+   "b2",
+   -0.05,
+   "Bernd notiert.",
+   ""
+  ],
+  [
+   "r13",
+   -0.06,
+   "Eine Pfote drückt auf die Backe.",
+   "KNUSPER"
+  ],
+  [
+   "m2",
+   -0.12,
+   "Mama platzt herein.",
+   ""
+  ],
+  [
+   "m2.Hamster",
+   -0.05,
+   "Rico spielt den Leidenden.",
+   ""
+  ],
+  [
+   "r14",
+   -0.05,
+   "Kralles Sonnenbrille liegt allein im Käfig.",
+   ""
+  ],
+  [
+   "r14.schöner",
+   -0.12,
+   "Rico enttäuscht.",
+   ""
+  ],
+  [
+   "r15",
+   -0.1,
+   "Praxis: Rico auf dem Tisch.",
+   ""
+  ],
+  [
+   "r15.Röntgen",
+   -0.25,
+   "Das Röntgenlicht blitzt.",
+   ""
+  ],
+  [
+   "a1",
+   -0.1,
+   "Röntgenbild: Backen voller Flips.",
+   ""
+  ],
+  [
+   "a2",
+   -0.08,
+   "Zoom: Fernbedienung.",
+   ""
+  ],
+  [
+   "a3",
+   -0.08,
+   "Zoom: Ehering.",
+   ""
+  ],
+  [
+   "a4",
+   -0.12,
+   "Der Tierarzt schiebt die Brille hoch.",
+   ""
+  ],
+  [
+   "a4.zweiter",
+   -0.1,
+   "Zoom: ein zweites Hamsterskelett.",
+   ""
+  ],
+  [
+   "k2",
+   -0.25,
+   "Kralle schaut aus Ricos Mund.",
+   ""
+  ],
+  [
+   "m3",
+   -0.08,
+   "Mama hält den Ring hoch.",
+   ""
+  ],
+  [
+   "p2",
+   -0.18,
+   "Papa wird ganz klein.",
+   ""
+  ],
+  [
+   "r16",
+   -0.06,
+   "Papa schläft in der Garage.",
+   "Zzz"
+  ],
+  [
+   "r18",
+   -0.08,
+   "Nacht: Die Käfigtür geht auf.",
+   ""
+  ],
+  [
+   "r19",
+   -0.12,
+   "Bernd steigt ins Bild.",
+   ""
+  ],
+  [
+   "b3",
+   -0.06,
+   "Bernd und Rico teilen die Beute.",
+   ""
+  ],
+  [
+   "r20",
+   -0.05,
+   "Rico setzt die Brille auf.",
+   ""
+  ],
+  [
+   "r20.Was",
+   -0.05,
+   "Rückblende: Bernds Pfote öffnet den Schrank.",
+   ""
+  ],
+  [
+   "b4",
+   -0.06,
+   "Bernd denkt an Käsefondue.",
+   "Käsefondue"
+  ],
+  [
+   "r21",
+   -0.05,
+   "Rico bläst die Backen bis zum Bildrand auf.",
+   ""
+  ]
+ ]
+}

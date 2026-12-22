@@ -11,6 +11,12 @@
 | Folge | Missgeschick | Strafe | Fakten | Falsche Hoffnung | Pointe |
 |---|---|---|---|---|---|
 | 1 | Kaktus Günther plattgesessen | Warteschleife | „Opus No. 1“ 1989 · Houston-Kofferband (laut NYT, unabhängig nicht belegt) · Kaugummi gegen Ohrwürmer, Reading 2015 | Platz 1, dann „Ich verbinde“ → Platz 12 | Sie ist die Hotline. Kaktus ist aus Plastik. Knopf: + FOLGEN → ✓ DRANGEBLIEBEN |
+| 2 | Schnecke überfahren (war ein Keks) | Warten, bis Gerd drei Meter läuft | Archie 33 cm in 2 min (laut Guinness, 1995) · Museumsschnecke 1846 bis 1850 | 2 cm vor dem Ziel riecht Gerd Salat | Die Schnecke saß drei Wochen auf deinem Kopf. Jemand sollte für Gerd jubeln. „Morgen ist Rückspiel“ |
 
-## Offen für Folge 2
-Idee 2 oder 3. Nicht noch einmal: Kabel als Spur, Plastik-Auflösung, „dranbleiben“.
+## Auswahl Folge 2
+1. **Gerd (gewählt).** Siehe oben. Gewählt, weil ein Schneckenrennen als Schicksalsspiel sofort verständlich ist und man wissen will, ob Gerd ankommt.
+2. **Der Hut.** Du setzt dich auf ihren Hut und musst das Orakel ihres Goldfischs abwarten. Der Fisch vergisst die Frage alle drei Sekunden.
+3. **Das Puzzle.** 5.000 Teile, alles Himmel. Ein Teil fehlt, sie hat es als Lesezeichen benutzt.
+
+## Offen für Folge 3
+Angekündigt: Rückspiel. Nicht noch einmal: Kabel als Spur, Plastik-Auflösung, „dranbleiben“, etwas auf dem Kopf, Keks statt Opfer.

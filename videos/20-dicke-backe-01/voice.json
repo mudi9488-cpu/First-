@@ -1,0 +1,1168 @@
+{
+"r01": {
+"text": "Ich bin Rico. Hundert Gramm schwer. Und ich werd gesucht.",
+"dur": 2.886,
+"words": [
+[
+"Ich",
+0.0,
+0.16
+],
+[
+"bin",
+0.16,
+0.25
+],
+[
+"Rico.",
+0.25,
+0.56
+],
+[
+"Hundert",
+0.86,
+1.11
+],
+[
+"Gramm",
+1.11,
+1.4
+],
+[
+"schwer.",
+1.4,
+1.6
+],
+[
+"Und",
+1.82,
+1.98
+],
+[
+"ich",
+1.98,
+2.11
+],
+[
+"werd",
+2.11,
+2.21
+],
+[
+"gesucht.",
+2.21,
+2.65
+]
+]
+},
+"r02": {
+"text": "Wegen dem hier. Erdnussflips. Die ganze Tüte.",
+"dur": 2.86,
+"words": [
+[
+"Wegen",
+0.0,
+0.26
+],
+[
+"dem",
+0.26,
+0.44
+],
+[
+"hier.",
+0.44,
+0.68
+],
+[
+"Erdnussflips.",
+0.68,
+1.6
+],
+[
+"Die",
+1.8,
+1.89
+],
+[
+"ganze",
+1.89,
+2.18
+],
+[
+"Tüte.",
+2.18,
+2.66
+]
+]
+},
+"r03": {
+"text": "Das ist Kralle. Der steht Schmiere.",
+"dur": 1.965,
+"words": [
+[
+"Das",
+0.0,
+0.16
+],
+[
+"ist",
+0.16,
+0.3
+],
+[
+"Kralle.",
+0.3,
+0.74
+],
+[
+"Der",
+0.99,
+1.08
+],
+[
+"steht",
+1.08,
+1.25
+],
+[
+"Schmiere.",
+1.25,
+1.71
+]
+]
+},
+"r04": {
+"text": "Ganz schlecht.",
+"dur": 1.0,
+"words": [
+[
+"Ganz",
+0.0,
+0.21
+],
+[
+"schlecht.",
+0.21,
+0.61
+]
+]
+},
+"r05": {
+"text": "Wohin mit hundertzwanzig Flips?",
+"dur": 1.64,
+"words": [
+[
+"Wohin",
+0.0,
+0.37
+],
+[
+"mit",
+0.37,
+0.51
+],
+[
+"hundertzwanzig",
+0.51,
+1.14
+],
+[
+"Flips?",
+1.14,
+1.42
+]
+]
+},
+"r06": {
+"text": "Ich bin ein Hamster. Backen auf.",
+"dur": 1.886,
+"words": [
+[
+"Ich",
+0.0,
+0.18
+],
+[
+"bin",
+0.18,
+0.32
+],
+[
+"ein",
+0.32,
+0.47
+],
+[
+"Hamster.",
+0.47,
+0.89
+],
+[
+"Backen",
+1.09,
+1.44
+],
+[
+"auf.",
+1.44,
+1.61
+]
+]
+},
+"r07": {
+"text": "Papa ist auf Diät. Dem glaubt keiner.",
+"dur": 2.123,
+"words": [
+[
+"Papa",
+0.0,
+0.19
+],
+[
+"ist",
+0.19,
+0.4
+],
+[
+"auf",
+0.4,
+0.53
+],
+[
+"Diät.",
+0.53,
+0.96
+],
+[
+"Dem",
+1.15,
+1.32
+],
+[
+"glaubt",
+1.32,
+1.63
+],
+[
+"keiner.",
+1.63,
+1.82
+]
+]
+},
+"r08": {
+"text": "Er schläft heute auf dem Sofa.",
+"dur": 1.526,
+"words": [
+[
+"Er",
+0.0,
+0.16
+],
+[
+"schläft",
+0.16,
+0.46
+],
+[
+"heute",
+0.46,
+0.58
+],
+[
+"auf",
+0.58,
+0.79
+],
+[
+"dem",
+0.79,
+0.91
+],
+[
+"Sofa.",
+0.91,
+1.26
+]
+]
+},
+"r09": {
+"text": "Aber Papa will Gerechtigkeit. Und holt Bernd.",
+"dur": 2.693,
+"words": [
+[
+"Aber",
+0.0,
+0.21
+],
+[
+"Papa",
+0.21,
+0.49
+],
+[
+"will",
+0.49,
+0.7
+],
+[
+"Gerechtigkeit.",
+0.7,
+1.42
+],
+[
+"Und",
+1.42,
+1.82
+],
+[
+"holt",
+1.82,
+2.19
+],
+[
+"Bernd.",
+2.19,
+2.47
+]
+]
+},
+"r10": {
+"text": "Bernd ist der Kater. Elf Jahre im Dienst. Ein Auge. Null Humor.",
+"dur": 4.07,
+"words": [
+[
+"Bernd",
+0.0,
+0.28
+],
+[
+"ist",
+0.28,
+0.42
+],
+[
+"der",
+0.42,
+0.56
+],
+[
+"Kater.",
+0.56,
+0.96
+],
+[
+"Elf",
+1.2,
+1.5
+],
+[
+"Jahre",
+1.5,
+1.68
+],
+[
+"im",
+1.68,
+1.87
+],
+[
+"Dienst.",
+1.87,
+2.2
+],
+[
+"Ein",
+2.39,
+2.6
+],
+[
+"Auge.",
+2.6,
+2.96
+],
+[
+"Null",
+3.17,
+3.52
+],
+[
+"Humor.",
+3.52,
+3.89
+]
+]
+},
+"r11": {
+"text": "Ich kann nicht antworten. Ich hab den Mund voll.",
+"dur": 2.14,
+"words": [
+[
+"Ich",
+0.0,
+0.16
+],
+[
+"kann",
+0.16,
+0.3
+],
+[
+"nicht",
+0.3,
+0.4
+],
+[
+"antworten.",
+0.4,
+0.95
+],
+[
+"Ich",
+1.18,
+1.29
+],
+[
+"hab",
+1.29,
+1.38
+],
+[
+"den",
+1.38,
+1.5
+],
+[
+"Mund",
+1.5,
+1.66
+],
+[
+"voll.",
+1.66,
+1.9
+]
+]
+},
+"r12": {
+"text": "Mmpf mmh mmpf.",
+"dur": 1.491,
+"words": [
+[
+"Mmpf",
+0.0,
+0.46
+],
+[
+"mmh",
+0.46,
+1.0
+],
+[
+"mmpf.",
+1.0,
+1.37
+]
+]
+},
+"r13": {
+"text": "Er drückt auf meine Backe.",
+"dur": 1.728,
+"words": [
+[
+"Er",
+0.0,
+0.14
+],
+[
+"drückt",
+0.14,
+0.54
+],
+[
+"auf",
+0.54,
+0.77
+],
+[
+"meine",
+0.77,
+1.04
+],
+[
+"Backe.",
+1.04,
+1.49
+]
+]
+},
+"r14": {
+"text": "Und Kralle? Weg. Schöner Freund.",
+"dur": 2.079,
+"words": [
+[
+"Und",
+0.0,
+0.14
+],
+[
+"Kralle?",
+0.14,
+0.54
+],
+[
+"Weg.",
+0.54,
+0.97
+],
+[
+"Schöner",
+1.2,
+1.57
+],
+[
+"Freund.",
+1.57,
+1.82
+]
+]
+},
+"r15": {
+"text": "Zwanzig Minuten später. Tierarzt. Röntgen.",
+"dur": 2.658,
+"words": [
+[
+"Zwanzig",
+0.0,
+0.44
+],
+[
+"Minuten",
+0.44,
+0.63
+],
+[
+"später.",
+0.63,
+1.07
+],
+[
+"Tierarzt.",
+1.32,
+1.92
+],
+[
+"Röntgen.",
+2.04,
+2.46
+]
+]
+},
+"r16": {
+"text": "Jetzt schläft Papa in der Garage.",
+"dur": 1.737,
+"words": [
+[
+"Jetzt",
+0.0,
+0.21
+],
+[
+"schläft",
+0.21,
+0.53
+],
+[
+"Papa",
+0.53,
+0.75
+],
+[
+"in",
+0.75,
+0.95
+],
+[
+"der",
+0.95,
+1.04
+],
+[
+"Garage.",
+1.04,
+1.35
+]
+]
+},
+"r17": {
+"text": "Und ich? Freispruch. Aus Mangel an Beweisen.",
+"dur": 2.5,
+"words": [
+[
+"Und",
+0.0,
+0.14
+],
+[
+"ich?",
+0.14,
+0.37
+],
+[
+"Freispruch.",
+0.37,
+1.05
+],
+[
+"Aus",
+1.05,
+1.42
+],
+[
+"Mangel",
+1.42,
+1.74
+],
+[
+"an",
+1.74,
+1.84
+],
+[
+"Beweisen.",
+1.84,
+2.25
+]
+]
+},
+"r18": {
+"text": "Nachts geht die Käfigtür auf.",
+"dur": 1.842,
+"words": [
+[
+"Nachts",
+0.0,
+0.49
+],
+[
+"geht",
+0.49,
+0.6
+],
+[
+"die",
+0.6,
+0.75
+],
+[
+"Käfigtür",
+0.75,
+1.33
+],
+[
+"auf.",
+1.33,
+1.56
+]
+]
+},
+"r19": {
+"text": "Bernd.",
+"dur": 0.597,
+"words": [
+[
+"Bernd.",
+0.0,
+0.33
+]
+]
+},
+"r20": {
+"text": "Elf Jahre im Dienst. Was glaubst du, wer mir den Schrank aufmacht?",
+"dur": 3.096,
+"words": [
+[
+"Elf",
+0.0,
+0.23
+],
+[
+"Jahre",
+0.23,
+0.47
+],
+[
+"im",
+0.47,
+0.68
+],
+[
+"Dienst.",
+0.68,
+1.05
+],
+[
+"Was",
+1.29,
+1.45
+],
+[
+"glaubst",
+1.45,
+1.76
+],
+[
+"du,",
+1.76,
+1.85
+],
+[
+"wer",
+1.9,
+1.97
+],
+[
+"mir",
+1.97,
+2.06
+],
+[
+"den",
+2.06,
+2.15
+],
+[
+"Schrank",
+2.15,
+2.43
+],
+[
+"aufmacht?",
+2.43,
+2.9
+]
+]
+},
+"r21": {
+"text": "Dafür brauch ich größere Backen.",
+"dur": 1.728,
+"words": [
+[
+"Dafür",
+0.0,
+0.28
+],
+[
+"brauch",
+0.28,
+0.61
+],
+[
+"ich",
+0.61,
+0.72
+],
+[
+"größere",
+0.72,
+1.19
+],
+[
+"Backen.",
+1.19,
+1.54
+]
+]
+},
+"k1": {
+"text": "Chef! Chef, da kommt wer!",
+"dur": 1.728,
+"words": [
+[
+"Chef!",
+0.0,
+0.33
+],
+[
+"Chef,",
+0.58,
+0.84
+],
+[
+"da",
+0.98,
+1.05
+],
+[
+"kommt",
+1.05,
+1.25
+],
+[
+"wer!",
+1.25,
+1.42
+]
+]
+},
+"k2": {
+"text": "Moin. Ist der Kater weg?",
+"dur": 1.851,
+"words": [
+[
+"Moin.",
+0.0,
+0.6
+],
+[
+"Ist",
+0.94,
+1.09
+],
+[
+"der",
+1.09,
+1.21
+],
+[
+"Kater",
+1.21,
+1.42
+],
+[
+"weg?",
+1.42,
+1.63
+]
+]
+},
+"b1": {
+"text": "Wo warst du gestern Nacht?",
+"dur": 1.789,
+"words": [
+[
+"Wo",
+0.0,
+0.32
+],
+[
+"warst",
+0.32,
+0.72
+],
+[
+"du",
+0.72,
+0.81
+],
+[
+"gestern",
+0.81,
+1.21
+],
+[
+"Nacht?",
+1.21,
+1.44
+]
+]
+},
+"b2": {
+"text": "Sehr verdächtig.",
+"dur": 1.351,
+"words": [
+[
+"Sehr",
+0.0,
+0.37
+],
+[
+"verdächtig.",
+0.37,
+1.14
+]
+]
+},
+"b3": {
+"text": "Hundertzwanzig Flips. Macht sechzig für mich.",
+"dur": 2.465,
+"words": [
+[
+"Hundertzwanzig",
+0.0,
+0.68
+],
+[
+"Flips.",
+0.68,
+1.04
+],
+[
+"Macht",
+1.24,
+1.5
+],
+[
+"sechzig",
+1.5,
+1.92
+],
+[
+"für",
+1.92,
+2.08
+],
+[
+"mich.",
+2.08,
+2.24
+]
+]
+},
+"b4": {
+"text": "Morgen gibt's Käsefondue.",
+"dur": 1.561,
+"words": [
+[
+"Morgen",
+0.0,
+0.35
+],
+[
+"gibt's",
+0.35,
+0.7
+],
+[
+"Käsefondue.",
+0.7,
+1.33
+]
+]
+},
+"m1": {
+"text": "Jürgen! Wo sind die Flips?",
+"dur": 1.86,
+"words": [
+[
+"Jürgen!",
+0.0,
+0.51
+],
+[
+"Wo",
+0.72,
+0.88
+],
+[
+"sind",
+0.88,
+1.05
+],
+[
+"die",
+1.05,
+1.18
+],
+[
+"Flips?",
+1.18,
+1.58
+]
+]
+},
+"m2": {
+"text": "Oh Gott! Der Hamster hat Zahnschmerzen!",
+"dur": 2.57,
+"words": [
+[
+"Oh",
+0.0,
+0.16
+],
+[
+"Gott!",
+0.16,
+0.54
+],
+[
+"Der",
+0.95,
+1.02
+],
+[
+"Hamster",
+1.02,
+1.33
+],
+[
+"hat",
+1.33,
+1.49
+],
+[
+"Zahnschmerzen!",
+1.49,
+2.28
+]
+]
+},
+"m3": {
+"text": "Jürgen. Der war doch beim Juwelier.",
+"dur": 2.246,
+"words": [
+[
+"Jürgen.",
+0.0,
+0.56
+],
+[
+"Der",
+0.73,
+0.9
+],
+[
+"war",
+0.9,
+1.08
+],
+[
+"doch",
+1.08,
+1.18
+],
+[
+"beim",
+1.18,
+1.38
+],
+[
+"Juwelier.",
+1.38,
+2.03
+]
+]
+},
+"a1": {
+"text": "So. Hundertzwanzig Erdnussflips.",
+"dur": 2.202,
+"words": [
+[
+"So.",
+0.0,
+0.25
+],
+[
+"Hundertzwanzig",
+0.56,
+1.33
+],
+[
+"Erdnussflips.",
+1.33,
+1.96
+]
+]
+},
+"a2": {
+"text": "Eine Fernbedienung.",
+"dur": 1.254,
+"words": [
+[
+"Eine",
+0.0,
+0.21
+],
+[
+"Fernbedienung.",
+0.21,
+1.04
+]
+]
+},
+"a3": {
+"text": "Ein Ehering.",
+"dur": 1.158,
+"words": [
+[
+"Ein",
+0.0,
+0.23
+],
+[
+"Ehering.",
+0.23,
+0.93
+]
+]
+},
+"a4": {
+"text": "Und ein zweiter Hamster.",
+"dur": 2.246,
+"words": [
+[
+"Und",
+0.0,
+0.23
+],
+[
+"ein",
+0.23,
+0.54
+],
+[
+"zweiter",
+0.54,
+1.4
+],
+[
+"Hamster.",
+1.4,
+1.96
+]
+]
+},
+"p1": {
+"text": "Ich war's nicht!",
+"dur": 1.298,
+"words": [
+[
+"Ich",
+0.0,
+0.16
+],
+[
+"war's",
+0.16,
+0.58
+],
+[
+"nicht!",
+0.58,
+0.81
+]
+]
+},
+"p2": {
+"text": "Seit drei Jahren.",
+"dur": 1.211,
+"words": [
+[
+"Seit",
+0.0,
+0.28
+],
+[
+"drei",
+0.28,
+0.58
+],
+[
+"Jahren.",
+0.58,
+0.95
+]
+]
+}
+}

@@ -1,0 +1,1167 @@
+{
+"n01": {
+"text": "Du hast gerade eine Schnecke überfahren. Sie gehörte dieser Frau.",
+"dur": 3.296,
+"words": [
+[
+"Du",
+0.0,
+0.15
+],
+[
+"hast",
+0.15,
+0.31
+],
+[
+"gerade",
+0.31,
+0.63
+],
+[
+"eine",
+0.63,
+0.85
+],
+[
+"Schnecke",
+0.85,
+1.24
+],
+[
+"überfahren.",
+1.24,
+1.72
+],
+[
+"Sie",
+1.99,
+2.2
+],
+[
+"gehörte",
+2.2,
+2.54
+],
+[
+"dieser",
+2.54,
+2.74
+],
+[
+"Frau.",
+2.74,
+3.02
+]
+]
+},
+"n02": {
+"text": "Also setzt sie dich an einen Tisch. Und holt Gerd.",
+"dur": 2.694,
+"words": [
+[
+"Also",
+0.0,
+0.28
+],
+[
+"setzt",
+0.28,
+0.54
+],
+[
+"sie",
+0.54,
+0.74
+],
+[
+"dich",
+0.74,
+0.85
+],
+[
+"an",
+0.85,
+1.02
+],
+[
+"einen",
+1.02,
+1.2
+],
+[
+"Tisch.",
+1.2,
+1.5
+],
+[
+"Und",
+1.5,
+1.93
+],
+[
+"holt",
+1.93,
+2.26
+],
+[
+"Gerd.",
+2.26,
+2.48
+]
+]
+},
+"n03": {
+"text": "Gerd ist die Ersatzschnecke. Am anderen Ende liegt der Schlüssel.",
+"dur": 3.148,
+"words": [
+[
+"Gerd",
+0.0,
+0.37
+],
+[
+"ist",
+0.37,
+0.59
+],
+[
+"die",
+0.59,
+0.74
+],
+[
+"Ersatzschnecke.",
+0.74,
+1.44
+],
+[
+"Am",
+1.61,
+1.74
+],
+[
+"anderen",
+1.74,
+2.02
+],
+[
+"Ende",
+2.02,
+2.31
+],
+[
+"liegt",
+2.31,
+2.5
+],
+[
+"der",
+2.5,
+2.63
+],
+[
+"Schlüssel.",
+2.63,
+2.94
+]
+]
+},
+"n04": {
+"text": "Kommt Gerd an, darfst du gehen.",
+"dur": 1.704,
+"words": [
+[
+"Kommt",
+0.0,
+0.31
+],
+[
+"Gerd",
+0.31,
+0.52
+],
+[
+"an,",
+0.52,
+0.74
+],
+[
+"darfst",
+0.99,
+1.27
+],
+[
+"du",
+1.27,
+1.34
+],
+[
+"gehen.",
+1.34,
+1.53
+]
+]
+},
+"n05": {
+"text": "Minute eins. Du grinst. Drei Meter. Was soll da schiefgehen?",
+"dur": 3.806,
+"words": [
+[
+"Minute",
+0.0,
+0.19
+],
+[
+"eins.",
+0.19,
+0.65
+],
+[
+"Du",
+0.99,
+1.14
+],
+[
+"grinst.",
+1.14,
+1.56
+],
+[
+"Drei",
+1.79,
+2.06
+],
+[
+"Meter.",
+2.06,
+2.31
+],
+[
+"Was",
+2.58,
+2.86
+],
+[
+"soll",
+2.86,
+3.03
+],
+[
+"da",
+3.03,
+3.16
+],
+[
+"schiefgehen?",
+3.16,
+3.58
+]
+]
+},
+"n06": {
+"text": "Die schnellste Schnecke der Welt hieß Archie. Dreiunddreißig Zentimeter in zwei Minuten.",
+"dur": 4.556,
+"words": [
+[
+"Die",
+0.0,
+0.13
+],
+[
+"schnellste",
+0.13,
+0.59
+],
+[
+"Schnecke",
+0.59,
+0.94
+],
+[
+"der",
+0.94,
+1.06
+],
+[
+"Welt",
+1.06,
+1.3
+],
+[
+"hieß",
+1.3,
+1.57
+],
+[
+"Archie.",
+1.57,
+2.11
+],
+[
+"Dreiunddreißig",
+2.31,
+2.9
+],
+[
+"Zentimeter",
+2.9,
+3.47
+],
+[
+"in",
+3.47,
+3.66
+],
+[
+"zwei",
+3.66,
+3.92
+],
+[
+"Minuten.",
+3.92,
+4.23
+]
+]
+},
+"n07": {
+"text": "Gerd ist nicht Archie.",
+"dur": 1.556,
+"words": [
+[
+"Gerd",
+0.0,
+0.39
+],
+[
+"ist",
+0.39,
+0.63
+],
+[
+"nicht",
+0.63,
+0.89
+],
+[
+"Archie.",
+0.89,
+1.37
+]
+]
+},
+"n08": {
+"text": "Stunde eins. Gerd erreicht die Kaffeetasse. Er guckt sie an.",
+"dur": 3.352,
+"words": [
+[
+"Stunde",
+0.0,
+0.3
+],
+[
+"eins.",
+0.3,
+0.65
+],
+[
+"Gerd",
+0.98,
+1.31
+],
+[
+"erreicht",
+1.31,
+1.63
+],
+[
+"die",
+1.63,
+1.78
+],
+[
+"Kaffeetasse.",
+1.78,
+2.35
+],
+[
+"Er",
+2.53,
+2.69
+],
+[
+"guckt",
+2.69,
+2.92
+],
+[
+"sie",
+2.92,
+3.01
+],
+[
+"an.",
+3.01,
+3.19
+]
+]
+},
+"n09": {
+"text": "Er guckt sie immer noch an.",
+"dur": 1.296,
+"words": [
+[
+"Er",
+0.0,
+0.13
+],
+[
+"guckt",
+0.13,
+0.35
+],
+[
+"sie",
+0.35,
+0.46
+],
+[
+"immer",
+0.46,
+0.67
+],
+[
+"noch",
+0.67,
+0.85
+],
+[
+"an.",
+0.85,
+1.07
+]
+]
+},
+"n10": {
+"text": "Stunde sechs. Du hast ihm ein Trikot gemalt.",
+"dur": 2.685,
+"words": [
+[
+"Stunde",
+0.0,
+0.31
+],
+[
+"sechs.",
+0.31,
+0.67
+],
+[
+"Du",
+0.98,
+1.11
+],
+[
+"hast",
+1.11,
+1.3
+],
+[
+"ihm",
+1.3,
+1.46
+],
+[
+"ein",
+1.46,
+1.63
+],
+[
+"Trikot",
+1.63,
+2.07
+],
+[
+"gemalt.",
+2.07,
+2.46
+]
+]
+},
+"n11": {
+"text": "Tag zwei. Noch zehn Zentimeter. Gerd bleibt stehen.",
+"dur": 3.194,
+"words": [
+[
+"Tag",
+0.0,
+0.2
+],
+[
+"zwei.",
+0.2,
+0.52
+],
+[
+"Noch",
+0.81,
+1.0
+],
+[
+"zehn",
+1.0,
+1.3
+],
+[
+"Zentimeter.",
+1.3,
+1.94
+],
+[
+"Gerd",
+2.1,
+2.43
+],
+[
+"bleibt",
+2.43,
+2.63
+],
+[
+"stehen.",
+2.63,
+2.98
+]
+]
+},
+"n12": {
+"text": "Er geht ins Haus. Und macht zu.",
+"dur": 1.917,
+"words": [
+[
+"Er",
+0.0,
+0.13
+],
+[
+"geht",
+0.13,
+0.26
+],
+[
+"ins",
+0.26,
+0.41
+],
+[
+"Haus.",
+0.41,
+0.67
+],
+[
+"Und",
+0.67,
+1.17
+],
+[
+"macht",
+1.17,
+1.41
+],
+[
+"zu.",
+1.41,
+1.7
+]
+]
+},
+"n13": {
+"text": "1846 klebte ein Museum in London eine tote Schnecke auf Pappe. Vier Jahre später wachte sie auf.",
+"dur": 6.5,
+"words": [
+[
+"1846",
+0.0,
+1.15
+],
+[
+"klebte",
+1.15,
+1.76
+],
+[
+"ein",
+1.76,
+1.89
+],
+[
+"Museum",
+1.89,
+2.26
+],
+[
+"in",
+2.26,
+2.44
+],
+[
+"London",
+2.44,
+2.78
+],
+[
+"eine",
+2.78,
+3.11
+],
+[
+"tote",
+3.11,
+3.39
+],
+[
+"Schnecke",
+3.39,
+3.85
+],
+[
+"auf",
+3.85,
+4.0
+],
+[
+"Pappe.",
+4.0,
+4.33
+],
+[
+"Vier",
+4.54,
+4.81
+],
+[
+"Jahre",
+4.81,
+5.02
+],
+[
+"später",
+5.02,
+5.46
+],
+[
+"wachte",
+5.46,
+5.85
+],
+[
+"sie",
+5.85,
+6.0
+],
+[
+"auf.",
+6.0,
+6.22
+]
+]
+},
+"n14": {
+"text": "Vier. Jahre.",
+"dur": 1.519,
+"words": [
+[
+"Vier.",
+0.0,
+0.46
+],
+[
+"Jahre.",
+0.46,
+1.09
+]
+]
+},
+"n15": {
+"text": "Woche drei. Du hast jetzt einen Bart.",
+"dur": 2.185,
+"words": [
+[
+"Woche",
+0.0,
+0.22
+],
+[
+"drei.",
+0.22,
+0.59
+],
+[
+"Du",
+0.77,
+0.92
+],
+[
+"hast",
+0.92,
+1.08
+],
+[
+"jetzt",
+1.08,
+1.27
+],
+[
+"einen",
+1.27,
+1.55
+],
+[
+"Bart.",
+1.55,
+1.84
+]
+]
+},
+"n16": {
+"text": "Dann, ganz leise. Ein Fühler.",
+"dur": 2.213,
+"words": [
+[
+"Dann,",
+0.0,
+0.24
+],
+[
+"ganz",
+0.24,
+0.61
+],
+[
+"leise.",
+0.61,
+1.13
+],
+[
+"Ein",
+1.29,
+1.54
+],
+[
+"Fühler.",
+1.54,
+2.02
+]
+]
+},
+"n17": {
+"text": "Er läuft! Acht. Fünf. Zwei!",
+"dur": 2.472,
+"words": [
+[
+"Er",
+0.0,
+0.15
+],
+[
+"läuft!",
+0.15,
+0.41
+],
+[
+"Acht.",
+0.66,
+1.02
+],
+[
+"Fünf.",
+1.16,
+1.56
+],
+[
+"Zwei!",
+1.84,
+2.21
+]
+]
+},
+"n18": {
+"text": "Und dann riecht er Salat.",
+"dur": 1.574,
+"words": [
+[
+"Und",
+0.0,
+0.15
+],
+[
+"dann",
+0.15,
+0.37
+],
+[
+"riecht",
+0.37,
+0.8
+],
+[
+"er",
+0.8,
+0.89
+],
+[
+"Salat.",
+0.89,
+1.39
+]
+]
+},
+"n19": {
+"text": "Am Start.",
+"dur": 0.731,
+"words": [
+[
+"Am",
+0.0,
+0.15
+],
+[
+"Start.",
+0.15,
+0.41
+]
+]
+},
+"n20": {
+"text": "Da brichst du. Ein Wort.",
+"dur": 1.491,
+"words": [
+[
+"Da",
+0.0,
+0.15
+],
+[
+"brichst",
+0.15,
+0.5
+],
+[
+"du.",
+0.5,
+0.65
+],
+[
+"Ein",
+0.65,
+0.96
+],
+[
+"Wort.",
+0.96,
+1.19
+]
+]
+},
+"n21": {
+"text": "Ach, und die Schnecke vom Anfang? Der geht's blendend.",
+"dur": 2.852,
+"words": [
+[
+"Ach,",
+0.0,
+0.2
+],
+[
+"und",
+0.2,
+0.54
+],
+[
+"die",
+0.54,
+0.72
+],
+[
+"Schnecke",
+0.72,
+1.06
+],
+[
+"vom",
+1.06,
+1.19
+],
+[
+"Anfang?",
+1.19,
+1.52
+],
+[
+"Der",
+1.75,
+1.92
+],
+[
+"geht's",
+1.92,
+2.19
+],
+[
+"blendend.",
+2.19,
+2.62
+]
+]
+},
+"n22": {
+"text": "Die sitzt seit drei Wochen auf deinem Kopf.",
+"dur": 2.111,
+"words": [
+[
+"Die",
+0.0,
+0.13
+],
+[
+"sitzt",
+0.13,
+0.31
+],
+[
+"seit",
+0.31,
+0.56
+],
+[
+"drei",
+0.56,
+0.87
+],
+[
+"Wochen",
+0.87,
+1.11
+],
+[
+"auf",
+1.11,
+1.3
+],
+[
+"deinem",
+1.3,
+1.56
+],
+[
+"Kopf.",
+1.56,
+1.81
+]
+]
+},
+"n23": {
+"text": "Frau Zwirn wollte nur, dass mal jemand für Gerd jubelt.",
+"dur": 3.065,
+"words": [
+[
+"Frau",
+0.0,
+0.24
+],
+[
+"Zwirn",
+0.24,
+0.67
+],
+[
+"wollte",
+0.67,
+0.81
+],
+[
+"nur,",
+0.81,
+1.15
+],
+[
+"dass",
+1.37,
+1.48
+],
+[
+"mal",
+1.48,
+1.67
+],
+[
+"jemand",
+1.67,
+1.89
+],
+[
+"für",
+1.89,
+2.11
+],
+[
+"Gerd",
+2.11,
+2.41
+],
+[
+"jubelt.",
+2.41,
+2.85
+]
+]
+},
+"n24": {
+"text": "Morgen ist Rückspiel.",
+"dur": 1.194,
+"words": [
+[
+"Morgen",
+0.0,
+0.3
+],
+[
+"ist",
+0.3,
+0.48
+],
+[
+"Rückspiel.",
+0.48,
+0.91
+]
+]
+},
+"d1": {
+"text": "Links vorbei, Gerd! Links!",
+"dur": 1.713,
+"words": [
+[
+"Links",
+0.0,
+0.24
+],
+[
+"vorbei,",
+0.24,
+0.5
+],
+[
+"Gerd!",
+0.7,
+0.89
+],
+[
+"Links!",
+1.09,
+1.31
+]
+]
+},
+"d2": {
+"text": "Gerd! Gerd! Gerd!",
+"dur": 2.25,
+"words": [
+[
+"Gerd!",
+0.0,
+0.39
+],
+[
+"Gerd!",
+0.65,
+1.2
+],
+[
+"Gerd!",
+1.42,
+1.88
+]
+]
+},
+"d3": {
+"text": "Nein. Nein, nein, nein!",
+"dur": 1.944,
+"words": [
+[
+"Nein.",
+0.0,
+0.24
+],
+[
+"Nein,",
+0.49,
+0.86
+],
+[
+"nein,",
+0.97,
+1.18
+],
+[
+"nein!",
+1.27,
+1.51
+]
+]
+},
+"d4": {
+"text": "Gerd. Bitte. Nur zehn Zentimeter.",
+"dur": 2.454,
+"words": [
+[
+"Gerd.",
+0.0,
+0.35
+],
+[
+"Bitte.",
+0.55,
+0.81
+],
+[
+"Nur",
+1.1,
+1.29
+],
+[
+"zehn",
+1.29,
+1.6
+],
+[
+"Zentimeter.",
+1.6,
+2.27
+]
+]
+},
+"d5": {
+"text": "Neeeein!",
+"dur": 1.491,
+"words": [
+[
+"Neeeein!",
+0.0,
+0.98
+]
+]
+},
+"d6": {
+"text": "Entschuldigung.",
+"dur": 0.731,
+"words": [
+[
+"Entschuldigung.",
+0.0,
+0.48
+]
+]
+}
+}

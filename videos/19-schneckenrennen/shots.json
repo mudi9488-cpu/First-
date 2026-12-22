@@ -1,0 +1,330 @@
+{
+ "titel": "Frau Zwirn, Folge 2: Gerd – Drehbuch",
+ "kopf": "Format: Frau Zwirn · Ich-Perspektive, Look „ink“. Erzähler: Robert Ranger, „Du“: Mackel.",
+ "namen": {
+  "erz": "Erzähler",
+  "erzaehler": "Erzähler",
+  "du": "Du"
+ },
+ "fuss": "\n**Fakten:** Archie, 33 cm in 2:00 min, Congham 1995 ([Guinness World Records](https://guinnessworldrecords.com/world-records/70393-fastest-snail-racing); andere Quellen nennen 2:20). Museumsschnecke 1846 bis 1850 ([Mental Floss](https://www.mentalfloss.com/animals/invertebrates/strange-tale-snail-rose-dead)).",
+ "shots": [
+  [
+   0.0,
+   0.0,
+   "Ich-Perspektive auf dem Roller, die Straße rauscht heran.",
+   ""
+  ],
+  [
+   "n01.überfahren",
+   0.1,
+   "Das Rad knackt, Splitter fliegen.",
+   "KNACKS!"
+  ],
+  [
+   "n01.Sie",
+   -0.12,
+   "Frau Zwirn steht da, eine leere Leine in der Hand.",
+   ""
+  ],
+  [
+   "n02",
+   -0.08,
+   "Zimmer: Tisch, Ziel, Schlüssel, Schneckenporträts an der Wand.",
+   ""
+  ],
+  [
+   "n02.setzt",
+   0.3,
+   "Frau Zwirn beugt sich vor.",
+   ""
+  ],
+  [
+   "n02.Gerd",
+   -0.12,
+   "Sie stellt Gerd auf den Tisch.",
+   "GERD"
+  ],
+  [
+   "n03",
+   -0.08,
+   "Gerd in Heldenpose.",
+   ""
+  ],
+  [
+   "n03.anderen",
+   -0.2,
+   "Flug über die drei Meter lange Bahn.",
+   ""
+  ],
+  [
+   "n03.Schlüssel",
+   -0.1,
+   "Der Schlüssel hinter dem Ziel.",
+   ""
+  ],
+  [
+   "n04",
+   -0.06,
+   "Frau Zwirn nickt streng.",
+   ""
+  ],
+  [
+   "n04.darfst",
+   -0.08,
+   "Du hinter dem Tisch.",
+   ""
+  ],
+  [
+   "n05",
+   -0.1,
+   "Blick über die Bahn, deine Hände am Rand.",
+   "MINUTE 1, GEDULD"
+  ],
+  [
+   "n05.Drei",
+   -0.08,
+   "Die Bahn wird immer länger.",
+   "3 METER"
+  ],
+  [
+   "n05.Was",
+   -0.06,
+   "Gerd frontal, völlig ruhig.",
+   ""
+  ],
+  [
+   "n06",
+   -0.08,
+   "Frau Zwirn hält eine Tafel hoch: Archie, die schnellste Schnecke.",
+   "ARCHIE 1995"
+  ],
+  [
+   "n06.Dreiunddreißig",
+   -0.08,
+   "Zoom auf die Tafel.",
+   "33 CM IN 2:00, laut Guinness World Records"
+  ],
+  [
+   "n07",
+   -0.06,
+   "Gerd ganz nah, blinzelt langsam.",
+   ""
+  ],
+  [
+   "n08",
+   -0.16,
+   "Blick über die Bahn, der Wecker springt.",
+   "STUNDE 1"
+  ],
+  [
+   "n08.erreicht",
+   -0.15,
+   "Gerd steht vor deiner Kaffeetasse.",
+   ""
+  ],
+  [
+   "n08.Er",
+   -0.1,
+   "Er starrt die Tasse an.",
+   ""
+  ],
+  [
+   "n09",
+   -0.1,
+   "Extreme Nahaufnahme: ein Auge am Stiel.",
+   ""
+  ],
+  [
+   "d1",
+   -0.1,
+   "Deine Hand zeigt ihm den Weg.",
+   ""
+  ],
+  [
+   "n10",
+   -0.1,
+   "Du malst mit Pinsel an seinem Haus.",
+   "STUNDE 6"
+  ],
+  [
+   "n10.Trikot",
+   -0.25,
+   "Gerd im rot-weißen Trikot, Nummer 7.",
+   ""
+  ],
+  [
+   "d2",
+   -0.06,
+   "Du mit Schaumstofffinger, völlig außer dir.",
+   ""
+  ],
+  [
+   "d2",
+   1.15,
+   "Gerd im Trikot, unbeeindruckt.",
+   ""
+  ],
+  [
+   "n11",
+   -0.14,
+   "Das Ziel, ganz nah.",
+   "TAG 2, 10 CM"
+  ],
+  [
+   "n11.Gerd",
+   -0.08,
+   "Gerd bleibt stehen.",
+   ""
+  ],
+  [
+   "d4",
+   -0.08,
+   "Du flehst auf Augenhöhe.",
+   ""
+  ],
+  [
+   "n12",
+   -0.06,
+   "Gerd zieht sich ins Haus zurück.",
+   ""
+  ],
+  [
+   "n12.Und",
+   -0.1,
+   "Ein Schild klappt vor.",
+   "GESCHLOSSEN"
+  ],
+  [
+   "d3",
+   -0.06,
+   "Du rufst Nein.",
+   ""
+  ],
+  [
+   "n13",
+   -0.08,
+   "Tafel: Schnecke mit Klebeband auf Pappe.",
+   "BRITISH MUSEUM, 1846: tot."
+  ],
+  [
+   "n13.Vier",
+   -0.12,
+   "Tafel: dieselbe Schnecke mit offenen Augen.",
+   "1850: lebt."
+  ],
+  [
+   "n14",
+   -0.1,
+   "Du begreifst, was das heißt.",
+   "4 JAHRE"
+  ],
+  [
+   "n15",
+   -0.2,
+   "Der Bart wächst.",
+   "WOCHE 3"
+  ],
+  [
+   "n15.jetzt",
+   -0.1,
+   "Der Bart in ganzer Pracht.",
+   ""
+  ],
+  [
+   "n16",
+   -0.1,
+   "Stille. Ein Fühler schiebt sich heraus.",
+   ""
+  ],
+  [
+   "n17",
+   -0.1,
+   "Gerd läuft los.",
+   ""
+  ],
+  [
+   "n17.Acht",
+   -0.05,
+   "Gerd rast (für eine Schnecke).",
+   "8 CM"
+  ],
+  [
+   "n17.Fünf",
+   -0.05,
+   "Näher.",
+   "5 CM"
+  ],
+  [
+   "n17.Zwei",
+   -0.05,
+   "Fast am Band.",
+   "2 CM"
+  ],
+  [
+   "n18",
+   -0.08,
+   "Gerd hält an und dreht die Augen.",
+   ""
+  ],
+  [
+   "n19",
+   -0.12,
+   "Am Start liegt ein Salatblatt.",
+   ""
+  ],
+  [
+   "d5",
+   -0.05,
+   "Gerd zieht in die Gegenrichtung ab.",
+   ""
+  ],
+  [
+   "n20",
+   -0.12,
+   "Frau Zwirn wartet.",
+   ""
+  ],
+  [
+   "d6",
+   -0.2,
+   "Du gibst auf.",
+   ""
+  ],
+  [
+   "n21",
+   -0.12,
+   "Rückblende: der Roller, die Splitter.",
+   "WAR EIN KEKS"
+  ],
+  [
+   "n21.Der",
+   -0.08,
+   "Der zertretene Keks.",
+   ""
+  ],
+  [
+   "n22",
+   -0.06,
+   "Frau Zwirn hält dir einen Spiegel hin.",
+   ""
+  ],
+  [
+   "n22.deinem",
+   -0.12,
+   "Auf deinem Kopf sitzt die Schnecke vom Anfang.",
+   ""
+  ],
+  [
+   "n23",
+   -0.1,
+   "Frau Zwirn schwenkt ein Fähnchen und lächelt.",
+   "GERD!"
+  ],
+  [
+   "n24",
+   -0.1,
+   "Gerd stemmt eine Hantel.",
+   "MORGEN: RÜCKSPIEL"
+  ]
+ ]
+}

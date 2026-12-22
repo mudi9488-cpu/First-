@@ -1,6 +1,6 @@
 ---
 name: tiktok-format-studio
-description: Analysiert TikTok-Formate anhand von Referenzvideos und produziert daraus eigene Episoden (3D-Comic, 9:16, Deutsch) mit HyperFrames. Nutzen bei „Mach Folge 2 für Frau Zwirn / Abendruh / Kein Ding, Chefin“, „neue Folge“, „nächste Episode“, „analysiere dieses Format“ oder wenn der Creator Referenzclips schickt und ein eigenes Video in derselben Machart will.
+description: Analysiert TikTok-Formate anhand von Referenzvideos und produziert daraus eigene Episoden (3D-Comic, 9:16, Deutsch) mit HyperFrames. Nutzen bei „Mach die nächste Folge für Frau Zwirn / Dicke Backe / Kein Ding, Meister“, „neue Folge“, „nächste Episode“, „analysiere dieses Format“ oder wenn der Creator Referenzclips schickt und ein eigenes Video in derselben Machart will.
 ---
 
 # TikTok-Format-Studio
@@ -11,9 +11,11 @@ nur fragen, wenn Material oder Zugriff fehlt. Alles auf Deutsch, kurze Zwischens
 
 | Format | Ordner | Klasse | Letzte Folge |
 |---|---|---|---|
-| Frau Zwirn | `formate/frau-zwirn/` | A, Look `ink` | `videos/16-frau-zwirn-01` |
-| Abendruh | `formate/abendruh/` | B, Look `matt` | `videos/17-abendruh-01` |
-| Kein Ding, Chefin | `formate/kein-ding-chefin/` | C, Look `clay` | `videos/18-kein-ding-chefin-01` |
+| Frau Zwirn | `formate/frau-zwirn/` | A, Look `ink` | `videos/19-schneckenrennen` (Folge 2) |
+| Dicke Backe | `formate/dicke-backe/` | B, Look `matt` | `videos/20-dicke-backe-01` |
+| Kein Ding, Meister | `formate/kein-ding-meister/` | C, Look `clay` | `videos/21-kein-ding-meister-01` |
+
+Ersetzt nach Rückmeldung des Creators: „Abendruh“ (→ Dicke Backe) und „Kein Ding, Chefin“ (→ Kein Ding, Meister). Deren Ordner bleiben wegen der Timecode-Belege. Fragt jemand nach Folge 2 davon, kurz auf das neue Format hinweisen und dieses nehmen.
 
 ## Feste Regeln
 
@@ -24,6 +26,9 @@ nur fragen, wenn Material oder Zugriff fehlt. Alles auf Deutsch, kurze Zwischens
 5. Fakten in Folgen vor dem Rendern mit Websuche prüfen. Unbelegte Anekdoten im Bild mit Quelle kennzeichnen („laut …“) oder weglassen.
 6. **Keine Pointe zweimal.** Vor jeder Folge `ideen.md` lesen, danach aktualisieren.
 7. Sicherer Bereich bei 1080×1920: Text und Gesichter in x 120–888, y 288–1248. Untertitel liegen bei y 1140.
+8. **Erzähler sind immer Männerstimmen, tief und nah an den Referenzen.** Keine Erzählerin. Tonhöhe messen: Median deutlich unter 150 Hz.
+9. **Räume voll einrichten** (`kit/extra.js`): Muster, Möbel, Bilder, Kleinkram. Mehrere Orte oder Lichtstimmungen pro Folge. Leere Bühnen wirken billig.
+10. **Lustig vor niedlich:** etwa alle fünf Sekunden eine neue Wendung oder ein Gag, der auf dem vorigen aufbaut. Die größte Überraschung im letzten Drittel, danach noch ein Nachschlag.
 
 ## B) Nächste Folge
 
@@ -51,6 +56,7 @@ Alle Befehle vom Repo-Wurzelordner. `S=.claude/skills/tiktok-format-studio`, `P=
 | Stimmen | ElevenLabs, Modell `eleven_v4`, Voice-IDs in `figuren.md`. **Pro Rolle eine Aufnahme** mit `[long pause]` zwischen den Zeilen, das klingt am gleichmäßigsten. |
 | Zerlegen | `scripts/split_voice.py aufnahme.mp3 $P/voice "id\|Text" …` |
 | Wortzeiten | `scripts/words.py $P/lines.json $P/voice $P/voice.json`. Prüft per Whisper, ob Text und Ton passen. `WARN` heißt: anhören oder neu aufnehmen. |
+| Straffen | `scripts/straffen.py $P 0.16 1.1 [ausgenommene,ids] [nur-präfixe]` kürzt Pausen in den Zeilen und zieht das Tempo an. Originale bleiben in `voice/roh`. Ab etwa 1,15 klingt es gehetzt. |
 | Schnitt + Ton | `schnitt.json` schreiben (Muster: letzte Folge), dann `scripts/schnitt.py $P`. Ergebnis: `timeline.js`, `mix.wav` (Ziel −14 LUFS), `untertitel.srt`, Länge in `index.html`. |
 | Bild | `$P/assets/szene.js`. Am besten von der letzten Folge kopieren: Welt und Figuren bleiben, Einstellungen sind neu. Alles hängt an Ankern wie `at('n01.Wort')`, nie an festen Sekunden. |
 | Prüfbilder | `NODE_PATH=$(npm root -g) node $S/scripts/bilder.js $P out.jpg alle:42 9` (rund 1 s je Bild). Ansehen, korrigieren, wiederholen. |
@@ -65,4 +71,5 @@ Voraussetzungen: Node, ffmpeg, Playwright-Chromium, Python mit `numpy`, `torch`,
 
 `setLook('ink'|'matt'|'clay')` vor allem anderen. `person({name, bau:'lang'|'spiel'|'knet', …})` baut Figuren, `.set(t, {pos, ry, look, eyes, lid, brow, mouth, L, R, walk, sit …})` stellt sie je Bild. Der Mund bewegt sich automatisch zur Stimme von `name`.
 `sticker()` für Comicwörter, `captions()` für Untertitel, `camera()`, `hit()` für Wackler, `tube()` für Kabel und Schlangen.
-Fallen: `put()` macht Objekte sichtbar. Nahaufnahmen brauchen Abstand, sonst sieht man nur Haut. Bei 34 Grad Bildwinkel passen erst ab etwa 7 m Abstand zwei Figuren nebeneinander. Anker treffen Wortteile: `e01.Und` findet auch „Dreiundneunzig“, also eindeutige Wörter nehmen und die Startzeiten im Drehbuch gegenlesen. Comicwörter am nächsten Schnitt enden lassen (Helfer `st` in `videos/17-abendruh-01`). Kleine Fehler nach dem Render nur als Ausschnitt neu rendern (`--start/--end`) und mit ffmpeg einsetzen. Nach einer Änderung am Kit `kit.js` ins Projekt kopieren.
+`kit/extra.js` ergänzt Möbel und Räume (`wand dielen fliesen teppich fenster sofa tisch kommode lampe uhr bild buecher pflanze teddy`), Tiere (`hamster kater schnecke`) und `anstrich(gruppe, farbe, [ausnahmen])`, das alles oberhalb einer Höhe umfärbt.
+Fallen: `put()` macht Objekte sichtbar. Nahaufnahmen brauchen Abstand, sonst sieht man nur Haut. Bei 34 Grad Bildwinkel passen erst ab etwa 7 m Abstand zwei Figuren nebeneinander. Anker treffen Wortteile: `e01.Und` findet auch „Dreiundneunzig“, also eindeutige Wörter nehmen und die Startzeiten im Drehbuch gegenlesen. Comicwörter am nächsten Schnitt enden lassen (Helfer `st` in `videos/17-abendruh-01`). Kleine Fehler nach dem Render nur als Ausschnitt neu rendern (`--start/--end`) und mit ffmpeg einsetzen. Nach einer Änderung am Kit `kit.js` und `extra.js` ins Projekt kopieren. `hf.sh check` braucht mehrere Minuten, immer im Hintergrund starten. Abstand für Köpfe: `spiel` ab 2,6 bei 34 Grad, `knet` ab 1,9 bei 32 Grad, extreme Nahaufnahme ab 1,3.

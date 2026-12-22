@@ -1,0 +1,337 @@
+{
+ "titel": "Kein Ding, Meister, Folge 1: Alles weiß – Drehbuch",
+ "kopf": "Format: Kein Ding, Meister · Kein Erzähler, nur Dialog, Look „clay“. Harte Schnitte zwischen Meister und Lehrling.",
+ "namen": {
+  "horst": "Horst",
+  "finn": "Finn",
+  "opa": "Opa Krause",
+  "kunde": "Krause"
+ },
+ "fuss": "",
+ "shots": [
+  [
+   "h01",
+   -0.15,
+   "Finn ganz nah, winzige Pupillen, zitternde Dose.",
+   ""
+  ],
+  [
+   "h01.Energydrinks",
+   -0.12,
+   "Meister Horst mustert ihn im bunten Wohnzimmer.",
+   ""
+  ],
+  [
+   "f01",
+   -0.05,
+   "Finn vor einer Pyramide aus Dosen.",
+   ""
+  ],
+  [
+   "f01>",
+   0.12,
+   "Die Pyramide kracht zusammen.",
+   "SCHEPPER!"
+  ],
+  [
+   "h02",
+   -0.05,
+   "Horst hat keine Fragen mehr.",
+   ""
+  ],
+  [
+   "h03",
+   -0.08,
+   "Horst erklärt den Auftrag. Unter der Decke auf dem Sofa schläft jemand.",
+   ""
+  ],
+  [
+   "h03.Wohnzimmer",
+   -0.15,
+   "Schwenk durch das knallbunte Zimmer.",
+   ""
+  ],
+  [
+   "h03.Alles",
+   -0.08,
+   "Horst mit erhobenem Finger.",
+   ""
+  ],
+  [
+   "f02",
+   -0.06,
+   "Finns Augen, extrem nah.",
+   ""
+  ],
+  [
+   "h04",
+   -0.05,
+   "Horst genervt.",
+   ""
+  ],
+  [
+   "h04.Ich",
+   -0.08,
+   "Horst geht am Bulli MALER HORST vorbei.",
+   ""
+  ],
+  [
+   "f03",
+   -0.08,
+   "Finn mit Rolle und Eimer.",
+   ""
+  ],
+  [
+   "f04.Wand",
+   -0.12,
+   "Farbe läuft die Wand herunter.",
+   ""
+  ],
+  [
+   "f04.Decke",
+   -0.04,
+   "Finn streicht die Decke.",
+   ""
+  ],
+  [
+   "f04.Sofa",
+   -0.04,
+   "Das Sofa wird weiß, samt Schläfer.",
+   ""
+  ],
+  [
+   "f04.Lampe",
+   -0.04,
+   "Die Lampe wird weiß.",
+   ""
+  ],
+  [
+   "f04.Fernseher",
+   -0.04,
+   "Der Fernseher wird weiß.",
+   ""
+  ],
+  [
+   "f04.Fisch",
+   -0.04,
+   "Sogar das Aquarium. Danach weiße Tafel.",
+   "2 STUNDEN SPÄTER"
+  ],
+  [
+   "h05",
+   -0.62,
+   "Horst kommt mit Currywurst zur Tür herein.",
+   ""
+  ],
+  [
+   "h06",
+   -0.1,
+   "Horst erstarrt.",
+   ""
+  ],
+  [
+   "h06.Wo",
+   -0.08,
+   "Horst von hinten im komplett weißen Raum.",
+   ""
+  ],
+  [
+   "f05",
+   -0.15,
+   "In der weißen Wand öffnen sich zwei Augen: Finn.",
+   ""
+  ],
+  [
+   "h07",
+   -0.08,
+   "Horst tastet ins Leere.",
+   ""
+  ],
+  [
+   "f06",
+   -0.08,
+   "Horst sitzt auf etwas Weichem, Finn daneben.",
+   ""
+  ],
+  [
+   "h08",
+   -0.12,
+   "Horst schaut nach unten.",
+   ""
+  ],
+  [
+   "f07",
+   -0.06,
+   "Finn erklärt.",
+   ""
+  ],
+  [
+   "o1",
+   -0.3,
+   "Im Weiß gehen zwei Augen auf: Opa.",
+   ""
+  ],
+  [
+   "h09",
+   -0.1,
+   "Horst fährt hoch.",
+   ""
+  ],
+  [
+   "h09.gestrichen",
+   -0.06,
+   "Horst zeigt auf den weißen Opa.",
+   ""
+  ],
+  [
+   "f08",
+   -0.05,
+   "Finn versteht das Problem nicht.",
+   ""
+  ],
+  [
+   "h10",
+   -0.06,
+   "Horst in Panik.",
+   ""
+  ],
+  [
+   "h10.Raus",
+   -0.05,
+   "Horst rennt durch das Weiß.",
+   ""
+  ],
+  [
+   "f09",
+   -0.05,
+   "Finn hat auch die Tür erwischt.",
+   ""
+  ],
+  [
+   "f10",
+   -0.35,
+   "Finn tastet mit geschlossenen Augen.",
+   ""
+  ],
+  [
+   "h11",
+   -0.15,
+   "Horst schaut auf seinen Bauch.",
+   ""
+  ],
+  [
+   "u1",
+   -0.4,
+   "Die Tür geht auf: Kunde Krause mit Koffer.",
+   ""
+  ],
+  [
+   "h12",
+   -0.12,
+   "Horst breitet die Arme aus.",
+   ""
+  ],
+  [
+   "u2",
+   -0.05,
+   "Krause zweifelt.",
+   ""
+  ],
+  [
+   "h13",
+   -0.05,
+   "Horst reibt sich die Hände.",
+   ""
+  ],
+  [
+   "u3",
+   -0.2,
+   "Krause weint vor Glück.",
+   ""
+  ],
+  [
+   "u4",
+   -0.15,
+   "Krause sucht seinen Vater.",
+   ""
+  ],
+  [
+   "o2",
+   -0.12,
+   "Opa niest sich die Farbe ab.",
+   "HATSCHI!"
+  ],
+  [
+   "o3",
+   -0.08,
+   "Opa zufrieden auf dem Sofa.",
+   ""
+  ],
+  [
+   "u5",
+   -0.08,
+   "Krause ist einverstanden.",
+   ""
+  ],
+  [
+   "h14",
+   -0.12,
+   "Horst vor dem Haus, sucht.",
+   ""
+  ],
+  [
+   "h14.Bulli",
+   0.3,
+   "Der Bulli ist weiß.",
+   ""
+  ],
+  [
+   "f11",
+   -0.12,
+   "Finn mit gefalteten Händen.",
+   ""
+  ],
+  [
+   "h15",
+   -0.06,
+   "Horst will es nicht hören.",
+   ""
+  ],
+  [
+   "f12",
+   -0.1,
+   "Finn, extrem nah.",
+   "ALLES."
+  ],
+  [
+   "h16",
+   -0.35,
+   "Horst legt Finn die Hand auf die Schulter.",
+   ""
+  ],
+  [
+   "f13",
+   -0.06,
+   "Finn hebt die Rolle.",
+   ""
+  ],
+  [
+   "f13>",
+   0.1,
+   "Farbe rauscht über die ganze Straße.",
+   "KLATSCH!"
+  ],
+  [
+   "h17",
+   -0.12,
+   "Horst vor einer komplett blauen Welt.",
+   ""
+  ],
+  [
+   "h17>",
+   0.55,
+   "Totale: alles blau, Finn jubelt.",
+   ""
+  ]
+ ]
+}
