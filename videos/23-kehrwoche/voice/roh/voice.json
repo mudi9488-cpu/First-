@@ -1,0 +1,1080 @@
+{
+"n01": {
+"text": "Du hast gerade einen Saugroboter plattgetreten. Er gehörte dieser Frau.",
+"dur": 4.258,
+"words": [
+[
+"Du",
+0.0,
+0.14
+],
+[
+"hast",
+0.14,
+0.32
+],
+[
+"gerade",
+0.32,
+0.58
+],
+[
+"einen",
+0.58,
+0.9
+],
+[
+"Saugroboter",
+0.9,
+1.7
+],
+[
+"plattgetreten.",
+1.7,
+2.42
+],
+[
+"Er",
+2.9,
+3.08
+],
+[
+"gehörte",
+3.08,
+3.44
+],
+[
+"dieser",
+3.44,
+3.64
+],
+[
+"Frau.",
+3.64,
+3.94
+]
+]
+},
+"n02": {
+"text": "Also gibt sie dir einen Besen. Und ein Schild.",
+"dur": 3.318,
+"words": [
+[
+"Also",
+0.0,
+0.32
+],
+[
+"gibt",
+0.32,
+0.68
+],
+[
+"sie",
+0.68,
+0.86
+],
+[
+"dir",
+0.86,
+1.0
+],
+[
+"einen",
+1.0,
+1.18
+],
+[
+"Besen.",
+1.18,
+2.04
+],
+[
+"Und",
+2.04,
+2.4
+],
+[
+"ein",
+2.4,
+2.72
+],
+[
+"Schild.",
+2.72,
+3.04
+]
+]
+},
+"n03": {
+"text": "Kehrwoche. Nur zwölf Stufen.",
+"dur": 2.194,
+"words": [
+[
+"Kehrwoche.",
+0.0,
+0.62
+],
+[
+"Nur",
+0.9,
+1.18
+],
+[
+"zwölf",
+1.18,
+1.64
+],
+[
+"Stufen.",
+1.64,
+1.92
+]
+]
+},
+"n04": {
+"text": "Ist die Treppe sauber, darfst du gehen.",
+"dur": 2.116,
+"words": [
+[
+"Ist",
+0.0,
+0.14
+],
+[
+"die",
+0.14,
+0.26
+],
+[
+"Treppe",
+0.26,
+0.54
+],
+[
+"sauber,",
+0.54,
+0.96
+],
+[
+"darfst",
+1.2,
+1.52
+],
+[
+"du",
+1.52,
+1.6
+],
+[
+"gehen.",
+1.6,
+1.8
+]
+]
+},
+"n05": {
+"text": "Minute eins. Du lachst.",
+"dur": 2.247,
+"words": [
+[
+"Minute",
+0.0,
+0.22
+],
+[
+"eins.",
+0.22,
+0.72
+],
+[
+"Du",
+1.3,
+1.54
+],
+[
+"lachst.",
+1.54,
+2.02
+]
+]
+},
+"n06": {
+"text": "In Stuttgart fegt man seit über fünfhundert Jahren auf Befehl.",
+"dur": 3.762,
+"words": [
+[
+"In",
+0.0,
+0.14
+],
+[
+"Stuttgart",
+0.14,
+0.74
+],
+[
+"fegt",
+0.74,
+1.06
+],
+[
+"man",
+1.06,
+1.22
+],
+[
+"seit",
+1.22,
+1.4
+],
+[
+"über",
+1.4,
+1.7
+],
+[
+"fünfhundert",
+1.7,
+2.36
+],
+[
+"Jahren",
+2.36,
+2.7
+],
+[
+"auf",
+2.7,
+2.98
+],
+[
+"Befehl.",
+2.98,
+3.56
+]
+]
+},
+"n07": {
+"text": "Fertig ist bis heute keiner.",
+"dur": 1.907,
+"words": [
+[
+"Fertig",
+0.0,
+0.56
+],
+[
+"ist",
+0.56,
+0.74
+],
+[
+"bis",
+0.74,
+0.92
+],
+[
+"heute",
+0.92,
+1.2
+],
+[
+"keiner.",
+1.2,
+1.52
+]
+]
+},
+"n08": {
+"text": "Letzte Stufe. Alles blitzt. Geschafft!",
+"dur": 3.291,
+"words": [
+[
+"Letzte",
+0.0,
+0.42
+],
+[
+"Stufe.",
+0.42,
+0.98
+],
+[
+"Alles",
+1.28,
+1.58
+],
+[
+"blitzt.",
+1.58,
+2.16
+],
+[
+"Geschafft!",
+2.5,
+3.0
+]
+]
+},
+"n09": {
+"text": "Ein Krümel. Auf Stufe eins.",
+"dur": 2.273,
+"words": [
+[
+"Ein",
+0.0,
+0.2
+],
+[
+"Krümel.",
+0.2,
+0.8
+],
+[
+"Auf",
+1.04,
+1.3
+],
+[
+"Stufe",
+1.3,
+1.66
+],
+[
+"eins.",
+1.66,
+1.9
+]
+]
+},
+"n10": {
+"text": "Stunde eins. Dein Besen verliert Haare. Du auch.",
+"dur": 3.944,
+"words": [
+[
+"Stunde",
+0.0,
+0.36
+],
+[
+"eins.",
+0.36,
+0.74
+],
+[
+"Dein",
+1.3,
+1.54
+],
+[
+"Besen",
+1.54,
+1.94
+],
+[
+"verliert",
+1.94,
+2.4
+],
+[
+"Haare.",
+2.4,
+2.7
+],
+[
+"Du",
+3.1,
+3.36
+],
+[
+"auch.",
+3.36,
+3.64
+]
+]
+},
+"n11": {
+"text": "Stunde drei. Du fegst alles heimlich zum Nachbarn.",
+"dur": 3.527,
+"words": [
+[
+"Stunde",
+0.0,
+0.32
+],
+[
+"drei.",
+0.32,
+0.72
+],
+[
+"Du",
+1.26,
+1.42
+],
+[
+"fegst",
+1.42,
+1.86
+],
+[
+"alles",
+1.86,
+2.02
+],
+[
+"heimlich",
+2.02,
+2.62
+],
+[
+"zum",
+2.62,
+2.8
+],
+[
+"Nachbarn.",
+2.8,
+3.34
+]
+]
+},
+"n12": {
+"text": "Der Nachbar fegt zurück.",
+"dur": 1.567,
+"words": [
+[
+"Der",
+0.0,
+0.12
+],
+[
+"Nachbar",
+0.12,
+0.6
+],
+[
+"fegt",
+0.6,
+0.92
+],
+[
+"zurück.",
+0.92,
+1.16
+]
+]
+},
+"n13": {
+"text": "Nacht eins. Zwei Forscher zeichneten mal eine Treppe ohne Ende.",
+"dur": 4.519,
+"words": [
+[
+"Nacht",
+0.0,
+0.26
+],
+[
+"eins.",
+0.26,
+0.7
+],
+[
+"Zwei",
+1.28,
+1.6
+],
+[
+"Forscher",
+1.6,
+2.1
+],
+[
+"zeichneten",
+2.1,
+2.62
+],
+[
+"mal",
+2.62,
+2.88
+],
+[
+"eine",
+2.88,
+3.1
+],
+[
+"Treppe",
+3.1,
+3.52
+],
+[
+"ohne",
+3.52,
+3.84
+],
+[
+"Ende.",
+3.84,
+4.2
+]
+]
+},
+"n14": {
+"text": "Du wohnst jetzt drauf.",
+"dur": 1.306,
+"words": [
+[
+"Du",
+0.0,
+0.14
+],
+[
+"wohnst",
+0.14,
+0.5
+],
+[
+"jetzt",
+0.5,
+0.62
+],
+[
+"drauf.",
+0.62,
+0.94
+]
+]
+},
+"n15": {
+"text": "Tag zwei. Plötzlich Ruhe. Kein Krümel. Nirgends.",
+"dur": 4.545,
+"words": [
+[
+"Tag",
+0.0,
+0.22
+],
+[
+"zwei.",
+0.22,
+0.64
+],
+[
+"Plötzlich",
+1.14,
+1.7
+],
+[
+"Ruhe.",
+1.7,
+2.16
+],
+[
+"Kein",
+2.54,
+2.88
+],
+[
+"Krümel.",
+2.88,
+3.38
+],
+[
+"Nirgends.",
+3.76,
+4.26
+]
+]
+},
+"n16": {
+"text": "Zu früh gefreut.",
+"dur": 1.254,
+"words": [
+[
+"Zu",
+0.0,
+0.22
+],
+[
+"früh",
+0.22,
+0.48
+],
+[
+"gefreut.",
+0.48,
+1.0
+]
+]
+},
+"n17": {
+"text": "Der Rekord im Empire State Building: tausendfünfhundertsechsundsiebzig Stufen in neuneinhalb Minuten.",
+"dur": 6.139,
+"words": [
+[
+"Der",
+0.0,
+0.14
+],
+[
+"Rekord",
+0.14,
+0.56
+],
+[
+"im",
+0.56,
+0.7
+],
+[
+"Empire",
+0.7,
+1.06
+],
+[
+"State",
+1.06,
+1.4
+],
+[
+"Building:",
+1.4,
+1.82
+],
+[
+"1.576",
+2.26,
+4.04
+],
+[
+"Stufen",
+4.04,
+4.5
+],
+[
+"in",
+4.5,
+4.76
+],
+[
+"neuneinhalb",
+4.76,
+5.4
+],
+[
+"Minuten.",
+5.4,
+5.7
+]
+]
+},
+"n18": {
+"text": "Der Mann musste aber nicht fegen.",
+"dur": 1.802,
+"words": [
+[
+"Der",
+0.0,
+0.14
+],
+[
+"Mann",
+0.14,
+0.36
+],
+[
+"musste",
+0.36,
+0.68
+],
+[
+"aber",
+0.68,
+0.9
+],
+[
+"nicht",
+0.9,
+1.14
+],
+[
+"fegen.",
+1.14,
+1.54
+]
+]
+},
+"n19": {
+"text": "Da brichst du. Du gehst nach oben.",
+"dur": 2.247,
+"words": [
+[
+"Da",
+0.0,
+0.18
+],
+[
+"brichst",
+0.18,
+0.6
+],
+[
+"du.",
+0.6,
+0.74
+],
+[
+"Du",
+1.18,
+1.32
+],
+[
+"gehst",
+1.32,
+1.56
+],
+[
+"nach",
+1.56,
+1.7
+],
+[
+"oben.",
+1.7,
+1.98
+]
+]
+},
+"n20": {
+"text": "Ach, und der Roboter? Dem geht's blendend.",
+"dur": 3.082,
+"words": [
+[
+"Ach,",
+0.0,
+0.24
+],
+[
+"und",
+0.24,
+0.6
+],
+[
+"der",
+0.6,
+0.9
+],
+[
+"Roboter?",
+0.9,
+1.36
+],
+[
+"Dem",
+1.76,
+1.96
+],
+[
+"geht's",
+1.96,
+2.3
+],
+[
+"blendend.",
+2.3,
+2.78
+]
+]
+},
+"n21": {
+"text": "Er frisst ihren Streuselkuchen. Und kleckert.",
+"dur": 2.873,
+"words": [
+[
+"Er",
+0.0,
+0.14
+],
+[
+"frisst",
+0.14,
+0.46
+],
+[
+"ihren",
+0.46,
+0.64
+],
+[
+"Streuselkuchen.",
+0.64,
+1.52
+],
+[
+"Und",
+1.52,
+2.08
+],
+[
+"kleckert.",
+2.08,
+2.6
+]
+]
+},
+"n22": {
+"text": "Frau Zwirn wollte nur, dass mal jemand hochkommt.",
+"dur": 2.795,
+"words": [
+[
+"Frau",
+0.0,
+0.22
+],
+[
+"Zwirn",
+0.22,
+0.72
+],
+[
+"wollte",
+0.72,
+0.92
+],
+[
+"nur,",
+0.92,
+1.26
+],
+[
+"dass",
+1.34,
+1.46
+],
+[
+"mal",
+1.46,
+1.66
+],
+[
+"jemand",
+1.66,
+1.84
+],
+[
+"hochkommt.",
+1.84,
+2.52
+]
+]
+},
+"n23": {
+"text": "Du nimmst einen Bissen. Nur einen.",
+"dur": 2.429,
+"words": [
+[
+"Du",
+0.0,
+0.12
+],
+[
+"nimmst",
+0.12,
+0.44
+],
+[
+"einen",
+0.44,
+0.6
+],
+[
+"Bissen.",
+0.6,
+1.06
+],
+[
+"Nur",
+1.42,
+1.76
+],
+[
+"einen.",
+1.76,
+2.16
+]
+]
+},
+"d1": {
+"text": "Das mach ich mit links!",
+"dur": 2.273,
+"words": [
+[
+"Das",
+0.0,
+0.76
+],
+[
+"mach",
+0.76,
+1.1
+],
+[
+"ich",
+1.1,
+1.28
+],
+[
+"mit",
+1.28,
+1.44
+],
+[
+"links!",
+1.44,
+1.78
+]
+]
+},
+"d2": {
+"text": "Ha!",
+"dur": 0.679,
+"words": [
+[
+"Ha!",
+0.0,
+0.38
+]
+]
+},
+"d3": {
+"text": "Wo kommt das her?!",
+"dur": 1.567,
+"words": [
+[
+"Wo",
+0.0,
+0.44
+],
+[
+"kommt",
+0.44,
+0.68
+],
+[
+"das",
+0.68,
+0.9
+],
+[
+"her?!",
+0.9,
+1.18
+]
+]
+},
+"d5": {
+"text": "Neeeein!",
+"dur": 1.567,
+"words": [
+[
+"Neeeein!",
+0.0,
+0.96
+]
+]
+},
+"d6": {
+"text": "Für mich?",
+"dur": 0.888,
+"words": [
+[
+"Für",
+0.0,
+0.26
+],
+[
+"mich?",
+0.26,
+0.54
+]
+]
+},
+"d7": {
+"text": "Oh nein.",
+"dur": 0.993,
+"words": [
+[
+"Oh",
+0.0,
+0.24
+],
+[
+"nein.",
+0.24,
+0.54
+]
+]
+},
+"z1": {
+"text": "Da liegt noch was.",
+"dur": 1.202,
+"words": [
+[
+"Da",
+0.0,
+0.2
+],
+[
+"liegt",
+0.2,
+0.38
+],
+[
+"noch",
+0.38,
+0.6
+],
+[
+"was.",
+0.6,
+0.8
+]
+]
+},
+"z2": {
+"text": "Hoppla.",
+"dur": 0.888,
+"words": [
+[
+"Hoppla.",
+0.0,
+0.52
+]
+]
+},
+"z3": {
+"text": "Kaffee?",
+"dur": 0.627,
+"words": [
+[
+"Kaffee?",
+0.0,
+0.42
+]
+]
+},
+"z4": {
+"text": "Kehrwoche!",
+"dur": 1.019,
+"words": [
+[
+"Kehrwoche!",
+0.0,
+0.68
+]
+]
+}
+}
