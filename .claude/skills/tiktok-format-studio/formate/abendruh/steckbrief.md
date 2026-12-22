@@ -14,10 +14,10 @@ Bild und Sprache vollständig ausgewertet. Musik und Geräusche nur über Messun
 | Ref. 1, 0:16–0:21 | Kleinanzeige „Gebrauchter Papa, 5 Euro“ | absurder Plan |
 | Ref. 1, 0:34–0:39 | Verkauft, Ware geht mit | Erfolg wird zum Problem |
 | Ref. 1, 0:49,7–0:54 | Schlüssel in der Tür: „Wo ist Papa?“ | Autorität kommt |
-| Ref. 1, 0:61–0:66 | „Jetzt mit Hut, der Preis steigt“ | Schluss führt zum Anfang zurück |
+| Ref. 1, 1:01–1:06 | „Jetzt mit Hut, der Preis steigt“ | Schluss führt zum Anfang zurück |
 | Ref. 2, 0:41,5 | „Zu früh gefreut“ | falsche Entwarnung |
 | Ref. 2, 0:47,6 | Oma: „Mein Gewürz“ | Autorität missversteht den Fund |
-| Ref. 2, 0:60,7 | „Von wem ich das hab?“ | Niemand ist sauber |
+| Ref. 2, 1:00,7 | „Von wem ich das hab?“ | Niemand ist sauber |
 
 ## Zusammenspiel
 Etwa ein Schnitt pro Sekunde. Matte Spielzeugfiguren mit großen Köpfen in warmem Licht. Ein Erzähler treibt, Figuren werfen kurze Sätze ein. Gelbe Comicwörter (DING DONG!, PLOPP!), Schweißtropfen. Weiße Untertitel mit gelbem Schlüsselwort.

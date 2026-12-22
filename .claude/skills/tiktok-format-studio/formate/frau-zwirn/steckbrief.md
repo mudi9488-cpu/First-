@@ -13,11 +13,11 @@ Bild und Sprache vollständig ausgewertet. Musik und Geräusche nur über Messun
 | 0:11,8 | „Minute one. You laugh.“ | Du nimmst es nicht ernst |
 | 0:19,8–0:43 | Belegkarten: Houdini, Mythbusters, Hirnscan | Echte Fakten machen das Alberne glaubwürdig |
 | 0:32,8 / 0:45,1 / 0:53,4 / 0:59 | Hour 1, 2, 3, Night 1 | Stempel und Lidschlag trennen Kapitel, Farbe verblasst |
-| 0:72,5–0:74,7 | Tropfen geht daneben, er rückt den Eimer nach | Falsche Hoffnung |
-| 0:80,4–0:86,3 | Wasser aus, „You still hear it“ | Bruch durch Stille |
-| 0:90,1 | „One word. Sorry.“ | Du gibst auf |
-| 0:94,3 | „Oh, and the dog? Totally fine.“ | Entwarnung |
-| 0:97,4 | Er wollte nur, dass jemand sein Lied hört | Motiv kippt ins Rührende |
+| 1:12,5–1:14,7 | Tropfen geht daneben, er rückt den Eimer nach | Falsche Hoffnung |
+| 1:20,4–1:26,3 | Wasser aus, „You still hear it“ | Bruch durch Stille |
+| 1:30,1 | „One word. Sorry.“ | Du gibst auf |
+| 1:34,3 | „Oh, and the dog? Totally fine.“ | Entwarnung |
+| 1:37,4 | Er wollte nur, dass jemand sein Lied hört | Motiv kippt ins Rührende |
 
 ## Zusammenspiel
 Eine fast durchgehende Ich-Kamera, flache Farben mit schwarzer Kontur. Wecker oben links und PAIN-Anzeige oben rechts zeigen den Stand. Weiße Untertitel, ein gelbes Schlüsselwort. Trockener Erzähler, der Gegner spricht kaum.

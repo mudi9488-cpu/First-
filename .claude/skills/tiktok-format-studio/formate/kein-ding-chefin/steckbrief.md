@@ -14,10 +14,10 @@ Bild und Sprache vollständig ausgewertet. Musik und Geräusche nur über Messun
 | 0:14,4 / 0:13 | „Kein Problem!“ | übertriebener Eifer |
 | Ref. 1, 0:18–0:28 | Vergleichsbalken | Übertreibung als Grafik |
 | Ref. 1, 0:36,8–0:42,8 | Geräte sperren Kaffee und Bier | Ergebnis wendet sich gegen den Auftraggeber |
-| Ref. 2, 0:52–0:68 | Hecke sieht aus wie Papa, Schnurrbart ab | Eskalation wird persönlich |
-| 0:55–0:59 / 0:69–0:74 | Energie lässt nach | Absturz |
-| 0:71,7 / 0:78,9 | trockener letzter Satz | Auftraggeber behält das Wort |
-| Ref. 1, 0:73,7–0:80,7 | Abstimmung über die nächste Aufgabe | führt in Folge 2 |
+| Ref. 2, 0:52–1:08 | Hecke sieht aus wie Papa, Schnurrbart ab | Eskalation wird persönlich |
+| 0:55–0:59 / 1:09–1:14 | Energie lässt nach | Absturz |
+| 1:11,7 / 1:18,9 | trockener letzter Satz | Auftraggeber behält das Wort |
+| Ref. 1, 1:13,7–1:20,7 | Abstimmung über die nächste Aufgabe | führt in Folge 2 |
 
 ## Zusammenspiel
 Schuss und Gegenschuss, 2 bis 3 s pro Bild, zwei Figuren tragen alles. Glänzende Knetfiguren mit großen Augen. Kein Erzähler. Fette Großbuchstaben mit dicker Kontur, Gelb für Schlüsselwörter.
