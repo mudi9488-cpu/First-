@@ -56,7 +56,7 @@ Alle Befehle vom Repo-Wurzelordner. `S=.claude/skills/tiktok-format-studio`, `P=
 | Prüfbilder | `NODE_PATH=$(npm root -g) node $S/scripts/bilder.js $P out.jpg alle:42 9` (rund 1 s je Bild). Ansehen, korrigieren, wiederholen. |
 | Drehbuch | `shots.json` schreiben, dann `scripts/drehbuch.py $P` für `drehbuch.md` mit echten Timecodes |
 | Prüfen | im Projektordner `hf.sh lint` und `hf.sh check --json` |
-| Rendern | im Hintergrund: `hf.sh render --quality delivery --workers 2 --no-best-effort -o renders/<name>.mp4`. Bei 4 CPU-Kernen rund 2 Bilder pro Sekunde, also 15 bis 30 Minuten. Währenddessen keine Prüfbilder machen. |
+| Rendern | im Hintergrund: `hf.sh render --quality delivery --workers 2 --no-best-effort -o renders/<name>.mp4`. Dauer für 60 bis 100 s Film bei 4 CPU-Kernen: Look `ink` rund 25 Minuten, `matt` und `clay` rund eine Stunde. Währenddessen keine Prüfbilder machen. |
 | Abnahme | `vorlagen/abnahme.md` mit /watch durchgehen, Fehler beheben, erneut prüfen |
 
 Voraussetzungen: Node, ffmpeg, Playwright-Chromium, Python mit `numpy`, `torch`, `openai-whisper` (Modell `small`). HyperFrames lädt `hf.sh` über npx nach.
@@ -65,4 +65,4 @@ Voraussetzungen: Node, ffmpeg, Playwright-Chromium, Python mit `numpy`, `torch`,
 
 `setLook('ink'|'matt'|'clay')` vor allem anderen. `person({name, bau:'lang'|'spiel'|'knet', …})` baut Figuren, `.set(t, {pos, ry, look, eyes, lid, brow, mouth, L, R, walk, sit …})` stellt sie je Bild. Der Mund bewegt sich automatisch zur Stimme von `name`.
 `sticker()` für Comicwörter, `captions()` für Untertitel, `camera()`, `hit()` für Wackler, `tube()` für Kabel und Schlangen.
-Fallen: `put()` macht Objekte sichtbar. Nahaufnahmen brauchen Abstand, sonst sieht man nur Haut. Bei 34 Grad Bildwinkel passen erst ab etwa 7 m Abstand zwei Figuren nebeneinander. Nach einer Änderung am Kit `kit.js` ins Projekt kopieren.
+Fallen: `put()` macht Objekte sichtbar. Nahaufnahmen brauchen Abstand, sonst sieht man nur Haut. Bei 34 Grad Bildwinkel passen erst ab etwa 7 m Abstand zwei Figuren nebeneinander. Anker treffen Wortteile: `e01.Und` findet auch „Dreiundneunzig“, also eindeutige Wörter nehmen und die Startzeiten im Drehbuch gegenlesen. Comicwörter am nächsten Schnitt enden lassen (Helfer `st` in `videos/17-abendruh-01`). Kleine Fehler nach dem Render nur als Ausschnitt neu rendern (`--start/--end`) und mit ffmpeg einsetzen. Nach einer Änderung am Kit `kit.js` ins Projekt kopieren.

@@ -7,8 +7,8 @@ Jede Zeile ist eine Einstellung; der nächste Startzeitpunkt ist der Schnittpunk
 | # | Start–Schnitt | Bild und Aktion | Sprechtext | Text im Bild | Ton |
 |---|---|---|---|---|---|
 | 1 | 0:00.00–0:01.88 | Hertha steht im Zimmer und schaut verschlagen nach links und rechts. | **Egon:** Das ist Hertha. | Untertitel | Musik |
-| 2 | 0:01.88–0:01.88 | Sie schiebt den Rollator durchs Zimmer. | – | 93! | Musik |
-| 3 | 0:01.88–0:05.12 | Blick in den Rollatorkorb: Decke rutscht weg, eine weiße Tüte taucht auf. | **Egon:** Dreiundneunzig. Und sie hat wieder Stoff im Rollator. | Untertitel | Musik |
+| 2 | 0:01.88–0:03.04 | Sie schiebt den Rollator durchs Zimmer. | **Egon:** Dreiundneunzig. | 93! | Musik |
+| 3 | 0:03.04–0:05.12 | Blick in den Rollatorkorb: Decke rutscht weg, eine weiße Tüte taucht auf. | **Egon:** Und sie hat wieder Stoff im Rollator. | Untertitel | Musik |
 | 4 | 0:05.12–0:05.94 | Hertha hält die Tüte wie einen Schatz. Aufdruck: PUDERZUCKER, 1 KILO. | **Egon:** Puderzucker. | PUDERZUCKER | Musik |
 | 5 | 0:05.94–0:08.27 | Schild an der Wand. | **Egon:** Im Heim streng verboten. | ZUCKER VERBOTEN! gez. Schwester Ulla | Musik |
 | 6 | 0:08.27–0:09.73 | Tür fliegt auf, Schwester Ulla füllt den Rahmen. Bild bebt. | **Ulla:** ZIMMERKONTROLLE! | RUMMS! | Musik; door, impact-bass-2 |

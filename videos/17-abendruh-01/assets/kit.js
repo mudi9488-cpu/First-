@@ -16,7 +16,7 @@ const V = (x, y, z) => new THREE.Vector3(x, y, z);
 
 // ---------- Zeitachse (assets/timeline.js, erzeugt von scripts/schnitt.py) ----------
 export const TL = window.TL;
-/** at('n01') Start, at('n01>') Ende, at('n01.Kaktus') Wortstart */
+/** Achtung: 'n01.und' trifft auch „Dreiundneunzig“, also eindeutige Wortanfänge wählen.  at('n01') Start, at('n01>') Ende, at('n01.Kaktus') Wortstart */
 export function at(ref, off = 0) {
   if (typeof ref === 'number') return ref + off;
   if (ref.endsWith('>')) return TL.v[ref.slice(0, -1)].e + off;
