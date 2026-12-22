@@ -1,0 +1,1042 @@
+{
+"e01": {
+"text": "Das ist Hertha. Dreiundneunzig. Und sie hat wieder Stoff im Rollator.",
+"dur": 4.989,
+"words": [
+[
+"Das",
+0.0,
+0.18
+],
+[
+"ist",
+0.18,
+0.36
+],
+[
+"Hertha.",
+0.36,
+0.86
+],
+[
+"Dreiundneunzig.",
+1.76,
+2.34
+],
+[
+"Und",
+2.86,
+3.14
+],
+[
+"sie",
+3.14,
+3.26
+],
+[
+"hat",
+3.26,
+3.4
+],
+[
+"wieder",
+3.4,
+3.58
+],
+[
+"Stoff",
+3.58,
+4.0
+],
+[
+"im",
+4.0,
+4.14
+],
+[
+"Rollator.",
+4.14,
+4.62
+]
+]
+},
+"e02": {
+"text": "Puderzucker. Im Heim streng verboten.",
+"dur": 3.213,
+"words": [
+[
+"Puderzucker.",
+0.0,
+0.82
+],
+[
+"Im",
+0.82,
+1.5
+],
+[
+"Heim",
+1.5,
+1.88
+],
+[
+"streng",
+1.88,
+2.4
+],
+[
+"verboten.",
+2.4,
+2.92
+]
+]
+},
+"e03": {
+"text": "Schwester Ulla. Die riecht Zucker durch zwei Wände.",
+"dur": 3.396,
+"words": [
+[
+"Schwester",
+0.0,
+0.46
+],
+[
+"Ulla.",
+0.46,
+0.82
+],
+[
+"Die",
+1.22,
+1.46
+],
+[
+"riecht",
+1.46,
+1.76
+],
+[
+"Zucker",
+1.76,
+2.04
+],
+[
+"durch",
+2.04,
+2.26
+],
+[
+"zwei",
+2.26,
+2.66
+],
+[
+"Wände.",
+2.66,
+3.1
+]
+]
+},
+"e04": {
+"text": "Unters Kissen? Zu flach. In die Vase? Zu nass.",
+"dur": 4.127,
+"words": [
+[
+"Unters",
+0.04,
+0.34
+],
+[
+"Kissen?",
+0.34,
+0.78
+],
+[
+"Zu",
+0.78,
+1.36
+],
+[
+"flach.",
+1.36,
+1.86
+],
+[
+"In",
+2.16,
+2.4
+],
+[
+"die",
+2.4,
+2.5
+],
+[
+"Vase?",
+2.5,
+2.9
+],
+[
+"Zu",
+2.9,
+3.52
+],
+[
+"nass.",
+3.52,
+3.9
+]
+]
+},
+"e05": {
+"text": "Dann guckt Hertha zu Heinz.",
+"dur": 1.802,
+"words": [
+[
+"Dann",
+0.0,
+0.18
+],
+[
+"guckt",
+0.18,
+0.52
+],
+[
+"Hertha",
+0.52,
+0.88
+],
+[
+"zu",
+0.88,
+1.1
+],
+[
+"Heinz.",
+1.1,
+1.58
+]
+]
+},
+"e06": {
+"text": "Heinz ist ihr Mann. Heinz ist die Urne.",
+"dur": 2.9,
+"words": [
+[
+"Heinz",
+0.0,
+0.4
+],
+[
+"ist",
+0.4,
+0.56
+],
+[
+"ihr",
+0.56,
+0.72
+],
+[
+"Mann.",
+0.72,
+0.92
+],
+[
+"Heinz",
+1.6,
+1.98
+],
+[
+"ist",
+1.98,
+2.14
+],
+[
+"die",
+2.14,
+2.3
+],
+[
+"Urne.",
+2.3,
+2.66
+]
+]
+},
+"e07": {
+"text": "Vierzehn Berliner. Zwei Kilo Puderzucker. Deckel drauf.",
+"dur": 4.075,
+"words": [
+[
+"Vierzehn",
+0.0,
+0.54
+],
+[
+"Berliner.",
+0.54,
+0.98
+],
+[
+"Zwei",
+1.36,
+1.72
+],
+[
+"Kilo",
+1.72,
+2.06
+],
+[
+"Puderzucker.",
+2.06,
+2.74
+],
+[
+"Deckel",
+3.18,
+3.52
+],
+[
+"drauf.",
+3.52,
+3.74
+]
+]
+},
+"e08": {
+"text": "Die Tür geht auf. Ulla. Und dahinter: alle.",
+"dur": 3.788,
+"words": [
+[
+"Die",
+0.0,
+0.12
+],
+[
+"Tür",
+0.12,
+0.36
+],
+[
+"geht",
+0.36,
+0.52
+],
+[
+"auf.",
+0.52,
+0.8
+],
+[
+"Ulla.",
+1.3,
+1.64
+],
+[
+"Und",
+2.04,
+2.28
+],
+[
+"dahinter:",
+2.28,
+2.68
+],
+[
+"alle.",
+3.2,
+3.5
+]
+]
+},
+"e09": {
+"text": "Das hatten wir vergessen.",
+"dur": 1.515,
+"words": [
+[
+"Das",
+0.0,
+0.2
+],
+[
+"hatten",
+0.2,
+0.44
+],
+[
+"wir",
+0.44,
+0.6
+],
+[
+"vergessen.",
+0.6,
+1.0
+]
+]
+},
+"e10": {
+"text": "Das ganze Heim im Garten. Zwanzig Rollatoren. Eine Blockflöte.",
+"dur": 4.676,
+"words": [
+[
+"Das",
+0.0,
+0.18
+],
+[
+"ganze",
+0.18,
+0.52
+],
+[
+"Heim",
+0.52,
+1.1
+],
+[
+"im",
+1.1,
+1.24
+],
+[
+"Garten.",
+1.24,
+1.64
+],
+[
+"Zwanzig",
+2.04,
+2.6
+],
+[
+"Rollatoren.",
+2.6,
+3.26
+],
+[
+"Eine",
+3.56,
+3.78
+],
+[
+"Blockflöte.",
+3.78,
+4.44
+]
+]
+},
+"e11": {
+"text": "Dann kommt Wind.",
+"dur": 1.384,
+"words": [
+[
+"Dann",
+0.0,
+0.2
+],
+[
+"kommt",
+0.2,
+0.52
+],
+[
+"Wind.",
+0.52,
+0.82
+]
+]
+},
+"e12": {
+"text": "Heinz ist jetzt überall.",
+"dur": 1.829,
+"words": [
+[
+"Heinz",
+0.0,
+0.42
+],
+[
+"ist",
+0.42,
+0.54
+],
+[
+"jetzt",
+0.54,
+0.74
+],
+[
+"überall.",
+0.74,
+1.22
+]
+]
+},
+"e13": {
+"text": "Der Pfarrer leckt sich die Lippe. Einmal. Zweimal.",
+"dur": 4.049,
+"words": [
+[
+"Der",
+0.0,
+0.14
+],
+[
+"Pfarrer",
+0.14,
+0.58
+],
+[
+"leckt",
+0.58,
+0.84
+],
+[
+"sich",
+0.84,
+0.98
+],
+[
+"die",
+0.98,
+1.2
+],
+[
+"Lippe.",
+1.2,
+1.62
+],
+[
+"Einmal.",
+2.0,
+2.64
+],
+[
+"Zweimal.",
+3.22,
+3.74
+]
+]
+},
+"e14": {
+"text": "Ein Berliner rollt Ulla vor die Füße.",
+"dur": 2.273,
+"words": [
+[
+"Ein",
+0.0,
+0.16
+],
+[
+"Berliner",
+0.16,
+0.56
+],
+[
+"rollt",
+0.56,
+1.02
+],
+[
+"Ulla",
+1.02,
+1.26
+],
+[
+"vor",
+1.26,
+1.44
+],
+[
+"die",
+1.44,
+1.58
+],
+[
+"Füße.",
+1.58,
+1.98
+]
+]
+},
+"e15": {
+"text": "Keiner sagt was. Dann nimmt sich der Erste einen.",
+"dur": 3.161,
+"words": [
+[
+"Keiner",
+0.0,
+0.36
+],
+[
+"sagt",
+0.36,
+0.62
+],
+[
+"was.",
+0.62,
+0.88
+],
+[
+"Dann",
+1.48,
+1.74
+],
+[
+"nimmt",
+1.74,
+1.92
+],
+[
+"sich",
+1.92,
+2.12
+],
+[
+"der",
+2.12,
+2.28
+],
+[
+"Erste",
+2.28,
+2.6
+],
+[
+"einen.",
+2.6,
+2.84
+]
+]
+},
+"e16": {
+"text": "Schwierige Frage. Zimmer zwölf.",
+"dur": 2.769,
+"words": [
+[
+"Schwierige",
+0.0,
+0.6
+],
+[
+"Frage.",
+0.6,
+0.94
+],
+[
+"Zimmer",
+1.54,
+1.96
+],
+[
+"zwölf.",
+1.96,
+2.56
+]
+]
+},
+"e17": {
+"text": "Der wollte nur seine Ruhe.",
+"dur": 1.646,
+"words": [
+[
+"Der",
+0.0,
+0.14
+],
+[
+"wollte",
+0.14,
+0.38
+],
+[
+"nur",
+0.38,
+0.66
+],
+[
+"seine",
+0.66,
+0.92
+],
+[
+"Ruhe.",
+0.92,
+1.4
+]
+]
+},
+"e18": {
+"text": "Morgen bin ich dran. Es gibt Bienenstich.",
+"dur": 2.56,
+"words": [
+[
+"Morgen",
+0.0,
+0.28
+],
+[
+"bin",
+0.28,
+0.44
+],
+[
+"ich",
+0.44,
+0.62
+],
+[
+"dran.",
+0.62,
+0.84
+],
+[
+"Es",
+1.34,
+1.48
+],
+[
+"gibt",
+1.48,
+1.66
+],
+[
+"Bienenstich.",
+1.66,
+2.3
+]
+]
+},
+"h1": {
+"text": "Egon! Wohin damit?",
+"dur": 1.907,
+"words": [
+[
+"Egon!",
+0.0,
+0.4
+],
+[
+"Wohin",
+0.78,
+1.2
+],
+[
+"damit?",
+1.2,
+1.46
+]
+]
+},
+"h2": {
+"text": "Heinz hatte nie was gegen Süßes.",
+"dur": 2.351,
+"words": [
+[
+"Heinz",
+0.0,
+0.44
+],
+[
+"hatte",
+0.44,
+0.66
+],
+[
+"nie",
+0.66,
+0.94
+],
+[
+"was",
+0.94,
+1.18
+],
+[
+"gegen",
+1.18,
+1.38
+],
+[
+"Süßes.",
+1.38,
+2.02
+]
+]
+},
+"h3": {
+"text": "Er war schon immer ein Süßer.",
+"dur": 1.724,
+"words": [
+[
+"Er",
+0.0,
+0.14
+],
+[
+"war",
+0.14,
+0.3
+],
+[
+"schon",
+0.3,
+0.46
+],
+[
+"immer",
+0.46,
+0.78
+],
+[
+"ein",
+0.78,
+1.02
+],
+[
+"Süßer.",
+1.02,
+1.42
+]
+]
+},
+"h4": {
+"text": "Seit du hier arbeitest, Ulla.",
+"dur": 2.038,
+"words": [
+[
+"Seit",
+0.0,
+0.26
+],
+[
+"du",
+0.26,
+0.54
+],
+[
+"hier",
+0.54,
+0.72
+],
+[
+"arbeitest,",
+0.72,
+1.46
+],
+[
+"Ulla.",
+1.58,
+1.76
+]
+]
+},
+"u1": {
+"text": "ZIMMERKONTROLLE!",
+"dur": 1.332,
+"words": [
+[
+"ZIMMERKONTROLLE!",
+0.0,
+1.04
+]
+]
+},
+"u2": {
+"text": "Hertha.",
+"dur": 1.097,
+"words": [
+[
+"Hertha.",
+0.0,
+0.6
+]
+]
+},
+"u3": {
+"text": "Moment. Und wo ist dann der echte Heinz?",
+"dur": 3.004,
+"words": [
+[
+"Moment.",
+0.0,
+0.32
+],
+[
+"Und",
+0.92,
+1.2
+],
+[
+"wo",
+1.2,
+1.4
+],
+[
+"ist",
+1.4,
+1.58
+],
+[
+"dann",
+1.58,
+1.72
+],
+[
+"der",
+1.72,
+1.84
+],
+[
+"echte",
+1.84,
+2.26
+],
+[
+"Heinz?",
+2.26,
+2.8
+]
+]
+},
+"u4": {
+"text": "Seit WANN?!",
+"dur": 1.202,
+"words": [
+[
+"Seit",
+0.0,
+0.34
+],
+[
+"WANN?!",
+0.34,
+1.1
+]
+]
+},
+"p1": {
+"text": "Heute ist Heinz' Todestag. Wir verstreuen ihn.",
+"dur": 3.84,
+"words": [
+[
+"Heute",
+0.0,
+0.34
+],
+[
+"ist",
+0.34,
+0.8
+],
+[
+"Heinz'",
+0.8,
+1.26
+],
+[
+"Todestag.",
+1.44,
+1.92
+],
+[
+"Wir",
+2.7,
+2.8
+],
+[
+"verstreuen",
+2.8,
+3.38
+],
+[
+"ihn.",
+3.38,
+3.56
+]
+]
+},
+"p2": {
+"text": "Heinz war ein leichter Mensch.",
+"dur": 4.023,
+"words": [
+[
+"Heinz",
+0.0,
+0.52
+],
+[
+"war",
+0.52,
+0.84
+],
+[
+"ein",
+0.84,
+1.02
+],
+[
+"leichter",
+1.02,
+1.48
+],
+[
+"Mensch.",
+1.48,
+1.72
+]
+]
+},
+"p3": {
+"text": "... Himbeere?",
+"dur": 1.097,
+"words": [
+[
+"...",
+0.04,
+0.09
+],
+[
+"Himbeere?",
+0.0,
+0.82
+]
+]
+},
+"z1": {
+"text": "Tür zu! Ich bin tot!",
+"dur": 2.142,
+"words": [
+[
+"Tür",
+0.0,
+0.24
+],
+[
+"zu!",
+0.24,
+0.58
+],
+[
+"Ich",
+0.94,
+1.18
+],
+[
+"bin",
+1.18,
+1.34
+],
+[
+"tot!",
+1.34,
+1.7
+]
+]
+}
+}

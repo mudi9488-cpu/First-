@@ -1,0 +1,210 @@
+{
+"titel": "Kein Ding, Chefin, Folge 1: Die Schlange – Drehbuch",
+"kopf": "Format: Kein Ding, Chefin · Kein Erzähler, nur Dialog. Schuss und Gegenschuss an der Imbisstheke, Schnitt alle 2 bis 3 Sekunden.",
+"namen": {
+"chefin": "Wiebke",
+"bosse": "Bosse",
+"pingel": "Pingel",
+"kind": "Kind"
+},
+"shots": [
+[
+0,
+0,
+"Bosse zittert mit riesigem Becher ESPRESSO in die Kamera.",
+"BOSSE, 24"
+],
+[
+"l1.Dat",
+-0.05,
+"Wiebke hinter der Theke, halb geschlossene Lider.",
+"WIEBKE, CHEFIN"
+],
+[
+"l1.vierzehnter",
+-0.05,
+"Fahrt auf den klappernden Turm aus Tassen.",
+"× 1 bis × 14"
+],
+[
+"b1",
+-0.05,
+"Bosse klebt einen Zettel über das Wort ESPRESSO.",
+"TEE"
+],
+[
+"l2",
+-0.05,
+"Wiebke, unbeeindruckt.",
+""
+],
+[
+"l2.Der",
+-0.05,
+"Totale: Hafen, leerer Imbiss, kein Mensch.",
+"0 GÄSTE"
+],
+[
+"l2.Ich",
+-0.05,
+"Wiebke zeigt mit dem Finger auf ihn.",
+""
+],
+[
+"b2",
+-0.05,
+"Bosse salutiert, der ganze Körper vibriert.",
+""
+],
+[
+"b2>",
+0.02,
+"Er schießt aus dem Bild, nur eine Staubwolke bleibt.",
+"WUSCH! · 3 SEKUNDEN SPÄTER"
+],
+[
+"b3",
+-0.25,
+"Bosse ist zurück, eine gelbe Schlange um den Hals.",
+""
+],
+[
+"b3.Vier",
+-0.05,
+"Er breitet die Arme aus.",
+"4 METER"
+],
+[
+"l3",
+-0.35,
+"Wiebke blinzelt nicht. Lange Pause.",
+""
+],
+[
+"b4",
+-0.05,
+"Bosse dreht sich zur Schlange, sie schaut ihn an.",
+""
+],
+[
+"b4>",
+0.06,
+"Nah: Die Schlange züngelt in die Kamera.",
+"ZZZSCH!"
+],
+[
+"k1",
+-0.12,
+"Ein Kind in Gelb hüpft, dahinter drängeln Leute.",
+""
+],
+[
+"l4",
+-0.45,
+"Blick über die Menge: Schlange auf der Theke, Schlange davor.",
+""
+],
+[
+"l4.zwei",
+-0.1,
+"Wiebke und das Tier Kopf an Kopf.",
+""
+],
+[
+"b5",
+-0.05,
+"Bosse flüstert hinter vorgehaltener Hand, nur sehr laut.",
+""
+],
+[
+"p1",
+-0.12,
+"Herr Pingel mit Klemmbrett.",
+"HERR PINGEL · ORDNUNGSAMT"
+],
+[
+"p1.Die",
+-0.05,
+"Er hebt den Zeigefinger.",
+""
+],
+[
+"b6",
+-0.05,
+"Bosse salutiert wieder.",
+""
+],
+[
+"b7",
+-0.12,
+"Bosse scheucht alle Kunden weg. Die Theke ist leer, das Tier bleibt.",
+"DIE HIER ✗"
+],
+[
+"l5",
+-0.1,
+"Wiebke brüllt, das Bild bebt.",
+""
+],
+[
+"p2",
+-0.1,
+"Pingel sucht mit den Augen die Theke ab.",
+""
+],
+[
+"b8",
+-0.15,
+"Leere Pappschalen, die Schlange voller Wurstbeulen.",
+"BUÖÖRP!"
+],
+[
+"b8.Hunger",
+-0.3,
+"Bosse zuckt mit den Schultern.",
+""
+],
+[
+"l6",
+-0.05,
+"Wiebke schaut auf die Beulen.",
+"× 40"
+],
+[
+"p3",
+-0.1,
+"Pingel setzt den Stift an.",
+""
+],
+[
+"l7",
+-0.62,
+"Wiebke schaut zur Schlange, dann zu Pingel. Hut auf, Vertrag hoch.",
+"EINGESTELLT! · ARBEITSVERTRAG: Kundschaft, Schlange, Wurst"
+],
+[
+"b9",
+-0.05,
+"Nah: Bosse, Mundwinkel unten.",
+""
+],
+[
+"l8",
+-0.05,
+"Wiebke zeigt mit dem Finger auf ihn und lächelt zum ersten Mal.",
+"KUNDE"
+],
+[
+"b10",
+-0.35,
+"Bosse steht auf der Kundenseite, ein Schweißtropfen läuft.",
+""
+],
+[
+"l9",
+-0.12,
+"Wiebke und die Schlange mit Hut hinter der Theke, Bosse davor mit „Tee“. Zwei Antworten klappen auf.",
+"WAS SAGT WIEBKE IN FOLGE 2? · 1 MACH MAL DAMPF · 2 HÄNG DIE KARTE AUF"
+]
+]
+}

@@ -1,0 +1,68 @@
+---
+name: tiktok-format-studio
+description: Analysiert TikTok-Formate anhand von Referenzvideos und produziert daraus eigene Episoden (3D-Comic, 9:16, Deutsch) mit HyperFrames. Nutzen bei „Mach Folge 2 für Frau Zwirn / Abendruh / Kein Ding, Chefin“, „neue Folge“, „nächste Episode“, „analysiere dieses Format“ oder wenn der Creator Referenzclips schickt und ein eigenes Video in derselben Machart will.
+---
+
+# TikTok-Format-Studio
+
+Zwei Aufträge: **A) neues Format aus Referenzen ableiten** oder **B) nächste Folge für ein bekanntes Format**.
+„Mach Folge 2 für [Formatname]“ reicht als Auftrag. Kreative und umkehrbare Entscheidungen selbst treffen,
+nur fragen, wenn Material oder Zugriff fehlt. Alles auf Deutsch, kurze Zwischenstände geben.
+
+| Format | Ordner | Klasse | Letzte Folge |
+|---|---|---|---|
+| Frau Zwirn | `formate/frau-zwirn/` | A, Look `ink` | `videos/16-frau-zwirn-01` |
+| Abendruh | `formate/abendruh/` | B, Look `matt` | `videos/17-abendruh-01` |
+| Kein Ding, Chefin | `formate/kein-ding-chefin/` | C, Look `clay` | `videos/18-kein-ding-chefin-01` |
+
+## Feste Regeln
+
+1. **/watch ist Pflicht** (Skill `watch:watch`): für jede Referenz vor der Analyse und für jeden fertigen Export vor der Abgabe. Fehlt der Skill, das sagen und den Schritt als offen markieren. Nie Beobachtungen erfinden.
+2. **HyperFrames ist Pflicht** für jedes Video: `lint`, `check`, `render` über `scripts/hf.sh`. Gibt es den Skill `hyperframes`, vorher laden.
+3. **Machart ja, Inhalt nein:** Schnitttempo, Bildstil und Aufbau der Vorlage treffen, aber eigene Figuren, Motive, Dialoge, Pointen und Bildideen. Namen austauschen reicht nicht. Referenzclips nie ins Repo legen, es ist öffentlich.
+4. Nur eigene oder freigegebene Medien. Keine Drogen, keine echte Gewalt oder Folter als Gag, keine realen Personen.
+5. Fakten in Folgen vor dem Rendern mit Websuche prüfen. Unbelegte Anekdoten im Bild mit Quelle kennzeichnen („laut …“) oder weglassen.
+6. **Keine Pointe zweimal.** Vor jeder Folge `ideen.md` lesen, danach aktualisieren.
+7. Sicherer Bereich bei 1080×1920: Text und Gesichter in x 120–888, y 288–1248. Untertitel liegen bei y 1140.
+
+## B) Nächste Folge
+
+1. `formate/<name>/` komplett lesen: `steckbrief.md`, `figuren.md`, `ideen.md`. Dazu `drehbuch.md` und `assets/szene.js` der letzten Folge.
+2. Drei kurze, klar verschiedene Ideen notieren (Aufhänger, Konflikt, Auflösung, je höchstens drei Sätze). Eine wählen und begründen: Was versteht man im ersten Bild? Was will man wissen? Warum lohnt das Ende?
+3. Produzieren nach „Ablauf“ unten.
+4. `ideen.md` (benutzte Idee, Pointe, Fakten, Laufzeit), `figuren.md` (Neues über Figuren) und die Tabelle oben aktualisieren. Committen.
+5. Abgeben: Clip, `drehbuch.md`, `caption.md`. Vorlage dafür: `vorlagen/caption.md`.
+
+## A) Neues Format
+
+1. Jede Referenz mit /watch ganz ansehen, mit Ton. Zusätzlich messen: Schnitte (`ffmpeg … select='gt(scene,0.3)'`), Lautheit (`ebur128`), Transkript mit Zeiten.
+2. `vorlagen/steckbrief.md` ausfüllen. Jede Aussage mit Timecode. Beobachtung und vermutete Wirkung trennen. Keine Aussagen zur Haltequote ohne Analytics.
+3. Eigene Welt mit eigenen Figuren entwerfen, drei Pilotideen, eine wählen.
+4. `formate/<neu>/` mit den drei Dateien anlegen, Pilot produzieren, Tabelle oben ergänzen.
+
+## Ablauf der Produktion
+
+Alle Befehle vom Repo-Wurzelordner. `S=.claude/skills/tiktok-format-studio`, `P=videos/NN-format-FF`.
+
+| Schritt | Befehl / Ergebnis |
+|---|---|
+| Anlegen | `$S/scripts/neu.sh $P <A\|B\|C> "Titel"` |
+| Text | `lines.json` = `{"id": "Zeile"}`. Anfangsbuchstabe der id bestimmt die Figur (`who` in `schnitt.json`). |
+| Stimmen | ElevenLabs, Modell `eleven_v4`, Voice-IDs in `figuren.md`. **Pro Rolle eine Aufnahme** mit `[long pause]` zwischen den Zeilen, das klingt am gleichmäßigsten. |
+| Zerlegen | `scripts/split_voice.py aufnahme.mp3 $P/voice "id\|Text" …` |
+| Wortzeiten | `scripts/words.py $P/lines.json $P/voice $P/voice.json`. Prüft per Whisper, ob Text und Ton passen. `WARN` heißt: anhören oder neu aufnehmen. |
+| Schnitt + Ton | `schnitt.json` schreiben (Muster: letzte Folge), dann `scripts/schnitt.py $P`. Ergebnis: `timeline.js`, `mix.wav` (Ziel −14 LUFS), `untertitel.srt`, Länge in `index.html`. |
+| Bild | `$P/assets/szene.js`. Am besten von der letzten Folge kopieren: Welt und Figuren bleiben, Einstellungen sind neu. Alles hängt an Ankern wie `at('n01.Wort')`, nie an festen Sekunden. |
+| Prüfbilder | `NODE_PATH=$(npm root -g) node $S/scripts/bilder.js $P out.jpg alle:42 9` (rund 1 s je Bild). Ansehen, korrigieren, wiederholen. |
+| Drehbuch | `shots.json` schreiben, dann `scripts/drehbuch.py $P` für `drehbuch.md` mit echten Timecodes |
+| Prüfen | im Projektordner `hf.sh lint` und `hf.sh check --json` |
+| Rendern | im Hintergrund: `hf.sh render --quality delivery --workers 2 --no-best-effort -o renders/<name>.mp4`. Bei 4 CPU-Kernen rund 2 Bilder pro Sekunde, also 15 bis 30 Minuten. Währenddessen keine Prüfbilder machen. |
+| Abnahme | `vorlagen/abnahme.md` mit /watch durchgehen, Fehler beheben, erneut prüfen |
+
+Voraussetzungen: Node, ffmpeg, Playwright-Chromium, Python mit `numpy`, `torch`, `openai-whisper` (Modell `small`). HyperFrames lädt `hf.sh` über npx nach.
+
+## Baukasten `kit/kit.js`
+
+`setLook('ink'|'matt'|'clay')` vor allem anderen. `person({name, bau:'lang'|'spiel'|'knet', …})` baut Figuren, `.set(t, {pos, ry, look, eyes, lid, brow, mouth, L, R, walk, sit …})` stellt sie je Bild. Der Mund bewegt sich automatisch zur Stimme von `name`.
+`sticker()` für Comicwörter, `captions()` für Untertitel, `camera()`, `hit()` für Wackler, `tube()` für Kabel und Schlangen.
+Fallen: `put()` macht Objekte sichtbar. Nahaufnahmen brauchen Abstand, sonst sieht man nur Haut. Bei 34 Grad Bildwinkel passen erst ab etwa 7 m Abstand zwei Figuren nebeneinander. Nach einer Änderung am Kit `kit.js` ins Projekt kopieren.

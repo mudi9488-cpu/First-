@@ -1,0 +1,343 @@
+{
+"titel": "Abendruh, Folge 1: Die Urne – Drehbuch",
+"kopf": "Format: Abendruh · Egon erzählt, alle anderen sprechen selbst. Spielzeugfiguren im Altenheim, etwa alle 1,5 Sekunden ein Schnitt.",
+"namen": {
+"egon": "Egon",
+"hertha": "Hertha",
+"ulla": "Ulla",
+"pfarrer": "Pfarrer",
+"heinz": "Heinz"
+},
+"shots": [
+[
+"e01",
+-0.12,
+"Hertha steht im Zimmer und schaut verschlagen nach links und rechts.",
+""
+],
+[
+"e01.Dreiund",
+0,
+"Sie schiebt den Rollator durchs Zimmer.",
+"93!"
+],
+[
+"e01.Und",
+0,
+"Blick in den Rollatorkorb: Decke rutscht weg, eine weiße Tüte taucht auf.",
+""
+],
+[
+"e02",
+-0.05,
+"Hertha hält die Tüte wie einen Schatz. Aufdruck: PUDERZUCKER, 1 KILO.",
+"PUDERZUCKER"
+],
+[
+"e02.Im",
+-0.05,
+"Schild an der Wand.",
+"ZUCKER VERBOTEN! gez. Schwester Ulla"
+],
+[
+"u1",
+-0.12,
+"Tür fliegt auf, Schwester Ulla füllt den Rahmen. Bild bebt.",
+"RUMMS!"
+],
+[
+"e03",
+-0.05,
+"Ulla, Fäuste in den Hüften, die Augen wandern.",
+"SNIFF!"
+],
+[
+"e03.Die",
+0,
+"Ganz nah: Die Nase schnuppert.",
+"SNIFF!"
+],
+[
+"h1",
+-0.05,
+"Hertha hält Egon die Tüte hin, beide in Panik.",
+""
+],
+[
+"e04",
+-0.02,
+"Tüte unterm Kissen: eine Riesenbeule.",
+""
+],
+[
+"e04.Zu",
+0,
+"Hertha schüttelt den Kopf.",
+"✗"
+],
+[
+"e04.In",
+0,
+"Tüte kopfüber in der Blumenvase.",
+""
+],
+[
+"e04.nass",
+-0.35,
+"Egon schüttelt den Kopf.",
+"✗"
+],
+[
+"e05",
+-0.05,
+"Stille. Hertha dreht langsam den Blick zum Regal.",
+""
+],
+[
+"e05.Heinz",
+-0.15,
+"Fahrt auf die Urne mit dem Schild HEINZ.",
+"HEINZ"
+],
+[
+"e06.Mann",
+-0.25,
+"Das Foto mit Trauerflor.",
+""
+],
+[
+"e06.Heinz",
+0.7,
+"Zurück auf die Urne.",
+"HEINZ"
+],
+[
+"h2",
+-0.05,
+"Hertha grinst.",
+""
+],
+[
+"e07",
+-0.05,
+"Berliner hüpfen im Bogen in die Urne.",
+"×14"
+],
+[
+"e07.Zwei",
+-0.03,
+"Der Puderzucker rieselt hinterher, es staubt.",
+"2 KILO"
+],
+[
+"e07.Deckel",
+-0.03,
+"Hertha drückt mit aller Kraft den Deckel drauf.",
+"KLACK!"
+],
+[
+"e08",
+-0.03,
+"Die Tür geht auf.",
+""
+],
+[
+"e08.Ulla",
+-0.02,
+"Ulla mit schmalen Augen.",
+""
+],
+[
+"e08.Und",
+-0.02,
+"Hinter ihr ploppen der Pfarrer und das halbe Heim auf.",
+""
+],
+[
+"u2",
+-0.03,
+"Ulla, ganz nah.",
+""
+],
+[
+"p1",
+-0.05,
+"Der Pfarrer mit gefalteten Händen.",
+""
+],
+[
+"p1.Wir",
+-0.05,
+"Hertha mit Urne neben Egon. Beim letzten Wort reißen beide die Augen auf.",
+""
+],
+[
+"e09",
+-0.03,
+"Nah: Sie schauen sich an.",
+""
+],
+[
+"e10",
+-0.06,
+"Garten, Wimpel, Pult mit Urne, alle versammelt.",
+""
+],
+[
+"e10.Zwanzig",
+-0.03,
+"Fahrt an der Reihe der Rollatoren entlang.",
+""
+],
+[
+"e10.Eine",
+-0.03,
+"Eine Bewohnerin quält eine Blockflöte.",
+"TRÖÖÖT!"
+],
+[
+"p2",
+-0.05,
+"Der Pfarrer hinter dem Pult.",
+""
+],
+[
+"p2.Mensch",
+0.35,
+"Er hebt die Urne an, sie ist viel zu schwer.",
+"UFF!"
+],
+[
+"e11",
+-0.03,
+"Böe: Blätter, Wimpel waagerecht, der Deckel fliegt, weiße Wolke.",
+"WUSCH!"
+],
+[
+"e12",
+-0.45,
+"Alles wird weiß.",
+""
+],
+[
+"e12",
+0.35,
+"Die Wolke fällt. Alle stehen reglos und komplett weiß da. Nur Blinzeln.",
+""
+],
+[
+"e13",
+-0.03,
+"Der Pfarrer, weiß. Zunge kommt raus.",
+""
+],
+[
+"e13.Einmal",
+-0.05,
+"Ganz nah: Er schleckt noch einmal.",
+"SCHLECK!"
+],
+[
+"p3",
+-0.08,
+"Er legt den Kopf schief und überlegt.",
+""
+],
+[
+"h3",
+-0.05,
+"Hertha strahlt unschuldig.",
+""
+],
+[
+"e14",
+-0.05,
+"Ein Berliner rollt durchs Gras bis vor Ullas Schuhe.",
+""
+],
+[
+"e14.Ulla",
+0.3,
+"Ulla schaut langsam nach unten.",
+""
+],
+[
+"e15",
+-0.3,
+"Totale. Alle starren auf den Berliner. Pause.",
+""
+],
+[
+"e15.Dann",
+-0.05,
+"Ein Bewohner schaut sich um und beißt in einen.",
+""
+],
+[
+"e15.Erste",
+-0.1,
+"Alle kauen, auch der Pfarrer.",
+"MAMPF!"
+],
+[
+"u3",
+-0.06,
+"Ulla mit Berliner in der Hand stutzt.",
+""
+],
+[
+"u3.Und",
+0,
+"Ulla, ganz nah.",
+""
+],
+[
+"e16",
+-0.03,
+"Hertha und Egon schauen in den Himmel.",
+""
+],
+[
+"e16.Zimmer",
+-0.04,
+"Fahrt auf Tür 12.",
+"12 · BITTE NICHT STÖREN"
+],
+[
+"z1",
+-0.12,
+"Heinz lebt. Er sitzt im Sessel, mit Schlafmaske und Bienenstich.",
+"RUHE IN FRIEDEN (Bild an der Wand)"
+],
+[
+"e17",
+-0.03,
+"Heinz zieht zufrieden die Schlafmaske runter.",
+""
+],
+[
+"u4",
+-0.04,
+"Ulla, ganz nah, Bild bebt.",
+""
+],
+[
+"h4",
+-0.04,
+"Hertha, völlig ruhig.",
+""
+],
+[
+"e18",
+-0.12,
+"Zurück im Zimmer: Egon hält eine Urne mit seinem eigenen Namen.",
+"EGON"
+],
+[
+"e18.Es",
+-0.05,
+"Deckel offen, er zeigt den Teller mit Bienenstich und zwinkert. Schließt an den Anfang an.",
+"✓ FOLGE 2: BIENENSTICH"
+]
+]
+}

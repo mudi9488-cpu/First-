@@ -1,0 +1,198 @@
+{
+"titel": "Frau Zwirn, Folge 1: Die Warteschleife – Drehbuch",
+"kopf": "Format: Frau Zwirn · Erzählt in der Ich-Kamera, „du“ bist das Opfer. HUD ab Minute 1: Wecker oben links, GEDULD-Anzeige oben rechts.",
+"namen": {
+"erz": "Erzähler",
+"hotline": "Hotline",
+"du": "Du"
+},
+"shots": [
+[
+0,
+0,
+"Blick nach unten: Der Stuhl kommt näher, darauf Kaktus Günther mit Blüte und Namensschild.",
+""
+],
+[
+"n01",
+0.32,
+"Aufprall. Günther ist platt, Stacheln fliegen, Bild kurz grau.",
+"KNACKS! · Schild GÜNTHER"
+],
+[
+"n01.dieser",
+-0.28,
+"Reißschwenk hoch auf Frau Zwirn: lila Turmfrisur, senfgelbes Kleid, keine Miene.",
+"Plakat: BITTE NICHT SETZEN"
+],
+[
+"n02",
+-0.1,
+"Sie hebt langsam den roten Hörer ans Ohr und reicht ihn dir. Ab jetzt hältst du ihn.",
+""
+],
+[
+"h1",
+-0.1,
+"Schwenk zur Leuchttafel über der Tür „Reklamation“. Aus dem Strich wird eine 9.",
+"IHR PLATZ 9"
+],
+[
+"n03",
+-0.12,
+"Lidschlag. Dein Daumen geht hoch, bunte Noten steigen aus dem Hörer.",
+"MINUTE 1 · GEDULD 10"
+],
+[
+"n04",
+-0.1,
+"Langsame Fahrt auf Frau Zwirn. Sie wiegt genau im Takt mit.",
+""
+],
+[
+"n05",
+-0.2,
+"Sie hält die erste Tafel hoch: Garage, zwei Köpfe, ein Keyboard.",
+"STUNDE 1 · 1989 · „OPUS No. 1“"
+],
+[
+"n05.Teenager",
+-0.25,
+"Ransprung auf die Tafel, damit sie am Handy lesbar ist.",
+"zwei Teenager · eine Garage"
+],
+[
+"n06",
+0,
+"Rote Telefone ploppen links und rechts auf und klingeln.",
+""
+],
+[
+"h2",
+-0.12,
+"Tafel: Die 9 springt auf 11. Du rutschst nach hinten.",
+"IHR PLATZ 11"
+],
+[
+"d2",
+-0.03,
+"Wackliger Sprung auf Frau Zwirn. Eine Augenbraue geht hoch.",
+""
+],
+[
+"n07",
+-0.1,
+"Das Bild schaukelt im Takt, du summst mit.",
+""
+],
+[
+"n08",
+-0.14,
+"Blick auf deine Schuhe. Der rechte Fuß wippt von allein.",
+"STUNDE 3"
+],
+[
+"n09",
+-0.16,
+"Tafel zwei: Strichmännchen wartet am Kofferband.",
+"STUNDE 5 · FLUGHAFEN HOUSTON · WARTEN am Band"
+],
+[
+"n10",
+-0.05,
+"Tafel nah, dann Tausch: Der Weg wird zur Zickzacklinie.",
+"mehr LAUFEN"
+],
+[
+"n11",
+-0.06,
+"Zurück, Frau Zwirn schaut über den Tafelrand.",
+""
+],
+[
+"n12",
+-0.08,
+"Langsame Fahrt bis ganz nah vor ihre Brille.",
+""
+],
+[
+"n13",
+-0.1,
+"Sie schiebt dir einen riesigen tickenden Wecker vor die Nase.",
+""
+],
+[
+"n14",
+-0.32,
+"Nachtlicht. Deine Hand hält einen Kaugummistreifen, dann kommt Tafel drei.",
+"NACHT 1 · KAUGUMMI gegen OHRWÜRMER · University of Reading, 2015"
+],
+[
+"n15",
+-0.05,
+"Frau Zwirn bläst eine rosa Blase auf. Sie platzt und die Miene bleibt gleich.",
+"PLOPP!"
+],
+[
+"n16",
+-0.45,
+"Lidschlag, Farben ausgeblichen. Musik bricht ab. Stille.",
+"TAG 2"
+],
+[
+"h3",
+-0.1,
+"Tafel: 11 wird zu 1. Kamera fährt hoffnungsvoll hin.",
+"IHR PLATZ 1"
+],
+[
+"h4",
+-0.08,
+"Der Hörer zittert vor deinem Gesicht. Frau Zwirn sieht dich nur an.",
+"GEDULD 0"
+],
+[
+"d5",
+-0.1,
+"Nah: Du entschuldigst dich. Ihre Lider heben sich zum ersten Mal.",
+""
+],
+[
+"n18",
+-0.02,
+"Fahrt am roten Telefonkabel entlang, quer über den Fliesenboden, um den Tisch.",
+""
+],
+[
+"h6",
+-0.05,
+"Am Ende des Kabels: Frau Zwirn. Sie selbst ist die Hotline-Stimme.",
+"MITARBEITERIN DES MONATS (sechsmal sie)"
+],
+[
+"d6",
+-0.02,
+"Schreiender Schwenk: Tafel springt von 1 auf 12.",
+"IHR PLATZ 12"
+],
+[
+"n19",
+-0.1,
+"Günther poppt zurück in Form und strahlt.",
+"GÜNTHER"
+],
+[
+"n20",
+-0.12,
+"Er dreht sich um: Auf dem Rücken klebt das Etikett.",
+"100 % PLASTIK"
+],
+[
+"n21",
+-0.2,
+"Frau Zwirn sitzt neben dir, legt den Kopf schief und lächelt zum ersten Mal. Knopf wird gedrückt.",
+"+ FOLGEN → ✓ DRANGEBLIEBEN"
+]
+],
+"fuss": "\n## Fakten im Film\n- „Opus No. 1“: 1989 von Tim Carleton und Darrick Deel als Jugendliche in einer Garage aufgenommen, heute Standard-Wartemusik auf Cisco-Telefonen. Verwendet wird nur die Geschichte, **nicht** das Stück. Die Musik im Film ist eine eigene Komposition.\n- Flughafen Houston: verlängerter Fußweg statt schnellerem Kofferband (New York Times, „Why Waiting Is Torture“, 2012). Die Anekdote gilt als nicht unabhängig belegt, deshalb steht die Quelle im Bild.\n- Kaugummi gegen Ohrwürmer: University of Reading, 2015."
+}
