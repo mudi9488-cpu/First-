@@ -234,6 +234,6 @@ export function start(init, fonts) {
   let draw = null, last = 0; const p = (async () => { await Promise.all(fonts.map(f => document.fonts.load(f, 'ÄÖÜabc'))); draw = await init(); draw(last); window.__bereit = true; })();
   window.__fehler = null; p.catch(e => { window.__fehler = String(e.stack || e); console.error(e); });
   window.__hf = window.__hf || {}; window.__hf.buildReady = window.__hf.buildReady || {}; window.__hf.buildReady.szene = p;
-  const go = t => { last = Math.min(t, TL.dur - 1e-3); if (draw) draw(last); }; window.zeige = go;
+  let zul = -1; const go = t => { last = Math.min(t, TL.dur - 1e-3); if (draw && last !== zul) { draw(last); zul = last; } }; window.zeige = go;
   window.addEventListener('hf-seek', e => { if (!draw) e.detail.waitUntil?.(p.then(() => go(e.detail.time))); else go(e.detail.time); });
 }
