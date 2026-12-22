@@ -51,15 +51,15 @@ Jede Zeile ist eine Einstellung; der nächste Startzeitpunkt ist der Schnittpunk
 | 43 | 0:58.07–1:00.02 | Ein Riesenkloß mit Sahne und Kirsche. | **Erzähler:** Der Nachtisch ist ein Kloß. | IST EIN KLOSS | Musik; impact-bass-1 |
 | 44 | 1:00.02–1:01.96 | Du kippst schreiend nach hinten. | **Du:** Neeeein! | Untertitel | Musik |
 | 45 | 1:01.96–1:03.80 | Stille. Sie beugt sich vor. | **Erzähler:** Da brichst du. Ein Wort. | Untertitel | keine Musik; impact-bass-2 |
-| 46 | 1:03.80–1:07.17 | Du sagst das Wort. Ihre Augen werden groß. | **Du:** Lecker. | Untertitel | keine Musik; chime |
-| 47 | 1:07.17–1:08.27 | Schwenk über den Tisch, die Farbe kommt zurück. | **Erzähler:** Ach, und der Zwerg? | Untertitel | Musik; whoosh |
-| 48 | 1:08.27–1:09.74 | Der Zwerg steht da, völlig schief geklebt. | **Erzähler:** Dem geht's blendend. | Untertitel | Musik; sparkle |
-| 49 | 1:09.74–1:10.78 | Kloßflicken in seinem Gesicht. | **Erzähler:** Sie hat ihn geklebt. | Untertitel | Musik |
-| 50 | 1:10.78–1:11.98 | Noch näher. | **Erzähler:** Mit Kloß. | KLOSS-KLEBER | Musik; platsch |
-| 51 | 1:11.98–1:15.08 | Zum ersten Mal lächelt sie, Hände am Herzen. | **Erzähler:** Frau Zwirn wollte nur einmal hören, dass es schmeckt. | Untertitel | Musik; chime |
-| 52 | 1:15.08–1:17.16 | Ihr Lächeln wird zu groß. | **Erzähler:** Blöd nur: Wer lecker sagt... | Untertitel | Musik |
-| 53 | 1:17.16–1:18.28 | Du ahnst es. | **Du:** Oh nein. | Untertitel | Musik; whoosh-short |
-| 54 | 1:18.28–1:19.49 | Sie jubelt. | **Frau Zwirn:** Nachschlag! | Untertitel | Musik |
-| 55 | 1:19.49–1:21.84 | Klöße regnen, einer landet auf der Kamera. | – | NACHSCHLAG! | Musik; platsch, impact-bass-1, platsch |
+| 46 | 1:03.80–1:06.08 | Du sagst das Wort. Ihre Augen werden groß. | **Du:** Lecker. | Untertitel | keine Musik; chime |
+| 47 | 1:06.08–1:07.18 | Schwenk über den Tisch, die Farbe kommt zurück. | **Erzähler:** Ach, und der Zwerg? | Untertitel | Musik; whoosh |
+| 48 | 1:07.18–1:08.65 | Der Zwerg steht da, völlig schief geklebt. | **Erzähler:** Dem geht's blendend. | Untertitel | Musik; sparkle |
+| 49 | 1:08.65–1:09.69 | Kloßflicken in seinem Gesicht. | **Erzähler:** Sie hat ihn geklebt. | Untertitel | Musik |
+| 50 | 1:09.69–1:10.89 | Noch näher. | **Erzähler:** Mit Kloß. | KLOSS-KLEBER | Musik; platsch |
+| 51 | 1:10.89–1:13.99 | Zum ersten Mal lächelt sie, Hände am Herzen. | **Erzähler:** Frau Zwirn wollte nur einmal hören, dass es schmeckt. | Untertitel | Musik; chime |
+| 52 | 1:13.99–1:16.07 | Ihr Lächeln wird zu groß. | **Erzähler:** Blöd nur: Wer lecker sagt... | Untertitel | Musik |
+| 53 | 1:16.07–1:17.19 | Du ahnst es. | **Du:** Oh nein. | Untertitel | Musik; whoosh-short |
+| 54 | 1:17.19–1:18.40 | Sie jubelt. | **Frau Zwirn:** Nachschlag! | Untertitel | Musik |
+| 55 | 1:18.40–1:20.75 | Klöße regnen, einer landet auf der Kamera. | – | NACHSCHLAG! | Musik; platsch, impact-bass-1, platsch |
 
 **Fakten:** 83 Hotdogs in 10 Minuten, 2. September 2024 ([NPR](https://www.npr.org/2024/09/03/nx-s1-5098967/joey-chestnut-hot-dog-eating-world-record)). Kleister aus Kartoffelstärke ([Uni Köln](https://uni-koeln.de/math-nat-fak/didaktiken/chemie/material/fachdid_praktikum/28_kleisterherstellung.pdf)). „Dessertmagen“ entsteht im Gehirn, Max-Planck-Institut Köln 2025 ([MPG](https://www.mpg.de/24158273/dessertmagen-entsteht-im-gehirn)).
