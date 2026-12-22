@@ -56,7 +56,7 @@ Alle Befehle vom Repo-Wurzelordner. `S=.claude/skills/tiktok-format-studio`, `P=
 | Prüfbilder | `NODE_PATH=$(npm root -g) node $S/scripts/bilder.js $P out.jpg alle:42 9` (rund 1 s je Bild). Ansehen, korrigieren, wiederholen. |
 | Drehbuch | `shots.json` schreiben, dann `scripts/drehbuch.py $P` für `drehbuch.md` mit echten Timecodes |
 | Prüfen | im Projektordner `hf.sh lint` und `hf.sh check --json` |
-| Rendern | im Hintergrund: `hf.sh render --quality delivery --workers 2 --no-best-effort -o renders/<name>.mp4`. Dauer für 60 bis 100 s Film bei 4 CPU-Kernen: Look `ink` rund 25 Minuten, `matt` und `clay` rund eine Stunde. Währenddessen keine Prüfbilder machen. |
+| Rendern | im Hintergrund, bei `matt` und `clay` mit `scripts/render_teile.sh <projekt> renders/<name>.mp4` (übersteht einen Container-Neustart), sonst `hf.sh render --quality delivery --workers 2 --no-best-effort -o renders/<name>.mp4`. Dauer für 60 bis 100 s Film bei 4 CPU-Kernen: Look `ink` rund 25 Minuten, `matt` und `clay` rund eine Stunde. Währenddessen keine Prüfbilder machen. |
 | Abnahme | `vorlagen/abnahme.md` mit /watch durchgehen, Fehler beheben, erneut prüfen |
 
 Voraussetzungen: Node, ffmpeg, Playwright-Chromium, Python mit `numpy`, `torch`, `openai-whisper` (Modell `small`). HyperFrames lädt `hf.sh` über npx nach.
