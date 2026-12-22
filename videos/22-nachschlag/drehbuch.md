@@ -34,8 +34,8 @@ Jede Zeile ist eine Einstellung; der nächste Startzeitpunkt ist der Schnittpunk
 | 26 | 0:31.38–0:33.93 | Du schiebst Horst, der Fliegenfalle, einen Kloß ins Maul. | **Erzähler:** fütterst heimlich die Zimmerpflanze. | Untertitel | Musik |
 | 27 | 0:33.93–0:34.89 | Horst mit dicken Backen. | **Erzähler:** Die Pflanze gibt ihn | HORST | Musik; pop |
 | 28 | 0:34.89–0:35.97 | Er spuckt den Kloß zurück auf deinen Teller. | **Erzähler:** zurück. | PLOPP | Musik; platsch |
-| 29 | 0:35.97–0:36.22 | Nacht im Esszimmer. | **Erzähler:** Nacht | NACHT 1 | Musik |
-| 30 | 0:36.22–0:38.54 | Tafel: Kloß = Kleister. | **Erzähler:** eins. In Klößen steckt Stärke. | STÄRKE, Klebt. Von innen. | Musik; pop |
+| 29 | 0:35.97–0:36.88 | Nacht im Esszimmer. | **Erzähler:** Nacht eins. | NACHT 1 | Musik; pop |
+| 30 | 0:36.88–0:38.54 | Tafel: Kloß = Kleister. | **Erzähler:** In Klößen steckt Stärke. | STÄRKE, Klebt. Von innen. | Musik |
 | 31 | 0:38.54–0:40.70 | Die Tafel näher. | **Erzähler:** Daraus kocht man Tapetenkleister. | Untertitel | Musik |
 | 32 | 0:40.70–0:42.25 | Du von vorn, kugelrund. | **Erzähler:** Du klebst jetzt von innen. | Untertitel | Musik |
 | 33 | 0:42.25–0:44.13 | Du reißt an der Tischkante, Kleisterfäden ziehen dich zurück. | **Du:** Ich komm nicht hoch! | KLEBT! | Musik; error |
