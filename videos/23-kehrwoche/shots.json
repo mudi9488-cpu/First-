@@ -1,0 +1,366 @@
+{
+ "titel": "Frau Zwirn, Folge 4: Kehrwoche – Drehbuch",
+ "kopf": "Format: Frau Zwirn · Ich-Perspektive, Look „ink“. Erzähler: Robert Ranger. Beat: 152 BPM, startet bei „Er gehörte dieser Frau“.",
+ "namen": {
+  "erz": "Erzähler",
+  "du": "Du",
+  "zwirn": "Frau Zwirn"
+ },
+ "fuss": "\n**Fakten:** Stuttgarter Stadtrecht von 1492 mit Vorschriften für eine saubere Stadt, gilt als Wurzel der Kehrwoche ([WLB Stuttgart](https://journals.wlb-stuttgart.de/index.php/sh/article/download/17999/18021/34981), [ZfK](https://www.zfk.de/unternehmen/nachrichten/70-jahre-zfk-kehrwoche-weggefegt)). Unmögliche Treppe, L. und R. Penrose, British Journal of Psychology 1958 ([Illusions Index](https://www.illusionsindex.org/i/penrose-stairs)). Empire State Building Run-Up: 1.576 Stufen in 9:33 Minuten, 4. Februar 2003 ([Guinness](https://www.guinnessworldrecords.com/world-records/71179-empire-state-building-run-up-fastest-time-male)).",
+ "shots": [
+  [
+   0.0,
+   0.0,
+   "Ein kleiner Saugroboter mit Augen fährt dir fröhlich entgegen. Dein Schuh kommt von oben.",
+   ""
+  ],
+  [
+   "n01.plattgetreten",
+   0.16,
+   "Standbild in Grau: Er liegt platt da, Augen und Räder fliegen.",
+   "KNIRSCH!"
+  ],
+  [
+   "n01.gehörte",
+   -0.3,
+   "Schwenk nach oben: Frau Zwirn steht riesig vor dir. Der Beat setzt ein.",
+   ""
+  ],
+  [
+   "n02",
+   -0.06,
+   "Sie reicht dir einen Besen.",
+   ""
+  ],
+  [
+   "n02.Und",
+   -0.1,
+   "Sie hält dir das gelbe Schild vors Gesicht.",
+   "KEHRWOCHE"
+  ],
+  [
+   "n03",
+   -0.1,
+   "Das Treppenhaus. Sie steht oben.",
+   ""
+  ],
+  [
+   "n03.Nur",
+   -0.1,
+   "Du fegst im Takt.",
+   ""
+  ],
+  [
+   "n04",
+   -0.08,
+   "Frau Zwirn vor ihrer Tür.",
+   ""
+  ],
+  [
+   "n04.darfst",
+   -0.1,
+   "Näher an ihr Gesicht.",
+   ""
+  ],
+  [
+   "n05",
+   -0.1,
+   "Du fegst, die Treppe ist fast sauber.",
+   "MINUTE 1, RÜCKEN 10"
+  ],
+  [
+   "d1",
+   -0.08,
+   "Du fegst angeberisch mit einer Hand.",
+   ""
+  ],
+  [
+   "n06",
+   -0.08,
+   "Sie hält eine Tafel hoch.",
+   "STUTTGART, seit 1492"
+  ],
+  [
+   "n06.fünfhundert",
+   -0.2,
+   "Die Tafel näher.",
+   ""
+  ],
+  [
+   "n07",
+   -0.08,
+   "Ihr Gesicht, kein Muskel bewegt sich.",
+   ""
+  ],
+  [
+   "n08",
+   -0.08,
+   "Die oberste Stufe, direkt vor ihren Schuhen.",
+   ""
+  ],
+  [
+   "n08.Alles",
+   -0.08,
+   "Die Treppe funkelt.",
+   "BLITZBLANK!"
+  ],
+  [
+   "d2",
+   -0.06,
+   "Du reißt die Hände hoch.",
+   ""
+  ],
+  [
+   "z1",
+   -0.9,
+   "Ein Krümel hüpft Stufe für Stufe herunter.",
+   ""
+  ],
+  [
+   "z1",
+   -0.04,
+   "Sie hebt eine Augenbraue.",
+   ""
+  ],
+  [
+   "n09",
+   -0.08,
+   "Der Krümel, riesig.",
+   "KRÜMEL"
+  ],
+  [
+   "n09.Auf",
+   -0.08,
+   "Noch näher.",
+   ""
+  ],
+  [
+   "n10",
+   -0.12,
+   "Es rieselt nach.",
+   "STUNDE 1"
+  ],
+  [
+   "n10.Dein",
+   -0.08,
+   "Der Besen verliert Borsten.",
+   ""
+  ],
+  [
+   "n10.Du",
+   -0.08,
+   "Du von vorn, mit Glatze.",
+   ""
+  ],
+  [
+   "n11",
+   -0.12,
+   "Noch mehr Krümel.",
+   "STUNDE 3"
+  ],
+  [
+   "n11.fegst",
+   -0.1,
+   "Du schiebst einen Haufen vor die Tür des Nachbarn.",
+   ""
+  ],
+  [
+   "n12",
+   -0.1,
+   "Die Tür geht auf, zwei Augen im Dunkeln, ein Besen.",
+   ""
+  ],
+  [
+   "n12.zurück",
+   -0.1,
+   "Der ganze Haufen fliegt zurück.",
+   "WUSCH!"
+  ],
+  [
+   "n13",
+   -0.14,
+   "Nacht im Treppenhaus.",
+   "NACHT 1"
+  ],
+  [
+   "n13.Forscher",
+   -0.3,
+   "Tafel: unmögliche Treppe.",
+   "TREPPE OHNE ENDE, L. & R. Penrose, 1958"
+  ],
+  [
+   "n13.Treppe",
+   -0.15,
+   "Die Tafel näher.",
+   ""
+  ],
+  [
+   "n14",
+   -0.08,
+   "Du liegst mit Zipfelmütze und Decke auf der Treppe.",
+   ""
+  ],
+  [
+   "d3",
+   -0.1,
+   "Krümel prasseln auf dich zu.",
+   ""
+  ],
+  [
+   "n15",
+   -0.14,
+   "Morgen, die Treppe ist sauber.",
+   "TAG 2"
+  ],
+  [
+   "n15.Plötzlich",
+   -0.05,
+   "Die Musik bricht ab, der Besen steht still.",
+   ""
+  ],
+  [
+   "n15.Kein",
+   -0.08,
+   "Langsame Fahrt über die leere Treppe.",
+   ""
+  ],
+  [
+   "n15.Nirgends",
+   -0.08,
+   "Du lauschst und wagst ein Lächeln.",
+   ""
+  ],
+  [
+   "n15>",
+   0.35,
+   "Ein einzelner Krümel fällt in Zeitlupe.",
+   ""
+  ],
+  [
+   "n16",
+   -0.08,
+   "Er landet.",
+   "KLACK"
+  ],
+  [
+   "z2",
+   -0.08,
+   "Sie, Hand am Kragen.",
+   ""
+  ],
+  [
+   "z2>",
+   0.06,
+   "Das Treppenhaus zittert.",
+   ""
+  ],
+  [
+   "d5",
+   -0.05,
+   "Die Krümel-Lawine, der Beat knallt zurück.",
+   "KRÜMEL-LAWINE!"
+  ],
+  [
+   "n17",
+   -0.1,
+   "Tafel: Empire State Building.",
+   "1.576 STUFEN, 9:33 Min."
+  ],
+  [
+   "n17.Stufen",
+   -0.3,
+   "Die Tafel näher.",
+   ""
+  ],
+  [
+   "n18",
+   -0.08,
+   "Ihr Gesicht, starr.",
+   ""
+  ],
+  [
+   "n19",
+   -0.1,
+   "Stille. Der kahle Besen fällt um.",
+   ""
+  ],
+  [
+   "n19.Du",
+   -0.1,
+   "Du steigst die Treppe hinauf, ihre Tür steht offen.",
+   ""
+  ],
+  [
+   "n20",
+   -0.02,
+   "Oben auf dem Boden steht ein Blech Kuchen, daneben etwas Rundes.",
+   ""
+  ],
+  [
+   "n20.Dem",
+   -0.06,
+   "Dieter, mit Pflastern geflickt.",
+   "DIETER"
+  ],
+  [
+   "n21",
+   -0.08,
+   "Er mampft Streuselkuchen.",
+   ""
+  ],
+  [
+   "n21.Und",
+   -0.1,
+   "Die Streusel kullern die ganze Treppe hinunter.",
+   ""
+  ],
+  [
+   "n22",
+   -0.08,
+   "Zum ersten Mal lächelt sie, Hände am Herzen.",
+   ""
+  ],
+  [
+   "z3",
+   -0.08,
+   "Gedeckter Tisch für zwei.",
+   ""
+  ],
+  [
+   "d6",
+   -0.08,
+   "Du bist gerührt.",
+   ""
+  ],
+  [
+   "n23",
+   -0.1,
+   "Ein Stück Kuchen auf der Gabel.",
+   ""
+  ],
+  [
+   "n23.Nur",
+   -0.08,
+   "Du kaust selig.",
+   ""
+  ],
+  [
+   "n23>",
+   0.02,
+   "Ein Krümel fällt auf den Boden.",
+   "KLACK"
+  ],
+  [
+   "z4",
+   -0.06,
+   "Sie strahlt, der Besen ist wieder da.",
+   "KEHRWOCHE!"
+  ],
+  [
+   "d7",
+   -0.1,
+   "Es regnet Streusel.",
+   ""
+  ]
+ ]
+}
