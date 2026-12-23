@@ -1,0 +1,392 @@
+{
+ "titel": "Big Cheeks (Dicke Backe), Episode 2: The Fondue – Drehbuch",
+ "kopf": "Format: Dicke Backe, englische Folge · Look „matt“. Erzähler: Rico (Stimme Jacob L., um 9 % abgesenkt).",
+ "namen": {
+  "rico": "Rico",
+  "kralle": "Knuckles",
+  "bernd": "Bernard",
+  "mama": "Mom",
+  "papa": "Dad"
+ },
+ "fuss": "",
+ "shots": [
+  [
+   "r01",
+   -0.12,
+   "Papas Riesenmund, davor Rico auf der Fonduegabel, ganz in Käse.",
+   ""
+  ],
+  [
+   "r01.fork",
+   -0.32,
+   "Nah: Käse-Rico sitzt trocken auf der Gabel.",
+   ""
+  ],
+  [
+   "r02",
+   -0.06,
+   "Standbild mit Spulstreifen.",
+   "◀◀ REWIND"
+  ],
+  [
+   "r02>",
+   0.0,
+   "Rücklauf: Tunken.",
+   "◀◀ REWIND"
+  ],
+  [
+   "r02>",
+   0.14,
+   "Rücklauf: Rico als Brot.",
+   "◀◀ REWIND"
+  ],
+  [
+   "r02>",
+   0.28,
+   "Rücklauf: Rico am Spaghetti.",
+   "◀◀ REWIND"
+  ],
+  [
+   "r03",
+   -0.12,
+   "Nachts in der Küche: Rico mit Sonnenbrille.",
+   ""
+  ],
+  [
+   "r03.three",
+   -0.06,
+   "Rico steht auf der Küchenwaage.",
+   "3 oz"
+  ],
+  [
+   "r04",
+   -0.05,
+   "Rico zeigt auf den Fonduetopf.",
+   "FONDUE"
+  ],
+  [
+   "r04.cheese",
+   -0.06,
+   "Blick in den blubbernden Käse.",
+   ""
+  ],
+  [
+   "r05",
+   -0.06,
+   "Rico, dahinter ragt der Topf auf.",
+   ""
+  ],
+  [
+   "r05.pot",
+   -0.06,
+   "Rico hüpft und reicht nicht an den Rand.",
+   ""
+  ],
+  [
+   "r06",
+   -0.12,
+   "Bernard fährt hinter der Platte hoch.",
+   ""
+  ],
+  [
+   "r06.also",
+   -0.08,
+   "Bernard und Rico schlagen ein.",
+   ""
+  ],
+  [
+   "b1",
+   -0.08,
+   "Bernards Auge, ganz nah.",
+   ""
+  ],
+  [
+   "r07",
+   -0.1,
+   "Knuckles schleppt das „Seil“ an.",
+   ""
+  ],
+  [
+   "r08",
+   -0.18,
+   "Rico hält eine schlaffe Spaghetti hoch.",
+   ""
+  ],
+  [
+   "k1",
+   -0.06,
+   "Knuckles zeigt stolz die Packung.",
+   "SPAGHETTI 50% OFF"
+  ],
+  [
+   "r09",
+   -0.18,
+   "Rico hängt an der Spaghetti über dem Topf.",
+   ""
+  ],
+  [
+   "r09>",
+   0.05,
+   "Die Spaghetti wird dünn und reißt.",
+   "SNAP!"
+  ],
+  [
+   "r09>",
+   0.5,
+   "Rico überschlägt sich und landet im Brotkorb.",
+   "PLOP!"
+  ],
+  [
+   "r10",
+   -0.2,
+   "Rico im Korb, Nudel auf dem Kopf.",
+   ""
+  ],
+  [
+   "k2",
+   -0.1,
+   "Knuckles in Panik.",
+   ""
+  ],
+  [
+   "r11",
+   -0.1,
+   "Papa schleicht herein.",
+   ""
+  ],
+  [
+   "r11.only",
+   -0.08,
+   "Papa reibt sich die Hände.",
+   ""
+  ],
+  [
+   "r12",
+   -0.06,
+   "Rico schwitzt im Brotkorb.",
+   ""
+  ],
+  [
+   "r12.become",
+   -0.12,
+   "Rico macht die Augen zu, Brotwürfel auf dem Kopf.",
+   "BREAD."
+  ],
+  [
+   "p1",
+   -0.12,
+   "Papa hebt die Fonduegabel.",
+   ""
+  ],
+  [
+   "r13",
+   -0.06,
+   "Die Gabel kreist über dem Brotkorb.",
+   ""
+  ],
+  [
+   "r13.picks",
+   -0.12,
+   "Die Gabel hebt Rico heraus, das Brot fällt ab.",
+   ""
+  ],
+  [
+   "r14",
+   -0.08,
+   "Erstes Tunken.",
+   "DIP!"
+  ],
+  [
+   "r14.twice",
+   -0.32,
+   "Zweites Tunken, der Käse zieht Fäden.",
+   "DIP!!"
+  ],
+  [
+   "r15",
+   -0.08,
+   "Käse-Rico empört sich.",
+   ""
+  ],
+  [
+   "r15.criminal",
+   -0.3,
+   "Papas Mund geht auf, zurück am Anfang.",
+   ""
+  ],
+  [
+   "r15>",
+   0.1,
+   "Ricos Augen blinzeln.",
+   "BLINK."
+  ],
+  [
+   "p2",
+   -0.12,
+   "Papa schielt auf das „Brot“.",
+   ""
+  ],
+  [
+   "p2.eyes",
+   -0.1,
+   "Rico grinst und winkt.",
+   ""
+  ],
+  [
+   "m1",
+   -0.25,
+   "Licht an: Mama.",
+   ""
+  ],
+  [
+   "m2",
+   -0.08,
+   "Papa erstarrt mit dem Hamster vor dem Mund.",
+   ""
+  ],
+  [
+   "m2.hamster",
+   -0.06,
+   "Mama außer sich.",
+   ""
+  ],
+  [
+   "p3",
+   -0.08,
+   "Papa schwitzt.",
+   ""
+  ],
+  [
+   "r16",
+   -0.15,
+   "Garten bei Nacht: Papa schläft in der Hundehütte.",
+   "GARY, Zzz"
+  ],
+  [
+   "r17",
+   -0.1,
+   "Papa neben seinem Napf.",
+   "DAD, NEW $49"
+  ],
+  [
+   "r17.they",
+   -0.08,
+   "Die neue Hütte mit Schleife.",
+   ""
+  ],
+  [
+   "r18",
+   -0.12,
+   "Rico steht steif im offenen Käfig.",
+   ""
+  ],
+  [
+   "r18.hard",
+   -0.1,
+   "Ein Kochlöffel klopft an den harten Käse.",
+   "KNOCK KNOCK"
+  ],
+  [
+   "r19",
+   -0.08,
+   "Nur die Augen wandern.",
+   ""
+  ],
+  [
+   "b2",
+   -0.35,
+   "Bernard taucht mit Serviette auf.",
+   ""
+  ],
+  [
+   "b2.where's",
+   -0.1,
+   "Bernard mit Messer und Gabel.",
+   ""
+  ],
+  [
+   "r20",
+   -0.08,
+   "Bernards Pupille wird groß.",
+   "Denkblase: Käse mit Ohren"
+  ],
+  [
+   "r20.oh",
+   -0.08,
+   "Ricos Augen, ganz nah.",
+   ""
+  ],
+  [
+   "r20.i'm",
+   -0.08,
+   "Bernard beugt sich zu Rico.",
+   ""
+  ],
+  [
+   "b3",
+   -0.15,
+   "Bernard hebt das Besteck.",
+   ""
+  ],
+  [
+   "b3>",
+   0.12,
+   "Schnitt auf das Fenster, Geräusche aus dem Off.",
+   "CRUNCH! MUNCH! SCRAPE!"
+  ],
+  [
+   "r21",
+   -0.2,
+   "Rico: links Käse, rechts blitzblank.",
+   ""
+  ],
+  [
+   "r21.half",
+   -0.08,
+   "Bernard daneben, satt.",
+   ""
+  ],
+  [
+   "m3",
+   -0.15,
+   "Morgens: Mama am Topf.",
+   ""
+  ],
+  [
+   "m3>",
+   0.06,
+   "Der Deckel fliegt weg, Knuckles füllt den Topf aus.",
+   ""
+  ],
+  [
+   "k3",
+   -0.06,
+   "Knuckles meldet Vollzug und rülpst.",
+   "BUUURP!"
+  ],
+  [
+   "r22",
+   -0.1,
+   "Mama fassungslos, Knuckles im Topf.",
+   ""
+  ],
+  [
+   "r23",
+   -0.1,
+   "Papa mit einem Paket vor der Hütte.",
+   "SPY CAM"
+  ],
+  [
+   "r23.bought",
+   -0.08,
+   "Papa mit der Kamera, das rote Licht blinkt.",
+   ""
+  ],
+  [
+   "p4",
+   -0.15,
+   "Sucherbild: Rico, halb Käse, ertappt.",
+   "REC, GARY CAM"
+  ]
+ ]
+}
