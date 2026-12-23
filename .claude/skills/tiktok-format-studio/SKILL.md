@@ -26,7 +26,7 @@ Ersetzt nach Rückmeldung des Creators: „Abendruh“ (→ Dicke Backe) und „
 5. Fakten in Folgen vor dem Rendern mit Websuche prüfen. Unbelegte Anekdoten im Bild mit Quelle kennzeichnen („laut …“) oder weglassen.
 6. **Keine Pointe zweimal.** Vor jeder Folge `ideen.md` lesen, danach aktualisieren.
 7. Sicherer Bereich bei 1080×1920: Text und Gesichter in x 120–888, y 288–1248. Untertitel liegen bei y 1140.
-8. **Erzähler sind immer Männerstimmen, tief und nah an den Referenzen.** Keine Erzählerin. Tonhöhe messen: Median deutlich unter 150 Hz.
+8. **Erzähler sind immer Männerstimmen, tief und nah an den Referenzen.** Keine Erzählerin. Tonhöhe messen: Median deutlich unter 150 Hz. **Ausnahme Frau Zwirn:** Der Creator will ab Folge 6 die Erzählstimme aus Folge 1 (`ndyktyz9kUWVz5ifOP2H`), siehe `figuren.md`.
 9. **Räume voll einrichten** (`kit/extra.js`): Muster, Möbel, Bilder, Kleinkram. Mehrere Orte oder Lichtstimmungen pro Folge. Leere Bühnen wirken billig.
 10. **Lustig vor niedlich:** etwa alle fünf Sekunden eine neue Wendung oder ein Gag, der auf dem vorigen aufbaut. Die größte Überraschung im letzten Drittel, danach noch ein Nachschlag.
 11. **Der Beat gehört zum Format.** Frau Zwirn: eigener, eingängiger Beat um 152 BPM mit kräftigem Bass. Er startet mit „… gehörte dieser Frau“, läuft durch, wird unter der Geschichte leiser, ist nur am Tiefpunkt ganz weg und kommt zur Auflösung voll zurück. Figuren, Lampe, Gegenstände und Kamera bewegen sich auf den Schlag. Themen wählen, die jeder kennt und die sofort lustig sind (Rückmeldung des Creators: Schnecken waren langweilig).

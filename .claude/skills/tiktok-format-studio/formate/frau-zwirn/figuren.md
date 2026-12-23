@@ -13,7 +13,7 @@
 
 Welt: Büro mit Fliesenboden, lila Holzpaneel, Leuchttafel „IHR PLATZ“, Plakat BITTE NICHT SETZEN, Wand „Mitarbeiterin des Monats“ (immer sie).
 
-Stimmen (ElevenLabs): Erzähler ab Folge 2 `ML23UVoFL5mI6APbRAeR` (Robert Ranger, tief, männlich; die Stimme aus Folge 1 nicht mehr verwenden) · Hotline/Frau Zwirn `zLd785CYtzW2Wndqs0Wx` · Du `VJ6RlQD1le620taxztQk`
+Stimmen (ElevenLabs): Erzähler **ab Folge 6 wieder die Stimme aus Folge 1: `ndyktyz9kUWVz5ifOP2H`** (Vorgabe des Creators vom 23.12.2026, geht vor Regel 8 im Skill). Folge 2 bis 5 hatten `ML23UVoFL5mI6APbRAeR` (Robert Ranger), nicht mehr verwenden · Hotline/Frau Zwirn `zLd785CYtzW2Wndqs0Wx` · Du `VJ6RlQD1le620taxztQk`
 Musik: `assets/ton/musik_warte.mp3` (eigene Komposition, mit Telefonfilter)
 Folge 2 spielt in Frau Zwirns Wohnzimmer mit Schneckenporträts. Musik dort: `musik_rennen.mp3`.
 Folge 3 spielt im Esszimmer: Hausordnung („Ich bin satt“ sagt man nicht), drei Porträts eines immer runderen Gastes, Radio. Frau Zwirn trägt Schürze und Kelle. Musik: `musik_nachschlag.mp3`, 152 BPM, Bass ohne Vorlauf, der neue Standard für die Reihe.
