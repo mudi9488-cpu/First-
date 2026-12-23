@@ -12,7 +12,7 @@ nur fragen, wenn Material oder Zugriff fehlt. Mit dem Creator Deutsch sprechen, 
 | Format | Ordner | Klasse | Letzte Folge |
 |---|---|---|---|
 | Frau Zwirn | `formate/frau-zwirn/` | A, Look `ink` | `videos/22-nachschlag` (Folge 3) |
-| Dicke Backe (Rico, **Videos auf Englisch**) | `formate/dicke-backe/` | B, Look `matt` | `videos/20-dicke-backe-01` |
+| Dicke Backe (Rico, **Videos auf Englisch**) | `formate/dicke-backe/` | B, Look `matt` | `videos/23-dicke-backe-02` (Folge 2) |
 | Kein Ding, Meister | `formate/kein-ding-meister/` | C, Look `clay` | `videos/21-kein-ding-meister-01` |
 
 Ersetzt nach Rückmeldung des Creators: „Abendruh“ (→ Dicke Backe) und „Kein Ding, Chefin“ (→ Kein Ding, Meister). Deren Ordner bleiben wegen der Timecode-Belege. Fragt jemand nach Folge 2 davon, kurz auf das neue Format hinweisen und dieses nehmen.
