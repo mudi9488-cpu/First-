@@ -15,3 +15,4 @@ Belege mit Timecodes stehen in `../kein-ding-chefin/steckbrief.md` (gleiche Refe
 5. Der Kunde findet es überraschend gut, Horst verkauft es teurer.
 6. Letzter Satz gibt ungewollt den nächsten Auftrag, das Schlussbild zeigt ihn erledigt.
 7. 65 bis 80 s, Endbild mindestens 2 s.
+8. **Der Energydrink-Gag gehört in jede Folge** (Wunsch des Creators nach Folge 2, wie in den Referenzen; in Folge 2 fehlte er). Kern: Finn ist sichtbar überdreht und wird ertappt, bringt eine durchsichtige Ausrede, Horst sagt „Will ich gar nich wissen“ oder Ähnliches, dann kommt der Auftrag. Dose von Anfang an im Bild, winzige Pupillen, Zittern. Vor der Ausführung ein Schluck als Startschuss, zum Schluss lässt die Wirkung nach oder die nächste Dose zischt. Ausrede und Dosenbild jede Folge neu. Der Rausch kommt nur vom Energydrink, keine Drogen und keine Anspielungen darauf.
