@@ -11,7 +11,7 @@ nur fragen, wenn Material oder Zugriff fehlt. Alles auf Deutsch, kurze Zwischens
 
 | Format | Ordner | Klasse | Letzte Folge |
 |---|---|---|---|
-| Frau Zwirn | `formate/frau-zwirn/` | A, Look `ink` | `videos/23-kehrwoche` (Folge 4) |
+| Frau Zwirn | `formate/frau-zwirn/` | A, Look `ink` | `videos/24-geschenke` (Folge 5) |
 | Dicke Backe | `formate/dicke-backe/` | B, Look `matt` | `videos/20-dicke-backe-01` |
 | Kein Ding, Meister | `formate/kein-ding-meister/` | C, Look `clay` | `videos/21-kein-ding-meister-01` |
 
@@ -55,18 +55,18 @@ Alle Befehle vom Repo-Wurzelordner. `S=.claude/skills/tiktok-format-studio`, `P=
 | Anlegen | `$S/scripts/neu.sh $P <A\|B\|C> "Titel"` |
 | Text | `lines.json` = `{"id": "Zeile"}`. Anfangsbuchstabe der id bestimmt die Figur (`who` in `schnitt.json`). |
 | Stimmen | ElevenLabs, Modell `eleven_v4`, Voice-IDs in `figuren.md`. **Pro Rolle eine Aufnahme** mit `[long pause]` zwischen den Zeilen, das klingt am gleichmäßigsten. |
-| Zerlegen | `scripts/split_voice.py aufnahme.mp3 $P/voice "id\|Text" …` |
-| Wortzeiten | `scripts/words.py $P/lines.json $P/voice $P/voice.json`. Prüft per Whisper, ob Text und Ton passen. `WARN` heißt: anhören oder neu aufnehmen. Viele `WARN` hintereinander heißen meist: um eine Zeile versetzt zerlegt, dann nur die Dateien umbenennen. |
+| Zerlegen + Wortzeiten | `scripts/zerlegen.py $P n=erzaehler.mp3 d=du.mp3 z=zwirn.mp3` schneidet jede Aufnahme über den Text (nicht über Pausen) in Zeilen und schreibt `voice.json`. Rund eine Minute. `WARN` heißt: anhören, Wortzeit von Hand setzen oder neu aufnehmen (kommt bei Lachen vor). Die alten Skripte `split_voice.py` und `words.py` nur noch als Ersatz. |
 | Straffen | `scripts/straffen.py $P 0.16 1.1 [ausgenommene,ids] [nur-präfixe]` kürzt Pausen in den Zeilen und zieht das Tempo an. Originale bleiben in `voice/roh`. Ab etwa 1,15 klingt es gehetzt. |
 | Schnitt + Ton | `schnitt.json` schreiben (Muster: letzte Folge), dann `scripts/schnitt.py $P`. Ergebnis: `timeline.js`, `mix.wav` (Ziel −14 LUFS), `untertitel.srt`, Länge in `index.html`. Musik mit Takt: Eintrag `"bpm": 76` schreibt `TL.beat` für die Szene (halbes Tempo, zum Nicken), `"weiter": true` führt denselben Titel nahtlos mit anderem Pegel fort. Geräusche mit `~` vor dem Anker rasten auf den nächsten Schlag ein. `n01#3` ist das vierte Wort. Danach prüfen, ob der Schlag vor dem nächsten Bildschnitt liegt. |
 | Bild | `$P/assets/szene.js`. Am besten von der letzten Folge kopieren: Welt und Figuren bleiben, Einstellungen sind neu. Alles hängt an Ankern wie `at('n01.Wort')`, nie an festen Sekunden. |
-| Prüfbilder | `NODE_PATH=$(npm root -g) node $S/scripts/bilder.js $P out.jpg alle:42 9` (rund 1 s je Bild). Ansehen, korrigieren, wiederholen. |
+| Prüfbilder | `NODE_PATH=$(npm root -g) node $S/scripts/bilder.js $P out.jpg alle:42 9` (rund 1 s je Bild). Ansehen, korrigieren, wiederholen. Je Einstellung ein Bild: `scripts/zeiten.py $P 3` liefert drei Zeitlisten für drei parallele Aufrufe. |
 | Drehbuch | `shots.json` schreiben, dann `scripts/drehbuch.py $P` für `drehbuch.md` mit echten Timecodes |
 | Prüfen | im Projektordner `hf.sh lint` und `hf.sh check --json` |
 | Rendern | im Hintergrund, bei `matt` und `clay` mit `scripts/render_teile.sh <projekt> renders/<name>.mp4` (übersteht einen Container-Neustart), sonst `hf.sh render --quality delivery --workers 2 --no-best-effort -o renders/<name>.mp4`. Dauer für 60 bis 100 s Film bei 4 CPU-Kernen: Look `ink` rund 25 Minuten, `matt` und `clay` rund eine Stunde. Währenddessen keine Prüfbilder machen. |
+| Schneller rendern | Vor `check` und `render`: `export HYPERFRAMES_BROWSER_PATH=/opt/pw-browsers/chromium_headless_shell PRODUCER_HEADLESS_SHELL_PATH=/opt/pw-browsers/chromium_headless_shell`, dazu `--workers 3 --max-bitrate 5M` (Datei bleibt unter 100 MB, sonst lehnen GitHub und Buffer sie ab). |
 | Abnahme | `vorlagen/abnahme.md` mit /watch durchgehen, Fehler beheben, erneut prüfen |
 
-Ist ElevenLabs gestört: Bild mit Platzhalterzeiten vorbauen (`voice.json` aus Wortlängen schätzen), Stimmen später einsetzen. `words.py` in zwei Hälften parallel mit je 2 Threads laufen lassen.
+Ist ElevenLabs gestört: Bild mit Platzhalterzeiten vorbauen (`voice.json` aus Wortlängen schätzen), Stimmen später einsetzen.
 
 Voraussetzungen: Node, ffmpeg, Playwright-Chromium, Python mit `numpy`, `torch`, `openai-whisper` (Modell `small`). HyperFrames lädt `hf.sh` über npx nach.
 

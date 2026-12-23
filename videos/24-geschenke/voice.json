@@ -1,0 +1,1152 @@
+{
+"n01": {
+"text": "Du hast gerade einen Schneemann überfahren. Er gehörte dieser Frau.",
+"dur": 3.59,
+"words": [
+[
+"Du",
+0.04,
+0.16
+],
+[
+"hast",
+0.16,
+0.31
+],
+[
+"gerade",
+0.32,
+0.66
+],
+[
+"einen",
+0.66,
+0.9
+],
+[
+"Schneemann",
+0.9,
+1.42
+],
+[
+"überfahren.",
+1.42,
+1.93
+],
+[
+"Er",
+2.3,
+2.44
+],
+[
+"gehörte",
+2.45,
+2.8
+],
+[
+"dieser",
+2.8,
+3.01
+],
+[
+"Frau.",
+3.01,
+3.37
+]
+]
+},
+"n02": {
+"text": "Also setzt sie dich an den Tisch. Und gibt dir Papier.",
+"dur": 3.371,
+"words": [
+[
+"Also",
+0.06,
+0.66
+],
+[
+"setzt",
+0.67,
+0.92
+],
+[
+"sie",
+0.93,
+1.15
+],
+[
+"dich",
+1.15,
+1.29
+],
+[
+"an",
+1.29,
+1.44
+],
+[
+"den",
+1.44,
+1.55
+],
+[
+"Tisch.",
+1.56,
+1.9
+],
+[
+"Und",
+2.19,
+2.3
+],
+[
+"gibt",
+2.52,
+2.62
+],
+[
+"dir",
+2.63,
+2.77
+],
+[
+"Papier.",
+2.78,
+3.25
+]
+]
+},
+"n03": {
+"text": "Geschenke einpacken. Nur vier Stück.",
+"dur": 2.067,
+"words": [
+[
+"Geschenke",
+0.06,
+0.4
+],
+[
+"einpacken.",
+0.83,
+0.93
+],
+[
+"Nur",
+1.15,
+1.3
+],
+[
+"vier",
+1.3,
+1.59
+],
+[
+"Stück.",
+1.6,
+1.88
+]
+]
+},
+"n04": {
+"text": "Ist alles verpackt, darfst du gehen.",
+"dur": 1.8,
+"words": [
+[
+"Ist",
+0.04,
+0.15
+],
+[
+"alles",
+0.16,
+0.34
+],
+[
+"verpackt,",
+0.35,
+0.9
+],
+[
+"darfst",
+1.12,
+1.36
+],
+[
+"du",
+1.36,
+1.44
+],
+[
+"gehen.",
+1.44,
+1.63
+]
+]
+},
+"n05": {
+"text": "Minute eins. Ein Buch.",
+"dur": 1.733,
+"words": [
+[
+"Minute",
+0.03,
+0.21
+],
+[
+"eins.",
+0.22,
+0.67
+],
+[
+"Ein",
+1.08,
+1.21
+],
+[
+"Buch.",
+1.21,
+1.48
+]
+]
+},
+"n06": {
+"text": "Dann das Klebeband. Du suchst den Anfang.",
+"dur": 2.505,
+"words": [
+[
+"Dann",
+0.04,
+0.19
+],
+[
+"das",
+0.19,
+0.48
+],
+[
+"Klebeband.",
+0.49,
+1.03
+],
+[
+"Du",
+1.46,
+1.53
+],
+[
+"suchst",
+1.54,
+1.84
+],
+[
+"den",
+1.85,
+1.95
+],
+[
+"Anfang.",
+1.95,
+2.28
+]
+]
+},
+"n07": {
+"text": "Den hat noch nie jemand gefunden.",
+"dur": 1.771,
+"words": [
+[
+"Den",
+0.02,
+0.14
+],
+[
+"hat",
+0.14,
+0.33
+],
+[
+"noch",
+0.34,
+0.54
+],
+[
+"nie",
+0.54,
+0.81
+],
+[
+"jemand",
+0.81,
+1.1
+],
+[
+"gefunden.",
+1.1,
+1.42
+]
+]
+},
+"n08": {
+"text": "Im Vakuum abgerollt, sendet Klebeband sogar Röntgenstrahlen aus.",
+"dur": 3.952,
+"words": [
+[
+"Im",
+0.02,
+0.16
+],
+[
+"Vakuum",
+0.17,
+0.56
+],
+[
+"abgerollt,",
+0.87,
+1.29
+],
+[
+"sendet",
+1.48,
+1.74
+],
+[
+"Klebeband",
+1.75,
+2.31
+],
+[
+"sogar",
+2.31,
+2.58
+],
+[
+"Röntgenstrahlen",
+2.94,
+3.46
+],
+[
+"aus.",
+3.47,
+3.67
+]
+]
+},
+"n09": {
+"text": "Bei dir macht es nur Falten.",
+"dur": 1.79,
+"words": [
+[
+"Bei",
+0.04,
+0.14
+],
+[
+"dir",
+0.14,
+0.39
+],
+[
+"macht",
+0.68,
+0.83
+],
+[
+"es",
+0.84,
+1.0
+],
+[
+"nur",
+1.0,
+1.17
+],
+[
+"Falten.",
+1.17,
+1.63
+]
+]
+},
+"n10": {
+"text": "Stunde eins. Ein Ball. Du suchst die Ecken.",
+"dur": 2.686,
+"words": [
+[
+"Stunde",
+0.06,
+0.3
+],
+[
+"eins.",
+0.31,
+0.7
+],
+[
+"Ein",
+1.05,
+1.16
+],
+[
+"Ball.",
+1.16,
+1.43
+],
+[
+"Du",
+1.71,
+1.81
+],
+[
+"suchst",
+1.82,
+2.15
+],
+[
+"die",
+2.16,
+2.3
+],
+[
+"Ecken.",
+2.3,
+2.51
+]
+]
+},
+"n11": {
+"text": "Stunde drei. Ein Kaktus.",
+"dur": 1.838,
+"words": [
+[
+"Stunde",
+0.06,
+0.28
+],
+[
+"drei.",
+0.28,
+0.73
+],
+[
+"Ein",
+0.97,
+1.1
+],
+[
+"Kaktus.",
+1.11,
+1.68
+]
+]
+},
+"n12": {
+"text": "Er hat dich eingepackt.",
+"dur": 1.267,
+"words": [
+[
+"Er",
+0.0,
+0.14
+],
+[
+"hat",
+0.15,
+0.31
+],
+[
+"dich",
+0.32,
+0.43
+],
+[
+"eingepackt.",
+0.43,
+1.17
+]
+]
+},
+"n13": {
+"text": "Eine Studie sagt: Schlampig verpackte Geschenke kommen besser an.",
+"dur": 3.543,
+"words": [
+[
+"Eine",
+0.0,
+0.18
+],
+[
+"Studie",
+0.19,
+0.58
+],
+[
+"sagt:",
+0.58,
+0.85
+],
+[
+"Schlampig",
+1.3,
+1.65
+],
+[
+"verpackte",
+2.02,
+2.1
+],
+[
+"Geschenke",
+2.11,
+2.52
+],
+[
+"kommen",
+2.53,
+2.81
+],
+[
+"besser",
+2.82,
+3.1
+],
+[
+"an.",
+3.1,
+3.4
+]
+]
+},
+"n14": {
+"text": "Frau Zwirn kennt die Studie nicht.",
+"dur": 1.933,
+"words": [
+[
+"Frau",
+0.03,
+0.25
+],
+[
+"Zwirn",
+0.26,
+0.72
+],
+[
+"kennt",
+0.83,
+0.97
+],
+[
+"die",
+0.98,
+1.12
+],
+[
+"Studie",
+1.13,
+1.5
+],
+[
+"nicht.",
+1.5,
+1.71
+]
+]
+},
+"n15": {
+"text": "Nacht eins. Ein Fahrrad.",
+"dur": 1.848,
+"words": [
+[
+"Nacht",
+0.06,
+0.25
+],
+[
+"eins.",
+0.35,
+0.74
+],
+[
+"Ein",
+1.01,
+1.15
+],
+[
+"Fahrrad.",
+1.16,
+1.69
+]
+]
+},
+"n16": {
+"text": "Keiner wird es je erraten.",
+"dur": 1.771,
+"words": [
+[
+"Keiner",
+0.04,
+0.3
+],
+[
+"wird",
+0.3,
+0.6
+],
+[
+"es",
+0.61,
+0.81
+],
+[
+"je",
+0.81,
+1.06
+],
+[
+"erraten.",
+1.06,
+1.72
+]
+]
+},
+"n17": {
+"text": "Tag zwei. Alles verpackt. Sie nickt sogar.",
+"dur": 2.896,
+"words": [
+[
+"Tag",
+0.06,
+0.19
+],
+[
+"zwei.",
+0.2,
+0.63
+],
+[
+"Alles",
+0.9,
+1.09
+],
+[
+"verpackt.",
+1.1,
+1.7
+],
+[
+"Sie",
+1.9,
+2.07
+],
+[
+"nickt",
+2.08,
+2.33
+],
+[
+"sogar.",
+2.34,
+2.66
+]
+]
+},
+"n18": {
+"text": "Fast geschafft.",
+"dur": 0.962,
+"words": [
+[
+"Fast",
+0.04,
+0.29
+],
+[
+"geschafft.",
+0.37,
+0.7
+]
+]
+},
+"n19": {
+"text": "Da brichst du. Und liest zum ersten Mal die Kärtchen.",
+"dur": 3.01,
+"words": [
+[
+"Da",
+0.01,
+0.17
+],
+[
+"brichst",
+0.18,
+0.57
+],
+[
+"du.",
+0.57,
+0.72
+],
+[
+"Und",
+0.96,
+1.06
+],
+[
+"liest",
+1.06,
+1.34
+],
+[
+"zum",
+1.35,
+1.5
+],
+[
+"ersten",
+1.66,
+1.9
+],
+[
+"Mal",
+1.96,
+2.22
+],
+[
+"die",
+2.23,
+2.41
+],
+[
+"Kärtchen.",
+2.42,
+2.87
+]
+]
+},
+"n20": {
+"text": "Für Frau Zwirn. Von Frau Zwirn.",
+"dur": 2.495,
+"words": [
+[
+"Für",
+0.06,
+0.3
+],
+[
+"Frau",
+0.3,
+0.57
+],
+[
+"Zwirn.",
+0.58,
+1.12
+],
+[
+"Von",
+1.31,
+1.55
+],
+[
+"Frau",
+1.78,
+1.95
+],
+[
+"Zwirn.",
+1.95,
+2.47
+]
+]
+},
+"n21": {
+"text": "Alle vier.",
+"dur": 0.733,
+"words": [
+[
+"Alle",
+0.01,
+0.23
+],
+[
+"vier.",
+0.23,
+0.51
+]
+]
+},
+"n22": {
+"text": "Ach, und der Schneemann? Dem geht's blendend.",
+"dur": 2.81,
+"words": [
+[
+"Ach,",
+0.0,
+0.26
+],
+[
+"und",
+0.27,
+0.56
+],
+[
+"der",
+0.8,
+0.9
+],
+[
+"Schneemann?",
+0.9,
+1.34
+],
+[
+"Dem",
+1.64,
+1.75
+],
+[
+"geht's",
+1.76,
+2.13
+],
+[
+"blendend.",
+2.13,
+2.63
+]
+]
+},
+"n23": {
+"text": "Er wohnt jetzt in der Kühltruhe. Bei den Erbsen.",
+"dur": 2.381,
+"words": [
+[
+"Er",
+0.04,
+0.11
+],
+[
+"wohnt",
+0.11,
+0.32
+],
+[
+"jetzt",
+0.32,
+0.48
+],
+[
+"in",
+0.49,
+0.67
+],
+[
+"der",
+0.67,
+0.78
+],
+[
+"Kühltruhe.",
+0.79,
+1.37
+],
+[
+"Bei",
+1.57,
+1.67
+],
+[
+"den",
+1.67,
+1.78
+],
+[
+"Erbsen.",
+1.79,
+2.26
+]
+]
+},
+"n24": {
+"text": "Frau Zwirn wollte nur einmal etwas auspacken, das sie noch nicht kennt.",
+"dur": 3.79,
+"words": [
+[
+"Frau",
+0.04,
+0.22
+],
+[
+"Zwirn",
+0.23,
+0.66
+],
+[
+"wollte",
+0.66,
+0.83
+],
+[
+"nur",
+0.83,
+1.08
+],
+[
+"einmal",
+1.25,
+1.51
+],
+[
+"etwas",
+1.52,
+1.86
+],
+[
+"auspacken,",
+2.44,
+2.58
+],
+[
+"das",
+2.65,
+2.77
+],
+[
+"sie",
+2.77,
+2.89
+],
+[
+"noch",
+2.89,
+3.06
+],
+[
+"nicht",
+3.06,
+3.21
+],
+[
+"kennt.",
+3.3,
+3.53
+]
+]
+},
+"n25": {
+"text": "Also schenkst du ihr deine Mütze.",
+"dur": 1.762,
+"words": [
+[
+"Also",
+0.04,
+0.31
+],
+[
+"schenkst",
+0.32,
+0.77
+],
+[
+"du",
+0.78,
+0.87
+],
+[
+"ihr",
+0.87,
+0.98
+],
+[
+"deine",
+0.98,
+1.19
+],
+[
+"Mütze.",
+1.2,
+1.57
+]
+]
+},
+"d1": {
+"text": "Kinderspiel!",
+"dur": 1.89,
+"words": [
+[
+"Kinderspiel!",
+0.75,
+1.75
+]
+]
+},
+"d2": {
+"text": "Fertig!",
+"dur": 0.85,
+"words": [
+[
+"Fertig!",
+0.04,
+0.72
+]
+]
+},
+"d3": {
+"text": "Aua!",
+"dur": 1.04,
+"words": [
+[
+"Aua!",
+0.04,
+0.54
+]
+]
+},
+"d5": {
+"text": "Neeeein!",
+"dur": 1.48,
+"words": [
+[
+"Neeeein!",
+0.04,
+0.72
+]
+]
+},
+"d6": {
+"text": "Frohe Weihnachten.",
+"dur": 1.14,
+"words": [
+[
+"Frohe",
+0.04,
+0.37
+],
+[
+"Weihnachten.",
+0.37,
+0.93
+]
+]
+},
+"d7": {
+"text": "Oh nein.",
+"dur": 0.85,
+"words": [
+[
+"Oh",
+0.04,
+0.23
+],
+[
+"nein.",
+0.36,
+0.61
+]
+]
+},
+"z1": {
+"text": "Da schaut noch was raus.",
+"dur": 1.39,
+"words": [
+[
+"Da",
+0.04,
+0.16
+],
+[
+"schaut",
+0.16,
+0.38
+],
+[
+"noch",
+0.39,
+0.56
+],
+[
+"was",
+0.56,
+0.72
+],
+[
+"raus.",
+0.72,
+1.06
+]
+]
+},
+"z2": {
+"text": "Und jetzt die Schleifen.",
+"dur": 1.4,
+"words": [
+[
+"Und",
+0.04,
+0.16
+],
+[
+"jetzt",
+0.17,
+0.46
+],
+[
+"die",
+0.47,
+0.68
+],
+[
+"Schleifen.",
+0.68,
+1.2
+]
+]
+},
+"z3": {
+"text": "Oh. Wie schön.",
+"dur": 1.76,
+"words": [
+[
+"Oh.",
+0.04,
+0.41
+],
+[
+"Wie",
+0.88,
+1.03
+],
+[
+"schön.",
+1.03,
+1.53
+]
+]
+},
+"z4": {
+"text": "Haben Sie den Kassenbon?",
+"dur": 1.33,
+"words": [
+[
+"Haben",
+0.04,
+0.24
+],
+[
+"Sie",
+0.24,
+0.4
+],
+[
+"den",
+0.4,
+0.56
+],
+[
+"Kassenbon?",
+0.57,
+1.14
+]
+]
+}
+}

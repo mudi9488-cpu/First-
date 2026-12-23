@@ -1,0 +1,342 @@
+{
+ "titel": "Frau Zwirn, Folge 5: Geschenke – Drehbuch",
+ "kopf": "Format: Frau Zwirn · Ich-Perspektive, Look „ink“. Erzähler: Robert Ranger. Beat: 152 BPM, startet bei „Er gehörte dieser Frau“.",
+ "namen": {
+  "erz": "Erzähler",
+  "du": "Du",
+  "zwirn": "Frau Zwirn"
+ },
+ "fuss": "\n**Fakten:** Klebeband sendet beim Abrollen im Vakuum Röntgenstrahlen aus, UCLA, Nature 2008 ([Scientific American](https://www.scientificamerican.com/article/x-ray-machine-adhesive-tape/)). An der Luft passiert das nicht. Schlampig verpackte Geschenke von Freunden kommen besser an, Rixom, Mas, Rixom, Journal of Consumer Psychology 2019 ([Vanderbilt](https://news.vanderbilt.edu/2019/12/05/no-it-doesnt-matter-how-nicely-you-wrap-that-gift-except-when-it-does/)); bei Bekannten ist es umgekehrt, deshalb steht „gilt unter Freunden“ auf der Tafel.",
+ "shots": [
+  [
+   0.0,
+   0.0,
+   "Du rodelst auf einen Schneemann zu.",
+   ""
+  ],
+  [
+   "n01.überfahren",
+   0.16,
+   "Standbild in Grau: Er zerfällt in Kugeln.",
+   "PLUMPS!"
+  ],
+  [
+   "n01.gehörte",
+   -0.3,
+   "Frau Zwirn steht riesig vor dir. Der Beat setzt ein.",
+   ""
+  ],
+  [
+   "n02",
+   -0.04,
+   "Du sitzt im Reklamationsbüro. Hinten: Baum, Kühltruhe mit rotem Schal.",
+   ""
+  ],
+  [
+   "n02.Und",
+   -0.1,
+   "Sie hält dir eine Rolle Geschenkpapier hin.",
+   ""
+  ],
+  [
+   "n03",
+   -0.1,
+   "Buch, Ball, Kaktus und Fahrrad fallen im Takt auf den Tisch.",
+   ""
+  ],
+  [
+   "n03.Nur",
+   -0.1,
+   "Alle vier Sachen.",
+   "4 STÜCK"
+  ],
+  [
+   "n04",
+   -0.08,
+   "Frau Zwirn von vorn.",
+   ""
+  ],
+  [
+   "n04.darfst",
+   -0.1,
+   "Näher an ihr Gesicht.",
+   ""
+  ],
+  [
+   "n05",
+   -0.1,
+   "Das Buch liegt auf dem Papier.",
+   "MINUTE 1, NERVEN 10"
+  ],
+  [
+   "d1",
+   -0.08,
+   "Du grinst, Mütze auf dem Kopf.",
+   ""
+  ],
+  [
+   "n06",
+   -0.08,
+   "Die Klebebandrolle dreht sich riesig im Bild.",
+   ""
+  ],
+  [
+   "n06.Du",
+   -0.08,
+   "Du schielst auf die Rolle.",
+   "WO IST DER ANFANG?"
+  ],
+  [
+   "n07",
+   -0.08,
+   "Ihr Gesicht, kein Muskel bewegt sich.",
+   ""
+  ],
+  [
+   "n08",
+   -0.08,
+   "Tafel mit Röntgenhand.",
+   "KLEBEBAND, im Vakuum: Röntgenstrahlen!"
+  ],
+  [
+   "n08.sendet",
+   -0.1,
+   "Die Tafel näher.",
+   ""
+  ],
+  [
+   "n09",
+   -0.08,
+   "Du ringst mit dem zerknitterten Paket.",
+   ""
+  ],
+  [
+   "d2",
+   -0.06,
+   "Du hältst es stolz hoch.",
+   ""
+  ],
+  [
+   "z1",
+   -0.2,
+   "Die Buchecke schaut heraus.",
+   "HUST"
+  ],
+  [
+   "z1.was",
+   -0.05,
+   "Sie hebt eine Augenbraue.",
+   ""
+  ],
+  [
+   "n10",
+   -0.12,
+   "Der Ball.",
+   "STUNDE 1"
+  ],
+  [
+   "n10.Du",
+   -0.08,
+   "Du drehst den Ball im Papier und suchst Ecken.",
+   "RUND."
+  ],
+  [
+   "n11",
+   -0.12,
+   "Der Kaktus.",
+   "STUNDE 3"
+  ],
+  [
+   "n11.Ein",
+   -0.05,
+   "Deine Hände nähern sich vorsichtig.",
+   ""
+  ],
+  [
+   "d3",
+   -0.06,
+   "Hände hoch, die Stacheln schauen durchs Papier.",
+   "PIKS!"
+  ],
+  [
+   "n12",
+   -0.1,
+   "Du steckst selbst im Papier, mit Schleife.",
+   "EINGEPACKT"
+  ],
+  [
+   "n13",
+   -0.1,
+   "Tafel: ordentlich gegen schlampig.",
+   "STUDIE 2019, gilt unter Freunden"
+  ],
+  [
+   "n13.kommen",
+   -0.2,
+   "Die Tafel näher.",
+   ""
+  ],
+  [
+   "n14",
+   -0.08,
+   "Ihr Gesicht, starr.",
+   ""
+  ],
+  [
+   "n15",
+   -0.14,
+   "Nacht im Büro.",
+   "NACHT 1"
+  ],
+  [
+   "n15.Ein",
+   -0.05,
+   "Ein Fahrrad landet auf dem Tisch.",
+   ""
+  ],
+  [
+   "n16",
+   -0.1,
+   "Verpackt sieht es exakt aus wie ein Fahrrad.",
+   "WAS IST DAS NUR?"
+  ],
+  [
+   "n17",
+   -0.14,
+   "Vier Pakete, überall Schnipsel.",
+   "TAG 2"
+  ],
+  [
+   "n17.Sie",
+   -0.1,
+   "Sie nickt.",
+   ""
+  ],
+  [
+   "n18",
+   -0.1,
+   "Du strahlst.",
+   ""
+  ],
+  [
+   "z2",
+   -0.4,
+   "Die Musik bricht ab. Sie hebt eine Schleife.",
+   ""
+  ],
+  [
+   "z2.Schleifen",
+   -0.08,
+   "Näher.",
+   ""
+  ],
+  [
+   "z2>",
+   0.1,
+   "Dein Auge zuckt.",
+   ""
+  ],
+  [
+   "d5",
+   -0.05,
+   "Schleifen und Bänder regnen, der Beat knallt zurück.",
+   "SCHLEIFEN!"
+  ],
+  [
+   "n19",
+   -0.1,
+   "Dein Kopf sinkt auf den Tisch.",
+   ""
+  ],
+  [
+   "n19.Und",
+   -0.08,
+   "Deine Hand greift nach dem Kärtchen.",
+   ""
+  ],
+  [
+   "n20",
+   -0.2,
+   "Das Kärtchen groß.",
+   "Für: Frau Zwirn"
+  ],
+  [
+   "n20.Von",
+   -0.16,
+   "Es dreht sich um.",
+   "Von: Frau Zwirn"
+  ],
+  [
+   "n21",
+   -0.12,
+   "Fahrt über alle Pakete, sie schaut auf den Tisch.",
+   "ALLE 4"
+  ],
+  [
+   "n22",
+   -0.3,
+   "Schwenk zur Kühltruhe, der rote Schal schaut heraus.",
+   ""
+  ],
+  [
+   "n22.Dem",
+   -0.08,
+   "Der Deckel fliegt auf: der Schneemann, mit Pflastern.",
+   "BRRR!"
+  ],
+  [
+   "n23",
+   -0.08,
+   "Er winkt zwischen Erbsentüten.",
+   ""
+  ],
+  [
+   "n24",
+   -0.1,
+   "Sie steht allein hinter ihren Paketen.",
+   ""
+  ],
+  [
+   "n24.das",
+   -0.1,
+   "Ihr trauriges Gesicht.",
+   ""
+  ],
+  [
+   "n25",
+   -0.1,
+   "Du ziehst die Mütze vom Kopf und packst sie ein.",
+   ""
+  ],
+  [
+   "d6",
+   -0.25,
+   "Du reichst ihr das krumme Päckchen.",
+   ""
+  ],
+  [
+   "z3",
+   -0.15,
+   "Sie trägt die Mütze auf dem Haarturm und lächelt zum ersten Mal.",
+   ""
+  ],
+  [
+   "z4",
+   -0.25,
+   "Ihr Lächeln wird zu groß.",
+   ""
+  ],
+  [
+   "d7",
+   -0.08,
+   "Du ahnst es.",
+   ""
+  ],
+  [
+   "d7>",
+   0.08,
+   "Schleifen regnen wieder.",
+   "UMTAUSCH!"
+  ]
+ ]
+}

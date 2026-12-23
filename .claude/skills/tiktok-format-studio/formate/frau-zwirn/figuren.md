@@ -7,6 +7,7 @@
 **Horst**, Venusfliegenfalle auf einem Hocker im Esszimmer. Bekommt heimlich Essen zugesteckt und spuckt es zurück. Seit Folge 3.
 **Dieter**, türkiser Saugroboter mit Kulleraugen und Pflastern. Frisst Streuselkuchen und kleckert. Seit Folge 4.
 **Der Nachbar**, nur zwei Augen im Dunkeln und ein Besen. Fegt alles zurück. Seit Folge 4.
+**Der Schneemann**, wohnt mit Pflastern in der Kühltruhe bei den Erbsen und winkt. Seit Folge 5.
 **Der Gartenzwerg**, seit Folge 3 schief mit Kloß geklebt. Darf im Hintergrund stehen.
 **Günther**, Kaktus mit rosa Blüte. Seit Folge 1 bekannt: aus Plastik. Darf als Hintergrundgag wiederkommen.
 
@@ -17,3 +18,4 @@ Musik: `assets/ton/musik_warte.mp3` (eigene Komposition, mit Telefonfilter)
 Folge 2 spielt in Frau Zwirns Wohnzimmer mit Schneckenporträts. Musik dort: `musik_rennen.mp3`.
 Folge 3 spielt im Esszimmer: Hausordnung („Ich bin satt“ sagt man nicht), drei Porträts eines immer runderen Gastes, Radio. Frau Zwirn trägt Schürze und Kelle. Musik: `musik_nachschlag.mp3`, 152 BPM, Bass ohne Vorlauf, der neue Standard für die Reihe.
 Folge 4 spielt im Treppenhaus: zwölf Stufen, roter Läufer, ihre lila Tür oben, Nachbartür unten links, Bilder „Mitarbeiterin des Monats“. „Du“ verliert die Haare und bleibt in der Folge kahl (eigene Figur `kahl` mit Frisur `kranz`). Besen für die Ich-Sicht: `bC` in `videos/23-kehrwoche/assets/szene.js`. Eigene Geräusche `fegen`, `rieseln`, `krume`, `robo`, `robo_tot`.
+Folge 5 spielt im weihnachtlichen Reklamationsbüro: Tisch mit grüner Schneidematte, Kühltruhe, Baum mit Lichtern im Takt. „Du“ trägt eine rote Bommelmütze, die am Ende Frau Zwirn gehört (darf sie im Winter wieder tragen). Eigene Geräusche `papier`, `klebe`, `schelle`, `schleife`.
