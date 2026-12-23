@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Wortzeiten für alle Zeilen: words.py <lines.json> <ordner mit id.mp3> <voice.json> [nur,diese,zeilen]
-lines.json = {"id": "Text", ...}. Prüft per Whisper, ob Datei und Text zusammenpassen (WARN = anhören/neu aufnehmen)."""
-import json, sys, re, difflib, subprocess
+lines.json = {"id": "Text", ...}. Prüft per Whisper, ob Datei und Text zusammenpassen (WARN = anhören/neu aufnehmen).
+Sprache über SPRACHE=en, sonst Deutsch."""
+import json, os, sys, re, difflib, subprocess
 import torch, whisper
 torch.set_num_threads(4)
 lines = json.load(open(sys.argv[1])); d = sys.argv[2]; only = sys.argv[4].split(",") if len(sys.argv) > 4 else None
@@ -13,7 +14,7 @@ for k, text in lines.items():
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout)
     target = text.split(); a = [norm(w) for w in target]; best = None
     for prompt in (None, text):      # zweiter Versuch mit Textvorgabe nur, wenn der erste schwach ist
-        r = m.transcribe(f, language="de", word_timestamps=True, fp16=False, initial_prompt=prompt, condition_on_previous_text=False)
+        r = m.transcribe(f, language=os.environ.get("SPRACHE", "de"), word_timestamps=True, fp16=False, initial_prompt=prompt, condition_on_previous_text=False)
         ws = [w for s in r["segments"] for w in s["words"]]; b = [norm(w["word"]) for w in ws]
         q = difflib.SequenceMatcher(None, "".join(a), "".join(b)).ratio()
         if best is None or q > best[0]: best = (q, r, ws, b)

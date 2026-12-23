@@ -9,4 +9,5 @@
 Welt: Küche mit Hochschrank, Wohnzimmer mit Käfig und Sofa, Verhörraum auf dem Tisch, Praxis, Garage.
 
 Stimmen (ElevenLabs, `eleven_v4`): Rico `5KvpaGteYkNayiswuX2h` (Helmut) · Kralle `0i5UT3fATBWphA0jBZug` (Timon) · Bernd `9gSkuKCHRczfU5aLq1qU` (Phil) · Mama `4iNvKTplcvykAhCiMnqz` · Papa `GOQyavldnHYf6e6LW6vx` (Markus) · Tierarzt `ePq0nhpHQHo8zKNrjiFX` (Rupert)
+**Ab Folge 2 Englisch:** Diese Stimmen wurden für die deutsche Folge 1 gewählt. Vor Folge 2 je Rolle eine englische Probe anhören und bei hörbarem Akzent eine englische Stimme wählen, dann hier eintragen. Rico bleibt tief und männlich (Median deutlich unter 150 Hz).
 Musik: `assets/ton/musik_coup.mp3` (eigene Komposition)

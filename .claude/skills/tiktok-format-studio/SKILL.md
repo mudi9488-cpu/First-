@@ -1,18 +1,18 @@
 ---
 name: tiktok-format-studio
-description: Analysiert TikTok-Formate anhand von Referenzvideos und produziert daraus eigene Episoden (3D-Comic, 9:16, Deutsch) mit HyperFrames. Nutzen bei „Mach die nächste Folge für Frau Zwirn / Dicke Backe / Kein Ding, Meister“, „neue Folge“, „nächste Episode“, „analysiere dieses Format“ oder wenn der Creator Referenzclips schickt und ein eigenes Video in derselben Machart will.
+description: Analysiert TikTok-Formate anhand von Referenzvideos und produziert daraus eigene Episoden (3D-Comic, 9:16, Deutsch; Dicke Backe auf Englisch) mit HyperFrames. Nutzen bei „Mach die nächste Folge für Frau Zwirn / Dicke Backe / Kein Ding, Meister“, „neue Folge“, „nächste Episode“, „analysiere dieses Format“ oder wenn der Creator Referenzclips schickt und ein eigenes Video in derselben Machart will.
 ---
 
 # TikTok-Format-Studio
 
 Zwei Aufträge: **A) neues Format aus Referenzen ableiten** oder **B) nächste Folge für ein bekanntes Format**.
 „Mach Folge 2 für [Formatname]“ reicht als Auftrag. Kreative und umkehrbare Entscheidungen selbst treffen,
-nur fragen, wenn Material oder Zugriff fehlt. Alles auf Deutsch, kurze Zwischenstände geben.
+nur fragen, wenn Material oder Zugriff fehlt. Mit dem Creator Deutsch sprechen, kurze Zwischenstände geben. Videos sind deutsch, außer der Steckbrief sagt etwas anderes.
 
 | Format | Ordner | Klasse | Letzte Folge |
 |---|---|---|---|
 | Frau Zwirn | `formate/frau-zwirn/` | A, Look `ink` | `videos/22-nachschlag` (Folge 3) |
-| Dicke Backe | `formate/dicke-backe/` | B, Look `matt` | `videos/20-dicke-backe-01` |
+| Dicke Backe (Rico, **Videos auf Englisch**) | `formate/dicke-backe/` | B, Look `matt` | `videos/20-dicke-backe-01` |
 | Kein Ding, Meister | `formate/kein-ding-meister/` | C, Look `clay` | `videos/21-kein-ding-meister-01` |
 
 Ersetzt nach Rückmeldung des Creators: „Abendruh“ (→ Dicke Backe) und „Kein Ding, Chefin“ (→ Kein Ding, Meister). Deren Ordner bleiben wegen der Timecode-Belege. Fragt jemand nach Folge 2 davon, kurz auf das neue Format hinweisen und dieses nehmen.
@@ -30,6 +30,7 @@ Ersetzt nach Rückmeldung des Creators: „Abendruh“ (→ Dicke Backe) und „
 9. **Räume voll einrichten** (`kit/extra.js`): Muster, Möbel, Bilder, Kleinkram. Mehrere Orte oder Lichtstimmungen pro Folge. Leere Bühnen wirken billig.
 10. **Lustig vor niedlich:** etwa alle fünf Sekunden eine neue Wendung oder ein Gag, der auf dem vorigen aufbaut. Die größte Überraschung im letzten Drittel, danach noch ein Nachschlag.
 11. **Der Beat gehört zum Format.** Frau Zwirn: eigener, eingängiger Beat um 152 BPM mit kräftigem Bass. Er startet mit „… gehörte dieser Frau“, läuft durch, wird unter der Geschichte leiser, ist nur am Tiefpunkt ganz weg und kommt zur Auflösung voll zurück. Figuren, Lampe, Gegenstände und Kamera bewegen sich auf den Schlag. Themen wählen, die jeder kennt und die sofort lustig sind (Rückmeldung des Creators: Schnecken waren langweilig).
+12. **Dicke Backe ist ab Folge 2 komplett englisch** (Vorgabe des Creators): Sprecher, Untertitel, Comicwörter, Schilder im Bild und `caption.md`. `neu.sh` und `words.py` dafür mit `SPRACHE=en` davor aufrufen.
 
 ## B) Nächste Folge
 

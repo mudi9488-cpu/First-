@@ -13,4 +13,4 @@
 | 1 | 120 Erdnussflips | Backen | „Hamster hat Zahnschmerzen“ · Röntgen: Fernbedienung, Ehering, zweiter Hamster · „Seit drei Jahren“ · Bernd kassiert die Hälfte · „größere Backen“ |
 
 ## Offen für Folge 2
-Angekündigt: Käsefondue. Der Topf ist größer als Rico. Nicht noch einmal: Röntgenbild, „Ermittler ist Komplize“.
+Folge 2 auf Englisch, Arbeitstitel „Cheese Fondue“. Angekündigt: Käsefondue. Der Topf ist größer als Rico. Nicht noch einmal: Röntgenbild, „Ermittler ist Komplize“.
