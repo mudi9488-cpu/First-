@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Wortzeiten für alle Zeilen: words.py <lines.json> <ordner mit id.mp3> <voice.json> [nur,diese,zeilen]
 lines.json = {"id": "Text", ...}. Prüft per Whisper, ob Datei und Text zusammenpassen (WARN = anhören/neu aufnehmen)."""
-import json, sys, re, difflib, subprocess
+import json, os, sys, re, difflib, subprocess
 import torch, whisper
-torch.set_num_threads(4)
+torch.set_num_threads(int(os.environ.get("OMP_NUM_THREADS", 4)))
 lines = json.load(open(sys.argv[1])); d = sys.argv[2]; only = sys.argv[4].split(",") if len(sys.argv) > 4 else None
 m = whisper.load_model("small"); out = json.load(open(sys.argv[3])) if only else {}
 norm = lambda s: re.sub(r"[^a-zäöüß0-9]", "", s.lower())

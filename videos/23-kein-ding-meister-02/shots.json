@@ -1,0 +1,349 @@
+{
+"titel": "Kein Ding, Meister, Folge 2: Die Wand muss weg – Drehbuch",
+"kopf": "Format: Kein Ding, Meister · Kein Erzähler, nur Dialog, Look „clay“. Harte Schnitte zwischen Meister und Lehrling.",
+"namen": {
+"horst": "Horst",
+"finn": "Finn",
+"schmitz": "Schmitz",
+"pohl": "Pohl",
+"opa": "Opa"
+},
+"shots": [
+[
+"h01",
+-0.15,
+"Finn ganz nah, winzige Pupillen, zittert.",
+""
+],
+[
+"h01.zuletzt",
+-0.1,
+"Horst mustert Finn auf der Straße, hinten der Bulli.",
+""
+],
+[
+"f01",
+-0.06,
+"Finn meldet sich stolz.",
+""
+],
+[
+"h02",
+-0.06,
+"Horst zweifelt.",
+""
+],
+[
+"f02",
+-0.06,
+"Finn legt den Kopf schief.",
+""
+],
+[
+"h03",
+-0.06,
+"Horst gibt auf.",
+""
+],
+[
+"h03.Hausnummer",
+-0.06,
+"Fahrt auf das Hausnummernschild: eine 9.",
+""
+],
+[
+"h03.Da",
+-0.08,
+"Horst zeigt auf das Haus.",
+""
+],
+[
+"f03",
+-0.06,
+"Finns Augen, extrem nah.",
+""
+],
+[
+"h04",
+-0.06,
+"Horst genervt.",
+""
+],
+[
+"h04.park",
+-0.1,
+"Horst geht zum Bulli.",
+""
+],
+[
+"f04",
+-0.08,
+"Finn mit riesigem Vorschlaghammer.",
+""
+],
+[
+"f05",
+-0.35,
+"Finn stürmt ins Wohnzimmer von Herrn Schmitz, der Fußball schaut.",
+""
+],
+[
+"s1",
+-0.06,
+"Schmitz mit Chipstüte, unbeeindruckt.",
+""
+],
+[
+"f06",
+-0.1,
+"Finn dreht sich zur Wand und holt aus.",
+""
+],
+[
+"f06>",
+-0.1,
+"Die Wand fliegt in Ziegeln auseinander, Staub füllt das Bild.",
+"RUMMS!"
+],
+[
+"h05",
+-0.5,
+"Horst kommt gut gelaunt zur Tür herein.",
+""
+],
+[
+"f07",
+-0.06,
+"Finn stolz, ein Ziegel auf dem Hut.",
+""
+],
+[
+"h06",
+-0.12,
+"Horst erstarrt.",
+""
+],
+[
+"f08",
+-0.06,
+"Finn strahlt.",
+""
+],
+[
+"h07",
+-0.22,
+"Blick durch das Loch: Im Nachbarbad sitzt ein Mann in der Wanne und bürstet sich.",
+""
+],
+[
+"p1",
+-0.1,
+"Herr Pohl erschrickt.",
+""
+],
+[
+"h08",
+-0.08,
+"Horst fasst es nicht.",
+""
+],
+[
+"f09",
+-0.06,
+"Finn erklärt, hinten sitzt Pohl.",
+""
+],
+[
+"s2",
+-0.12,
+"Schmitz zeigt anklagend zum Nachbarn.",
+""
+],
+[
+"p2",
+-0.08,
+"Pohl zeigt zurück.",
+""
+],
+[
+"h09",
+-0.08,
+"Horst und Finn gehen in Deckung.",
+""
+],
+[
+"h09>",
+0.12,
+"Duell der Blicke: Schmitz, extrem nah.",
+""
+],
+[
+"h09>",
+0.62,
+"Duell der Blicke: Pohl, extrem nah.",
+""
+],
+[
+"p3",
+-0.08,
+"Pohl sieht zum ersten Mal den Fernseher und ist gerührt.",
+""
+],
+[
+"s3",
+-0.3,
+"Schmitz bietet Chips an.",
+""
+],
+[
+"p4",
+-0.06,
+"Pohl fasst die Wanne am Rand.",
+""
+],
+[
+"p4>",
+0.0,
+"Pohl rutscht mitsamt Wanne neben das Sofa.",
+"QUIIIETSCH!"
+],
+[
+"h10",
+-0.08,
+"Horst verkauft die Panne.",
+""
+],
+[
+"h10.Wellness",
+-0.08,
+"Schmitz und Pohl schauen zusammen fern.",
+""
+],
+[
+"s4",
+-0.06,
+"Schmitz zufrieden, dann stutzig.",
+""
+],
+[
+"h11",
+-0.08,
+"Horst fassungslos.",
+""
+],
+[
+"s5",
+-0.06,
+"Schmitz schüttelt den Kopf.",
+""
+],
+[
+"s5.Nummer",
+-0.06,
+"Das Schild schwingt am losen Nagel herum: Aus der 9 wird eine 6.",
+"PLING!"
+],
+[
+"h12",
+-0.3,
+"Horst ganz leer.",
+""
+],
+[
+"f10",
+-0.06,
+"Finn beruhigt ihn.",
+""
+],
+[
+"h13",
+-0.06,
+"Horst fragt nach.",
+""
+],
+[
+"f11",
+-0.06,
+"Finn, extrem nah.",
+""
+],
+[
+"f11>",
+0.05,
+"Der Duschvorhang fliegt auf: Löcher durch alle Häuser, die Nachbarn winken.",
+"MOIN!"
+],
+[
+"o1",
+-0.12,
+"Ganz hinten sitzt Opa im Bett.",
+""
+],
+[
+"f12",
+-0.06,
+"Finn vor dem Tunnel.",
+""
+],
+[
+"h14",
+-0.08,
+"Horst schwant etwas.",
+""
+],
+[
+"f13",
+-0.06,
+"Finn freut sich.",
+""
+],
+[
+"f13>",
+0.08,
+"Der Bulli, plattgedrückt unter vier kompletten Wänden, ein Rad rollt weg.",
+"PFFFT!"
+],
+[
+"h15",
+-0.06,
+"Horst hält sich den Kopf.",
+""
+],
+[
+"h16",
+-0.1,
+"Horst gibt den letzten Auftrag des Tages.",
+""
+],
+[
+"f14",
+-0.06,
+"Finn schaut nach oben.",
+""
+],
+[
+"f14>",
+0.0,
+"Finn zieht an der Schnur der Sonne. Es wird dunkel.",
+"KLICK!"
+],
+[
+"h17",
+-0.25,
+"Nur noch zwei Augenpaare im Dunkeln.",
+""
+],
+[
+"f15",
+-0.06,
+"Finns Grinsen im Dunkeln.",
+""
+],
+[
+"f15>",
+0.25,
+"Beide starren aus dem Dunkeln.",
+"Welchen Auftrag kriegt Finn morgen?"
+]
+]
+}

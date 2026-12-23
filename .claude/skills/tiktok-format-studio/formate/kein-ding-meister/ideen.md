@@ -11,6 +11,19 @@
 | Folge | Wort | Panne | Pointen |
 |---|---|---|---|
 | 1 | alles, blaumachen | alles weiß gestrichen | „Da sitzen Sie drauf“ · Opa ist warm · Tür gestrichen, „Dat is mein Bauch“ · „skandinavisch, kostet doppelt“ · „Den lassen wir so“ · Bulli weiß · Straße blau |
+| 2 | die Wand muss weg, Licht aus | Finn reißt im falschen Haus die Wand ein, dahinter badet der Nachbar | „Gibt et mehrere?“ (Dienstage) · „Besetzt!“ · Blickduell, dann „Endlich seh ich auch mal dat Bild!“ · Wanne rutscht neben das Sofa · „Wellness geht extra“ · Nagel lose, 9 wird 6 · „Geradeaus!“, Löcher durch alle Häuser · Opa: „Tür zu!“ „Welche Tür?“ · Bulli unter vier Wänden · Sonne ausgeknipst |
 
-## Offen für Folge 2
-Idee 2 oder 3. Nicht noch einmal: gestrichene Lebewesen, unsichtbar im Weiß.
+## Wochenplan: 10 Folgen pro Woche (Ziel des Creators)
+Jede Folge enthält „Kein Ding, Meister!“ mindestens einmal bei der Auftragsannahme. Sendeplätze stehen im Buffer-Kanal „KeinDingMeister“. Vorrat, jeweils Auftrag → wörtliche Ausführung → Dreh:
+1. **„Schmeiß mal die Heizung an.“** Finn wirft sie. Sie landet beim Nachbarn, dem endlich warm wird.
+2. **„Der Kunde will Fußbodenheizung.“** Finn schraubt Heizkörper auf den Boden, alle wohnen auf Stelzen.
+3. **„Mach mal Pause.“** Finn hält alles an: Uhr, Ampel, Verkehr, am Ende den Meister.
+4. **„Hol mal den Kran.“** Horst meint den Wasserkran, Finn kommt mit dem Baukran.
+5. **„Dat Dach muss dicht sein.“** Finn stopft auch Fenster und Türen zu, drinnen steigt das Badewasser.
+6. **„Häng die Decke ab.“** Finn hängt Bettdecken auf, die Kinder machen ein Höhlenhotel daraus.
+7. **„Leg mal Fliesen.“** Finn legt sie, und zwar schlafen: Decke, Kissen, Gutenachtgeschichte.
+8. **„Setz die Tür ein.“** Finn stellt sie als Türsteher ein, niemand kommt mehr rein.
+9. **„Klopf mal auf Holz.“** Finn klopft, und im Schrank antwortet jemand.
+10. **Der Durchbruch.** Finn soll ein kleines Loch bohren und steht im Tresor der Sparkasse.
+
+Nicht noch einmal: gestrichene Lebewesen, unsichtbar im Weiß, Löcher durch mehrere Häuser, Sonne aus, überladener Bulli.
