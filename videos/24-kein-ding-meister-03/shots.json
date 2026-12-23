@@ -1,0 +1,295 @@
+{
+"titel": "Kein Ding, Meister, Folge 3: Schmeiß die Heizung an – Drehbuch",
+"kopf": "Format: Kein Ding, Meister · Kein Erzähler, nur Dialog, Look „clay“. Harte Schnitte zwischen Meister und Lehrling.",
+"namen": {
+"horst": "Horst",
+"finn": "Finn",
+"kunde": "Krause",
+"schmitz": "Schmitz",
+"pohl": "Pohl"
+},
+"shots": [
+[
+"h01",
+-0.15,
+"Finn ganz nah im Schnee, Energydose in der zitternden Hand.",
+""
+],
+[
+"h01.zitterst",
+-0.12,
+"Horst mustert ihn auf der verschneiten Straße.",
+""
+],
+[
+"f01",
+-0.06,
+"Finn bibbert und schwitzt gleichzeitig.",
+""
+],
+[
+"h02",
+-0.06,
+"Horst glaubt ihm kein Wort.",
+""
+],
+[
+"h02>",
+0.04,
+"Sechzehn leere Dosen fallen aus Finns Kittel.",
+"SCHEPPER!"
+],
+[
+"h03",
+-0.06,
+"Horst zeigt auf den Dosenberg.",
+""
+],
+[
+"f02",
+-0.06,
+"Finn grinst.",
+""
+],
+[
+"h04",
+-0.1,
+"Horst gibt auf.",
+""
+],
+[
+"h05",
+-0.25,
+"Die Küche von Herrn Krause: komplett vereist, Eiszapfen, Schnee.",
+""
+],
+[
+"k1",
+-0.08,
+"Krause mit Schal und roter Nase.",
+""
+],
+[
+"h06",
+-0.08,
+"Horst gibt den Auftrag.",
+""
+],
+[
+"f03",
+-0.06,
+"Finns Augen, extrem nah.",
+""
+],
+[
+"h07",
+-0.08,
+"Horst brüllt.",
+""
+],
+[
+"h07>",
+0.08,
+"Finn kippt die nächste Dose.",
+"GLUCK! GLUCK!"
+],
+[
+"f04",
+-0.1,
+"Finn dreht durch.",
+""
+],
+[
+"f04>",
+0.02,
+"Finn reißt den Heizkörper ab und wirft ihn durchs Fenster.",
+"KLIRR!"
+],
+[
+"f04>",
+1.12,
+"Der Heizkörper fliegt über die Straße.",
+"WUSCH!"
+],
+[
+"p1",
+-0.12,
+"Herr Pohl sitzt in kaltem Badewasser.",
+""
+],
+[
+"p1>",
+0.06,
+"Der Heizkörper landet in der Wanne.",
+"PLATSCH!"
+],
+[
+"p2",
+-0.1,
+"Pohl selig im Dampf.",
+""
+],
+[
+"s1",
+-0.08,
+"Schmitz, trocken.",
+""
+],
+[
+"h08",
+-0.1,
+"Horst vermisst die Heizung.",
+""
+],
+[
+"f05",
+-0.08,
+"Finn jubelt.",
+""
+],
+[
+"k2",
+-0.1,
+"Schnee weht durchs kaputte Fenster auf Krause.",
+""
+],
+[
+"h09",
+-0.12,
+"Horst merkt, dass Finn glüht.",
+""
+],
+[
+"f06",
+-0.08,
+"Finn rot glühend mit Dose.",
+""
+],
+[
+"h10",
+-0.12,
+"Horst hat eine Idee.",
+""
+],
+[
+"h11",
+-0.32,
+"Finn hängt als Heizung an der Wand, das Eis schmilzt.",
+""
+],
+[
+"h11.Läuft",
+-0.06,
+"Finn in Halterung mit zwei Dosen.",
+""
+],
+[
+"k3",
+-0.12,
+"Krause taut auf.",
+""
+],
+[
+"h12",
+-0.1,
+"Horst dreht auf.",
+""
+],
+[
+"h12.Dosen",
+-0.42,
+"Der Regler springt von 2 auf 5.",
+""
+],
+[
+"f07",
+-0.1,
+"Finn auf voller Leistung.",
+""
+],
+[
+"f07>",
+0.02,
+"Die Küche wird zur Karibik: Palmen, Sand, Liege.",
+"38 GRAD!"
+],
+[
+"k4",
+-0.1,
+"Krause mit Sonnenbrille und Cocktail.",
+""
+],
+[
+"f08",
+-0.15,
+"Finns Glühen lässt nach, die Augen fallen zu.",
+""
+],
+[
+"h13",
+-0.08,
+"Horst schwitzt vor Angst.",
+""
+],
+[
+"h13>",
+0.05,
+"Alles friert schlagartig ein, Horst und Krause stecken in Eisblöcken.",
+"KNACKS!"
+],
+[
+"h14",
+-0.12,
+"Horst im Eisblock.",
+""
+],
+[
+"h14>",
+0.1,
+"Finn schläft, dann zischt eine neue Dose.",
+"ZISCH!"
+],
+[
+"f09",
+-0.05,
+"Finn, extrem nah.",
+""
+],
+[
+"f09>",
+0.02,
+"Finn wirft Horst samt Eisblock durchs Fenster.",
+""
+],
+[
+"f09>",
+0.95,
+"Der Eisblock fliegt über die Straße.",
+"WUSCH!"
+],
+[
+"f09>",
+1.68,
+"Horst landet neben Pohl in der warmen Wanne.",
+"PLATSCH!"
+],
+[
+"s2",
+-0.15,
+"Schmitz bietet Chips an.",
+""
+],
+[
+"h15",
+-0.2,
+"Horst und Pohl entspannt in der Wanne.",
+""
+],
+[
+"h15>",
+0.18,
+"Finn taucht mit neuer Dose hinter der Wanne auf, Horst ahnt Böses.",
+"Welchen Auftrag kriegt Finn morgen?"
+]
+]
+}

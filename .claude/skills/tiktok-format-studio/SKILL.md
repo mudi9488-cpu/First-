@@ -13,7 +13,7 @@ nur fragen, wenn Material oder Zugriff fehlt. Alles auf Deutsch, kurze Zwischens
 |---|---|---|---|
 | Frau Zwirn | `formate/frau-zwirn/` | A, Look `ink` | `videos/22-nachschlag` (Folge 3) |
 | Dicke Backe | `formate/dicke-backe/` | B, Look `matt` | `videos/20-dicke-backe-01` |
-| Kein Ding, Meister | `formate/kein-ding-meister/` | C, Look `clay` | `videos/23-kein-ding-meister-02` (Folge 2) |
+| Kein Ding, Meister | `formate/kein-ding-meister/` | C, Look `clay` | `videos/24-kein-ding-meister-03` (Folge 3) |
 
 Ersetzt nach Rückmeldung des Creators: „Abendruh“ (→ Dicke Backe) und „Kein Ding, Chefin“ (→ Kein Ding, Meister). Deren Ordner bleiben wegen der Timecode-Belege. Fragt jemand nach Folge 2 davon, kurz auf das neue Format hinweisen und dieses nehmen.
 
@@ -72,5 +72,5 @@ Voraussetzungen: Node, ffmpeg, Playwright-Chromium, Python mit `numpy`, `torch`,
 
 `setLook('ink'|'matt'|'clay')` vor allem anderen. `person({name, bau:'lang'|'spiel'|'knet', …})` baut Figuren, `.set(t, {pos, ry, look, eyes, lid, brow, mouth, L, R, walk, sit …})` stellt sie je Bild. Der Mund bewegt sich automatisch zur Stimme von `name`.
 `sticker()` für Comicwörter, `captions()` für Untertitel, `camera()`, `hit()` für Wackler, `tube()` für Kabel und Schlangen.
-`kit/extra.js` ergänzt Möbel und Räume (`wand dielen fliesen teppich fenster sofa tisch kommode lampe uhr bild buecher pflanze teddy`), Tiere (`hamster kater schnecke`) und `anstrich(gruppe, farbe, [ausnahmen])`, das alles oberhalb einer Höhe umfärbt.
+`kit/extra.js` ergänzt Möbel und Räume (`wand dielen fliesen teppich fenster sofa tisch kommode lampe uhr bild buecher pflanze teddy`), Tiere (`hamster kater schnecke`) und `anstrich(gruppe, farbe, [ausnahmen], kraft)`, das alles oberhalb einer Höhe umfärbt (kraft unter 1 lässt Muster durchscheinen, z. B. Eis).
 Fallen: `put()` macht Objekte sichtbar. Nahaufnahmen brauchen Abstand, sonst sieht man nur Haut. Bei 34 Grad Bildwinkel passen erst ab etwa 7 m Abstand zwei Figuren nebeneinander. Anker treffen Wortteile: `e01.Und` findet auch „Dreiundneunzig“, also eindeutige Wörter nehmen und die Startzeiten im Drehbuch gegenlesen. Comicwörter am nächsten Schnitt enden lassen (Helfer `st` in `videos/17-abendruh-01`). Kleine Fehler nach dem Render nur als Ausschnitt neu rendern (`--start/--end`) und mit ffmpeg einsetzen. Nach einer Änderung am Kit `kit.js` und `extra.js` ins Projekt kopieren. `hf.sh check` braucht mehrere Minuten, immer im Hintergrund starten. Abstand für Köpfe: `spiel` ab 2,6 bei 34 Grad, `knet` ab 1,9 bei 32 Grad, extreme Nahaufnahme ab 1,3.

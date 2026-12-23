@@ -2,9 +2,9 @@
 
 **Meister Horst**, Maler, rote Mütze, dicker Schnauzer, Farbkleckse auf dem Kittel. Redet Ruhrpott („dat“, „wat“), will Feierabend und Currywurst. Verkauft jede Panne als Absicht.
 **Finn**, Lehrling, rote Stachelhaare, Papierhut mit gelbem Rand, Energydrink. Winzige Pupillen, zittert, will gefallen. Schlachtruf: „KEIN DING, MEISTER!“
-**Herr Krause**, Kunde, lila Hemd, runde Brille, leicht gerührt. **Opa Krause**, schläft überall, will seine Ruhe.
+**Herr Krause**, Kunde, lila Hemd, runde Brille, leicht gerührt. Seit Folge 3 auch seine Küche: gelbe Tapete, türkises Paneel, kaputtes Fenster. **Opa Krause**, schläft überall, will seine Ruhe.
 **Herr Schmitz**, Hausnummer 6, bordeauxroter Pullover, Schnauzer, schaut immer Fußball und isst Chips. Trocken, gastfreundlich.
-**Herr Pohl**, Nachbar von Schmitz, rosa Badehaube mit Punkten, sitzt immer in der Wanne und singt. Seit Folge 2 Dauergast vor Schmitz’ Fernseher.
+**Herr Pohl**, Nachbar von Schmitz, rosa Badehaube mit Punkten, sitzt immer in der Wanne und singt. Seit Folge 2 Dauergast vor Schmitz’ Fernseher, seit Folge 3 mit Heizkörper in der Wanne.
 **Weitere Nachbarn (stumm):** Köchin mit Dutt und Pfanne, Sportler mit Hantel. Opa Krause schläft seit Folge 2 im letzten Haus der Reihe.
 **Blauer Dackel:** Überrest aus Folge 1, steht auf der Straße herum.
 
