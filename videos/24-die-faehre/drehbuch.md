@@ -52,4 +52,4 @@ Jede Zeile ist eine Einstellung; der nächste Startzeitpunkt ist der Schnittpunk
 | 44 | 1:00.13–1:01.08 | Fähre fällt auf einen Berggipfel zu. | – | – | Musik; whoosh |
 | 45 | 1:01.08–1:01.49 | Gelandet auf 3000 Metern, wieder Tag. | – | UPS. | keine Musik; impact-bass-1 |
 | 46 | 1:01.49–1:02.79 | Uwe strahlt hoffnungsvoll. | **Uwe:** Haben die hier Pommes? | Untertitel | keine Musik |
-| 47 | 1:02.79–1:03.87 | Die Möwe sitzt auf der Tür und frisst seine Pommes. | – | SCHICK DAS DEINEM UWE | keine Musik; moewe |
+| 47 | 1:02.79–1:05.27 | Die Möwe sitzt auf der Tür und frisst seine Pommes. | – | SCHICK DAS DEINEM UWE | keine Musik; moewe |

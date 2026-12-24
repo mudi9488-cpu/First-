@@ -27,10 +27,11 @@ Der Vorgriff und das Warten auf den Drop geben einen Grund dranzubleiben. Zur Ha
 ## Produktionsregeln
 1. Der Bass muss etwas **körperlich bewegen** (Folge 1: Welle hebt die Fähre). Der Drop löst das Problem und macht es schlimmer.
 2. Drop bei 0:30–0:40, 24 Schläge. Alle Schnitte darin auf dem Schlag: `['drop', n(4), …]`.
-3. Vor dem Drop Musik nur dünn und leise wie aus einem kleinen Radio (Hochpass 220 Hz), am Regler lauter, dann alles auf: mindestens 6 dB lauter und 10 dB mehr Bass als davor.
-4. Zweiter, kürzerer Drop (12 Schläge) kurz vor Schluss führt an einen dritten Ort.
-5. Schlusswort der Nebenfiguren ist „Freundchen!“. Nicht das Wort der Vorlage nehmen.
-6. Pro Folge ein Running Gag, der im letzten Bild zurückkommt (Folge 1: Uwes Pommes und die Möwe).
-7. **Zwei Tonfassungen:** `schnitt.py $P` schreibt `mix.wav` mit Lied, `schnitt.py $P lied_=eigen_ mix_eigen.wav` die freie Fassung. Einmal rendern, Ton austauschen.
-8. Lied, `mix.wav` und die Lied-Fassung **nie ins Repo** (öffentlich, geschützte Musik). Ohne Lieddatei in der Sitzung: nur freie Fassung bauen und den Creator um das Lied bitten.
-9. Themen der Vorlage meiden: Parkplatz, Ampel, Aufzug, Drive-in, Schnee, Tanken, Safari, Waschanlage.
+3. Schlussbild mit Text mindestens 2 s stehen lassen (`tail` 2,5).
+4. Vor dem Drop Musik nur dünn und leise wie aus einem kleinen Radio (Hochpass 220 Hz), am Regler lauter, dann alles auf: mindestens 6 dB lauter und 10 dB mehr Bass als davor.
+5. Zweiter, kürzerer Drop (12 Schläge) kurz vor Schluss führt an einen dritten Ort.
+6. Schlusswort der Nebenfiguren ist „Freundchen!“. Nicht das Wort der Vorlage nehmen.
+7. Pro Folge ein Running Gag, der im letzten Bild zurückkommt (Folge 1: Uwes Pommes und die Möwe).
+8. **Zwei Tonfassungen:** `schnitt.py $P` schreibt `mix.wav` mit Lied, `schnitt.py $P lied_=eigen_ mix_eigen.wav` die freie Fassung. Einmal rendern, Ton austauschen.
+9. Lied, `mix.wav` und die Lied-Fassung **nie ins Repo** (öffentlich, geschützte Musik). Ohne Lieddatei in der Sitzung: nur freie Fassung bauen und den Creator um das Lied bitten.
+10. Themen der Vorlage meiden: Parkplatz, Ampel, Aufzug, Drive-in, Schnee, Tanken, Safari, Waschanlage.

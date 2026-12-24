@@ -1,7 +1,7 @@
 # Ideen: Manni dreht auf
 
 ## Verbraucht
-- **Folge 1, Die Fähre** (`videos/24-die-faehre`, 64 s): Motor aus, Paddeln mit Pommesgabel, Omas Schlüpfer als Segel, Basswelle, Hotelpool, zweiter Drop auf den Berggipfel. Letzter Gag: Möwe frisst Uwes Pommes.
+- **Folge 1, Die Fähre** (`videos/24-die-faehre`, 65 s): Motor aus, Paddeln mit Pommesgabel, Omas Schlüpfer als Segel, Basswelle, Hotelpool, zweiter Drop auf den Berggipfel. Letzter Gag: Möwe frisst Uwes Pommes.
 
 ## Offen
 - **Bahnschranke:** seit zwei Stunden zu. Der Bass lässt Schienen und Zug hüpfen, am Ende steht der Zug auf der Straße.
