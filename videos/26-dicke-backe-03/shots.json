@@ -1,0 +1,362 @@
+{
+ "titel": "Big Cheeks (Dicke Backe), Episode 3: Famous – Drehbuch",
+ "kopf": "Format: Dicke Backe, englische Folge · Look „matt“. Erzähler: Rico (Stimme Jacob L., um 9 % abgesenkt).",
+ "namen": {
+  "rico": "Rico",
+  "kralle": "Knuckles",
+  "bernd": "Bernard",
+  "mama": "Mom",
+  "papa": "Dad"
+ },
+ "fuss": "",
+ "shots": [
+  [
+   "r01",
+   -0.12,
+   "Dads Kamera: Rico auf den Tortentrümmern stopft die Kirsche in die Backe, der Zähler rast.",
+   "GARY CAM, 40,112,908 VIEWS"
+  ],
+  [
+   "r02",
+   -0.12,
+   "Rico mit Sonnenbrille.",
+   ""
+  ],
+  [
+   "r02.professional",
+   -0.32,
+   "Rico in Pose.",
+   ""
+  ],
+  [
+   "r02.professionals",
+   -0.06,
+   "Die Brille rutscht, Rico schaut darüber.",
+   ""
+  ],
+  [
+   "r03",
+   -0.1,
+   "Dad in der Hundehütte mit der Kamera.",
+   ""
+  ],
+  [
+   "r03.hid",
+   -0.3,
+   "Die Kamera steckt in einer Topfpflanze, das Licht blinkt.",
+   ""
+  ],
+  [
+   "p1",
+   -0.12,
+   "Dad hält stolz die Pflanze und zwinkert zu.",
+   ""
+  ],
+  [
+   "r04",
+   -0.14,
+   "Moms Geburtstagstorte, Rico schleicht daneben.",
+   "HAPPY B-DAY MOM"
+  ],
+  [
+   "r04.cake",
+   -0.1,
+   "Die Kirsche ganz oben.",
+   ""
+  ],
+  [
+   "r05",
+   -0.1,
+   "Rico erklärt den Plan am Bauplan.",
+   "THE PLAN"
+  ],
+  [
+   "r05.with",
+   -0.08,
+   "Zeigestock auf dem Wort PHOTO.",
+   "THE PLAN"
+  ],
+  [
+   "r05.empty",
+   -0.08,
+   "Rico schleicht an der Pflanzenkamera vorbei.",
+   "SNEAK SNEAK"
+  ],
+  [
+   "r06",
+   -0.1,
+   "Knuckles zuckt mit den Schultern.",
+   ""
+  ],
+  [
+   "r06.so",
+   -0.1,
+   "Knuckles malt mit Wachsstift.",
+   ""
+  ],
+  [
+   "k1",
+   -0.12,
+   "Knuckles hält die Zeichnung hoch.",
+   "NO CRIME HERE"
+  ],
+  [
+   "k1.crime",
+   -0.3,
+   "Die Zeichnung groß.",
+   "NO CRIME HERE"
+  ],
+  [
+   "p2",
+   -0.6,
+   "Bild der Kamera: nur die Zeichnung.",
+   "GARY CAM"
+  ],
+  [
+   "p2",
+   0.08,
+   "Dad schaut zufrieden auf den Bildschirm.",
+   ""
+  ],
+  [
+   "r07",
+   -0.1,
+   "Hundehütte, davor der Bildschirm mit der Zeichnung.",
+   "GARY"
+  ],
+  [
+   "r08",
+   -0.1,
+   "Fahrt an der Torte hoch.",
+   ""
+  ],
+  [
+   "r08.i",
+   -0.1,
+   "Rico steht oben neben der Kirsche.",
+   ""
+  ],
+  [
+   "r08.cherry",
+   -0.1,
+   "Rico und die Kirsche, ganz nah.",
+   ""
+  ],
+  [
+   "r09",
+   -0.12,
+   "Rico pflückt die Kirsche.",
+   "POP!"
+  ],
+  [
+   "r09>",
+   0.2,
+   "Die Torte wackelt und bricht zusammen.",
+   "CREAK... SPLAT!"
+  ],
+  [
+   "r10",
+   -0.2,
+   "Rico mit Kirsche in den Trümmern.",
+   ""
+  ],
+  [
+   "r10.holding",
+   -0.1,
+   "Rico sieht sich den Schaden an.",
+   ""
+  ],
+  [
+   "r11",
+   -0.12,
+   "Die Zeichnung rutscht von der Kamera.",
+   ""
+  ],
+  [
+   "r11>",
+   0.02,
+   "Bild der Kamera: Rico mit voller Backe, ertappt.",
+   "GARY CAM"
+  ],
+  [
+   "p3",
+   -0.28,
+   "Dad triumphiert.",
+   ""
+  ],
+  [
+   "r12",
+   -0.14,
+   "Wohnzimmer: Dad zeigt das Video im Fernsehen.",
+   "GARY CAM"
+  ],
+  [
+   "p4",
+   -0.08,
+   "Dad jubelt.",
+   ""
+  ],
+  [
+   "m1",
+   -0.14,
+   "Mom ist verliebt.",
+   "Herzen"
+  ],
+  [
+   "m1.little",
+   -0.06,
+   "Das Video: Ricos riesige Backe.",
+   "GARY CAM, Herzen"
+  ],
+  [
+   "m2",
+   -0.14,
+   "Moms Blick wird eiskalt.",
+   ""
+  ],
+  [
+   "m2.still",
+   -0.1,
+   "Dad wieder in der Hundehütte.",
+   "GARY"
+  ],
+  [
+   "r13",
+   -0.12,
+   "Mom tippt am Handy, der Zähler steigt.",
+   "VIEWS"
+  ],
+  [
+   "r13.now",
+   -0.1,
+   "Rico posiert im Blitzlicht vor Teddy-Fans.",
+   "WE LOVE RICO"
+  ],
+  [
+   "r14",
+   -0.1,
+   "Pakete fallen ins Wohnzimmer.",
+   "FOR RICO, SNACKS, #1 FAN"
+  ],
+  [
+   "r14.for",
+   -0.08,
+   "Rico jubelt auf dem Paketberg.",
+   ""
+  ],
+  [
+   "r15",
+   -0.1,
+   "Rico sitzt gelangweilt mit Keks da.",
+   ""
+  ],
+  [
+   "r15.tastes",
+   -0.4,
+   "Rico kaut traurig.",
+   ""
+  ],
+  [
+   "r16",
+   -0.18,
+   "Nachts: Rico schleicht mit Taschenlampe über seine eigenen Pakete.",
+   ""
+  ],
+  [
+   "r16.rob",
+   -0.1,
+   "Rico mit dem gestohlenen Keks.",
+   ""
+  ],
+  [
+   "b1",
+   -0.3,
+   "Licht an, Pfoten hoch, der Keks fliegt.",
+   "FREEZE!"
+  ],
+  [
+   "b1.that",
+   -0.12,
+   "Bernard mit Taschenlampe.",
+   ""
+  ],
+  [
+   "r17",
+   -0.15,
+   "Rico zeigt sein eigenes Autogrammfoto.",
+   "RICO"
+  ],
+  [
+   "b2",
+   -0.2,
+   "Bernard, ungerührt.",
+   ""
+  ],
+  [
+   "b2.or",
+   -0.18,
+   "Bernards Auge geht auf.",
+   ""
+  ],
+  [
+   "r18",
+   -0.15,
+   "Morgens: alle Pakete offen und leer.",
+   "EMPTY!"
+  ],
+  [
+   "r19",
+   -0.12,
+   "Schwarze Karte mit Pfotenabdruck auf dem Teppich.",
+   "THANKS, RICO!"
+  ],
+  [
+   "r19.me!",
+   -0.12,
+   "Rico empört.",
+   ""
+  ],
+  [
+   "k2",
+   -0.12,
+   "Knuckles mit Wachmannmütze.",
+   "ZZZ..."
+  ],
+  [
+   "r20",
+   -0.1,
+   "Rico steht vor der Hundehütte.",
+   "GARY"
+  ],
+  [
+   "r20.guy",
+   -0.1,
+   "Rico zähneknirschend, Dad hinter ihm.",
+   ""
+  ],
+  [
+   "p5",
+   -0.14,
+   "Dad reibt sich die Hände.",
+   ""
+  ],
+  [
+   "p5>",
+   0.14,
+   "Bild der Kamera: Jemand mit Ringelschwanz trägt ein Paket weg.",
+   "GARY CAM"
+  ],
+  [
+   "p6",
+   -0.12,
+   "Dad und Rico starren auf den Bildschirm.",
+   "GARY"
+  ],
+  [
+   "p6.that's",
+   -0.1,
+   "Der Waschbär schaut in die Kamera, zeigt die Karte und zwinkert.",
+   "GARY CAM, THANKS, RICO!"
+  ]
+ ]
+}
