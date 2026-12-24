@@ -8,6 +8,7 @@ P = Path(sys.argv[1]); C = json.load(open(P / "schnitt.json")); D = json.load(op
 TL = json.loads(re.match(r"window\.TL=(.*?);?\s*$", (P / "assets/timeline.js").read_text(), re.S).group(1)); V = TL["v"]
 def at(r):
     if not isinstance(r, str): return r
+    if r in TL.get("m", {}): return TL["m"][r]
     if r.startswith("~"): return at(r[1:])
     if "#" in r: k, _, i = r.partition("#"); return V[k]["s"] + V[k]["w"][int(i)][1]
     if r.endswith(">"): return V[r[:-1]]["e"]

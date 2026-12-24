@@ -5,6 +5,8 @@ schnitt.json: order [[zeile, pause_davor, db?]], tail, who {präfix:figur}, fx {
  sfx [[datei, anker, versatz, db, (max_dauer)]], music [{file, from, to, db, offset, duck}], cap {max, gross}
 Anker: "n01" Start, "n01>" Ende, "n01.Wort" Wortstart, "n01#3" Start des 4. Worts, Zahl = Sekunden.
 Takt: music-Einträge mit "bpm" landen als TL.beat in timeline.js (Bild kann mitwippen). "weiter": true spielt die vorige Musik nahtlos weiter (anderer Pegel).
+ "marken": {"drop": ["n09>", 0.5]} legt eigene Anker fest (at("drop") im Bild), "ende": 60 in music: diese Stelle der Datei liegt genau auf "auf" (sonst "to") (Aufbau trifft den Drop).
+ Zweite Tonfassung ohne neuen Schnitt: schnitt.py <projekt> lied_=eigen_ mix_eigen.wav
  Anker "~n01" rundet auf den nächsten Schlag des laufenden Takts, damit Geräusche auf dem Beat sitzen."""
 import json, re, subprocess, sys
 from pathlib import Path
@@ -28,15 +30,20 @@ for it in C["order"]:
     e = np.clip((e / (np.percentile(e, 95) + 1e-9) - .12) * 1.15, 0, 1)
     V[k] = dict(s=round(t, 3), e=round(t + len(x) / SR, 3), who=pick(C["who"], k), w=VO[k]["words"], env=[round(float(q), 2) for q in e]); V[k]["_x"] = x; t += len(x) / SR
 dur = round(t + C["tail"], 2)
+MK = {}; TAUSCH = sys.argv[2].split("=") if len(sys.argv) > 2 else None; AUS = sys.argv[3] if TAUSCH else "mix.wav"
 def at(a):
     if isinstance(a, (int, float)): return a
+    if a in MK: return MK[a]
     if a.startswith("~"): return schlag(at(a[1:]))
     if "#" in a: k, _, i = a.partition("#"); return V[k]["s"] + V[k]["w"][int(i)][1]
     if a.endswith(">"): return V[a[:-1]]["e"]
     k, _, w = a.partition(".")
     return V[k]["s"] + (next(q[1] for q in V[k]["w"] if w.lower() in q[0].lower()) if w else 0)
+for k, (a, d) in C.get("marken", {}).items(): MK[k] = round(at(a) + d, 3)
 beat = [[round(at(m["from"]), 3), round(min(at(m["to"]) if "to" in m else dur, dur), 3), m["bpm"]] for m in C.get("music", []) if "bpm" in m]
 for i, m in enumerate(C.get("music", [])):
+    if TAUSCH: m["file"] = m["file"].replace(*TAUSCH)
+    if "ende" in m: m["offset"] = m["ende"] - (at(m.get("auf", m.get("to"))) - at(m["from"]))
     if m.get("weiter"): v = C["music"][i - 1]; m["offset"] = v.get("offset", 0) + at(m["from"]) - at(v["from"])
 b2 = []
 for b, m in zip(beat, [m for m in C.get("music", []) if "bpm" in m]):
@@ -70,7 +77,8 @@ for m in C.get("music", []):
 flt = "acompressor=threshold=-14dB:ratio=2.2:attack=8:release=120,"
 j = subprocess.run(["ffmpeg", "-hide_banner", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", flt + "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"], input=raw.tobytes(), capture_output=True).stderr.decode()
 q = json.loads(j[j.rindex("{"):j.rindex("}") + 1])
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", flt + f"volume={-14 - float(q['input_i']):.2f}dB,alimiter=limit=0.82:level=0:attack=3:release=60", "-ar", "48000", "-ac", "2", str(P / "assets/mix.wav")], input=raw.tobytes(), check=True)
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", flt + f"volume={-14 - float(q['input_i']):.2f}dB,alimiter=limit=0.82:level=0:attack=3:release=60", "-ar", "48000", "-ac", "2", str(P / "assets" / AUS)], input=raw.tobytes(), check=True)
+if TAUSCH: sys.exit(f"{AUS} geschrieben, vor Pegel {q['input_i']} LUFS")
 # Untertitel: 2-4 Wörter, Umbruch an Satzzeichen, Pausen und Zeilenlänge
 keys = {norm(k) for k in C.get("keys", [])}; mx = C.get("cap", {}).get("max", 17); cap = []; srt = []
 for k, v in V.items():
@@ -87,7 +95,7 @@ for i, c in enumerate(cap):
     srt.append(f"{i + 1}\n{f(c['s'])} --> {f(c['e'])}\n{' '.join(w[0] for w in c['w'])}\n")
 (P / "untertitel.srt").write_text("\n".join(srt))
 for v in V.values(): v.pop("_x")
-(P / "assets/timeline.js").write_text("window.TL=" + json.dumps(dict(dur=dur, v=V, cap=cap, **({"beat": beat} if beat else {})), ensure_ascii=False) + ";")
+(P / "assets/timeline.js").write_text("window.TL=" + json.dumps(dict(dur=dur, v=V, cap=cap, **({"beat": beat} if beat else {}), **({"m": MK} if MK else {})), ensure_ascii=False) + ";")
 h = P / "index.html"
 if h.exists(): h.write_text(re.sub(r'data-duration="[\d.]+"', f'data-duration="{dur}"', h.read_text()))
 print(f"Dauer {dur}s | vor Pegel {q['input_i']} LUFS"); print("  ".join(f"{k}@{v['s']:.1f}-{v['e']:.1f}" for k, v in V.items()))

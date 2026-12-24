@@ -19,6 +19,7 @@ export const TL = window.TL;
 /** Achtung: 'n01.und' trifft auch „Dreiundneunzig“, also eindeutige Wortanfänge wählen.  at('n01') Start, at('n01>') Ende, at('n01.Kaktus') Wortstart */
 export function at(ref, off = 0) {
   if (typeof ref === 'number') return ref + off;
+  if (TL.m && ref in TL.m) return TL.m[ref] + off;
   if (ref.endsWith('>')) return TL.v[ref.slice(0, -1)].e + off;
   const [id, w] = ref.split('.'); const v = TL.v[id];
   if (!v) throw new Error('Zeile fehlt: ' + ref);

@@ -1,0 +1,295 @@
+{
+"titel": "Manni dreht auf, Folge 1: Die Fähre – Drehbuch",
+"kopf": "Format: Manni dreht auf · Erzähler plus kurze Zwischenrufe, Look „matt“, 126 BPM. Alle Schnitte im Drop liegen auf dem Schlag.",
+"namen": {
+"erz": "Erzähler",
+"kapitaen": "Kapitän",
+"uwe": "Uwe",
+"bade": "Bademeister"
+},
+"fuss": "",
+"shots": [
+[
+"n01",
+-0.2,
+"Manni und Uwe rollen im türkisen Cabrio auf der Fähre über den See.",
+""
+],
+[
+"n01.Cabrio",
+-0.12,
+"Im Auto: Manni winkt lässig, Uwe hält seine Pommes.",
+""
+],
+[
+"n01.Mitten",
+-0.1,
+"Weite: Fähre mitten auf dem See.",
+""
+],
+[
+"n01.Motor",
+-0.1,
+"Schornstein hustet Rauch, dann Stille.",
+"MOTOR AUS!"
+],
+[
+"n02",
+-0.1,
+"Fähre treibt an der Hafen-Boje vorbei, in die falsche Richtung.",
+""
+],
+[
+"n02.Nur",
+-0.1,
+"Manni und Uwe schauen sich langsam an.",
+""
+],
+[
+"k01",
+-0.12,
+"Kapitän ganz nah, droht.",
+""
+],
+[
+"n03",
+-0.12,
+"Uwe hängt über der Reling und paddelt.",
+"VERSUCH 1"
+],
+[
+"n03.Mit",
+-0.1,
+"Nah auf die winzige Pommesgabel.",
+""
+],
+[
+"n04",
+-0.12,
+"Von oben: die Fähre dreht sich wie ein Kreisel.",
+"HILFEEE!"
+],
+[
+"n04.Und",
+-0.08,
+"Eine Möwe schießt ins Bild und klaut die Pommes.",
+""
+],
+[
+"u01",
+-0.1,
+"Uwe reißt die Arme hoch, Tränen spritzen.",
+""
+],
+[
+"n05",
+-0.12,
+"Manni hisst etwas Rosafarbenes am Mast.",
+"VERSUCH 2"
+],
+[
+"n05.Moment",
+-0.1,
+"Manni mustert es misstrauisch.",
+""
+],
+[
+"n05.Omas",
+-0.12,
+"Oma steht daneben. Es ist ihr gepunkteter Schlüpfer.",
+"GRÖSSE XXL"
+],
+[
+"n06",
+-0.12,
+"Sturm bläht den Schlüpfer auf, Oma hält sich fest.",
+""
+],
+[
+"n06.fliegt",
+-0.12,
+"Schlüpfer und Oma heben ab.",
+""
+],
+[
+"n06.Mit",
+-0.1,
+"Oma segelt am Berg vorbei davon.",
+"TSCHÜSS, OMA!"
+],
+[
+"n07",
+-0.12,
+"Beide schauen in die Kamera.",
+"MANNI ODER UWE? MARKIER IHN!"
+],
+[
+"k02",
+-0.12,
+"Kapitän verschränkt die Hände, ganz nah.",
+""
+],
+[
+"n08",
+-0.1,
+"Manni zieht langsam ein Grinsen auf.",
+""
+],
+[
+"n09",
+-0.1,
+"Bass-Regler: die Hand schiebt ihn ganz hoch, Bild zittert.",
+"ZU VIEL BASS!"
+],
+[
+"drop",
+0,
+"DROP: schlagartig Nacht, Discolicht, das Auto hüpft.",
+"WUMMS!"
+],
+[
+"drop",
+0.952,
+"Kofferraum offen, Bassbox pumpt, beide Arme hoch.",
+""
+],
+[
+"drop",
+1.905,
+"Wassersäulen schlagen im Takt wie ein Equalizer.",
+""
+],
+[
+"drop",
+3.333,
+"Der Kapitän tanzt, die Mütze springt.",
+""
+],
+[
+"drop",
+4.286,
+"Fische tanzen über das Deck.",
+""
+],
+[
+"drop",
+5.238,
+"Die Basswelle hebt die Fähre an.",
+"WELLE: 3 bis 8 METER"
+],
+[
+"drop",
+6.667,
+"Fähre surft auf die Kamera zu.",
+"WELLE: 12 bis 25 METER"
+],
+[
+"drop",
+8.095,
+"Manni und Uwe jubeln.",
+""
+],
+[
+"drop",
+9.048,
+"Seitlich: Fähre rast die Riesenwelle hinab.",
+"WELLE: 30 bis 50 METER"
+],
+[
+"drop",
+10.238,
+"Fähre fliegt über ein Hotel.",
+""
+],
+[
+"ende1",
+0,
+"Landung im Pool, wieder Tag.",
+"PLATSCH!"
+],
+[
+"n10.Im",
+-0.12,
+"Totale: Fähre füllt den Hotelpool.",
+""
+],
+[
+"n11",
+-0.12,
+"Oma liegt schon da, Cocktail in der Hand, Schlüpfer als Sonnenschirm.",
+""
+],
+[
+"b01",
+-0.5,
+"Bademeister pfeift und schimpft vor dem Verbotsschild.",
+""
+],
+[
+"u02",
+-0.1,
+"Uwe fragt, Manni schaut gelassen.",
+""
+],
+[
+"n12",
+-0.1,
+"Manni grinst wieder.",
+""
+],
+[
+"n12.nochmal",
+-0.08,
+"Regler noch einmal ganz hoch.",
+""
+],
+[
+"drop2",
+0,
+"DROP 2: Nacht, Lichtshow am Pool.",
+"NOCHMAL!"
+],
+[
+"drop2",
+1.429,
+"Oma tanzt auf der Liege.",
+""
+],
+[
+"drop2",
+2.381,
+"Auch der Bademeister tanzt.",
+""
+],
+[
+"drop2",
+3.333,
+"Die Fähre springt aus dem Pool.",
+""
+],
+[
+"drop2",
+4.762,
+"Fähre fällt auf einen Berggipfel zu.",
+""
+],
+[
+"ende2",
+0,
+"Gelandet auf 3000 Metern, wieder Tag.",
+"UPS."
+],
+[
+"u03",
+-0.14,
+"Uwe strahlt hoffnungsvoll.",
+""
+],
+[
+"u03>",
+0.02,
+"Die Möwe sitzt auf der Tür und frisst seine Pommes.",
+"SCHICK DAS DEINEM UWE"
+]
+]
+}

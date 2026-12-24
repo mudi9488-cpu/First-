@@ -1,6 +1,6 @@
 ---
 name: tiktok-format-studio
-description: Analysiert TikTok-Formate anhand von Referenzvideos und produziert daraus eigene Episoden (3D-Comic, 9:16, Deutsch) mit HyperFrames. Nutzen bei „Mach die nächste Folge für Frau Zwirn / Dicke Backe / Kein Ding, Meister“, „neue Folge“, „nächste Episode“, „analysiere dieses Format“ oder wenn der Creator Referenzclips schickt und ein eigenes Video in derselben Machart will.
+description: Analysiert TikTok-Formate anhand von Referenzvideos und produziert daraus eigene Episoden (3D-Comic, 9:16, Deutsch) mit HyperFrames. Nutzen bei „Mach die nächste Folge für Frau Zwirn / Dicke Backe / Kein Ding, Meister / Manni dreht auf“, „neue Folge“, „nächste Episode“, „analysiere dieses Format“ oder wenn der Creator Referenzclips schickt und ein eigenes Video in derselben Machart will.
 ---
 
 # TikTok-Format-Studio
@@ -14,6 +14,7 @@ nur fragen, wenn Material oder Zugriff fehlt. Alles auf Deutsch, kurze Zwischens
 | Frau Zwirn | `formate/frau-zwirn/` | A, Look `ink` | `videos/22-nachschlag` (Folge 3) |
 | Dicke Backe | `formate/dicke-backe/` | B, Look `matt` | `videos/20-dicke-backe-01` |
 | Kein Ding, Meister | `formate/kein-ding-meister/` | C, Look `clay` | `videos/21-kein-ding-meister-01` |
+| Manni dreht auf | `formate/manni-dreht-auf/` | D, Look `matt` (Anlegen mit `C`) | `videos/24-die-faehre` |
 
 Ersetzt nach Rückmeldung des Creators: „Abendruh“ (→ Dicke Backe) und „Kein Ding, Chefin“ (→ Kein Ding, Meister). Deren Ordner bleiben wegen der Timecode-Belege. Fragt jemand nach Folge 2 davon, kurz auf das neue Format hinweisen und dieses nehmen.
 
@@ -58,7 +59,7 @@ Alle Befehle vom Repo-Wurzelordner. `S=.claude/skills/tiktok-format-studio`, `P=
 | Zerlegen | `scripts/split_voice.py aufnahme.mp3 $P/voice "id\|Text" …` |
 | Wortzeiten | `scripts/words.py $P/lines.json $P/voice $P/voice.json`. Prüft per Whisper, ob Text und Ton passen. `WARN` heißt: anhören oder neu aufnehmen. Viele `WARN` hintereinander heißen meist: um eine Zeile versetzt zerlegt, dann nur die Dateien umbenennen. |
 | Straffen | `scripts/straffen.py $P 0.16 1.1 [ausgenommene,ids] [nur-präfixe]` kürzt Pausen in den Zeilen und zieht das Tempo an. Originale bleiben in `voice/roh`. Ab etwa 1,15 klingt es gehetzt. |
-| Schnitt + Ton | `schnitt.json` schreiben (Muster: letzte Folge), dann `scripts/schnitt.py $P`. Ergebnis: `timeline.js`, `mix.wav` (Ziel −14 LUFS), `untertitel.srt`, Länge in `index.html`. Musik mit Takt: Eintrag `"bpm": 76` schreibt `TL.beat` für die Szene (halbes Tempo, zum Nicken), `"weiter": true` führt denselben Titel nahtlos mit anderem Pegel fort. Geräusche mit `~` vor dem Anker rasten auf den nächsten Schlag ein. `n01#3` ist das vierte Wort. Danach prüfen, ob der Schlag vor dem nächsten Bildschnitt liegt. |
+| Schnitt + Ton | `schnitt.json` schreiben (Muster: letzte Folge), dann `scripts/schnitt.py $P`. Ergebnis: `timeline.js`, `mix.wav` (Ziel −14 LUFS), `untertitel.srt`, Länge in `index.html`. Musik mit Takt: Eintrag `"bpm": 76` schreibt `TL.beat` für die Szene (halbes Tempo, zum Nicken), `"weiter": true` führt denselben Titel nahtlos mit anderem Pegel fort. Geräusche mit `~` vor dem Anker rasten auf den nächsten Schlag ein. `n01#3` ist das vierte Wort. `"marken": {"drop": ["n09>", 0.6]}` legt eigene Anker an, `"ende"`/`"auf"` legt eine Stelle der Musik genau auf einen Anker. Drop-Musik: `scripts/drop.py`. Zweite Tonfassung: `schnitt.py $P alt_=neu_ mix_neu.wav`. Danach prüfen, ob der Schlag vor dem nächsten Bildschnitt liegt. |
 | Bild | `$P/assets/szene.js`. Am besten von der letzten Folge kopieren: Welt und Figuren bleiben, Einstellungen sind neu. Alles hängt an Ankern wie `at('n01.Wort')`, nie an festen Sekunden. |
 | Prüfbilder | `NODE_PATH=$(npm root -g) node $S/scripts/bilder.js $P out.jpg alle:42 9` (rund 1 s je Bild). Ansehen, korrigieren, wiederholen. |
 | Drehbuch | `shots.json` schreiben, dann `scripts/drehbuch.py $P` für `drehbuch.md` mit echten Timecodes |
