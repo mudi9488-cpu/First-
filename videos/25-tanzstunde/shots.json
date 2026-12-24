@@ -1,0 +1,354 @@
+{
+ "titel": "Frau Zwirn, Folge 6: Tanzstunde – Drehbuch",
+ "kopf": "Format: Frau Zwirn · Ich-Perspektive, Look „ink“. Erzähler: Stimme aus Folge 1. Beat: 152 BPM, startet bei „Er gehörte dieser Frau“.",
+ "namen": {
+  "erz": "Erzähler",
+  "du": "Du",
+  "zwirn": "Frau Zwirn"
+ },
+ "fuss": "\n**Fakten:** Straßburger Tanzwut 1518, bis zu 400 Tanzende, Ursache ungeklärt ([National Geographic](https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania)). Tanzmarathon in Chicago vom 29.8.1930 bis 1.4.1931, 214 Tage mit kurzen Pausen ([Guinness-Artikel zum Thema](https://www.guinnessworldrecords.com/news/2023/7/the-dark-history-of-dance-marathons-and-why-usa-banned-them-755476)).",
+ "shots": [
+  [
+   0.0,
+   0.0,
+   "Dein Schuh senkt sich auf einen lila Schuh.",
+   ""
+  ],
+  [
+   "n01.getreten",
+   0.14,
+   "Standbild in Grau: Du stehst auf ihrem Fuß.",
+   "QUETSCH!"
+  ],
+  [
+   "n01.gehörte",
+   -0.3,
+   "Frau Zwirn steht mit Rose im Haar vor dir. Der Beat setzt ein.",
+   ""
+  ],
+  [
+   "n02",
+   -0.06,
+   "Das Tanzcafé Zwirn mit Discokugel. Rechts hängt schon der Aushang.",
+   "TANZCAFÉ ZWIRN"
+  ],
+  [
+   "n02.Bis",
+   -0.1,
+   "Der Schrittplan auf dem Boden leuchtet Zahl für Zahl auf.",
+   ""
+  ],
+  [
+   "n03",
+   -0.08,
+   "Deine Füße folgen dem Plan.",
+   "LINKS / RECHTS"
+  ],
+  [
+   "n03.Drehung",
+   -0.1,
+   "Drehung von oben, die Zahlen kreisen.",
+   ""
+  ],
+  [
+   "n03.Mehr",
+   -0.06,
+   "Frau Zwirn, ungerührt.",
+   ""
+  ],
+  [
+   "n04",
+   -0.1,
+   "Ihr tanzt, aus deiner Sicht.",
+   "MINUTE 1"
+  ],
+  [
+   "d1",
+   -0.08,
+   "Über ihre Schulter: Du strahlst.",
+   ""
+  ],
+  [
+   "z1",
+   -0.2,
+   "Sie hebt einen Finger.",
+   "NOCHMAL!"
+  ],
+  [
+   "n05",
+   -0.1,
+   "Sie hält eine Tafel mit tanzenden Männchen hoch.",
+   "STRASSBURG 1518, bis zu 400 tanzen"
+  ],
+  [
+   "n05.wochenlang",
+   -0.1,
+   "Näher an die Tafel.",
+   "Ursache: bis heute ungeklärt"
+  ],
+  [
+   "n05.keiner",
+   -0.35,
+   "Sie schaut zur Seite.",
+   ""
+  ],
+  [
+   "n06",
+   -0.12,
+   "An der Wand ein Porträt mit Halskrause: eindeutig sie.",
+   "Straßburg 1518"
+  ],
+  [
+   "n06.weiß",
+   -0.05,
+   "Heran an das Porträt.",
+   "HMMM."
+  ],
+  [
+   "n07",
+   -0.12,
+   "Ihr tanzt immer noch.",
+   "STUNDE 1"
+  ],
+  [
+   "n07.Links",
+   -0.1,
+   "Eure Arme sind verknotet.",
+   "KNOTEN!"
+  ],
+  [
+   "n08",
+   -0.12,
+   "Ihr tanzt, du wirst langsamer.",
+   "STUNDE 3"
+  ],
+  [
+   "n08.Deine",
+   -0.08,
+   "Die Sohlen klappen auf und qualmen.",
+   "FLAPP!"
+  ],
+  [
+   "n09",
+   -0.12,
+   "Die Schuhe laufen allein davon.",
+   "TSCHÜSS!"
+  ],
+  [
+   "n10",
+   -0.14,
+   "Nachts tanzt du mit dem Garderobenständer.",
+   "NACHT 1"
+  ],
+  [
+   "n10.übst",
+   -0.1,
+   "Näher: Er trägt Hut und Mantel.",
+   ""
+  ],
+  [
+   "n10.Er",
+   -0.1,
+   "Der Ständer beugt dich nach hinten.",
+   ""
+  ],
+  [
+   "d2",
+   -0.08,
+   "Du hängst rücklings in der Luft, hinter dir der Aushang.",
+   ""
+  ],
+  [
+   "n11",
+   -0.1,
+   "Sie hält die nächste Tafel hoch.",
+   "TANZMARATHON 214 TAGE"
+  ],
+  [
+   "n11.über",
+   -0.1,
+   "Näher an die Tafel.",
+   "Chicago 1930/31, mit kurzen Pausen"
+  ],
+  [
+   "z2",
+   -0.1,
+   "Sie nickt dir zu.",
+   ""
+  ],
+  [
+   "n12",
+   -0.14,
+   "Ihr tanzt wieder zusammen, du in Socken.",
+   "TAG 2"
+  ],
+  [
+   "n12.Links",
+   -0.12,
+   "Links, auf den Schlag.",
+   ""
+  ],
+  [
+   "n12.Rechts",
+   -0.1,
+   "Rechts, auf den Schlag.",
+   ""
+  ],
+  [
+   "n12.Drehung",
+   -0.1,
+   "Drehung, auf den Schlag.",
+   ""
+  ],
+  [
+   "n12.sitzt",
+   -0.12,
+   "Schlusspose mit Konfetti.",
+   "ES SITZT!"
+  ],
+  [
+   "z3",
+   -0.3,
+   "Sie hebt den Finger. Die Musik ist weg.",
+   ""
+  ],
+  [
+   "z3.rückwärts",
+   -0.06,
+   "Ganz nah an ihr Gesicht.",
+   ""
+  ],
+  [
+   "z3>",
+   0.1,
+   "Dein Auge zuckt.",
+   ""
+  ],
+  [
+   "d3",
+   -0.05,
+   "Alles läuft rückwärts.",
+   "RÜCKWÄRTS!"
+  ],
+  [
+   "n13",
+   -0.15,
+   "Du stehst blass vor der Wand.",
+   ""
+  ],
+  [
+   "n13.Direkt",
+   -0.08,
+   "Du hebst den Kopf.",
+   ""
+  ],
+  [
+   "n14",
+   -0.15,
+   "Der Aushang füllt das Bild.",
+   "TANZPARTNER GESUCHT"
+  ],
+  [
+   "n14.Seit",
+   -0.1,
+   "Heran an die leere Umrisslinie.",
+   "seit 1987"
+  ],
+  [
+   "n15",
+   -0.1,
+   "Alle Abreißzettel hängen noch.",
+   "Fr. Zwirn"
+  ],
+  [
+   "n16",
+   -0.3,
+   "Runter zu ihren Füßen mit gekreuztem Pflaster.",
+   ""
+  ],
+  [
+   "n16.Dem",
+   -0.08,
+   "Der große Zeh wackelt fröhlich.",
+   ""
+  ],
+  [
+   "n17",
+   -0.1,
+   "Sie steht allein im Saal.",
+   ""
+  ],
+  [
+   "n17.mal",
+   -0.1,
+   "Näher: Sie schaut nach unten.",
+   ""
+  ],
+  [
+   "d4",
+   -0.35,
+   "Du hältst ihr die Hand hin.",
+   ""
+  ],
+  [
+   "z4",
+   -0.25,
+   "Sie lächelt zum ersten Mal.",
+   ""
+  ],
+  [
+   "z4>",
+   0.05,
+   "Ihr tanzt, der Beat ist voll zurück.",
+   ""
+  ],
+  [
+   "z4>",
+   1.25,
+   "Sie strahlt dich an.",
+   ""
+  ],
+  [
+   "n18",
+   -0.1,
+   "Schwung durch den Saal.",
+   ""
+  ],
+  [
+   "n18.dir",
+   -0.05,
+   "Ihr Schuh nähert sich deinem.",
+   ""
+  ],
+  [
+   "n18.Fuß",
+   0.12,
+   "Standbild in Grau: Diesmal trifft sie dich.",
+   "QUETSCH!"
+  ],
+  [
+   "d5",
+   -0.02,
+   "Du hüpfst auf einem Bein.",
+   ""
+  ],
+  [
+   "d6",
+   -0.1,
+   "Du hältst ein ausgefülltes Formular hoch.",
+   "REKLAMATION"
+  ],
+  [
+   "z5",
+   -0.25,
+   "Sie lächelt weiter.",
+   ""
+  ],
+  [
+   "z5>",
+   0.06,
+   "Ein Schild fällt vor sie.",
+   "GESCHLOSSEN / FEIERABEND!"
+  ]
+ ]
+}

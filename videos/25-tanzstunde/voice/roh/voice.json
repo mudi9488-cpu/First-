@@ -1,0 +1,931 @@
+{
+"n01": {
+"text": "Du bist gerade auf einen Fuß getreten. Er gehörte dieser Frau.",
+"dur": 3.89,
+"words": [
+[
+"Du",
+0.04,
+0.11
+],
+[
+"bist",
+0.11,
+0.29
+],
+[
+"gerade",
+0.3,
+0.61
+],
+[
+"auf",
+0.61,
+0.83
+],
+[
+"einen",
+0.83,
+1.01
+],
+[
+"Fuß",
+1.01,
+1.31
+],
+[
+"getreten.",
+1.31,
+1.87
+],
+[
+"Er",
+2.58,
+2.71
+],
+[
+"gehörte",
+2.72,
+3.05
+],
+[
+"dieser",
+3.05,
+3.29
+],
+[
+"Frau.",
+3.3,
+3.63
+]
+]
+},
+"n02": {
+"text": "Also musst du tanzen. Bis der Schritt sitzt.",
+"dur": 2.83,
+"words": [
+[
+"Also",
+0.04,
+0.3
+],
+[
+"musst",
+0.3,
+0.54
+],
+[
+"du",
+0.54,
+0.7
+],
+[
+"tanzen.",
+0.76,
+1.14
+],
+[
+"Bis",
+1.67,
+1.76
+],
+[
+"der",
+1.77,
+1.96
+],
+[
+"Schritt",
+1.96,
+2.18
+],
+[
+"sitzt.",
+2.27,
+2.52
+]
+]
+},
+"n03": {
+"text": "Links, rechts, Drehung. Mehr nicht.",
+"dur": 2.93,
+"words": [
+[
+"Links,",
+0.04,
+0.31
+],
+[
+"rechts,",
+0.83,
+0.99
+],
+[
+"Drehung.",
+1.59,
+1.95
+],
+[
+"Mehr",
+2.37,
+2.49
+],
+[
+"nicht.",
+2.49,
+2.73
+]
+]
+},
+"n04": {
+"text": "Minute eins. Du hast Spaß.",
+"dur": 2.04,
+"words": [
+[
+"Minute",
+0.01,
+0.18
+],
+[
+"eins.",
+0.18,
+0.6
+],
+[
+"Du",
+1.15,
+1.24
+],
+[
+"hast",
+1.24,
+1.4
+],
+[
+"Spaß.",
+1.61,
+1.72
+]
+]
+},
+"n05": {
+"text": "In Straßburg tanzten mal Hunderte wochenlang durch. Bis heute weiß keiner, warum.",
+"dur": 4.89,
+"words": [
+[
+"In",
+0.04,
+0.12
+],
+[
+"Straßburg",
+0.59,
+0.7
+],
+[
+"tanzten",
+0.83,
+1.1
+],
+[
+"mal",
+1.11,
+1.36
+],
+[
+"Hunderte",
+1.37,
+1.96
+],
+[
+"wochenlang",
+1.96,
+2.54
+],
+[
+"durch.",
+2.55,
+2.82
+],
+[
+"Bis",
+3.41,
+3.5
+],
+[
+"heute",
+3.51,
+3.76
+],
+[
+"weiß",
+3.76,
+3.94
+],
+[
+"keiner,",
+3.95,
+4.26
+],
+[
+"warum.",
+4.26,
+4.64
+]
+]
+},
+"n06": {
+"text": "Frau Zwirn weiß, warum.",
+"dur": 1.45,
+"words": [
+[
+"Frau",
+0.04,
+0.21
+],
+[
+"Zwirn",
+0.22,
+0.69
+],
+[
+"weiß,",
+0.69,
+0.85
+],
+[
+"warum.",
+0.86,
+1.25
+]
+]
+},
+"n07": {
+"text": "Stunde eins. Links ist jetzt rechts.",
+"dur": 2.8,
+"words": [
+[
+"Stunde",
+0.06,
+0.28
+],
+[
+"eins.",
+0.29,
+0.68
+],
+[
+"Links",
+1.21,
+1.46
+],
+[
+"ist",
+1.73,
+1.86
+],
+[
+"jetzt",
+1.87,
+2.1
+],
+[
+"rechts.",
+2.11,
+2.48
+]
+]
+},
+"n08": {
+"text": "Stunde drei. Deine Schuhe geben auf.",
+"dur": 2.58,
+"words": [
+[
+"Stunde",
+0.04,
+0.29
+],
+[
+"drei.",
+0.3,
+0.65
+],
+[
+"Deine",
+1.24,
+1.43
+],
+[
+"Schuhe",
+1.43,
+1.79
+],
+[
+"geben",
+1.79,
+1.99
+],
+[
+"auf.",
+1.99,
+2.35
+]
+]
+},
+"n09": {
+"text": "Sie gehen ohne dich.",
+"dur": 1.14,
+"words": [
+[
+"Sie",
+0.06,
+0.15
+],
+[
+"gehen",
+0.15,
+0.37
+],
+[
+"ohne",
+0.37,
+0.61
+],
+[
+"dich.",
+0.61,
+0.91
+]
+]
+},
+"n10": {
+"text": "Nacht eins. Du übst mit dem Garderobenständer. Er führt.",
+"dur": 3.88,
+"words": [
+[
+"Nacht",
+0.04,
+0.24
+],
+[
+"eins.",
+0.25,
+0.64
+],
+[
+"Du",
+1.26,
+1.3
+],
+[
+"übst",
+1.31,
+1.52
+],
+[
+"mit",
+1.63,
+1.74
+],
+[
+"dem",
+1.75,
+1.88
+],
+[
+"Garderobenständer.",
+1.89,
+2.78
+],
+[
+"Er",
+3.19,
+3.32
+],
+[
+"führt.",
+3.32,
+3.6
+]
+]
+},
+"n11": {
+"text": "Der längste Tanzmarathon dauerte über zweihundert Tage.",
+"dur": 3.48,
+"words": [
+[
+"Der",
+0.01,
+0.14
+],
+[
+"längste",
+0.14,
+0.54
+],
+[
+"Tanzmarathon",
+0.55,
+1.26
+],
+[
+"dauerte",
+1.27,
+1.76
+],
+[
+"über",
+1.9,
+2.08
+],
+[
+"zweihundert",
+2.09,
+2.64
+],
+[
+"Tage.",
+2.96,
+3.22
+]
+]
+},
+"n12": {
+"text": "Tag zwei. Links. Rechts. Drehung. Es sitzt!",
+"dur": 4.03,
+"words": [
+[
+"Tag",
+0.05,
+0.19
+],
+[
+"zwei.",
+0.28,
+0.55
+],
+[
+"Links.",
+1.17,
+1.35
+],
+[
+"Rechts.",
+1.87,
+2.11
+],
+[
+"Drehung.",
+2.59,
+2.91
+],
+[
+"Es",
+3.24,
+3.39
+],
+[
+"sitzt!",
+3.4,
+3.69
+]
+]
+},
+"n13": {
+"text": "Da brichst du. Direkt vor dem Aushang.",
+"dur": 2.54,
+"words": [
+[
+"Da",
+0.04,
+0.16
+],
+[
+"brichst",
+0.16,
+0.54
+],
+[
+"du.",
+0.55,
+0.7
+],
+[
+"Direkt",
+1.09,
+1.42
+],
+[
+"vor",
+1.58,
+1.76
+],
+[
+"dem",
+1.76,
+1.88
+],
+[
+"Aushang.",
+1.88,
+2.34
+]
+]
+},
+"n14": {
+"text": "Tanzpartner gesucht. Seit neunzehnhundertsiebenundachtzig.",
+"dur": 3.38,
+"words": [
+[
+"Tanzpartner",
+0.06,
+0.59
+],
+[
+"gesucht.",
+0.59,
+0.97
+],
+[
+"Seit",
+1.44,
+1.63
+],
+[
+"1987.",
+1.64,
+2.57
+]
+]
+},
+"n15": {
+"text": "Kein einziger Zettel fehlt.",
+"dur": 1.77,
+"words": [
+[
+"Kein",
+0.02,
+0.29
+],
+[
+"einziger",
+0.43,
+0.89
+],
+[
+"Zettel",
+0.9,
+1.27
+],
+[
+"fehlt.",
+1.27,
+1.51
+]
+]
+},
+"n16": {
+"text": "Ach, und der Fuß? Dem geht's blendend.",
+"dur": 2.74,
+"words": [
+[
+"Ach,",
+0.04,
+0.25
+],
+[
+"und",
+0.53,
+0.61
+],
+[
+"der",
+0.62,
+0.77
+],
+[
+"Fuß?",
+0.77,
+0.97
+],
+[
+"Dem",
+1.56,
+1.69
+],
+[
+"geht's",
+1.7,
+2.07
+],
+[
+"blendend.",
+2.08,
+2.57
+]
+]
+},
+"n17": {
+"text": "Frau Zwirn wollte nur, dass sie mal jemand auffordert.",
+"dur": 2.73,
+"words": [
+[
+"Frau",
+0.04,
+0.2
+],
+[
+"Zwirn",
+0.21,
+0.62
+],
+[
+"wollte",
+0.62,
+0.8
+],
+[
+"nur,",
+0.8,
+1.1
+],
+[
+"dass",
+1.22,
+1.32
+],
+[
+"sie",
+1.32,
+1.46
+],
+[
+"mal",
+1.46,
+1.6
+],
+[
+"jemand",
+1.6,
+1.8
+],
+[
+"auffordert.",
+1.81,
+2.56
+]
+]
+},
+"n18": {
+"text": "Und dann tritt sie dir auf den Fuß.",
+"dur": 2.01,
+"words": [
+[
+"Und",
+0.04,
+0.17
+],
+[
+"dann",
+0.29,
+0.47
+],
+[
+"tritt",
+0.66,
+0.83
+],
+[
+"sie",
+0.83,
+0.97
+],
+[
+"dir",
+0.97,
+1.11
+],
+[
+"auf",
+1.11,
+1.25
+],
+[
+"den",
+1.26,
+1.39
+],
+[
+"Fuß.",
+1.39,
+1.65
+]
+]
+},
+"d1": {
+"text": "Ich kann's!",
+"dur": 1.34,
+"words": [
+[
+"Ich",
+0.01,
+0.5
+],
+[
+"kann's!",
+0.61,
+1.22
+]
+]
+},
+"d2": {
+"text": "Wer führt hier eigentlich?",
+"dur": 2.33,
+"words": [
+[
+"Wer",
+0.06,
+0.95
+],
+[
+"führt",
+0.95,
+1.31
+],
+[
+"hier",
+1.31,
+1.55
+],
+[
+"eigentlich?",
+1.55,
+1.93
+]
+]
+},
+"d3": {
+"text": "Neeeein!",
+"dur": 1.45,
+"words": [
+[
+"Neeeein!",
+0.04,
+0.6
+]
+]
+},
+"d4": {
+"text": "Darf ich bitten?",
+"dur": 0.93,
+"words": [
+[
+"Darf",
+0.04,
+0.25
+],
+[
+"ich",
+0.25,
+0.35
+],
+[
+"bitten?",
+0.47,
+0.65
+]
+]
+},
+"d5": {
+"text": "Aua!",
+"dur": 1.09,
+"words": [
+[
+"Aua!",
+0.06,
+0.67
+]
+]
+},
+"d6": {
+"text": "Das gibt eine Reklamation!",
+"dur": 1.86,
+"words": [
+[
+"Das",
+0.04,
+0.2
+],
+[
+"gibt",
+0.21,
+0.48
+],
+[
+"eine",
+0.49,
+0.78
+],
+[
+"Reklamation!",
+0.78,
+1.14
+]
+]
+},
+"z1": {
+"text": "Von vorn.",
+"dur": 0.85,
+"words": [
+[
+"Von",
+0.04,
+0.22
+],
+[
+"vorn.",
+0.22,
+0.66
+]
+]
+},
+"z2": {
+"text": "Das schaffen wir auch.",
+"dur": 1.24,
+"words": [
+[
+"Das",
+0.04,
+0.16
+],
+[
+"schaffen",
+0.16,
+0.46
+],
+[
+"wir",
+0.46,
+0.68
+],
+[
+"auch.",
+0.68,
+1.1
+]
+]
+},
+"z3": {
+"text": "Und jetzt rückwärts.",
+"dur": 1.6,
+"words": [
+[
+"Und",
+0.04,
+0.15
+],
+[
+"jetzt",
+0.15,
+0.49
+],
+[
+"rückwärts.",
+0.49,
+1.57
+]
+]
+},
+"z4": {
+"text": "Gern.",
+"dur": 0.65,
+"words": [
+[
+"Gern.",
+0.04,
+0.26
+]
+]
+},
+"z5": {
+"text": "Wir haben geschlossen.",
+"dur": 1.14,
+"words": [
+[
+"Wir",
+0,
+0.02
+],
+[
+"haben",
+0.04,
+0.38
+],
+[
+"geschlossen.",
+0.38,
+0.86
+]
+]
+}
+}

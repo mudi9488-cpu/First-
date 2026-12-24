@@ -15,6 +15,7 @@
 | 3 | Gartenzwerg überfahren | Essen, bis der Teller leer ist | 83 Hotdogs in 10 min (2024) · Stärkekleister · Dessertmagen im Gehirn, MPI Köln 2025 | Teller leer, dann „Nachschlag?“ | Zwerg mit Kloß geklebt. Sie wollte einmal „lecker“ hören. Wer es sagt, bekommt Nachschlag |
 | 4 | Saugroboter plattgetreten | Kehrwoche, zwölf Stufen fegen | Stuttgarter Stadtrecht 1492 · Penrose-Treppe 1958 · Empire State Building 1.576 Stufen in 9:33 (2003) | „Kein Krümel. Nirgends.“, dann fällt einer | Dieter lebt, frisst oben Streuselkuchen und kleckert. Sie wollte, dass mal jemand hochkommt. Dein Bissen krümelt: „Kehrwoche!“ |
 | 5 | Schneemann überfahren (Schlitten) | Vier Geschenke einpacken | Klebeband sendet im Vakuum Röntgenstrahlen, UCLA 2008 · Schlampig verpackt kommt unter Freunden besser an, Studie 2019 | Alles verpackt, sie nickt, dann „Und jetzt die Schleifen.“ | Alle Kärtchen: Für Frau Zwirn, von Frau Zwirn. Schneemann wohnt in der Kühltruhe. Du schenkst ihr deine Mütze: „Haben Sie den Kassenbon?“ → UMTAUSCH! |
+| 6 | Auf ihren Fuß getreten | Tanzen, bis der Schritt sitzt | Straßburger Tanzwut 1518, bis zu 400 Tanzende · Tanzmarathon Chicago 1930/31, 214 Tage mit Pausen | „Es sitzt!“, dann „Und jetzt rückwärts.“ | Aushang „Tanzpartner gesucht, seit 1987“, kein Zettel fehlt. Du forderst sie auf, sie tritt dir auf den Fuß: „Wir haben geschlossen.“ |
 
 ## Auswahl Folge 2
 1. **Gerd (gewählt).** Siehe oben. Gewählt, weil ein Schneckenrennen als Schicksalsspiel sofort verständlich ist und man wissen will, ob Gerd ankommt.
@@ -36,5 +37,10 @@
 2. **Lichterkette.** Du entwirrst ihre Lichterkette, sie verknotet hinten weiter. Zu nah an „Kabel als Spur“ aus Folge 1.
 3. **Alle Strophen.** Du musst jedes Weihnachtslied komplett singen, auch die Strophen, die keiner kennt. Noch frei für nächstes Jahr.
 
-## Offen für Folge 6
-„Tanzstunde“, „Fundbüro“, „Das Formular“ oder „Die Rolltreppe“. Zu Silvester passt etwas mit Countdown, Bleigießen oder guten Vorsätzen. Kein Rückspiel mit Gerd, das Schneckenthema kam nicht an. Nicht noch einmal: Kabel als Spur, Plastik-Auflösung, „dranbleiben“, Keks statt Opfer, Schnecke, Opfer mit dem Strafmittel geklebt, „Nachschlag“, Krümel, Opfer verursacht die Strafe selbst, Kärtchen „Für/Von Frau Zwirn“, Kassenbon, Opfer in der Kühltruhe. Der letzte Satz soll diesmal nicht wieder die Strafe von vorn starten (war in 3 und 4 so).
+## Auswahl Folge 6
+1. **Tanzstunde (gewählt).** Siehe oben. Gewählt, weil jeder schon mal jemandem auf den Fuß getreten ist, weil Tanzen direkt auf den Beat passt und weil der Aushang von Anfang an im Bild hängt. Bewusst kurz (77 s), weil die Wiedergabedauer bisher bei 13 bis 20 s lag.
+2. **Fundbüro.** Siehe Auswahl Folge 4, noch frei.
+3. **Das Formular.** Siehe Pilotauswahl, noch frei.
+
+## Offen für Folge 7
+„Fundbüro“, „Das Formular“ oder „Die Rolltreppe“. Zu Silvester passt etwas mit Countdown, Bleigießen oder guten Vorsätzen. Kein Rückspiel mit Gerd, das Schneckenthema kam nicht an. Nicht noch einmal: Kabel als Spur, Plastik-Auflösung, „dranbleiben“, Keks statt Opfer, Schnecke, Opfer mit dem Strafmittel geklebt, „Nachschlag“, Krümel, Opfer verursacht die Strafe selbst, Kärtchen „Für/Von Frau Zwirn“, Kassenbon, Opfer in der Kühltruhe. Der letzte Satz soll diesmal nicht wieder die Strafe von vorn starten (war in 3 und 4 so). Seit Folge 6 auch verbraucht: Aushang mit Abreißzetteln, Rollentausch beim Missgeschick, „Wir haben geschlossen“.
