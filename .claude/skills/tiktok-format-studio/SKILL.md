@@ -14,7 +14,7 @@ nur fragen, wenn Material oder Zugriff fehlt. Alles auf Deutsch, kurze Zwischens
 | Frau Zwirn | `formate/frau-zwirn/` | A, Look `ink` | `videos/22-nachschlag` (Folge 3) |
 | Dicke Backe | `formate/dicke-backe/` | B, Look `matt` | `videos/20-dicke-backe-01` |
 | Kein Ding, Meister | `formate/kein-ding-meister/` | C, Look `clay` | `videos/21-kein-ding-meister-01` |
-| Manni dreht auf | `formate/manni-dreht-auf/` | D, Look `matt` (Anlegen mit `C`) | `videos/24-die-faehre` |
+| Manni dreht auf | `formate/manni-dreht-auf/` | D, Look `matt` (Anlegen mit `C`) | `videos/25-weihnachten` (Special), davor `videos/24-die-faehre` |
 
 Ersetzt nach Rückmeldung des Creators: „Abendruh“ (→ Dicke Backe) und „Kein Ding, Chefin“ (→ Kein Ding, Meister). Deren Ordner bleiben wegen der Timecode-Belege. Fragt jemand nach Folge 2 davon, kurz auf das neue Format hinweisen und dieses nehmen.
 

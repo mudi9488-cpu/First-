@@ -8,4 +8,5 @@ videos/*/renders/teile/
 # Fremde Musik nie ins öffentliche Repo
 videos/*/assets/ton/lied_*
 videos/24-die-faehre/assets/mix.wav
+videos/25-weihnachten/assets/mix.wav
 videos/*/renders/*-lied.mp4

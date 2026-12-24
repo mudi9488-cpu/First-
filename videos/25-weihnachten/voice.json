@@ -1,0 +1,476 @@
+{
+"n01": {
+"text": "Heiligabend! Und dem Weihnachtsmann sind die Rentiere eingepennt.",
+"dur": 3.046,
+"words": [
+[
+"Heiligabend!",
+0.04,
+0.61
+],
+[
+"Und",
+0.61,
+1.06
+],
+[
+"dem",
+1.06,
+1.19
+],
+[
+"Weihnachtsmann",
+1.19,
+1.74
+],
+[
+"sind",
+1.74,
+1.87
+],
+[
+"die",
+1.87,
+2.02
+],
+[
+"Rentiere",
+2.02,
+2.43
+],
+[
+"eingepennt.",
+2.43,
+2.96
+]
+]
+},
+"n02": {
+"text": "Am Ende sind alle Geschenke verteilt. Leider alle an eine Person.",
+"dur": 3.491,
+"words": [
+[
+"Am",
+0.0,
+0.11
+],
+[
+"Ende",
+0.11,
+0.35
+],
+[
+"sind",
+0.35,
+0.52
+],
+[
+"alle",
+0.52,
+0.8
+],
+[
+"Geschenke",
+0.8,
+1.22
+],
+[
+"verteilt.",
+1.22,
+1.69
+],
+[
+"Leider",
+1.74,
+2.07
+],
+[
+"alle",
+2.07,
+2.33
+],
+[
+"an",
+2.33,
+2.56
+],
+[
+"eine",
+2.56,
+2.85
+],
+[
+"Person.",
+2.85,
+3.2
+]
+]
+},
+"n03": {
+"text": "Versuch eins: Uwe weckt sie mit Pommes.",
+"dur": 2.157,
+"words": [
+[
+"Versuch",
+0.0,
+0.3
+],
+[
+"eins:",
+0.3,
+0.56
+],
+[
+"Uwe",
+0.8,
+1.12
+],
+[
+"weckt",
+1.12,
+1.36
+],
+[
+"sie",
+1.36,
+1.47
+],
+[
+"mit",
+1.47,
+1.58
+],
+[
+"Pommes.",
+1.58,
+1.9
+]
+]
+},
+"n04": {
+"text": "Die Möwe sagt danke.",
+"dur": 1.194,
+"words": [
+[
+"Die",
+0.0,
+0.13
+],
+[
+"Möwe",
+0.13,
+0.44
+],
+[
+"sagt",
+0.44,
+0.61
+],
+[
+"danke.",
+0.61,
+0.91
+]
+]
+},
+"n05": {
+"text": "Versuch zwei: Oma zieht selber.",
+"dur": 1.898,
+"words": [
+[
+"Versuch",
+0.0,
+0.28
+],
+[
+"zwei:",
+0.28,
+0.54
+],
+[
+"Oma",
+0.76,
+1.08
+],
+[
+"zieht",
+1.08,
+1.4
+],
+[
+"selber.",
+1.4,
+1.68
+]
+]
+},
+"n06": {
+"text": "Respekt! Vier Zentimeter.",
+"dur": 2.0,
+"words": [
+[
+"Respekt!",
+0.0,
+0.69
+],
+[
+"Vier",
+0.87,
+1.22
+],
+[
+"Zentimeter.",
+1.22,
+1.78
+]
+]
+},
+"n07": {
+"text": "Also setzt Manni die Brille auf.",
+"dur": 1.556,
+"words": [
+[
+"Also",
+0.0,
+0.28
+],
+[
+"setzt",
+0.28,
+0.5
+],
+[
+"Manni",
+0.5,
+0.87
+],
+[
+"die",
+0.87,
+0.96
+],
+[
+"Brille",
+0.96,
+1.22
+],
+[
+"auf.",
+1.22,
+1.43
+]
+]
+},
+"n08": {
+"text": "Und dreht auf.",
+"dur": 1.38,
+"words": [
+[
+"Und",
+0.0,
+0.26
+],
+[
+"dreht",
+0.26,
+0.91
+],
+[
+"auf.",
+0.91,
+1.11
+]
+]
+},
+"n09": {
+"text": "Fertig! Acht Millionen Geschenke, in elf Sekunden.",
+"dur": 2.806,
+"words": [
+[
+"Fertig!",
+0.0,
+0.5
+],
+[
+"Acht",
+0.67,
+0.87
+],
+[
+"Millionen",
+0.87,
+1.09
+],
+[
+"Geschenke,",
+1.09,
+1.69
+],
+[
+"in",
+1.8,
+1.89
+],
+[
+"elf",
+1.89,
+2.15
+],
+[
+"Sekunden.",
+2.15,
+2.65
+]
+]
+},
+"n10": {
+"text": "Nur leider alle bei Oma.",
+"dur": 1.463,
+"words": [
+[
+"Nur",
+0.0,
+0.17
+],
+[
+"leider",
+0.17,
+0.46
+],
+[
+"alle",
+0.46,
+0.8
+],
+[
+"bei",
+0.8,
+0.98
+],
+[
+"Oma.",
+0.98,
+1.3
+]
+]
+},
+"w01": {
+"text": "Ohne Rentiere fliegt hier gar nichts, Freundchen!",
+"dur": 2.861,
+"words": [
+[
+"Ohne",
+0.0,
+0.37
+],
+[
+"Rentiere",
+0.37,
+0.96
+],
+[
+"fliegt",
+0.96,
+1.35
+],
+[
+"hier",
+1.35,
+1.48
+],
+[
+"gar",
+1.48,
+1.78
+],
+[
+"nichts,",
+1.78,
+2.02
+],
+[
+"Freundchen!",
+2.2,
+2.59
+]
+]
+},
+"w02": {
+"text": "Das sortierst du jetzt alles, Freundchen!",
+"dur": 2.352,
+"words": [
+[
+"Das",
+0.0,
+0.2
+],
+[
+"sortierst",
+0.2,
+0.78
+],
+[
+"du",
+0.78,
+1.0
+],
+[
+"jetzt",
+1.0,
+1.24
+],
+[
+"alles,",
+1.37,
+1.54
+],
+[
+"Freundchen!",
+1.54,
+2.11
+]
+]
+},
+"u01": {
+"text": "Frohe Weihnachten!",
+"dur": 1.389,
+"words": [
+[
+"Frohe",
+0.0,
+0.43
+],
+[
+"Weihnachten!",
+0.43,
+0.96
+]
+]
+},
+"u02": {
+"text": "Sind da Pommes drin?",
+"dur": 1.25,
+"words": [
+[
+"Sind",
+0.0,
+0.2
+],
+[
+"da",
+0.2,
+0.39
+],
+[
+"Pommes",
+0.39,
+0.76
+],
+[
+"drin?",
+0.76,
+1.0
+]
+]
+}
+}

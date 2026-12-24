@@ -1,0 +1,216 @@
+{
+ "titel": "Manni dreht auf, Weihnachts-Special: Heiligabend – Drehbuch",
+ "kopf": "Format: Manni dreht auf · Erzähler plus kurze Zwischenrufe, Look „matt“, 126 BPM. Alle Schnitte im Drop liegen auf dem Schlag.",
+ "namen": {
+  "erz": "Erzähler",
+  "santa": "Weihnachtsmann",
+  "uwe": "Uwe"
+ },
+ "fuss": "",
+ "shots": [
+  [
+   "n01",
+   -0.2,
+   "Nordpol in der Abenddämmerung. Vier Rentiere schlafen vor dem Schlitten, Manni und Uwe stehen daneben im geschmückten Cabrio.",
+   "HEILIGABEND!"
+  ],
+  [
+   "n01.Weihnachtsmann",
+   -0.1,
+   "Der Weihnachtsmann rauft sich die Mütze.",
+   ""
+  ],
+  [
+   "n01.Rentiere",
+   -0.1,
+   "Tief über dem Schnee: die Rentiere schnarchen.",
+   "CHRRR…"
+  ],
+  [
+   "n01.eingepennt",
+   -0.08,
+   "Rote Nase ganz nah, mit Schlafblase.",
+   ""
+  ],
+  [
+   "n02",
+   -0.12,
+   "Vorgriff: ein Haus versinkt in Geschenken.",
+   ""
+  ],
+  [
+   "n02.Leider",
+   -0.12,
+   "Näher ran, das Schild fehlt noch.",
+   "WER WAR DAS?"
+  ],
+  [
+   "w01",
+   -0.12,
+   "Der Weihnachtsmann droht in die Kamera.",
+   ""
+  ],
+  [
+   "n03",
+   -0.12,
+   "Uwe hält einem Rentier Pommes hin.",
+   "VERSUCH 1"
+  ],
+  [
+   "n03.Pommes",
+   -0.25,
+   "Ein Auge geht halb auf.",
+   ""
+  ],
+  [
+   "n04",
+   -0.14,
+   "Die Möwe (mit Weihnachtsmütze) klaut die Pommes.",
+   ""
+  ],
+  [
+   "n04>",
+   -0.12,
+   "Uwe weint.",
+   "MEINE POMMES!"
+  ],
+  [
+   "n05",
+   -0.12,
+   "Oma zieht den Schlitten. Die Rentiere liegen obendrauf und schlafen weiter.",
+   "VERSUCH 2"
+  ],
+  [
+   "n05.zieht",
+   -0.1,
+   "Oma ganz nah, mit letzter Kraft.",
+   ""
+  ],
+  [
+   "n06",
+   -0.12,
+   "Oma wischt sich stolz die Stirn, alle klatschen.",
+   ""
+  ],
+  [
+   "n06.Vier",
+   -0.1,
+   "Lineal im Schnee.",
+   "4 CM!"
+  ],
+  [
+   "n07",
+   -0.12,
+   "Manni zieht die Sonnenbrille auf.",
+   "JETZT REICHT’S"
+  ],
+  [
+   "n08",
+   -0.1,
+   "Der Bassregler geht ganz nach oben.",
+   "ZU VIEL BASS!"
+  ],
+  [
+   "drop",
+   0,
+   "DROP. Schlagartig Nacht mit Polarlicht. Die Bassbox fährt aus, die Rentiere stehen.",
+   "WUMMS!"
+  ],
+  [
+   "drop",
+   0.952,
+   "Ein Rentier mit weit offenen Augen.",
+   "WACH!"
+  ],
+  [
+   "drop",
+   1.905,
+   "Manni und Uwe tanzen im Auto.",
+   ""
+  ],
+  [
+   "drop",
+   2.857,
+   "Cabrio und Schlitten heben ab.",
+   ""
+  ],
+  [
+   "drop",
+   4.286,
+   "Vorbei am riesigen Mond.",
+   ""
+  ],
+  [
+   "drop",
+   5.714,
+   "Über den Dächern regnet es Geschenke.",
+   "ZÄHLER: MIO GESCHENKE"
+  ],
+  [
+   "drop",
+   6.667,
+   "Nah auf Manni und Uwe im Flug.",
+   ""
+  ],
+  [
+   "drop",
+   7.619,
+   "Der Weihnachtsmann schreit im Schlitten.",
+   ""
+  ],
+  [
+   "drop",
+   8.571,
+   "Von unten: Geschenke fallen auf die Kamera zu.",
+   ""
+  ],
+  [
+   "drop",
+   9.762,
+   "Alles landet auf einem einzigen Haus.",
+   ""
+  ],
+  [
+   "ende1",
+   0,
+   "Wieder Dämmerung. Der Geschenkeberg vor „BEI OMA“.",
+   "GELIEFERT!"
+  ],
+  [
+   "n09.Acht",
+   -0.1,
+   "Der Weihnachtsmann steht fassungslos davor, die Rentiere schlafen schon wieder.",
+   ""
+  ],
+  [
+   "n10",
+   -0.1,
+   "Oma winkt mit Kakao aus dem Berg.",
+   "DANKE, JUNGS!"
+  ],
+  [
+   "w02",
+   -0.12,
+   "Der Weihnachtsmann brüllt.",
+   ""
+  ],
+  [
+   "u01",
+   -0.1,
+   "Manni und Uwe winken in die Kamera.",
+   "FROHE WEIHNACHTEN!"
+  ],
+  [
+   "u02",
+   -0.12,
+   "Uwe hält ein wackelndes Geschenk.",
+   ""
+  ],
+  [
+   "u02>",
+   0.06,
+   "Die Möwe springt heraus, mit Uwes Pommes.",
+   "FROHE WEIHNACHTEN! DEINE MÖWE"
+  ]
+ ]
+}

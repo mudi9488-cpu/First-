@@ -9,6 +9,9 @@
 | Bademeister | rote Kappe, Pfeife | brüllt „…, Freundchen!“ | Erich Steiner `FZI9WIiKSX4Tc340NLfq` |
 | Oma | lila Kleid, Dutt, pinke Brille | taucht überall vor den anderen auf | – |
 | Möwe | böse Augenbrauen | klaut Uwes Essen | – |
+| Weihnachtsmann (nur Special) | roter Mantel, großer Bart | brüllt „…, Freundchen!“ | Ragnar, wie Kapitän |
+
+**Sonnenbrille:** Manni setzt sie direkt vor dem Drop auf und behält sie danach (`brille(k)` in `videos/25-weihnachten`). Passt zum Profilbild `profilbild.png`.
 
 **Auto:** altes türkises Cabrio, Kennzeichen „BA SS 126“. Beim Drop klappt der Kofferraum auf, eine riesige Bassbox fährt aus.
 Code: `videos/24-die-faehre/assets/szene.js` (`ma uw ka om ba mw`, Auto `AU`, Bassbox `BX`, Disco `licht()`, Wasser `wasser()`).
