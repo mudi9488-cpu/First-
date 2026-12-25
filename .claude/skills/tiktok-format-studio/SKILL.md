@@ -14,7 +14,7 @@ nur fragen, wenn Material oder Zugriff fehlt. Alles auf Deutsch, kurze Zwischens
 | Frau Zwirn | `formate/frau-zwirn/` | A, Look `ink` | `videos/22-nachschlag` (Folge 3) |
 | Dicke Backe | `formate/dicke-backe/` | B, Look `matt` | `videos/20-dicke-backe-01` |
 | Kein Ding, Meister | `formate/kein-ding-meister/` | C, Look `clay` | `videos/21-kein-ding-meister-01` |
-| Manni dreht auf | `formate/manni-dreht-auf/` | D, Look `matt` (Anlegen mit `C`) | `videos/25-weihnachten` (Special), davor `videos/24-die-faehre` |
+| Manni dreht auf | `formate/manni-dreht-auf/` | D, Look `matt` (Anlegen mit `C`) | `videos/27-bahnschranke` (Folge 2), davor `videos/25-weihnachten` (Special) |
 
 Ersetzt nach Rückmeldung des Creators: „Abendruh“ (→ Dicke Backe) und „Kein Ding, Chefin“ (→ Kein Ding, Meister). Deren Ordner bleiben wegen der Timecode-Belege. Fragt jemand nach Folge 2 davon, kurz auf das neue Format hinweisen und dieses nehmen.
 
@@ -31,6 +31,8 @@ Ersetzt nach Rückmeldung des Creators: „Abendruh“ (→ Dicke Backe) und „
 9. **Räume voll einrichten** (`kit/extra.js`): Muster, Möbel, Bilder, Kleinkram. Mehrere Orte oder Lichtstimmungen pro Folge. Leere Bühnen wirken billig.
 10. **Lustig vor niedlich:** etwa alle fünf Sekunden eine neue Wendung oder ein Gag, der auf dem vorigen aufbaut. Die größte Überraschung im letzten Drittel, danach noch ein Nachschlag.
 11. **Der Beat gehört zum Format.** Frau Zwirn: eigener, eingängiger Beat um 152 BPM mit kräftigem Bass. Er startet mit „… gehörte dieser Frau“, läuft durch, wird unter der Geschichte leiser, ist nur am Tiefpunkt ganz weg und kommt zur Auflösung voll zurück. Figuren, Lampe, Gegenstände und Kamera bewegen sich auf den Schlag. Themen wählen, die jeder kennt und die sofort lustig sind (Rückmeldung des Creators: Schnecken waren langweilig).
+
+12. **Länge: 70 bis 90 Sekunden** für jede neue Folge in jedem Format (Vorgabe des Creators). Füllen mit neuen Wendungen, nicht mit Pausen.
 
 ## B) Nächste Folge
 

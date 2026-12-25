@@ -1,0 +1,228 @@
+{
+ "titel": "Manni dreht auf, Folge 2: Die Bahnschranke – Drehbuch",
+ "kopf": "Format: Manni dreht auf · neuer Erzähler, kurze Zwischenrufe, Look „matt“, 126 BPM. Alle Schnitte in den Drops liegen auf dem Schlag. Im ersten Drop: Schwellen als Klavier, Zug springt über das Cabrio, am Mond vorbei, zurück auf die Straße, dazu der Zähler „VERSPÄTUNG“.",
+ "namen": {
+  "erz": "Erzähler",
+  "waerter": "Schrankenwärter",
+  "uwe": "Uwe"
+ },
+ "fuss": "",
+ "shots": [
+  [
+   "n01",
+   -0.2,
+   "Landstraße mit geschlossener Bahnschranke. Manni und Uwe warten im türkisen Cabrio, daneben der Schrankenwärter.",
+   ""
+  ],
+  [
+   "n01.Seit",
+   -0.1,
+   "Beide hängen gelangweilt im Sitz. Schild: SEIT 2 STUNDEN.",
+   ""
+  ],
+  [
+   "n02",
+   -0.12,
+   "Vorgriff: eine Lok steht direkt neben dem Auto.",
+   ""
+  ],
+  [
+   "n02.Nur",
+   -0.1,
+   "Die Räder stehen auf der Straße. MOMENT…",
+   ""
+  ],
+  [
+   "w01",
+   -0.12,
+   "Der Schrankenwärter hebt den Zeigefinger.",
+   ""
+  ],
+  [
+   "n03",
+   -0.12,
+   "Anzeigetafel: NÄCHSTER ZUG – BALD.",
+   ""
+  ],
+  [
+   "n03.Seit",
+   -0.1,
+   "Uwe starrt ins Leere.",
+   ""
+  ],
+  [
+   "n04",
+   -0.12,
+   "VERSUCH 1: Uwe stemmt auf einer Kiste die Schranke hoch.",
+   ""
+  ],
+  [
+   "n05",
+   -0.1,
+   "Die Schranke schnellt hoch und nimmt Uwe mit.",
+   ""
+  ],
+  [
+   "n05.Uwe",
+   -0.1,
+   "Blick von oben: Uwe baumelt über dem Cabrio.",
+   ""
+  ],
+  [
+   "u01",
+   -0.1,
+   "Uwe freut sich über die Aussicht.",
+   ""
+  ],
+  [
+   "n06",
+   -0.1,
+   "Uwe hält Pommes in der Hand. Die Möwe kommt.",
+   ""
+  ],
+  [
+   "n06.Uwes",
+   0,
+   "Weg sind sie. MEINE POMMES!",
+   ""
+  ],
+  [
+   "n07",
+   -0.12,
+   "VERSUCH 2: Manni hat eine Idee.",
+   ""
+  ],
+  [
+   "n07.Dann",
+   -0.1,
+   "Das Cabrio wippt tiefer.",
+   ""
+  ],
+  [
+   "n08",
+   -0.1,
+   "Das Auto sinkt Stück für Stück unter die Schranke.",
+   ""
+  ],
+  [
+   "n08.Stopp",
+   -0.05,
+   "STOPP! Zu spät.",
+   ""
+  ],
+  [
+   "n08.Teppich",
+   -0.35,
+   "Von oben: Auto, Manni und Uwe sind platt wie ein Teppich.",
+   ""
+  ],
+  [
+   "n09",
+   -0.12,
+   "Manni hat genug.",
+   ""
+  ],
+  [
+   "n09.setzt",
+   -0.35,
+   "Die Sonnenbrille segelt auf seine Nase.",
+   ""
+  ],
+  [
+   "n10",
+   -0.1,
+   "Der Bassregler geht über das Ende hinaus. ZU VIEL BASS!",
+   ""
+  ],
+  [
+   "drop",
+   0,
+   "Nacht, Lichter, WUMMS! Alles hüpft im Takt.",
+   ""
+  ],
+  [
+   "ende1",
+   0,
+   "Tag. Staub. Der Zug steht auf der Straße.",
+   ""
+  ],
+  [
+   "n11.Er",
+   -0.1,
+   "Die Lok neben dem Cabrio.",
+   ""
+  ],
+  [
+   "n12",
+   -0.1,
+   "Die Lok von vorn, kein Fahrer zu sehen.",
+   ""
+  ],
+  [
+   "n12.Oma",
+   -0.1,
+   "Oma winkt aus dem Führerhaus.",
+   ""
+  ],
+  [
+   "w02",
+   -0.12,
+   "Der Schrankenwärter tobt. PARKVERBOT!",
+   ""
+  ],
+  [
+   "u02",
+   -0.1,
+   "Uwe hat wieder Pommes im Kopf.",
+   ""
+  ],
+  [
+   "n13",
+   -0.1,
+   "Manni grinst mit Brille.",
+   ""
+  ],
+  [
+   "n13.hängt",
+   -0.25,
+   "Das Cabrio hat den Zug am Seil.",
+   ""
+  ],
+  [
+   "n14",
+   -0.1,
+   "Noch einmal der Bassregler.",
+   ""
+  ],
+  [
+   "drop2",
+   0,
+   "NOCHMAL! Das Cabrio zieht den Zug, dann ein Looping. Alle fallen vom Himmel vor die Pommesbude.",
+   ""
+  ],
+  [
+   "ende2",
+   0,
+   "ANGEKOMMEN! Cabrio links, Zug rechts, Pommesbude in der Mitte.",
+   ""
+  ],
+  [
+   "u03",
+   -0.12,
+   "Uwe bestellt an der Theke.",
+   ""
+  ],
+  [
+   "n16",
+   -0.1,
+   "Hinter der Theke: die Möwe mit Kochmütze und Uwes Pommes.",
+   ""
+  ],
+  [
+   "n16>",
+   -0.02,
+   "Das Schild AUSVERKAUFT fällt herunter, Uwe weint. SCHICK DAS DEINEM UWE.",
+   ""
+  ]
+ ]
+}

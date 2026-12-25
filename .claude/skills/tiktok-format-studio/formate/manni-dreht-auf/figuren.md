@@ -2,7 +2,8 @@
 
 | Figur | Aussehen | Art | Stimme (ElevenLabs, eleven_v4) |
 |---|---|---|---|
-| Erzähler | – | trocken, schnell | Julian `Eg3QT8irxkeRRCznvYga` |
+| Erzähler | – | trocken, schnell | ab Folge 2 **Tom `xouqnknI7nCiPaJ9gwt8`** (Wunsch des Creators: angenehmer, etwas rau und tief, nicht übertrieben). Vorher Julian `Eg3QT8irxkeRRCznvYga` |
+| Schrankenwärter (Folge 2) | rote Mütze, grauer Bart, dunkelblaue Uniform | „…, Freundchen!“ | Erich Steiner `FZI9WIiKSX4Tc340NLfq` |
 | Manni | orange Trainingsjacke, blonder Vokuhila, Schnauzer, Goldkette | bleibt immer lässig, spricht nicht selbst | – |
 | Uwe | grüner Anglerhut, gelbes Shirt, rote Haare | denkt nur ans Essen, meist Pommes | Uwe `0Xt9kI2OM4JO85PBbhUn` |
 | Kapitän | weißer Bart, Mütze | brüllt „…, Freundchen!“ | Ragnar `09BJBPASOGbr1evokbCu` |
