@@ -11,7 +11,7 @@ nur fragen, wenn Material oder Zugriff fehlt. Alles auf Deutsch, kurze Zwischens
 
 | Format | Ordner | Klasse | Letzte Folge |
 |---|---|---|---|
-| Frau Zwirn | `formate/frau-zwirn/` | A, Look `ink` | `videos/25-tanzstunde` (Folge 6) |
+| Frau Zwirn | `formate/frau-zwirn/` | A, Look `ink` | `videos/26-passfoto` (Folge 7) |
 | Dicke Backe | `formate/dicke-backe/` | B, Look `matt` | `videos/20-dicke-backe-01` |
 | Kein Ding, Meister | `formate/kein-ding-meister/` | C, Look `clay` | `videos/21-kein-ding-meister-01` |
 

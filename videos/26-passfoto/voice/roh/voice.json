@@ -1,0 +1,1137 @@
+{
+"n01": {
+"text": "Du hast dich gerade auf eine Brille gesetzt. Sie gehörte dieser Frau.",
+"dur": 3.81,
+"words": [
+[
+"Du",
+0.04,
+0.1
+],
+[
+"hast",
+0.1,
+0.26
+],
+[
+"dich",
+0.26,
+0.44
+],
+[
+"gerade",
+0.45,
+0.78
+],
+[
+"auf",
+0.78,
+1.0
+],
+[
+"eine",
+1.0,
+1.16
+],
+[
+"Brille",
+1.16,
+1.5
+],
+[
+"gesetzt.",
+1.51,
+1.92
+],
+[
+"Sie",
+2.42,
+2.52
+],
+[
+"gehörte",
+2.53,
+2.92
+],
+[
+"dieser",
+2.92,
+3.18
+],
+[
+"Frau.",
+3.18,
+3.58
+]
+]
+},
+"n02": {
+"text": "Also brauchst du jetzt ein Passfoto. Und zwar ein perfektes.",
+"dur": 3.91,
+"words": [
+[
+"Also",
+0.04,
+0.29
+],
+[
+"brauchst",
+0.29,
+0.77
+],
+[
+"du",
+0.77,
+0.85
+],
+[
+"jetzt",
+0.86,
+1.05
+],
+[
+"ein",
+1.06,
+1.27
+],
+[
+"Passfoto.",
+1.38,
+1.95
+],
+[
+"Und",
+2.36,
+2.45
+],
+[
+"zwar",
+2.45,
+2.73
+],
+[
+"ein",
+2.73,
+2.95
+],
+[
+"perfektes.",
+3.56,
+3.69
+]
+]
+},
+"n03": {
+"text": "Nicht lächeln. Nicht blinzeln. Einfach normal gucken.",
+"dur": 3.2,
+"words": [
+[
+"Nicht",
+0.04,
+0.2
+],
+[
+"lächeln.",
+0.21,
+0.62
+],
+[
+"Nicht",
+0.98,
+1.12
+],
+[
+"blinzeln.",
+1.22,
+1.6
+],
+[
+"Einfach",
+1.93,
+2.26
+],
+[
+"normal",
+2.27,
+2.58
+],
+[
+"gucken.",
+2.58,
+3.02
+]
+]
+},
+"n04": {
+"text": "Versuch eins. Du hast gute Laune.",
+"dur": 2.28,
+"words": [
+[
+"Versuch",
+0.0,
+0.31
+],
+[
+"eins.",
+0.31,
+0.61
+],
+[
+"Du",
+1.22,
+1.29
+],
+[
+"hast",
+1.29,
+1.45
+],
+[
+"gute",
+1.58,
+1.73
+],
+[
+"Laune.",
+1.73,
+2.09
+]
+]
+},
+"n05": {
+"text": "Menschen blinzeln etwa fünfzehnmal pro Minute. Du immer genau beim Blitz.",
+"dur": 4.92,
+"words": [
+[
+"Menschen",
+0.04,
+0.27
+],
+[
+"blinzeln",
+0.27,
+0.83
+],
+[
+"etwa",
+0.84,
+1.05
+],
+[
+"fünfzehnmal",
+1.05,
+1.95
+],
+[
+"pro",
+1.95,
+2.17
+],
+[
+"Minute.",
+2.18,
+2.53
+],
+[
+"Du",
+3.12,
+3.25
+],
+[
+"immer",
+3.52,
+3.71
+],
+[
+"genau",
+3.71,
+4.13
+],
+[
+"beim",
+4.13,
+4.33
+],
+[
+"Blitz.",
+4.33,
+4.67
+]
+]
+},
+"n06": {
+"text": "Versuch zwölf. Du guckst normal. Zu normal.",
+"dur": 3.67,
+"words": [
+[
+"Versuch",
+0.04,
+0.31
+],
+[
+"zwölf.",
+0.32,
+0.89
+],
+[
+"Du",
+1.41,
+1.49
+],
+[
+"guckst",
+1.5,
+1.79
+],
+[
+"normal.",
+1.8,
+2.07
+],
+[
+"Zu",
+2.07,
+2.66
+],
+[
+"normal.",
+2.66,
+3.67
+]
+]
+},
+"n07": {
+"text": "Versuch neunzig. Du weißt nicht mehr, wie ein Gesicht geht.",
+"dur": 3.27,
+"words": [
+[
+"Versuch",
+0.04,
+0.3
+],
+[
+"neunzig.",
+0.3,
+0.82
+],
+[
+"Du",
+1.45,
+1.52
+],
+[
+"weißt",
+1.52,
+1.76
+],
+[
+"nicht",
+1.77,
+1.94
+],
+[
+"mehr,",
+2.02,
+2.12
+],
+[
+"wie",
+2.18,
+2.26
+],
+[
+"ein",
+2.26,
+2.4
+],
+[
+"Gesicht",
+2.4,
+2.72
+],
+[
+"geht.",
+2.93,
+3.06
+]
+]
+},
+"n08": {
+"text": "Eines der ältesten Fotos mit Menschen zeigt eine volle Straße in Paris.",
+"dur": 4.14,
+"words": [
+[
+"Eines",
+0.04,
+0.21
+],
+[
+"der",
+0.22,
+0.41
+],
+[
+"ältesten",
+0.42,
+0.87
+],
+[
+"Fotos",
+0.87,
+1.33
+],
+[
+"mit",
+1.34,
+1.49
+],
+[
+"Menschen",
+1.5,
+1.83
+],
+[
+"zeigt",
+1.84,
+2.19
+],
+[
+"eine",
+2.2,
+2.47
+],
+[
+"volle",
+2.47,
+2.83
+],
+[
+"Straße",
+2.84,
+3.25
+],
+[
+"in",
+3.25,
+3.47
+],
+[
+"Paris.",
+3.48,
+3.81
+]
+]
+},
+"n09": {
+"text": "Zu sehen ist nur, wer stillhielt.",
+"dur": 2.16,
+"words": [
+[
+"Zu",
+0.04,
+0.18
+],
+[
+"sehen",
+0.18,
+0.42
+],
+[
+"ist",
+0.42,
+0.66
+],
+[
+"nur,",
+0.74,
+0.96
+],
+[
+"wer",
+1.26,
+1.36
+],
+[
+"stillhielt.",
+1.37,
+1.98
+]
+]
+},
+"n10": {
+"text": "Nacht eins. Du malst dir Augen auf die Lider.",
+"dur": 3.01,
+"words": [
+[
+"Nacht",
+0.06,
+0.23
+],
+[
+"eins.",
+0.39,
+0.61
+],
+[
+"Du",
+1.3,
+1.41
+],
+[
+"malst",
+1.41,
+1.71
+],
+[
+"dir",
+1.72,
+1.83
+],
+[
+"Augen",
+1.94,
+2.15
+],
+[
+"auf",
+2.15,
+2.39
+],
+[
+"die",
+2.4,
+2.55
+],
+[
+"Lider.",
+2.55,
+2.81
+]
+]
+},
+"n11": {
+"text": "Versuch dreihundert. Kinn hoch. Augen auf. Perfekt!",
+"dur": 4.12,
+"words": [
+[
+"Versuch",
+0.0,
+0.35
+],
+[
+"dreihundert.",
+0.48,
+0.99
+],
+[
+"Kinn",
+1.63,
+1.75
+],
+[
+"hoch.",
+1.75,
+2.07
+],
+[
+"Augen",
+2.49,
+2.65
+],
+[
+"auf.",
+2.65,
+2.93
+],
+[
+"Perfekt!",
+3.36,
+3.73
+]
+]
+},
+"n12": {
+"text": "Da brichst du. Und siehst dir die Fotos an.",
+"dur": 2.49,
+"words": [
+[
+"Da",
+0.04,
+0.15
+],
+[
+"brichst",
+0.16,
+0.57
+],
+[
+"du.",
+0.58,
+0.71
+],
+[
+"Und",
+1.17,
+1.27
+],
+[
+"siehst",
+1.27,
+1.57
+],
+[
+"dir",
+1.57,
+1.65
+],
+[
+"die",
+1.65,
+1.77
+],
+[
+"Fotos",
+1.78,
+2.19
+],
+[
+"an.",
+2.19,
+2.35
+]
+]
+},
+"n13": {
+"text": "Dreihundertmal der Kaktus.",
+"dur": 1.75,
+"words": [
+[
+"Dreihundertmal",
+0,
+0.89
+],
+[
+"der",
+0.89,
+1.05
+],
+[
+"Kaktus.",
+1.34,
+1.57
+]
+]
+},
+"n14": {
+"text": "Ohne Brille sieht Frau Zwirn nämlich nichts.",
+"dur": 2.31,
+"words": [
+[
+"Ohne",
+0.04,
+0.26
+],
+[
+"Brille",
+0.26,
+0.58
+],
+[
+"sieht",
+0.58,
+0.82
+],
+[
+"Frau",
+0.82,
+1.04
+],
+[
+"Zwirn",
+1.05,
+1.4
+],
+[
+"nämlich",
+1.4,
+1.66
+],
+[
+"nichts.",
+1.67,
+2.0
+]
+]
+},
+"n15": {
+"text": "Ach, und die Brille? Der geht's blendend. Der Kaktus trägt sie jetzt.",
+"dur": 4.33,
+"words": [
+[
+"Ach,",
+0.04,
+0.26
+],
+[
+"und",
+0.47,
+0.62
+],
+[
+"die",
+0.62,
+0.74
+],
+[
+"Brille?",
+0.75,
+1.08
+],
+[
+"Der",
+1.58,
+1.68
+],
+[
+"geht's",
+1.69,
+1.98
+],
+[
+"blendend.",
+2.45,
+2.58
+],
+[
+"Der",
+3.01,
+3.12
+],
+[
+"Kaktus",
+3.41,
+3.56
+],
+[
+"trägt",
+3.56,
+3.84
+],
+[
+"sie",
+3.85,
+3.94
+],
+[
+"jetzt.",
+3.95,
+4.18
+]
+]
+},
+"n16": {
+"text": "Die zweite steckt seit Versuch eins in ihren Haaren.",
+"dur": 2.74,
+"words": [
+[
+"Die",
+0.04,
+0.11
+],
+[
+"zweite",
+0.12,
+0.47
+],
+[
+"steckt",
+0.48,
+0.89
+],
+[
+"seit",
+0.9,
+1.09
+],
+[
+"Versuch",
+1.1,
+1.47
+],
+[
+"eins",
+1.62,
+1.79
+],
+[
+"in",
+1.79,
+2.03
+],
+[
+"ihren",
+2.03,
+2.19
+],
+[
+"Haaren.",
+2.19,
+2.57
+]
+]
+},
+"n17": {
+"text": "Frau Zwirn wollte nur ein Foto, auf dem sie nicht allein ist.",
+"dur": 3.22,
+"words": [
+[
+"Frau",
+0.04,
+0.2
+],
+[
+"Zwirn",
+0.21,
+0.6
+],
+[
+"wollte",
+0.6,
+0.78
+],
+[
+"nur",
+0.78,
+1.06
+],
+[
+"ein",
+1.06,
+1.26
+],
+[
+"Foto,",
+1.26,
+1.66
+],
+[
+"auf",
+1.68,
+1.84
+],
+[
+"dem",
+1.85,
+2.0
+],
+[
+"sie",
+2.0,
+2.16
+],
+[
+"nicht",
+2.16,
+2.4
+],
+[
+"allein",
+2.41,
+2.66
+],
+[
+"ist.",
+2.67,
+3.06
+]
+]
+},
+"n18": {
+"text": "Und das letzte Foto ist perfekt. Fast.",
+"dur": 2.98,
+"words": [
+[
+"Und",
+0.04,
+0.12
+],
+[
+"das",
+0.12,
+0.3
+],
+[
+"letzte",
+0.31,
+0.58
+],
+[
+"Foto",
+0.59,
+1.02
+],
+[
+"ist",
+1.02,
+1.24
+],
+[
+"perfekt.",
+1.36,
+1.72
+],
+[
+"Fast.",
+2.45,
+2.66
+]
+]
+},
+"d1": {
+"text": "Das wird super!",
+"dur": 1.92,
+"words": [
+[
+"Das",
+0.01,
+0.52
+],
+[
+"wird",
+0.52,
+0.76
+],
+[
+"super!",
+0.77,
+1.32
+]
+]
+},
+"d2": {
+"text": "Wohin mit den Augenbrauen?",
+"dur": 1.9,
+"words": [
+[
+"Wohin",
+0.04,
+0.53
+],
+[
+"mit",
+0.54,
+0.69
+],
+[
+"den",
+0.7,
+0.83
+],
+[
+"Augenbrauen?",
+0.84,
+1.67
+]
+]
+},
+"d3": {
+"text": "Neeeein!",
+"dur": 1.54,
+"words": [
+[
+"Neeeein!",
+0.06,
+1.25
+]
+]
+},
+"d4": {
+"text": "Das bin ja gar nicht ich.",
+"dur": 1.53,
+"words": [
+[
+"Das",
+0.04,
+0.19
+],
+[
+"bin",
+0.36,
+0.45
+],
+[
+"ja",
+0.45,
+0.63
+],
+[
+"gar",
+0.63,
+0.79
+],
+[
+"nicht",
+0.79,
+0.97
+],
+[
+"ich.",
+1.1,
+1.29
+]
+]
+},
+"d5": {
+"text": "Rutschen Sie mal ran.",
+"dur": 1.1,
+"words": [
+[
+"Rutschen",
+0.04,
+0.37
+],
+[
+"Sie",
+0.37,
+0.49
+],
+[
+"mal",
+0.49,
+0.67
+],
+[
+"ran.",
+0.67,
+0.87
+]
+]
+},
+"z1": {
+"text": "Geblinzelt.",
+"dur": 1.03,
+"words": [
+[
+"Geblinzelt.",
+0,
+0.82
+]
+]
+},
+"z2": {
+"text": "So lässt Sie keiner rein.",
+"dur": 1.85,
+"words": [
+[
+"So",
+0.06,
+0.55
+],
+[
+"lässt",
+0.55,
+0.79
+],
+[
+"Sie",
+0.79,
+0.97
+],
+[
+"keiner",
+0.98,
+1.23
+],
+[
+"rein.",
+1.24,
+1.77
+]
+]
+},
+"z3": {
+"text": "Nehmen Sie sich ein Beispiel.",
+"dur": 1.48,
+"words": [
+[
+"Nehmen",
+0.04,
+0.28
+],
+[
+"Sie",
+0.28,
+0.4
+],
+[
+"sich",
+0.4,
+0.54
+],
+[
+"ein",
+0.54,
+0.74
+],
+[
+"Beispiel.",
+0.75,
+1.2
+]
+]
+},
+"z4": {
+"text": "Viel besser.",
+"dur": 1.43,
+"words": [
+[
+"Viel",
+0.06,
+0.66
+],
+[
+"besser.",
+0.67,
+1.16
+]
+]
+},
+"z5": {
+"text": "Leider unscharf.",
+"dur": 1.45,
+"words": [
+[
+"Leider",
+0.04,
+0.5
+],
+[
+"unscharf.",
+0.5,
+1.45
+]
+]
+},
+"z6": {
+"text": "Ich?",
+"dur": 0.7,
+"words": [
+[
+"Ich?",
+0.04,
+0.39
+]
+]
+},
+"z7": {
+"text": "Geblinzelt.",
+"dur": 1.25,
+"words": [
+[
+"Geblinzelt.",
+0.06,
+1.05
+]
+]
+}
+}

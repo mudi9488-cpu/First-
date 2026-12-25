@@ -16,6 +16,7 @@
 | 4 | Saugroboter plattgetreten | Kehrwoche, zwölf Stufen fegen | Stuttgarter Stadtrecht 1492 · Penrose-Treppe 1958 · Empire State Building 1.576 Stufen in 9:33 (2003) | „Kein Krümel. Nirgends.“, dann fällt einer | Dieter lebt, frisst oben Streuselkuchen und kleckert. Sie wollte, dass mal jemand hochkommt. Dein Bissen krümelt: „Kehrwoche!“ |
 | 5 | Schneemann überfahren (Schlitten) | Vier Geschenke einpacken | Klebeband sendet im Vakuum Röntgenstrahlen, UCLA 2008 · Schlampig verpackt kommt unter Freunden besser an, Studie 2019 | Alles verpackt, sie nickt, dann „Und jetzt die Schleifen.“ | Alle Kärtchen: Für Frau Zwirn, von Frau Zwirn. Schneemann wohnt in der Kühltruhe. Du schenkst ihr deine Mütze: „Haben Sie den Kassenbon?“ → UMTAUSCH! |
 | 6 | Auf ihren Fuß getreten | Tanzen, bis der Schritt sitzt | Straßburger Tanzwut 1518, bis zu 400 Tanzende · Tanzmarathon Chicago 1930/31, 214 Tage mit Pausen | „Es sitzt!“, dann „Und jetzt rückwärts.“ | Aushang „Tanzpartner gesucht, seit 1987“, kein Zettel fehlt. Du forderst sie auf, sie tritt dir auf den Fuß: „Wir haben geschlossen.“ |
+| 7 | Auf ihre Brille gesetzt | Passfoto, bis es perfekt ist | Blinzeln ca. 15× pro Minute · Boulevard du Temple um 1838, nur wer stillhielt ist zu sehen | „Perfekt!“, dann „Leider unscharf.“ | Ohne Brille hat sie 300 Mal den Kaktus fotografiert. Die zweite Brille steckt von Anfang an in ihren Haaren. Auf allen Porträts ist sie allein, das letzte Foto zeigt beide, nur du blinzelst |
 
 ## Auswahl Folge 2
 1. **Gerd (gewählt).** Siehe oben. Gewählt, weil ein Schneckenrennen als Schicksalsspiel sofort verständlich ist und man wissen will, ob Gerd ankommt.
@@ -42,5 +43,10 @@
 2. **Fundbüro.** Siehe Auswahl Folge 4, noch frei.
 3. **Das Formular.** Siehe Pilotauswahl, noch frei.
 
-## Offen für Folge 7
-„Fundbüro“, „Das Formular“ oder „Die Rolltreppe“. Zu Silvester passt etwas mit Countdown, Bleigießen oder guten Vorsätzen. Kein Rückspiel mit Gerd, das Schneckenthema kam nicht an. Nicht noch einmal: Kabel als Spur, Plastik-Auflösung, „dranbleiben“, Keks statt Opfer, Schnecke, Opfer mit dem Strafmittel geklebt, „Nachschlag“, Krümel, Opfer verursacht die Strafe selbst, Kärtchen „Für/Von Frau Zwirn“, Kassenbon, Opfer in der Kühltruhe. Der letzte Satz soll diesmal nicht wieder die Strafe von vorn starten (war in 3 und 4 so). Seit Folge 6 auch verbraucht: Aushang mit Abreißzetteln, Rollentausch beim Missgeschick, „Wir haben geschlossen“.
+## Auswahl Folge 7
+1. **Passfoto (gewählt).** Siehe oben. Gewählt, weil jeder sein eigenes Passfoto hasst, weil Grimassen und Blitze ohne Ton lustig sind und weil man die zweite Brille beim zweiten Ansehen von Anfang an sieht.
+2. **Fundbüro.** Noch frei.
+3. **Das Formular.** Noch frei.
+
+## Offen für Folge 8
+„Fundbüro“, „Das Formular“ oder „Die Rolltreppe“. Zu Silvester passt etwas mit Countdown, Bleigießen oder guten Vorsätzen. Kein Rückspiel mit Gerd, das Schneckenthema kam nicht an. Nicht noch einmal: Kabel als Spur, Plastik-Auflösung, „dranbleiben“, Keks statt Opfer, Schnecke, Opfer mit dem Strafmittel geklebt, „Nachschlag“, Krümel, Opfer verursacht die Strafe selbst, Kärtchen „Für/Von Frau Zwirn“, Kassenbon, Opfer in der Kühltruhe. Der letzte Satz soll diesmal nicht wieder die Strafe von vorn starten (war in 3 und 4 so). Seit Folge 6 auch verbraucht: Aushang mit Abreißzetteln, Rollentausch beim Missgeschick, „Wir haben geschlossen“. Seit Folge 7: falsches Motiv auf allen Fotos, Brille im Haar, Wand mit einsamen Porträts, geblinzelt.

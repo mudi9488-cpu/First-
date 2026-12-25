@@ -1,0 +1,384 @@
+{
+ "titel": "Frau Zwirn, Folge 7: Passfoto – Drehbuch",
+ "kopf": "Format: Frau Zwirn · Ich-Perspektive, Look „ink“. Erzähler: Stimme aus Folge 1. Beat: 152 BPM, startet bei „Sie gehörte dieser Frau“.",
+ "namen": {
+  "erz": "Erzähler",
+  "du": "Du",
+  "zwirn": "Frau Zwirn"
+ },
+ "fuss": "\n**Fakten:** Blinzeln in Ruhe im Mittel 14 bis 17 Mal pro Minute, große Unterschiede zwischen Menschen ([Cleveland Clinic](https://my.clevelandclinic.org/health/body/blinking), [Studie 1997](https://pubmed.ncbi.nlm.nih.gov/9399231/)). Boulevard du Temple, Louis Daguerre, um 1838, eines der ältesten erhaltenen Fotos mit Menschen: Wegen der langen Belichtung sind vor allem ein Mann beim Schuheputzen und der Schuhputzer zu erkennen ([Wikipedia](https://en.wikipedia.org/wiki/Boulevard_du_Temple_(photograph))).",
+ "shots": [
+  [
+   0.0,
+   0.0,
+   "Dein Hosenboden senkt sich auf eine rote Brille.",
+   ""
+  ],
+  [
+   "n01.gesetzt",
+   0.1,
+   "Standbild in Grau: Die Brille zerbricht.",
+   "KNIRSCH!"
+  ],
+  [
+   "n01.gehörte",
+   -0.3,
+   "Frau Zwirn blinzelt ohne Brille vor dir. In ihren Haaren steckt schon die zweite. Der Beat setzt ein.",
+   ""
+  ],
+  [
+   "n02",
+   -0.06,
+   "Fotostudio mit alter Kamera, an der Wand lauter Porträts.",
+   "FOTO ZWIRN"
+  ],
+  [
+   "n02.Und",
+   -0.1,
+   "Sie beugt sich über die Kamera.",
+   ""
+  ],
+  [
+   "n03",
+   -0.08,
+   "Du strahlst.",
+   ""
+  ],
+  [
+   "n03.blinzeln",
+   -0.22,
+   "Deine Augen klappern.",
+   ""
+  ],
+  [
+   "n03.Einfach",
+   -0.08,
+   "Du versuchst, normal zu gucken.",
+   ""
+  ],
+  [
+   "n04",
+   -0.1,
+   "Du winkst vom Hocker.",
+   "VERSUCH 1"
+  ],
+  [
+   "d1",
+   -0.06,
+   "Näher: Du bist dir sicher.",
+   ""
+  ],
+  [
+   "d1>",
+   0.1,
+   "Blitz. Das Foto ist eine Katastrophe.",
+   "Nr. 1, GEBLINZELT"
+  ],
+  [
+   "z1",
+   -0.12,
+   "Frau Zwirn urteilt.",
+   ""
+  ],
+  [
+   "n05",
+   -0.1,
+   "Sie hält eine Tafel hoch.",
+   "BLINZELN, ca. 15× pro Minute"
+  ],
+  [
+   "n05.pro",
+   -0.1,
+   "Näher an die Tafel.",
+   "im Schnitt, in Ruhe"
+  ],
+  [
+   "n05.Du",
+   -0.1,
+   "Bei jedem Blitz sind deine Augen zu.",
+   ""
+  ],
+  [
+   "n06",
+   -0.12,
+   "Du guckst starr geradeaus.",
+   "VERSUCH 12"
+  ],
+  [
+   "n06.Zu",
+   -0.08,
+   "Viel zu nah, die Augen werden groß.",
+   "ZU NORMAL"
+  ],
+  [
+   "z2",
+   -0.15,
+   "Frau Zwirn urteilt.",
+   ""
+  ],
+  [
+   "n07",
+   -0.12,
+   "Du schwitzt.",
+   "VERSUCH 90"
+  ],
+  [
+   "n07.weißt",
+   -0.02,
+   "Grimasse eins, Blitz.",
+   ""
+  ],
+  [
+   "n07.mehr",
+   -0.02,
+   "Grimasse zwei.",
+   ""
+  ],
+  [
+   "n07.Gesicht",
+   -0.02,
+   "Grimasse drei, Blitz.",
+   ""
+  ],
+  [
+   "d2",
+   -0.08,
+   "Deine Augenbrauen wandern.",
+   ""
+  ],
+  [
+   "n08",
+   -0.1,
+   "Sie hält das Straßenbild hoch.",
+   "PARIS, UM 1838"
+  ],
+  [
+   "n08.volle",
+   -0.1,
+   "Näher an die leere Straße.",
+   ""
+  ],
+  [
+   "n09",
+   -0.08,
+   "Heran an den einzigen Mann, der stillhält.",
+   ""
+  ],
+  [
+   "z3",
+   -0.15,
+   "Frau Zwirn urteilt.",
+   ""
+  ],
+  [
+   "n10",
+   -0.14,
+   "Du hängst müde auf dem Hocker, Fotos liegen am Boden.",
+   "NACHT 1"
+  ],
+  [
+   "n10.malst",
+   -0.06,
+   "Du malst dir Augen auf die geschlossenen Lider.",
+   ""
+  ],
+  [
+   "n10>",
+   0.08,
+   "Fertig. Du lächelst.",
+   ""
+  ],
+  [
+   "z4",
+   -0.15,
+   "Sie ist zufrieden.",
+   ""
+  ],
+  [
+   "n11",
+   -0.12,
+   "Letzte Kraft.",
+   "VERSUCH 300"
+  ],
+  [
+   "n11.Kinn",
+   -0.06,
+   "Das Kinn geht hoch.",
+   ""
+  ],
+  [
+   "n11.Augen",
+   -0.06,
+   "Die Augen gehen auf.",
+   ""
+  ],
+  [
+   "n11.Perfekt",
+   -0.08,
+   "Blitz. Du jubelst.",
+   ""
+  ],
+  [
+   "z5",
+   -0.4,
+   "Stille. Sie schaut auf das Bild.",
+   ""
+  ],
+  [
+   "z5.unscharf",
+   -0.06,
+   "Näher.",
+   "UNSCHARF"
+  ],
+  [
+   "z5>",
+   0.1,
+   "Dein Auge zuckt.",
+   ""
+  ],
+  [
+   "d3",
+   -0.05,
+   "Du schreist.",
+   ""
+  ],
+  [
+   "n12",
+   -0.15,
+   "Du rutschst vom Hocker.",
+   ""
+  ],
+  [
+   "n12.siehst",
+   -0.08,
+   "Vor dir liegen alle Fotos.",
+   ""
+  ],
+  [
+   "n13",
+   -0.12,
+   "Fahrt über die Fotos: überall der Kaktus.",
+   "Nr. 12, 90, 187, 300"
+  ],
+  [
+   "n13.Kaktus",
+   -0.05,
+   "Heran an ein Foto.",
+   ""
+  ],
+  [
+   "d4",
+   -0.15,
+   "Du starrst in die Kamera.",
+   ""
+  ],
+  [
+   "n14",
+   -0.1,
+   "Durch ihre Augen: alles nur Flecken.",
+   ""
+  ],
+  [
+   "n14.Frau",
+   -0.1,
+   "Von hinten: Die Linse zeigt genau auf den Kaktus.",
+   ""
+  ],
+  [
+   "n15",
+   -0.25,
+   "Schwenk zu Günther mit der geflickten Brille.",
+   "GÜNTHER"
+  ],
+  [
+   "n15.Kaktus",
+   -0.4,
+   "Näher: Er wippt im Takt.",
+   ""
+  ],
+  [
+   "n16",
+   -0.1,
+   "Frau Zwirn schaut geradeaus.",
+   ""
+  ],
+  [
+   "n16.in",
+   -0.1,
+   "Hoch zu ihrer Frisur.",
+   "DA!"
+  ],
+  [
+   "n17",
+   -0.1,
+   "Sie steht allein vor ihren Porträts.",
+   ""
+  ],
+  [
+   "n17.Foto",
+   -0.1,
+   "Die Wand: auf jedem Foto nur sie.",
+   ""
+  ],
+  [
+   "n17.nicht",
+   -0.1,
+   "Der Platz neben ihr ist immer frei.",
+   ""
+  ],
+  [
+   "d5",
+   -0.3,
+   "Du klopfst neben dich auf den Hocker.",
+   ""
+  ],
+  [
+   "z6",
+   -0.2,
+   "Die Brille rutscht auf die Nase, sie sieht dich zum ersten Mal.",
+   ""
+  ],
+  [
+   "z6>",
+   0.18,
+   "Blitz: ihr beide mit Günther.",
+   "Nr. 301"
+  ],
+  [
+   "z6>",
+   0.789,
+   "Blitz: Grimassen.",
+   "Nr. 302"
+  ],
+  [
+   "z6>",
+   1.579,
+   "Blitz: Arme hoch.",
+   "Nr. 303"
+  ],
+  [
+   "n18",
+   -0.1,
+   "Das letzte Foto.",
+   "Nr. 304"
+  ],
+  [
+   "n18.Fast",
+   -0.12,
+   "Heran: Deine Augen sind zu.",
+   ""
+  ],
+  [
+   "z7",
+   -0.2,
+   "Sie strahlt.",
+   ""
+  ],
+  [
+   "z7>",
+   0.22,
+   "Das Foto hängt in der Mitte der Wand.",
+   "PERFEKT!"
+  ]
+ ]
+}
