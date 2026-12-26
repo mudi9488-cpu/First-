@@ -1,6 +1,6 @@
 # 16 – Habibo the Turtle: „Same Brice“
 
-Hochformat 1080×1920, 30 fps, ca. 51 s. Low-Poly-3D-Comedy: Schildkröte Habibo (Schemagh, Agal, Schnurrbart) spricht Englisch mit arabischem Akzent und verhandelt mit einer Selbstbedienungskasse.
+Hochformat 1080×1920, 30 fps, ca. 52 s. Low-Poly-3D-Comedy: Schildkröte Habibo (Schemagh, Agal, Schnurrbart) spricht Englisch mit arabischem Akzent und verhandelt mit einer Selbstbedienungskasse.
 
 | Datei | Inhalt |
 |---|---|
@@ -22,4 +22,4 @@ ffmpeg -i teil.mp4 -i assets/mix.wav -c:v libx264 -crf 18 -c:a aac -b:a 192k -sh
 
 Neue Folge: Zeilen in `audio.py` (`L`) und Einstellungen in `src/film.js` (`SHOTS`) austauschen; Figur und Kulissen bleiben.
 
-Stimmen (ElevenLabs, Modell `eleven_v4`, Regieanweisung `[strong Arabic accent]`): Habibo = „Ahmed“, Mahmoud = „Adil“, Kasse = „Carolyn“. Schrift: Montserrat (OFL). three.js 0.180 (MIT).
+Stimmen (ElevenLabs, Modell `eleven_v4`, Regieanweisung `[strong Arabic accent]`): Habibo = „Habibo - Grumpy Bazaar Uncle“ (eigens entworfen, liegt in der Stimmbibliothek des ElevenLabs-Kontos), Mahmoud = „Adil“, Kasse = „Carolyn“. Schrift: Montserrat (OFL). three.js 0.180 (MIT).

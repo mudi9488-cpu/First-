@@ -8,7 +8,7 @@ import json, subprocess
 from pathlib import Path
 import numpy as np, librosa, soundfile as sf
 H = Path(__file__).resolve().parent; SR = 48000
-TEMPO = 1.11
+TEMPO = 1.18
 def load(p, tempo=1.0):
     af = ["-af", f"rubberband=tempo={tempo}"] if tempo != 1 else []
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(p), *af, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
@@ -16,35 +16,35 @@ def load(p, tempo=1.0):
 V = {k: load(H / f"assets/voice/{k}.mp3", TEMPO if k.startswith("habibo") else 1.0) for k in ["habibo-1", "habibo-2", "habibo-3", "mahmoud", "kiosk"]}
 # id, Datei, von, bis (Sekunden im Original), Pause davor, Lautstärke, [Untertitel, Startzeit im Original]
 L = [
- ("mama",   "habibo-1", 0.08, 1.50, 0.12, 1.0, [("Mama buy me lettuce.", .1)]),
- ("see",    "habibo-1", 4.36, 5.62, 0.14, 1.0, [("Den I see\nde brice.", 4.4)]),
- ("six1",   "habibo-1", 6.55, 8.10, 0.75, 1.05, [("SIX NINETY-NINE?!", 6.6)]),
- ("rob",    "habibo-1", 8.50, 10.60, 0.12, 1.0, [("WALLAH!", 8.5), ("Dey ROB you, Mama!", 9.3)]),
- ("village","habibo-1", 11.5, 14.0, 0.25, 1.0, [("In my village…", 11.5), ("for seven dollar…", 12.8)]),
- ("farm",   "habibo-1", 14.28, 15.75, 0.08, 1.0, [("you get de\nwhole farm.", 14.3)]),
- ("camel",  "habibo-1", 16.24, 16.95, 0.22, 1.0, [("De camel.", 16.3)]),
- ("cousin", "habibo-1", 17.34, 18.70, 0.55, 1.0, [("And my cousin\nMahmoud.", 17.4)]),
+ ("mama",   "habibo-1", 0.08, 1.56, 0.12, 1.0, [("Mama buy me lettuce.", 0.12)]),
+ ("see",    "habibo-1", 3.26, 4.94, 0.14, 1.0, [("Den I see\nde brice.", 3.32)]),
+ ("six1",   "habibo-1", 6.0, 7.58, 0.75, 1.05, [("SIX NINETY-NINE?!", 6.06)]),
+ ("rob",    "habibo-1", 8.5, 10.62, 0.12, 1.0, [("WALLAH!", 8.55), ("Dey ROB you, Mama!", 9.33)]),
+ ("village","habibo-1", 11.65, 14.16, 0.25, 1.0, [("In my village…", 11.7), ("for seven dollar…", 12.92)]),
+ ("farm",   "habibo-1", 14.51, 16.14, 0.08, 1.0, [("you get de\nwhole farm.", 14.56)]),
+ ("camel",  "habibo-1", 17.3, 18.1, 0.22, 1.0, [("De camel.", 17.34)]),
+ ("cousin", "habibo-1", 19.84, 20.98, 0.55, 1.0, [("And my cousin\nMahmoud.", 19.88)]),
  ("salam",  "mahmoud", 0.12, 1.06, 0.22, 1.0, [("Salam.", .15)]),
- ("khalas", "habibo-2", 0.0, 0.62, 0.32, 1.0, [("Khalas.", 0)]),
- ("boss",   "habibo-2", 0.92, 1.85, 0.08, 1.0, [("I talk to de boss.", .95)]),
- ("friend", "habibo-2", 3.48, 6.55, 1.20, 1.0, [("My friend!", 3.5), ("How are you?", 4.58), ("How is de family?", 5.55)]),
- ("two",    "habibo-2", 7.28, 7.95, 0.22, 1.0, [("Two dollar.", 7.3)]),
+ ("khalas", "habibo-2", 0.0, 0.66, 0.32, 1.0, [("Khalas.", 0.03)]),
+ ("boss",   "habibo-2", 0.89, 2.06, 0.08, 1.0, [("I talk to de boss.", 0.93)]),
+ ("friend", "habibo-2", 3.54, 6.7, 1.20, 1.0, [("My friend!", 3.58), ("How are you?", 4.57), ("How is de family?", 5.58)]),
+ ("two",    "habibo-2", 7.81, 8.55, 0.22, 1.0, [("Two dollar.", 7.85)]),
  ("scan",   "kiosk", 0.06, 1.42, 0.38, .9, [("Please scan\nyour item.", .1)]),
- ("tree",   "habibo-2", 10.2, 11.92, 0.30, 1.0, [("Tree dollar.", 10.2), ("Final brice.", 11.2)]),
+ ("tree",   "habibo-2", 9.8, 11.78, 0.30, 1.0, [("Tree dollar.", 9.84), ("Final brice.", 10.85)]),
  ("unexp",  "kiosk", 2.86, 5.25, 0.45, .9, [("Unexpected item", 2.9), ("in the bagging area.", 4.05)]),
- ("unexp2", "habibo-2", 12.95, 14.75, 0.75, 1.0, [("Unexpected…", 13.0), ("ITEM?", 14.05)]),
- ("guest",  "habibo-2", 15.22, 16.45, 0.40, 1.05, [("I AM A GUEST!", 15.3)]),
- ("four",   "habibo-2", 17.85, 18.85, 0.65, 1.0, [("Four hours.", 17.9)]),
- ("strong", "habibo-2", 19.45, 21.35, 0.20, 1.0, [("Dis man…", 19.5), ("is strong.", 20.45)]),
+ ("unexp2", "habibo-2", 12.88, 14.68, 0.75, 1.0, [("Unexpected…", 12.92), ("ITEM?", 14.08)]),
+ ("guest",  "habibo-2", 15.61, 17.02, 0.40, 1.05, [("I AM A GUEST!", 15.66)]),
+ ("four",   "habibo-2", 19.64, 20.72, 0.65, 1.0, [("Four hours.", 19.7)]),
+ ("strong", "habibo-2", 21.49, 23.66, 0.20, 1.0, [("Dis man…", 21.53), ("is strong.", 22.78)]),
  ("thank",  "kiosk", 6.28, 7.85, 0.45, .9, [("Thank you for\nshopping with us.", 6.3)]),
- ("win",    "habibo-3", 1.46, 2.95, 0.20, 1.0, [("HA!", 1.5), ("I WIN!", 2.05)]),
- ("lettuce","habibo-3", 3.86, 6.05, 0.80, 1.0, [("Lettuce…", 3.9), ("six ninety-nine.", 4.9)]),
- ("turtle", "habibo-3", 7.00, 7.75, 0.25, 1.0, [("Turtle…?", 7.0)]),
- ("six2",   "habibo-3", 8.86, 10.15, 0.75, 1.05, [("SIX NINETY-NINE?!", 8.9)]),
- ("same",   "habibo-3", 11.1, 13.1, 0.10, 1.0, [("I am de SAME BRICE", 11.15), ("like de LETTUCE?!", 12.2)]),
+ ("win",    "habibo-3", 1.61, 3.12, 0.20, 1.0, [("HA!", 1.65), ("I WIN!", 2.2)]),
+ ("lettuce","habibo-3", 4.51, 6.7, 0.80, 1.0, [("Lettuce…", 4.56), ("six ninety-nine.", 5.42)]),
+ ("turtle", "habibo-3", 7.69, 8.36, 0.25, 1.0, [("Turtle…?", 7.73)]),
+ ("six2",   "habibo-3", 9.43, 10.88, 0.75, 1.05, [("SIX NINETY-NINE?!", 9.48)]),
+ ("same",   "habibo-3", 11.41, 13.83, 0.10, 1.0, [("I am de SAME BRICE", 11.46), ("like de LETTUCE?!", 12.76)]),
  ("take",   "kiosk", 8.64, 9.98, 0.45, .9, [("Please take\nyour turtle.", 8.7)]),
- ("home1",  "habibo-3", 14.16, 14.90, 0.65, 1.0, [("Khalas.", 14.2)]),
- ("home2",  "habibo-3", 15.10, 16.0, 0.25, 1.0, [("I walk home.", 15.1)]),
+ ("home1",  "habibo-3", 14.65, 15.46, 0.65, 1.0, [("Khalas.", 14.7)]),
+ ("home2",  "habibo-3", 15.57, 16.52, 0.25, 1.0, [("I walk home.", 15.62)]),
 ]
 def fade(x, a=.006, b=.03):
     n, m = int(a * SR), int(b * SR); x = x.copy(); x[:n] *= np.linspace(0, 1, n); x[-m:] *= np.linspace(1, 0, m); return x
