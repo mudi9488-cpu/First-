@@ -1,0 +1,9 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#000"><script type=module>
+import * as THREE from './three.module.min.js'; import { Engine, lights } from './engine.js'; import { Turtle, FACE, mat, mesh } from './turtle.js';
+const W=540,H=960,E=new Engine(W,H); document.body.append(E.r.domElement);
+window.shot=(face,open,yaw,opt={},cam=[0,1.9,6.2],look=[0,1.35,0])=>{ const s=new THREE.Scene(); s.background=new THREE.Color('#5cc7c4'); lights(s);
+ const f=mesh(new THREE.PlaneGeometry(60,60),mat('#e9794c'),false); f.rotation.x=-Math.PI/2; s.add(f);
+ const t=new Turtle(opt); t.root.rotation.y=yaw; t.face(FACE[face],open,1); t.headTo(FACE[face].pitch,0,0); t.walk(.15,opt.walk||0); s.add(t.root);
+ const c=new THREE.PerspectiveCamera(34,W/H,.1,100); c.position.set(...cam); c.lookAt(...look); const t0=performance.now(); E.render(s,c); const g=E.r.getContext(); g.readPixels(0,0,1,1,g.RGBA,g.UNSIGNED_BYTE,new Uint8Array(4)); return performance.now()-t0; };
+window.ready=1;
+</script>
