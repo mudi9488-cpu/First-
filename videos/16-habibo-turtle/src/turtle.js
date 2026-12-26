@@ -285,7 +285,7 @@ export class Turtle {
       e.open.visible = !happy; e.arc.visible = e.cover.visible = happy;
       e.lid.visible = !happy && lid > 0.02; e.low.visible = !happy && f.low > 0.02;
       e.lidMesh.rotation.x = -Math.PI / 2 + lid * Math.PI / 2 * 0.98 + 0.0; e.lowMesh.rotation.x = Math.PI / 2 - f.low * Math.PI / 2;
-      e.g.scale.set(f.eye, f.eye, 1);
+      e.g.scale.set(f.eye, f.eye, 1); e.h1.visible = e.h2.visible = lid < 0.8;
       const gx = f.gx * 0.1, gy = f.gy * 0.12, z = (x, y) => 0.17 * Math.sqrt(Math.max(0, 1 - (x / 0.29) ** 2 - (y / 0.37) ** 2)) + 0.004;
       const a = [-0.1 + gx, 0.17 + gy], b = [0.1 + gx, Math.max(-0.185, -0.17 + gy)]; e.h1.position.set(a[0], a[1], z(...a)); e.h2.position.set(b[0], b[1], z(...b));
       const td = f.tear; e.tear.visible = td > 0.01; e.tear.scale.set(0.12 * td, 0.07 * td, 0.05);
