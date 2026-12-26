@@ -1,0 +1,318 @@
+{
+ "titel": "Frau Zwirn, Folge 8: Das Formular – Drehbuch",
+ "kopf": "Format: Frau Zwirn · Ich-Perspektive, Look „ink“. Erzähler: Stimme aus Folge 1. Beat: 152 BPM, startet bei „Er gehörte dieser Frau“.",
+ "namen": {
+  "erz": "Erzähler",
+  "du": "Du",
+  "zwirn": "Frau Zwirn"
+ },
+ "fuss": "\n**Fakten:** Bürokratie aus französisch bureau (Schreibtisch, Amt) und griechisch krátos (Herrschaft) ([bpb, APuZ](https://www.bpb.de/shop/zeitschriften/apuz/staatsreform-2026/575917/die-fallen-der-buerokratiekritik/), [Etymonline](https://www.etymonline.com/de/word/bureaucracy)). Das Wort mit 63 Buchstaben stand im Titel des Rinderkennzeichnungs- und Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetzes in Mecklenburg-Vorpommern, 2013 aufgehoben ([Wikipedia](https://en.wikipedia.org/wiki/Rinderkennzeichnungs-_und_Rindfleischetikettierungs%C3%BCberwachungsaufgaben%C3%BCbertragungsgesetz), [Landtag MV](https://www.dokumentation.landtag-mv.de/parldok/dokument/33285/gesetz_zur_aufhebung_des_rinderkennzeichnungs_und_rindfleischettikettierungsueberwachungsaufgabenueb.pdf)).",
+ "shots": [
+  [
+   0.0,
+   0.0,
+   "Du kaust auf einem blauen Kugelschreiber.",
+   ""
+  ],
+  [
+   "n01.zerkaut",
+   0.15,
+   "Standbild in Grau: Er zerbricht, Tinte spritzt.",
+   "KNACK!"
+  ],
+  [
+   "n01.gehörte",
+   -0.14,
+   "Frau Zwirn steht vor dir, hinter ihr Günther. Der Beat setzt ein.",
+   ""
+  ],
+  [
+   "n02",
+   -0.06,
+   "Das Reklamationsbüro voller Aktenordner.",
+   "REKLAMATIONEN, BITTE NICHT KAUEN"
+  ],
+  [
+   "n02.Nur",
+   -0.1,
+   "Sie reicht dir ein Blatt.",
+   "FORMULAR 1"
+  ],
+  [
+   "n03",
+   -0.08,
+   "Du schreibst mit dem Bleistift Name, Datum und Unterschrift.",
+   "Du, 28.12."
+  ],
+  [
+   "n03.Mehr",
+   -0.08,
+   "Frau Zwirn, ungerührt.",
+   ""
+  ],
+  [
+   "n04",
+   -0.1,
+   "Du sitzt am Schreibtisch, kleine Stapel links und rechts.",
+   "MINUTE 1"
+  ],
+  [
+   "n04.nimmst",
+   -0.1,
+   "Du hältst stolz den Bleistift hoch.",
+   ""
+  ],
+  [
+   "d1",
+   -0.08,
+   "Du grinst, Tinte am Kinn.",
+   ""
+  ],
+  [
+   "z1",
+   -0.12,
+   "Frau Zwirn urteilt.",
+   ""
+  ],
+  [
+   "n05",
+   -0.1,
+   "Drei Formulare kreisen um deinen Kopf.",
+   "1 siehe 2, 2 siehe 3, 3 siehe 1"
+  ],
+  [
+   "n05#5",
+   -0.08,
+   "Näher, dir wird schwindlig.",
+   ""
+  ],
+  [
+   "n06",
+   -0.1,
+   "Sie hält eine Tafel mit gekröntem Schreibtisch hoch.",
+   "BÜRO + KRATIE"
+  ],
+  [
+   "n06.Herrschaft",
+   -0.1,
+   "Näher an die Tafel.",
+   "= Herrschaft des Schreibtischs"
+  ],
+  [
+   "n07",
+   -0.12,
+   "Die Stapel wachsen, du hängst durch.",
+   "STUNDE 1"
+  ],
+  [
+   "n07.Feld",
+   -0.1,
+   "Du füllst Feld 19 aus.",
+   "Feld 18: Lieblingstier, „weil … darum?“"
+  ],
+  [
+   "d2",
+   -0.08,
+   "Du fasst dir an den Kopf.",
+   ""
+  ],
+  [
+   "z2",
+   -0.15,
+   "Frau Zwirn urteilt.",
+   ""
+  ],
+  [
+   "n08",
+   -0.1,
+   "Sie breitet die Arme aus.",
+   ""
+  ],
+  [
+   "n08.stand",
+   -0.1,
+   "Das Wort fährt durchs Bild.",
+   "Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetz"
+  ],
+  [
+   "z3",
+   -0.2,
+   "Sie schwärmt.",
+   ""
+  ],
+  [
+   "n09",
+   -0.14,
+   "Du schläfst fast ein.",
+   "NACHT 1"
+  ],
+  [
+   "n09.stempelst",
+   -0.08,
+   "Du haust dir den Stempel auf die Stirn.",
+   "RUMS!, KOPIE"
+  ],
+  [
+   "z4",
+   -0.2,
+   "Frau Zwirn urteilt.",
+   ""
+  ],
+  [
+   "z4>",
+   0.1,
+   "Zwei Kopien von dir ploppen auf.",
+   ""
+  ],
+  [
+   "n10",
+   -0.14,
+   "Zu dritt zwischen riesigen Stapeln.",
+   "TAG 2"
+  ],
+  [
+   "n10.Das",
+   -0.08,
+   "Die letzte Unterschrift.",
+   "FORMULAR 400, ENDE"
+  ],
+  [
+   "n10.Fertig",
+   -0.08,
+   "Alle drei jubeln.",
+   "FERTIG!"
+  ],
+  [
+   "z5",
+   -0.4,
+   "Stille. Sie schaut auf das Blatt.",
+   ""
+  ],
+  [
+   "z5.Kugelschreiber",
+   -0.06,
+   "Näher.",
+   "UNGÜLTIG"
+  ],
+  [
+   "z5>",
+   0.1,
+   "Dein Blick geht langsam zum Bleistift.",
+   ""
+  ],
+  [
+   "d3",
+   -0.05,
+   "Alle drei schreien.",
+   ""
+  ],
+  [
+   "n11",
+   -0.15,
+   "Dein Kopf sinkt auf den Tisch.",
+   ""
+  ],
+  [
+   "n11.Stapel",
+   -0.15,
+   "Die Stapel kippen, Papier regnet.",
+   ""
+  ],
+  [
+   "n12",
+   -0.12,
+   "Unter den Blättern schaut etwas Rosafarbenes heraus.",
+   ""
+  ],
+  [
+   "n12.Deckel",
+   -0.08,
+   "Die Blätter rutschen zur Seite.",
+   "MEINE FREUNDE, gehört: Frau Zwirn"
+  ],
+  [
+   "n13.Freundebuch",
+   -0.1,
+   "Die erste Seite mit deinem Bild.",
+   "FREUND NR. 1"
+  ],
+  [
+   "n13.erste",
+   -0.12,
+   "Näher an dein Bild.",
+   "Du"
+  ],
+  [
+   "n14",
+   -0.25,
+   "Der zerkaute Kuli wippt im Takt.",
+   ""
+  ],
+  [
+   "n14.war",
+   -0.2,
+   "Näher.",
+   "LEER"
+  ],
+  [
+   "n15",
+   -0.1,
+   "Frau Zwirn drückt das Buch an sich.",
+   ""
+  ],
+  [
+   "n15.jemand",
+   -0.12,
+   "Leere Seiten blättern durch.",
+   "FREUND NR. 2, 3, 4"
+  ],
+  [
+   "d4",
+   -0.3,
+   "Du reichst ihr den Bleistift.",
+   ""
+  ],
+  [
+   "z6",
+   -0.2,
+   "Sie ist gerührt.",
+   ""
+  ],
+  [
+   "d5",
+   -0.15,
+   "Du nickst.",
+   ""
+  ],
+  [
+   "n16",
+   -0.12,
+   "Sie schreibt ihre eigene Seite.",
+   "Klöße, Warteschleifen"
+  ],
+  [
+   "n17",
+   -0.1,
+   "Sie strahlt.",
+   ""
+  ],
+  [
+   "n17.Wollen",
+   -0.12,
+   "Runter zum letzten Feld.",
+   "Wollen wir Freunde sein? ja, nein, vielleicht"
+  ],
+  [
+   "z7",
+   -0.25,
+   "Sie hebt den Stempel.",
+   ""
+  ],
+  [
+   "z7>",
+   0.2,
+   "Der Stempel knallt auf die Seite.",
+   "GENEHMIGT"
+  ]
+ ]
+}

@@ -17,6 +17,7 @@
 | 5 | Schneemann überfahren (Schlitten) | Vier Geschenke einpacken | Klebeband sendet im Vakuum Röntgenstrahlen, UCLA 2008 · Schlampig verpackt kommt unter Freunden besser an, Studie 2019 | Alles verpackt, sie nickt, dann „Und jetzt die Schleifen.“ | Alle Kärtchen: Für Frau Zwirn, von Frau Zwirn. Schneemann wohnt in der Kühltruhe. Du schenkst ihr deine Mütze: „Haben Sie den Kassenbon?“ → UMTAUSCH! |
 | 6 | Auf ihren Fuß getreten | Tanzen, bis der Schritt sitzt | Straßburger Tanzwut 1518, bis zu 400 Tanzende · Tanzmarathon Chicago 1930/31, 214 Tage mit Pausen | „Es sitzt!“, dann „Und jetzt rückwärts.“ | Aushang „Tanzpartner gesucht, seit 1987“, kein Zettel fehlt. Du forderst sie auf, sie tritt dir auf den Fuß: „Wir haben geschlossen.“ |
 | 7 | Auf ihre Brille gesetzt | Passfoto, bis es perfekt ist | Blinzeln ca. 15× pro Minute · Boulevard du Temple um 1838, nur wer stillhielt ist zu sehen | „Perfekt!“, dann „Leider unscharf.“ | Ohne Brille hat sie 300 Mal den Kaktus fotografiert. Die zweite Brille steckt von Anfang an in ihren Haaren. Auf allen Porträts ist sie allein, das letzte Foto zeigt beide, nur du blinzelst |
+| 8 | Ihren Kugelschreiber zerkaut | Ein Formular ausfüllen (es werden 400) | Bürokratie = Herrschaft des Schreibtischs · Wort mit 63 Buchstaben in einem Gesetz, 2013 aufgehoben | „Fertig!“, dann „Nur gültig mit Kugelschreiber.“ | Es ist kein Formular, sondern ihr Freundebuch, du bist Freund Nr. 1 (Blümchen und „Lieblingstier“ waren von Anfang an drauf). Kuli war seit Jahren leer. Sie füllt ihre Seite aus: „Wollen wir Freunde sein?“ → GENEHMIGT |
 
 ## Auswahl Folge 2
 1. **Gerd (gewählt).** Siehe oben. Gewählt, weil ein Schneckenrennen als Schicksalsspiel sofort verständlich ist und man wissen will, ob Gerd ankommt.
@@ -48,5 +49,10 @@
 2. **Fundbüro.** Noch frei.
 3. **Das Formular.** Noch frei.
 
-## Offen für Folge 8
-„Fundbüro“, „Das Formular“ oder „Die Rolltreppe“. Zu Silvester passt etwas mit Countdown, Bleigießen oder guten Vorsätzen. Kein Rückspiel mit Gerd, das Schneckenthema kam nicht an. Nicht noch einmal: Kabel als Spur, Plastik-Auflösung, „dranbleiben“, Keks statt Opfer, Schnecke, Opfer mit dem Strafmittel geklebt, „Nachschlag“, Krümel, Opfer verursacht die Strafe selbst, Kärtchen „Für/Von Frau Zwirn“, Kassenbon, Opfer in der Kühltruhe. Der letzte Satz soll diesmal nicht wieder die Strafe von vorn starten (war in 3 und 4 so). Seit Folge 6 auch verbraucht: Aushang mit Abreißzetteln, Rollentausch beim Missgeschick, „Wir haben geschlossen“. Seit Folge 7: falsches Motiv auf allen Fotos, Brille im Haar, Wand mit einsamen Porträts, geblinzelt.
+## Auswahl Folge 8
+1. **Das Formular (gewählt).** Siehe oben. Gewählt, weil in Deutschland jeder Ämter kennt, weil der zerkaute Stift ein Alltagsmissgeschick ist und weil das Freundebuch jeder aus der Schule kennt.
+2. **Fundbüro.** Noch frei.
+3. **Die Rolltreppe.** Noch frei.
+
+## Offen für Folge 9
+„Fundbüro“ oder „Die Rolltreppe“. Zu Silvester passt etwas mit Countdown, Bleigießen oder guten Vorsätzen. Kein Rückspiel mit Gerd, das Schneckenthema kam nicht an. Nicht noch einmal: Kabel als Spur, Plastik-Auflösung, „dranbleiben“, Keks statt Opfer, Schnecke, Opfer mit dem Strafmittel geklebt, „Nachschlag“, Krümel, Opfer verursacht die Strafe selbst, Kärtchen „Für/Von Frau Zwirn“, Kassenbon, Opfer in der Kühltruhe. Der letzte Satz soll diesmal nicht wieder die Strafe von vorn starten (war in 3 und 4 so). Seit Folge 6 auch verbraucht: Aushang mit Abreißzetteln, Rollentausch beim Missgeschick, „Wir haben geschlossen“. Seit Folge 7: falsches Motiv auf allen Fotos, Brille im Haar, Wand mit einsamen Porträts, geblinzelt. Seit Folge 8: Freundebuch, Kopien von „Du“, Stempel auf der Stirn, GENEHMIGT, falscher Stift.
