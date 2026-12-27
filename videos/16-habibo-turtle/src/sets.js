@@ -2,11 +2,11 @@
 import * as THREE from './three.module.min.js';
 import { mat, mesh, ball, rng, lerp, clamp, smooth } from './turtle.js';
 import { lights } from './engine.js';
-const box = (w, h, d, m, x = 0, y = 0, z = 0) => { const b = mesh(new THREE.BoxGeometry(w, h, d), m); b.position.set(x, y, z); return b; };
-const cyl = (a, b, h, n, m, x = 0, y = 0, z = 0) => { const c = mesh(new THREE.CylinderGeometry(a, b, h, n), m); c.position.set(x, y, z); return c; };
+export const box = (w, h, d, m, x = 0, y = 0, z = 0) => { const b = mesh(new THREE.BoxGeometry(w, h, d), m); b.position.set(x, y, z); return b; };
+export const cyl = (a, b, h, n, m, x = 0, y = 0, z = 0) => { const c = mesh(new THREE.CylinderGeometry(a, b, h, n), m); c.position.set(x, y, z); return c; };
 export const FONT = '900 ', FAM = 'Montserrat';
 export function canvasTex(w, h, draw) { const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d'); draw(x, w, h); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; t.redraw = d => { x.clearRect(0, 0, w, h); d(x, w, h); t.needsUpdate = true; }; return t; }
-const text = (x, s, X, Y, size, color, align = 'center') => { x.font = `900 ${size}px ${FAM}`; x.fillStyle = color; x.textAlign = align; x.textBaseline = 'middle'; x.fillText(s, X, Y); };
+export const text = (x, s, X, Y, size, color, align = 'center') => { x.font = `900 ${size}px ${FAM}`; x.fillStyle = color; x.textAlign = align; x.textBaseline = 'middle'; x.fillText(s, X, Y); };
 
 /* ---------- Salat ---------- */
 function leafGeo(seed, w, h, curl) {
@@ -25,10 +25,10 @@ export function priceTag(label = '$6.99') {
   const face = new THREE.MeshLambertMaterial({ map: t, emissive: '#ffffff', emissiveMap: t, emissiveIntensity: 0.18 }), side = mat('#fff6d0'), b = new THREE.Mesh(new THREE.BoxGeometry(1.24, 0.73, 0.05), [side, side, side, side, face, side]); b.castShadow = true; b.position.y = -0.42; g.add(b);
   const s = cyl(0.012, 0.012, 0.3, 5, mat('#ffffff'), 0, 0.06, 0); g.add(s); return g;
 }
-function plant(n = 9, h = 1.7, seed = 2, cols = ['#3f9e4a', '#57b856', '#2f8b52']) {
+export function plant(n = 9, h = 1.7, seed = 2, cols = ['#3f9e4a', '#57b856', '#2f8b52']) {
   const g = new THREE.Group(), r = rng(seed); for (let i = 0; i < n; i++) { const l = mesh(new THREE.OctahedronGeometry(1, 0), mat(cols[i % 3])); const s = h * (0.6 + r() * 0.5); l.scale.set(0.2 * h * 0.6, s * 0.5, 0.07 * h); const q = new THREE.Group(); l.position.y = s * 0.5; q.add(l); q.rotation.set(0.25 + r() * 0.55, i / n * 6.28, 0, 'YXZ'); g.add(q); } return g;
 }
-const pot = (c, r = 0.55, h = 0.9) => { const g = new THREE.Group(); g.add(cyl(r, r * 0.72, h, 10, mat(c), 0, h / 2, 0), cyl(r * 1.12, r * 1.12, 0.18, 10, mat(new THREE.Color(c).multiplyScalar(1.12)), 0, h, 0)); return g; };
+export const pot = (c, r = 0.55, h = 0.9) => { const g = new THREE.Group(); g.add(cyl(r, r * 0.72, h, 10, mat(c), 0, h / 2, 0), cyl(r * 1.12, r * 1.12, 0.18, 10, mat(new THREE.Color(c).multiplyScalar(1.12)), 0, h, 0)); return g; };
 function rugTex() {
   return canvasTex(1024, 1024, (x, w, h) => {
     x.fillStyle = '#c8322f'; x.fillRect(0, 0, w, h); const fr = (a, c) => { x.fillStyle = c; x.fillRect(a, a, w - 2 * a, h - 2 * a); };
@@ -39,8 +39,8 @@ function rugTex() {
     for (const [a, b] of [[1, 1], [-1, 1], [1, -1], [-1, -1]]) { dia(w / 2 + a * 255, h / 2 + b * 255, 80, 80, '#f2b63c'); dia(w / 2 + a * 255, h / 2 + b * 255, 48, 48, '#1f6f78'); }
     x.globalAlpha = 0.06; x.fillStyle = '#000'; for (let i = 0; i < h; i += 8) x.fillRect(0, i, w, 3); });
 }
-function archShape(w, h) { const s = new THREE.Shape(), r = w / 2; s.moveTo(-r, 0); s.lineTo(-r, h - r); s.bezierCurveTo(-r, h - r * 0.35, -r * 0.45, h - r * 0.15, 0, h); s.bezierCurveTo(r * 0.45, h - r * 0.15, r, h - r * 0.35, r, h - r); s.lineTo(r, 0); s.closePath(); return s; }
-function lantern(c = '#ffb43a') { const g = new THREE.Group(), br = mat('#a8651c'), gl = new THREE.MeshBasicMaterial({ color: new THREE.Color(c).multiplyScalar(1.5) }); g.add(cyl(0.02, 0.02, 4, 5, br, 0, 2.5, 0), mesh(new THREE.ConeGeometry(0.42, 0.4, 6), br), cyl(0.32, 0.2, 0.7, 6, gl, 0, -0.52, 0), cyl(0.24, 0.3, 0.12, 6, br, 0, -0.92, 0)); for (let i = 0; i < 6; i++) { const a = i / 6 * 6.283; const b = box(0.045, 0.74, 0.045, br, Math.sin(a) * 0.29, -0.52, Math.cos(a) * 0.29); g.add(b); } return g; }
+export function archShape(w, h) { const s = new THREE.Shape(), r = w / 2; s.moveTo(-r, 0); s.lineTo(-r, h - r); s.bezierCurveTo(-r, h - r * 0.35, -r * 0.45, h - r * 0.15, 0, h); s.bezierCurveTo(r * 0.45, h - r * 0.15, r, h - r * 0.35, r, h - r); s.lineTo(r, 0); s.closePath(); return s; }
+export function lantern(c = '#ffb43a') { const g = new THREE.Group(), br = mat('#a8651c'), gl = new THREE.MeshBasicMaterial({ color: new THREE.Color(c).multiplyScalar(1.5) }); g.add(cyl(0.02, 0.02, 4, 5, br, 0, 2.5, 0), mesh(new THREE.ConeGeometry(0.42, 0.4, 6), br), cyl(0.32, 0.2, 0.7, 6, gl, 0, -0.52, 0), cyl(0.24, 0.3, 0.12, 6, br, 0, -0.92, 0)); for (let i = 0; i < 6; i++) { const a = i / 6 * 6.283; const b = box(0.045, 0.74, 0.045, br, Math.sin(a) * 0.29, -0.52, Math.cos(a) * 0.29); g.add(b); } return g; }
 
 /* ---------- 1. Majlis ---------- */
 export function home() {
@@ -61,7 +61,7 @@ export function home() {
 }
 
 /* ---------- Kamel ---------- */
-function camel() {
+export function camel() {
   const g = new THREE.Group(), c = mat('#dca35a'), d = mat('#b97d3c'), dk = mat('#4a2c14'), cream = mat('#f3dcae');
   g.add(ball(1.55, c, 0.9, 0.85, 1.35, 11, 8)); g.children[0].position.y = 3.6; const hp = mesh(new THREE.ConeGeometry(1.05, 1.6, 8), c); hp.position.set(0, 5.1, -0.3); g.add(hp);
   const bl = ball(1.6, mat('#d13a34'), 0.94, 0.8, 0.62, 12, 8); bl.position.set(0, 3.78, -0.3); g.add(bl); const b2 = ball(1.62, mat('#f2b63c'), 0.93, 0.8, 0.42, 12, 8); b2.position.set(0, 3.8, -0.3); g.add(b2);
@@ -74,7 +74,7 @@ function camel() {
   const tf = ball(0.4, d, 1, 0.8, 1, 8, 6); tf.position.set(0, 0.62, -0.05); h.add(tf); const br = mesh(new THREE.TorusGeometry(0.62, 0.05, 6, 14), mat('#d13a34')); br.position.set(0, -0.2, 0.52); br.scale.y = 0.88; h.add(br);
   return { g, h, jaw, mouth };
 }
-function palm(h = 5, seed = 1) { const g = new THREE.Group(), r = rng(seed); const n = 7; for (let i = 0; i < n; i++) { const c = cyl(0.24, 0.32, h / n + 0.08, 7, mat(i % 2 ? '#a86a35' : '#935a2b')); c.position.set(0.1 * i * i * 0.09, (i + 0.5) * h / n, 0); g.add(c); } const top = new THREE.Group(); top.position.set(0.32, h, 0); for (let i = 0; i < 9; i++) { const geo = new THREE.PlaneGeometry(0.75, 3, 2, 6), p = geo.getAttribute('position'); for (let k = 0; k < p.count; k++) { const v = p.getY(k) / 3 + 0.5, x = p.getX(k); p.setXYZ(k, x * Math.sin(Math.PI * clamp(v * 0.85 + 0.12)), 0.75 * Math.sin(v * 2.4) - 1.2 * v * v - Math.abs(x) * 0.6, v * 2.7); } geo.computeVertexNormals(); const l = mesh(geo, mat(i % 2 ? '#3f9e4a' : '#5bb84c', { side: THREE.DoubleSide })); l.rotation.y = i / 9 * 6.283 + r() * 0.3; top.add(l); } for (let i = 0; i < 4; i++) { const c = ball(0.17, mat('#8a4a1f')); c.position.set(Math.sin(i * 1.6) * 0.25, -0.15, Math.cos(i * 1.6) * 0.25); top.add(c); } g.add(top); return g; }
+export function palm(h = 5, seed = 1) { const g = new THREE.Group(), r = rng(seed); const n = 7; for (let i = 0; i < n; i++) { const c = cyl(0.24, 0.32, h / n + 0.08, 7, mat(i % 2 ? '#a86a35' : '#935a2b')); c.position.set(0.1 * i * i * 0.09, (i + 0.5) * h / n, 0); g.add(c); } const top = new THREE.Group(); top.position.set(0.32, h, 0); for (let i = 0; i < 9; i++) { const geo = new THREE.PlaneGeometry(0.75, 3, 2, 6), p = geo.getAttribute('position'); for (let k = 0; k < p.count; k++) { const v = p.getY(k) / 3 + 0.5, x = p.getX(k); p.setXYZ(k, x * Math.sin(Math.PI * clamp(v * 0.85 + 0.12)), 0.75 * Math.sin(v * 2.4) - 1.2 * v * v - Math.abs(x) * 0.6, v * 2.7); } geo.computeVertexNormals(); const l = mesh(geo, mat(i % 2 ? '#3f9e4a' : '#5bb84c', { side: THREE.DoubleSide })); l.rotation.y = i / 9 * 6.283 + r() * 0.3; top.add(l); } for (let i = 0; i < 4; i++) { const c = ball(0.17, mat('#8a4a1f')); c.position.set(Math.sin(i * 1.6) * 0.25, -0.15, Math.cos(i * 1.6) * 0.25); top.add(c); } g.add(top); return g; }
 function goat(c = '#fbf3e4') { const g = new THREE.Group(), m = mat(c), d = mat('#5a4030'); const b = ball(0.62, m, 0.8, 0.8, 1.2, 9, 7); b.position.y = 0.95; g.add(b); const h = ball(0.34, m, 0.85, 0.95, 1.15, 8, 6); h.position.set(0, 1.5, 0.85); g.add(h); for (const x of [-0.28, 0.28]) { for (const z of [-0.4, 0.45]) g.add(cyl(0.1, 0.08, 0.7, 6, d, x, 0.35, z)); const o = mesh(new THREE.ConeGeometry(0.07, 0.4, 5), d); o.position.set(x * 0.5, 1.92, 0.75); o.rotation.x = -0.4; g.add(o); const e = ball(0.055, new THREE.MeshBasicMaterial({ color: '#111' })); e.position.set(x * 0.72, 1.58, 1.12); g.add(e); } return g; }
 
 /* ---------- 2. Dorf ---------- */
