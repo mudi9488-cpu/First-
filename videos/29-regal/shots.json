@@ -1,0 +1,336 @@
+{
+ "titel": "Frau Zwirn, Folge 9: Das Regal – Drehbuch",
+ "kopf": "Format: Frau Zwirn · Ich-Perspektive, Look „ink“. Erzähler: Stimme aus Folge 1. Beat: 152 BPM, startet bei „Es gehörte dieser Frau“.",
+ "namen": {
+  "erz": "Erzähler",
+  "du": "Du",
+  "zwirn": "Frau Zwirn"
+ },
+ "fuss": "\n**Fakten:** Selbst Zusammengebautes ist uns mehr wert, Norton, Mochon, Ariely 2012 ([Harvard DASH](https://dash.harvard.edu/bitstream/handle/1/12136084/norton%20mochon%20ariely%20third%20round[1].pdf), [Wikipedia](https://en.wikipedia.org/wiki/IKEA_effect)). INBUS ist die Abkürzung für Innensechskantschraube Bauer und Schaurte und eine eingetragene Marke, „Imbus“ ist eine verbreitete Falschschreibung ([Bike-Magazin](https://www.bike-magazin.de/werkstatt/werkzeug/darum-heisst-der-inbusschlussel-inbusschlussel/), [Tour-Magazin](https://www.tour-magazin.de/werkstatt/werkzeug/werkzeug-geschichte-warum-heisst-es-inbusschlussel/)).",
+ "shots": [
+  [
+   0.0,
+   0.0,
+   "Du lehnst lässig am Regal, es kippt weg.",
+   ""
+  ],
+  [
+   "n01.umgeworfen",
+   0.42,
+   "Standbild in Grau: Das Regal liegt, Bücher fliegen.",
+   "RUMMS!"
+  ],
+  [
+   "n01.gehörte",
+   -0.12,
+   "Frau Zwirn steht vor dir. Der Beat setzt ein.",
+   ""
+  ],
+  [
+   "n02",
+   -0.06,
+   "Ihr Wohnzimmer. Sie sitzt auf einem Stuhl, der im Takt wackelt.",
+   ""
+  ],
+  [
+   "n02.Nach",
+   -0.1,
+   "Sie hält dir die Anleitung hin.",
+   "ANLEITUNG, Schritt 3: ???"
+  ],
+  [
+   "n03",
+   -0.08,
+   "Fünf Bretter sortieren sich auf dem Boden.",
+   ""
+  ],
+  [
+   "n03.Acht",
+   -0.1,
+   "Acht Schrauben ploppen auf.",
+   ""
+  ],
+  [
+   "n03.Kinder",
+   -0.1,
+   "Du grinst.",
+   ""
+  ],
+  [
+   "n04",
+   -0.1,
+   "Du liest die Anleitung.",
+   "MINUTE 1"
+  ],
+  [
+   "n04.brauchst",
+   -0.05,
+   "Du wirfst sie zerknüllt über die Schulter.",
+   ""
+  ],
+  [
+   "n04>",
+   0.05,
+   "Die Bretter fliegen durcheinander und setzen sich zusammen.",
+   ""
+  ],
+  [
+   "d1",
+   -0.06,
+   "Du stehst stolz daneben.",
+   "TISCH?"
+  ],
+  [
+   "z1",
+   -0.12,
+   "Frau Zwirn urteilt.",
+   ""
+  ],
+  [
+   "n05",
+   -0.1,
+   "Sie hält eine Tafel hoch.",
+   "SELBST GEBAUT"
+  ],
+  [
+   "n05.Selbstgebautes",
+   -0.1,
+   "Näher an die Tafel.",
+   "krumm, aber mehr wert"
+  ],
+  [
+   "n06",
+   -0.1,
+   "Frau Zwirn, ungerührt.",
+   ""
+  ],
+  [
+   "n07",
+   -0.12,
+   "Aus dem Tisch wird ein Regal.",
+   "STUNDE 1"
+  ],
+  [
+   "n07.Eine",
+   -0.1,
+   "Du hältst eine Schraube hoch.",
+   "1 ÜBRIG"
+  ],
+  [
+   "z2",
+   -0.15,
+   "Frau Zwirn urteilt.",
+   ""
+  ],
+  [
+   "n08",
+   -0.12,
+   "Alles auseinander, das neue Regal ist schief.",
+   "STUNDE 3"
+  ],
+  [
+   "n08.Zwei",
+   -0.1,
+   "Zwei Schrauben in den Händen.",
+   "2 ÜBRIG"
+  ],
+  [
+   "d2",
+   -0.08,
+   "Du fasst dir an den Kopf, der Inbus steckt in deinen Haaren.",
+   ""
+  ],
+  [
+   "n09",
+   -0.14,
+   "Du kriechst nachts über den Teppich.",
+   "NACHT 1"
+  ],
+  [
+   "n09.suchst",
+   -0.1,
+   "Du suchst überall, nur nicht oben.",
+   "DA OBEN!"
+  ],
+  [
+   "z3",
+   -0.15,
+   "Sie hebt den Finger.",
+   ""
+  ],
+  [
+   "n10",
+   -0.1,
+   "Sie hält die nächste Tafel hoch.",
+   "INBUS"
+  ],
+  [
+   "n10.Bauer",
+   -0.1,
+   "Näher an die Tafel.",
+   "Innensechskantschraube Bauer und Schaurte, nicht: Imbus"
+  ],
+  [
+   "n10.Wirklich",
+   -0.1,
+   "Du ziehst den Inbus aus den Haaren.",
+   ""
+  ],
+  [
+   "n11",
+   -0.14,
+   "Diesmal steht das Regal gerade.",
+   "TAG 2"
+  ],
+  [
+   "n11.Nichts",
+   -0.1,
+   "Du zeigst leere Hände.",
+   ""
+  ],
+  [
+   "n11.Fertig",
+   -0.08,
+   "Du jubelst.",
+   "FERTIG!"
+  ],
+  [
+   "n11>",
+   0.42,
+   "Stille. Eine Schraube fällt auf den Teppich.",
+   "PLING."
+  ],
+  [
+   "z4",
+   -0.25,
+   "Sie zeigt darauf.",
+   ""
+  ],
+  [
+   "z4>",
+   0.1,
+   "Dein Auge zuckt.",
+   ""
+  ],
+  [
+   "d3",
+   -0.05,
+   "Du schreist.",
+   ""
+  ],
+  [
+   "n12",
+   -0.15,
+   "Dein Kopf sinkt.",
+   ""
+  ],
+  [
+   "n12.liegst",
+   -0.05,
+   "Du liegst auf dem Teppich, von oben.",
+   ""
+  ],
+  [
+   "n13",
+   -0.12,
+   "Blick von unten auf ihren Stuhl.",
+   ""
+  ],
+  [
+   "n13.Dem",
+   -0.1,
+   "Rote Kreise um leere Schraubenlöcher.",
+   "4 FEHLEN"
+  ],
+  [
+   "n13>",
+   0.22,
+   "Der Stuhl bricht zusammen, sie landet auf dem Boden.",
+   "KRACH!"
+  ],
+  [
+   "n14",
+   -0.25,
+   "Schwenk zum Regal, voll eingeräumt.",
+   ""
+  ],
+  [
+   "n14.Es",
+   -0.1,
+   "Oben wippt Günther im Takt.",
+   "GÜNTHER"
+  ],
+  [
+   "n15",
+   -0.1,
+   "Frau Zwirn sitzt zwischen den Stuhlteilen.",
+   ""
+  ],
+  [
+   "n15.wenn",
+   -0.1,
+   "Näher: Sie schaut nach unten.",
+   ""
+  ],
+  [
+   "d4",
+   -0.25,
+   "Du hältst den Inbus hoch.",
+   ""
+  ],
+  [
+   "z5",
+   -0.2,
+   "Sie ist überrascht.",
+   ""
+  ],
+  [
+   "d5",
+   -0.15,
+   "Du lächelst.",
+   ""
+  ],
+  [
+   "d5>",
+   0.1,
+   "Der Stuhl setzt sich zusammen.",
+   ""
+  ],
+  [
+   "d5>",
+   0.789,
+   "Der Inbus dreht die Schrauben fest.",
+   ""
+  ],
+  [
+   "d5>",
+   1.579,
+   "Beide freuen sich über den Stuhl.",
+   ""
+  ],
+  [
+   "n16",
+   -0.1,
+   "Sie sitzt, nichts wackelt.",
+   ""
+  ],
+  [
+   "n16.eine",
+   -0.12,
+   "Du hältst eine Schraube hoch.",
+   ""
+  ],
+  [
+   "z6",
+   -0.2,
+   "Sie strahlt.",
+   ""
+  ],
+  [
+   "z6>",
+   0.15,
+   "Beide nebeneinander, die Schraube mit Schleife an deiner Brust.",
+   "HÄLT!"
+  ]
+ ]
+}
