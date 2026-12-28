@@ -16,5 +16,5 @@ Die Sätze wurden mit eleven_v4 in Lautschrift aufgenommen: englische Wörter al
 python3 audio.py
 node render.cjs stills /tmp/bilder 432 shots
 node render.cjs seg teil.mp4 1080 0 99999
-ffmpeg -i teil.mp4 -i assets/mix.wav -c:v libx264 -crf 21 -c:a aac -b:a 192k -shortest renders/habibo-mercedes.mp4
+ffmpeg -i teil.mp4 -i assets/mix.wav -c:v libx264 -crf 23 -c:a aac -b:a 192k -shortest renders/habibo-mercedes.mp4
 ```
