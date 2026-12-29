@@ -8,6 +8,8 @@
 **Weitere Nachbarn (stumm):** Köchin mit Dutt und Pfanne, Sportler mit Hantel. Opa Krause schläft seit Folge 2 im letzten Haus der Reihe.
 **Blauer Dackel:** Überrest aus Folge 1, steht auf der Straße herum.
 
+**Kran Finn:** gelber Baukran mit roter Kabine (Folge 4). Krauses Haus ist das grüne neben Nummer 6, seit Folge 4 steht es schief auf der Straße; in der Küche tropft der Wasserkran.
+
 Welt: Wohnzimmer Krause (nach Folge 1 weiß, „skandinavisch“), Straße mit bunten Häusern (nach Folge 1 blau), Bulli MALER HORST.
 
 Stimmen (ElevenLabs, `eleven_v4`): Horst `2OcnG4mH3jIMtWz3vKus` (Wolf Spencer) · Finn `VaRABgCVZ3ugJKxSuaMR` (Harald) · Opa `ewagRbXRh3NCjjWM2qCI` · Krause `GOQyavldnHYf6e6LW6vx` (Markus) · Schmitz `ePq0nhpHQHo8zKNrjiFX` (Rupert) · Pohl `t2zWZYsCOBrT1IoVhmQP` (Edgar)

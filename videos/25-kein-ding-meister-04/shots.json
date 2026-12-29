@@ -1,0 +1,271 @@
+{
+"titel": "Kein Ding, Meister, Folge 4: Hol mal nen neuen Kran – Drehbuch",
+"kopf": "Format: Kein Ding, Meister · Kein Erzähler, nur Dialog, Look „clay“. Harte Schnitte zwischen Meister und Lehrling.",
+"namen": {
+"horst": "Horst",
+"finn": "Finn",
+"kunde": "Krause",
+"schmitz": "Schmitz",
+"pohl": "Pohl"
+},
+"shots": [
+[
+"h01",
+-0.15,
+"Finn ganz nah im Schnee, hält sich eine Energydose ans Ohr und vibriert.",
+""
+],
+[
+"h01.vibrierst",
+-0.12,
+"Horst mustert ihn auf der verschneiten Straße.",
+""
+],
+[
+"f01",
+-0.06,
+"Finn telefoniert mit der Dose.",
+"BRRRT!"
+],
+[
+"h02",
+-0.06,
+"Horst glaubt ihm kein Wort.",
+""
+],
+[
+"f02",
+-0.06,
+"Finn reicht die Dose weiter.",
+""
+],
+[
+"h03",
+-0.1,
+"Horst gibt auf.",
+""
+],
+[
+"k1",
+-0.55,
+"Krauses Küche: Der Wasserkran spritzt wie ein Springbrunnen, Krause steht mit Regenschirm daneben.",
+"PLITSCH!"
+],
+[
+"k1.Wasserkran",
+0.0,
+"Krause unter dem Schirm, gequält.",
+""
+],
+[
+"h04",
+-0.08,
+"Horst gibt den Auftrag, klatschnass.",
+""
+],
+[
+"f03",
+-0.06,
+"Finns Augen, extrem nah.",
+""
+],
+[
+"h05",
+-0.08,
+"Horst brüllt.",
+""
+],
+[
+"h05>",
+0.06,
+"Finn kippt die Dose.",
+"GLUCK! GLUCK!"
+],
+[
+"f04",
+-0.1,
+"Finn dreht durch.",
+""
+],
+[
+"f04>",
+0.02,
+"Ein riesiger Baukran rollt zwischen die Häuser, Finn sitzt oben in der Kabine.",
+"BRUMMM!"
+],
+[
+"h06",
+-0.15,
+"Durchs Küchenfenster sieht man nur noch Kran.",
+""
+],
+[
+"f05",
+-0.08,
+"Finn jubelt in der Kabine, hoch über den Dächern.",
+""
+],
+[
+"h07",
+-0.08,
+"Horst brüllt nach oben.",
+""
+],
+[
+"k2",
+-0.08,
+"Krause fragt ernsthaft nach.",
+""
+],
+[
+"h08",
+-0.1,
+"Horst verkauft die Panne.",
+""
+],
+[
+"f06",
+-0.1,
+"Finn hört nur „heben“ und greift zum Hebel.",
+""
+],
+[
+"f06>",
+0.02,
+"Der Kran reißt das ganze Haus aus dem Boden, darunter schießt Wasser aus dem Rohr.",
+"RATSCH!"
+],
+[
+"s1",
+-0.1,
+"Schmitz nebenan, trocken.",
+""
+],
+[
+"p1",
+-0.1,
+"Pohl in der Wanne schaut an die Decke.",
+""
+],
+[
+"k3",
+-0.45,
+"Krauses Küche schwebt in den Wolken und schaukelt.",
+""
+],
+[
+"h09",
+-0.1,
+"Horst macht ein Angebot daraus.",
+""
+],
+[
+"k4",
+-0.1,
+"Krause denkt an den Wasserkran.",
+""
+],
+[
+"f07",
+-0.1,
+"Finn meldet Erfolg aus der Kabine.",
+""
+],
+[
+"f07>",
+0.04,
+"Unter dem Haus steht eine Fontäne, das Wasser gefriert auf der Straße zur Eisbahn.",
+""
+],
+[
+"h10",
+-0.12,
+"Horst bekommt Panik, die Küche schaukelt stärker.",
+""
+],
+[
+"f08",
+-0.15,
+"Finns Energie ist weg, die Augen fallen zu.",
+""
+],
+[
+"k5",
+-0.15,
+"Krause prostet nichts ahnend.",
+""
+],
+[
+"k5>",
+0.08,
+"Eine neue Dose zischt, Finn ist sofort wach.",
+"ZISCH!"
+],
+[
+"f09",
+-0.05,
+"Finn, extrem nah.",
+""
+],
+[
+"f09>",
+0.02,
+"Hebel los: Das Haus kracht auf das Eis.",
+"RUMMS!"
+],
+[
+"f09>",
+1.02,
+"Innen rutschen Horst und Krause quer durch die Küche.",
+""
+],
+[
+"f09>",
+1.48,
+"Das Haus schlittert kreiselnd die Straße hinunter.",
+"WUSCH!"
+],
+[
+"s2",
+-0.3,
+"Schmitz schaut dem Haus hinterher.",
+""
+],
+[
+"s2>",
+0.1,
+"Nacht, Feuerwerk: Das Haus steckt schief im Schnee.",
+"PENG!"
+],
+[
+"h11",
+-0.15,
+"Horst in der schiefen Küche, hinter ihm Feuerwerk.",
+""
+],
+[
+"h11>",
+0.08,
+"Der Wasserkran tropft noch immer.",
+"PLINK."
+],
+[
+"k6",
+-0.12,
+"Krause zeigt auf den Wasserkran.",
+""
+],
+[
+"h12",
+-0.12,
+"Horst hat genug.",
+""
+],
+[
+"h12>",
+0.12,
+"Finn taucht auf und hält Horst die Dose wie ein Telefon hin.",
+"Welchen Auftrag kriegt Finn morgen?"
+]
+]
+}
