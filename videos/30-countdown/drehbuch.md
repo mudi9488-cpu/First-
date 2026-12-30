@@ -52,7 +52,7 @@ Jede Zeile ist eine Einstellung; der nächste Startzeitpunkt ist der Schnittpunk
 | 44 | 1:06.87–1:08.06 | Der Kuckuck liegt im Liegestuhl. Er war seit dem Absturz im Hintergrund. | **Erzähler:** Dem geht's blendend. | Untertitel | Musik |
 | 45 | 1:08.06–1:09.55 | Er winkt. | **Erzähler:** Er hat endlich frei. | Untertitel | Musik |
 | 46 | 1:09.55–1:10.84 | Frau Zwirn steht allein am Tisch, mit Partyhut. | **Erzähler:** Frau Zwirn wollte nur, | Untertitel | Musik; kuckuck |
-| 47 | 1:10.84–1:12.89 | Näher: Sie schaut nach unten. | **Erzähler:** dass mal jemand mit ihr runterzählt. | Untertitel | Musik; chime |
+| 47 | 1:10.84–1:12.89 | Näher: Sie schaut nach unten. | **Erzähler:** dass mal jemand mit ihr runterzählt. | Untertitel | Musik |
 | 48 | 1:12.89–1:14.91 | Du hebst den Finger. | **Du:** Morgen? Zusammen? | Untertitel | Musik; pop |
 | 49 | 1:14.91–1:16.27 | Sie ist überrascht. | **Frau Zwirn:** Ab zehn? | Untertitel | Musik; chime |
 | 50 | 1:16.27–1:17.62 | Du lächelst. | **Du:** Ab zehn. | Untertitel | Musik |
