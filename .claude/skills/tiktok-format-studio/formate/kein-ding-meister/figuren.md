@@ -10,6 +10,8 @@
 
 **Kran Finn:** gelber Baukran mit roter Kabine (Folge 4). Krauses Haus ist das grüne neben Nummer 6, seit Folge 4 steht es schief auf der Straße; in der Küche tropft der Wasserkran.
 
+**Dino:** grün, langer Hals, freundlich, Finns Reittier in der Urzeit (Folge 5). **Uhrturm:** ziegelrot mit türkisem Dach, neben Nummer 6 auf Krauses altem Platz.
+
 Welt: Wohnzimmer Krause (nach Folge 1 weiß, „skandinavisch“), Straße mit bunten Häusern (nach Folge 1 blau), Bulli MALER HORST.
 
 Stimmen (ElevenLabs, `eleven_v4`): Horst `2OcnG4mH3jIMtWz3vKus` (Wolf Spencer) · Finn `VaRABgCVZ3ugJKxSuaMR` (Harald) · Opa `ewagRbXRh3NCjjWM2qCI` · Krause `GOQyavldnHYf6e6LW6vx` (Markus) · Schmitz `ePq0nhpHQHo8zKNrjiFX` (Rupert) · Pohl `t2zWZYsCOBrT1IoVhmQP` (Edgar)

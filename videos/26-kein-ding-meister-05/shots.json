@@ -1,0 +1,247 @@
+{
+"titel": "Kein Ding, Meister, Folge 5: Mach mal Pause – Drehbuch",
+"kopf": "Format: Kein Ding, Meister · Kein Erzähler, nur Dialog, Look „clay“. Harte Schnitte zwischen Meister und Lehrling.",
+"namen": {
+"horst": "Horst",
+"finn": "Finn",
+"kunde": "Krause",
+"schmitz": "Schmitz",
+"pohl": "Pohl"
+},
+"shots": [
+[
+"h01",
+-0.15,
+"Silvesternacht: Finn zitternd mit Energydose, als wäre es ein Sektglas.",
+""
+],
+[
+"h01.trinkst",
+-0.12,
+"Horst mustert ihn auf der Straße, hinten Feuerwerk und Uhrturm.",
+""
+],
+[
+"f01",
+-0.06,
+"Finn prostet unschuldig.",
+""
+],
+[
+"h02",
+-0.06,
+"Horst zeigt auf den Blitz.",
+""
+],
+[
+"f02",
+-0.06,
+"Aus der Dose sprühen Funken.",
+""
+],
+[
+"h03",
+-0.1,
+"Horst hält sich die Augen zu.",
+""
+],
+[
+"k1",
+-0.48,
+"Krauses Küche: Krause feiert mit Partyhut, Horst kann nicht mehr.",
+""
+],
+[
+"h04",
+-0.08,
+"Horst gibt den Auftrag.",
+""
+],
+[
+"f03",
+-0.06,
+"Finns Augen, extrem nah.",
+""
+],
+[
+"h05",
+-0.08,
+"Horst brüllt.",
+""
+],
+[
+"h05>",
+0.06,
+"Finn kippt die Dose.",
+"GLUCK! GLUCK!"
+],
+[
+"f04",
+-0.1,
+"Finn dreht durch.",
+""
+],
+[
+"f04>",
+0.02,
+"Finn springt an die Turmuhr und hängt sich an den Minutenzeiger. Alles bleibt stehen, auch das Feuerwerk.",
+"KLONK!"
+],
+[
+"f04>",
+1.85,
+"Der Tropfen am Wasserkran hängt reglos in der Luft.",
+""
+],
+[
+"k2",
+-0.1,
+"Krause ist begeistert.",
+""
+],
+[
+"h06",
+-0.1,
+"Horst genießt die Stille.",
+""
+],
+[
+"s1",
+-0.15,
+"Schmitz starrt auf den stehenden Fernseher.",
+""
+],
+[
+"p1",
+-0.1,
+"Pohls Badeente hängt mitten im Sprung in der Luft.",
+""
+],
+[
+"h07",
+-0.15,
+"Vor dem Fenster steht eine Rakete in der Luft.",
+""
+],
+[
+"f05",
+-0.08,
+"Finn hält mit aller Kraft den Zeiger fest.",
+""
+],
+[
+"h08",
+-0.08,
+"Horst ahnt etwas.",
+""
+],
+[
+"k3",
+-0.08,
+"Krause zeigt auf die Küchenuhr.",
+""
+],
+[
+"k3>",
+0.1,
+"Die Uhr steht auf 23:59.",
+""
+],
+[
+"k4",
+-0.12,
+"Krause, trocken.",
+""
+],
+[
+"h09",
+-0.1,
+"Horst brüllt.",
+""
+],
+[
+"f06",
+-0.08,
+"Finn holt Schwung.",
+""
+],
+[
+"f06>",
+0.02,
+"Der Zeiger rast, Finn wirbelt mit, Tag und Nacht flackern.",
+"WUSCH!"
+],
+[
+"f06>",
+1.05,
+"Horst wächst ein weißer Bart, Krause wird grau, draußen entsteht eine Zukunftsstadt.",
+""
+],
+[
+"h10",
+-0.12,
+"Der uralte Horst blinzelt.",
+""
+],
+[
+"f07",
+-0.1,
+"Finn mit weißem Bart und Dose, so überdreht wie immer.",
+""
+],
+[
+"k5",
+-0.1,
+"Der ergraute Krause jubelt.",
+""
+],
+[
+"h11",
+-0.1,
+"Horst will zurück.",
+""
+],
+[
+"h11>",
+0.08,
+"Die nächste Dose zischt.",
+"ZISCH!"
+],
+[
+"f08",
+-0.06,
+"Finn, extrem nah.",
+""
+],
+[
+"f08>",
+0.02,
+"Finn reißt den Zeiger rückwärts, viel zu weit.",
+"WUSCH!"
+],
+[
+"f08>",
+0.95,
+"Draußen spuckt ein Vulkan, dann schiebt ein Dinosaurier den Kopf durchs Fenster.",
+"ROOOAR!"
+],
+[
+"k6",
+-0.12,
+"Krause, Knochen im Haar, neben dem Dino.",
+""
+],
+[
+"h12",
+-0.15,
+"Horst, trocken.",
+""
+],
+[
+"h12>",
+0.1,
+"Urzeit vor der Haustür: Finn reitet den Dino und hebt die Dose, Horst und Krause stehen davor.",
+"Welchen Auftrag kriegt Finn morgen?"
+]
+]
+}
