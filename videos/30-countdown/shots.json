@@ -1,0 +1,360 @@
+{
+ "titel": "Frau Zwirn, Folge 10: Der Countdown – Drehbuch",
+ "kopf": "Format: Frau Zwirn · Ich-Perspektive, Look „ink“. Erzähler: Stimme aus Folge 1. Beat: 152 BPM, startet bei „Sie gehörte dieser Frau“.",
+ "namen": {
+  "erz": "Erzähler",
+  "du": "Du",
+  "zwirn": "Frau Zwirn"
+ },
+ "fuss": "\n**Fakten:** Am 31.12.2016 wurde um 23:59:60 Weltzeit eine Schaltsekunde eingefügt, bisher die letzte. In Deutschland war es da schon 1 Uhr am 1.1.2017 ([timeanddate](https://www.timeanddate.com/news/time/leap-second-add-december-2016.html), [idw/PTB](https://idw-online.de/de/news664836)). Zwischen dem ersten Neujahr (Kiribati, UTC+14) und dem letzten (Baker Island, UTC−12, unbewohnt) liegen 26 Stunden, nur bewohnte Orte gerechnet 25 ([National Geographic](https://www.nationalgeographic.com/culture/article/new-year-map-first-last-countries-international-date-line)).",
+ "shots": [
+  [
+   0.0,
+   0.0,
+   "Du gähnst und streckst dich neben ihrer Kuckucksuhr. Dein Arm wischt sie von der Wand.",
+   ""
+  ],
+  [
+   "n01.runtergerissen",
+   0.28,
+   "Standbild in Grau: Die Uhr liegt, Feder und Zahnräder fliegen.",
+   "KRACH!"
+  ],
+  [
+   "n01.gehörte",
+   -0.12,
+   "Frau Zwirn steht vor dir. Der Beat setzt ein.",
+   ""
+  ],
+  [
+   "n02",
+   -0.06,
+   "Ihre gute Stube. Auf dem Tisch stehen zwei Gläser, an der Wand hängt schon der Kalender mit der 30.",
+   ""
+  ],
+  [
+   "n02.Also",
+   -0.1,
+   "Sie zeigt auf dich.",
+   ""
+  ],
+  [
+   "n02.Jede",
+   -0.1,
+   "Du zählst mit dem Finger mit.",
+   "TICK TACK"
+  ],
+  [
+   "n03",
+   -0.08,
+   "Du schaust aus dem Fenster in die Nacht.",
+   ""
+  ],
+  [
+   "n03.Wie",
+   -0.1,
+   "Du grinst.",
+   ""
+  ],
+  [
+   "n04",
+   -0.1,
+   "Du marschierst und zählst.",
+   "MINUTE 1"
+  ],
+  [
+   "d1",
+   -0.06,
+   "Drei Zahlen im Eiltempo.",
+   "58, 59, 60!"
+  ],
+  [
+   "z1",
+   -0.12,
+   "Frau Zwirn urteilt.",
+   ""
+  ],
+  [
+   "n05",
+   -0.1,
+   "Sie hält eine Tafel hoch.",
+   "31.12.2016"
+  ],
+  [
+   "n05.61",
+   -0.1,
+   "Näher an die Tafel.",
+   "23:59:60, Schaltsekunde (Weltzeit)"
+  ],
+  [
+   "n05.Wirklich",
+   -0.08,
+   "Du staunst.",
+   ""
+  ],
+  [
+   "z2",
+   -0.12,
+   "Sie hebt den Finger.",
+   ""
+  ],
+  [
+   "n06",
+   -0.12,
+   "Du zählst weiter und schielst zu ihr rüber.",
+   "STUNDE 1"
+  ],
+  [
+   "n06.Lotto",
+   -0.15,
+   "Sie liest vom Lottoschein ab.",
+   "LOTTO"
+  ],
+  [
+   "z3",
+   -0.1,
+   "Drei Lottokugeln ploppen neben ihrem Kopf auf.",
+   "7, 13, 49"
+  ],
+  [
+   "d2",
+   -0.05,
+   "Du zählst begeistert ihre Zahl weiter.",
+   "50!"
+  ],
+  [
+   "d2.Nein",
+   -0.05,
+   "Du merkst es.",
+   ""
+  ],
+  [
+   "n07",
+   -0.1,
+   "Du sackst zusammen.",
+   "WIEDER 1"
+  ],
+  [
+   "n08",
+   -0.14,
+   "Du nickst im Stehen ein.",
+   "STUNDE 9"
+  ],
+  [
+   "n08.Da",
+   -0.1,
+   "Schafe mit Startnummern springen durchs Bild.",
+   "11, 12, 13"
+  ],
+  [
+   "d3",
+   -0.1,
+   "Noch mehr Schafe.",
+   ""
+  ],
+  [
+   "z4",
+   -0.15,
+   "Sie hält Schaf Nummer 13 im Arm.",
+   ""
+  ],
+  [
+   "n09",
+   -0.1,
+   "Sie hält die nächste Tafel hoch.",
+   "26 STUNDEN"
+  ],
+  [
+   "n09.liegen",
+   -0.1,
+   "Näher an die Tafel.",
+   "Kiribati zuerst, Baker Island zuletzt (unbewohnt)"
+  ],
+  [
+   "n10",
+   -0.1,
+   "Augenringe, das Lid zuckt.",
+   ""
+  ],
+  [
+   "n11",
+   -0.14,
+   "Du ballst die Fäuste.",
+   "STUNDE 24"
+  ],
+  [
+   "n11.Die",
+   -0.1,
+   "Du setzt den Partyhut auf.",
+   ""
+  ],
+  [
+   "d4",
+   -0.05,
+   "Countdown.",
+   "3"
+  ],
+  [
+   "d4.Zwei",
+   -0.05,
+   "Näher.",
+   "2"
+  ],
+  [
+   "d4.Eins",
+   -0.05,
+   "Ganz nah.",
+   "1"
+  ],
+  [
+   "d4.Frohes",
+   -0.05,
+   "Jubel und Konfetti.",
+   ""
+  ],
+  [
+   "d4>",
+   0.3,
+   "Stille. Deine Tröte geht müde aus.",
+   "TRÖÖÖt"
+  ],
+  [
+   "z5",
+   -0.25,
+   "Sie hält den Kalender hoch.",
+   "DEZEMBER 30"
+  ],
+  [
+   "z5>",
+   0.1,
+   "Dein Auge zuckt.",
+   ""
+  ],
+  [
+   "n12",
+   -0.12,
+   "Du schreist, man hört nichts.",
+   "(stumm)"
+  ],
+  [
+   "n12.Aber",
+   -0.1,
+   "Du fasst dir an den Hals.",
+   "STIMME 0"
+  ],
+  [
+   "n13",
+   -0.12,
+   "Die Kamera findet den Tisch.",
+   ""
+  ],
+  [
+   "n13.Zwei",
+   -0.1,
+   "Zwei Gläser, eins sauber, eins grau.",
+   ""
+  ],
+  [
+   "n13.Auf",
+   -0.1,
+   "Auf dem staubigen Glas sitzt eine Spinne mit Partyhut.",
+   ""
+  ],
+  [
+   "n14",
+   -0.25,
+   "Schwenk von der kaputten Uhr zum Fensterbrett.",
+   ""
+  ],
+  [
+   "n14.Dem",
+   -0.1,
+   "Der Kuckuck liegt im Liegestuhl. Er war seit dem Absturz im Hintergrund.",
+   ""
+  ],
+  [
+   "n14.hat",
+   -0.2,
+   "Er winkt.",
+   ""
+  ],
+  [
+   "n15",
+   -0.1,
+   "Frau Zwirn steht allein am Tisch, mit Partyhut.",
+   ""
+  ],
+  [
+   "n15.dass",
+   -0.1,
+   "Näher: Sie schaut nach unten.",
+   ""
+  ],
+  [
+   "d5",
+   -0.25,
+   "Du hebst den Finger.",
+   ""
+  ],
+  [
+   "z6",
+   -0.2,
+   "Sie ist überrascht.",
+   ""
+  ],
+  [
+   "d6",
+   -0.15,
+   "Du lächelst.",
+   ""
+  ],
+  [
+   "n16",
+   -0.14,
+   "Silvester. Beide am Tisch, die Gläser sind voll.",
+   ""
+  ],
+  [
+   "z7",
+   -0.1,
+   "Frau Zwirn zählt.",
+   "3"
+  ],
+  [
+   "d7",
+   -0.08,
+   "Du zählst.",
+   "2"
+  ],
+  [
+   "d7>",
+   0.1,
+   "Der Kuckuck schiebt die Sonnenbrille hoch und ruft zu früh.",
+   "KUCKUCK!"
+  ],
+  [
+   "d7>",
+   0.92,
+   "Feuerwerk vor dem Fenster, beide jubeln.",
+   "BUMM!"
+  ],
+  [
+   "n17",
+   -0.1,
+   "Der Kuckuck zuckt mit den Flügeln.",
+   ""
+  ],
+  [
+   "z8",
+   -0.2,
+   "Sie strahlt.",
+   ""
+  ],
+  [
+   "z8>",
+   0.1,
+   "Beide stoßen an, das Feuerwerk läuft weiter.",
+   "PROSIT!"
+  ]
+ ]
+}
