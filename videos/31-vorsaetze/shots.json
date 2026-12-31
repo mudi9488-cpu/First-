@@ -1,0 +1,306 @@
+{
+ "titel": "Frau Zwirn, Folge 11: Gute Vorsätze – Drehbuch",
+ "kopf": "Format: Frau Zwirn · Ich-Perspektive, Look „ink“. Erzähler: Stimme aus Folge 1. Beat: 152 BPM, startet bei „Sie gehörte dieser Frau“.",
+ "namen": {
+  "erz": "Erzähler",
+  "du": "Du",
+  "zwirn": "Frau Zwirn"
+ },
+ "fuss": "\n**Fakten:** Eine neue Gewohnheit brauchte in einer Londoner Studie im Schnitt 66 Tage, je nach Mensch 18 bis 254 (254 ist hochgerechnet), Lally u. a. 2010 ([UCL](https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit), [Surrey](https://www.surrey.ac.uk/news/does-it-really-take-66-days-form-habit-we-asked-expert-dr-pippa-lally)). 67 Prozent nennen für 2027 mehr Zeit mit Familie und Freunden als Vorsatz, nur Stressabbau liegt mit 69 Prozent davor, DAK-Umfrage ([web.de](https://web.de/magazine/wissen/psychologie/deutschen-2027-vornehmen-43091134), [t-online](https://www.t-online.de/leben/aktuelles/id_101594198/stress-familie-gesundheit-das-sind-die-haeufigsten-vorsaetze-fuer-2027.html)).",
+ "shots": [
+  [
+   0.0,
+   0.0,
+   "Du springst mit Schwung auf die Waage in Frau Zwirns Küche.",
+   ""
+  ],
+  [
+   "n01.kaputt",
+   0.2,
+   "Standbild in Grau: Risse, Zahnräder und eine Feder.",
+   "KNACK!"
+  ],
+  [
+   "n01.gehörte",
+   -0.12,
+   "Frau Zwirn steht vor dir. Der Beat setzt ein.",
+   ""
+  ],
+  [
+   "n02",
+   -0.06,
+   "Ihre Küche. Auf dem Tisch steht eine einzige Tasse, daneben zwei Stühle.",
+   ""
+  ],
+  [
+   "n02.Also",
+   -0.1,
+   "Sie zeigt auf dich.",
+   ""
+  ],
+  [
+   "n02.Für",
+   -0.12,
+   "Du nickst.",
+   ""
+  ],
+  [
+   "n03",
+   -0.1,
+   "Sie hält einen kleinen Zettel hoch.",
+   "VORSÄTZE"
+  ],
+  [
+   "n03.Pro",
+   -0.15,
+   "Der Zettel klappt auf, er hat zehn Zeilen.",
+   ""
+  ],
+  [
+   "n04",
+   -0.1,
+   "Nacht. Du stehst mit Schlafmütze da und schläfst noch.",
+   "TAG 1, PIEP PIEP"
+  ],
+  [
+   "d1",
+   -0.08,
+   "Du wachst auf.",
+   ""
+  ],
+  [
+   "z1",
+   -0.12,
+   "Sie hält den Wecker hoch.",
+   "03:59"
+  ],
+  [
+   "n05",
+   -0.12,
+   "Du rennst auf dem Laufband.",
+   "TAG 2"
+  ],
+  [
+   "d2",
+   -0.1,
+   "Du schielst keuchend zu ihr.",
+   ""
+  ],
+  [
+   "z2",
+   -0.12,
+   "Sie steht mit Kaffee und Torte daneben.",
+   ""
+  ],
+  [
+   "n06",
+   -0.1,
+   "Sie hält eine Tafel hoch.",
+   "66 TAGE"
+  ],
+  [
+   "n06.dauert",
+   -0.1,
+   "Näher an die Tafel.",
+   "im Schnitt, 18 bis 254, je nach Mensch"
+  ],
+  [
+   "z3",
+   -0.12,
+   "Frau Zwirn urteilt.",
+   ""
+  ],
+  [
+   "n07",
+   -0.12,
+   "Du leidest.",
+   "TAG 5"
+  ],
+  [
+   "n07.Plötzlich",
+   -0.1,
+   "Deine Augen werden groß.",
+   ""
+  ],
+  [
+   "n07.wie",
+   -0.12,
+   "Frau Zwirns Turmfrisur ist eine Torte, eine zweite hält sie in den Händen.",
+   ""
+  ],
+  [
+   "d3",
+   -0.25,
+   "Du beißt selig hinein.",
+   "MAMPF"
+  ],
+  [
+   "z4",
+   -0.15,
+   "Frau Zwirn urteilt.",
+   ""
+  ],
+  [
+   "z4>",
+   0.08,
+   "Du hältst ein Kissen, Federn fliegen.",
+   "PFFF"
+  ],
+  [
+   "n08",
+   -0.1,
+   "Sie hält die nächste Tafel hoch.",
+   "VORSATZ"
+  ],
+  [
+   "n08.Mehr",
+   -0.1,
+   "Näher an die Tafel.",
+   "67 %, DAK-Umfrage für 2027"
+  ],
+  [
+   "n09",
+   -0.1,
+   "Sie lässt die Tafel verschwinden und schaut weg.",
+   ""
+  ],
+  [
+   "n10",
+   -0.14,
+   "Die Liste mit neun Haken.",
+   "TAG 12"
+  ],
+  [
+   "n10.letzte",
+   -0.1,
+   "Der zehnte Haken ploppt auf.",
+   ""
+  ],
+  [
+   "d4",
+   -0.1,
+   "Du jubelst, Konfetti.",
+   "GESCHAFFT!"
+  ],
+  [
+   "z5",
+   -0.3,
+   "Sie dreht die Liste um.",
+   "RÜCKSEITE"
+  ],
+  [
+   "z5>",
+   0.1,
+   "Dein Auge zuckt.",
+   "RÜCKSEITE?"
+  ],
+  [
+   "n11",
+   -0.15,
+   "Dein Kopf sinkt.",
+   ""
+  ],
+  [
+   "n11.isst",
+   -0.12,
+   "Du isst die Torte mit beiden Händen.",
+   ""
+  ],
+  [
+   "n11>",
+   0.12,
+   "Leerer Teller, Sahne im Gesicht.",
+   ""
+  ],
+  [
+   "n12",
+   -0.12,
+   "Die Rückseite, sie schaut darüber.",
+   ""
+  ],
+  [
+   "n12.nur",
+   -0.1,
+   "Näher: durchgestrichen.",
+   "Nicht mehr allein frühstücken"
+  ],
+  [
+   "n13",
+   -0.2,
+   "Die Waage mit Pflaster.",
+   "0.0"
+  ],
+  [
+   "n13.blendend",
+   -0.05,
+   "Der Kuckuck wiegt sich.",
+   "0"
+  ],
+  [
+   "n13.Sie",
+   -0.1,
+   "Schaf Nummer 13 wiegt sich.",
+   "0"
+  ],
+  [
+   "n13.jedem",
+   0,
+   "Günther wiegt sich.",
+   "0"
+  ],
+  [
+   "n14",
+   -0.1,
+   "Frau Zwirn steht allein vor ihrer Tasse.",
+   ""
+  ],
+  [
+   "n14.nicht",
+   -0.1,
+   "Näher: Sie schaut nach unten.",
+   ""
+  ],
+  [
+   "d5",
+   -0.25,
+   "Du fragst, noch mit Sahne im Gesicht.",
+   ""
+  ],
+  [
+   "z6",
+   -0.2,
+   "Sie ist überrascht.",
+   ""
+  ],
+  [
+   "d6",
+   -0.15,
+   "Du lächelst.",
+   ""
+  ],
+  [
+   "n15",
+   -0.14,
+   "Frühstück zu zweit, zwei Tassen.",
+   ""
+  ],
+  [
+   "n15.Vorsatz",
+   -0.1,
+   "Der Strich verschwindet, ein Haken erscheint.",
+   ""
+  ],
+  [
+   "z7",
+   -0.2,
+   "Sie strahlt.",
+   ""
+  ],
+  [
+   "z7>",
+   0.1,
+   "Beide stoßen mit Tassen an, das Schaf landet auf dem Tisch.",
+   "ERLEDIGT!"
+  ]
+ ]
+}

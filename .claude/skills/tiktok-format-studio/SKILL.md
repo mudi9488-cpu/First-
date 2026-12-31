@@ -11,7 +11,7 @@ nur fragen, wenn Material oder Zugriff fehlt. Alles auf Deutsch, kurze Zwischens
 
 | Format | Ordner | Klasse | Letzte Folge |
 |---|---|---|---|
-| Frau Zwirn | `formate/frau-zwirn/` | A, Look `ink` | `videos/30-countdown` (Folge 10) |
+| Frau Zwirn | `formate/frau-zwirn/` | A, Look `ink` | `videos/31-vorsaetze` (Folge 11) |
 | Dicke Backe | `formate/dicke-backe/` | B, Look `matt` | `videos/20-dicke-backe-01` |
 | Kein Ding, Meister | `formate/kein-ding-meister/` | C, Look `clay` | `videos/21-kein-ding-meister-01` |
 
