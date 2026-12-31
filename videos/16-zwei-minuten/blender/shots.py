@@ -44,7 +44,7 @@ def s24b_licht():
     def y(t): return 800+v*t-8.5-210*(1-ease(t/d,0,1.02))**1.7
     m.drive(lambda t:(LANE[2]-lerp(0,3.2,ease(t,d*.62,d)),y(t),0),roll=lambda t:.012*math.sin(t*23))
     if m.get("seat_driver"): seat(person("manni"),m)
-    c=follow_cam(ref,lambda t:(-.3,-2.4,1.15),lambda t:(-1.0,-30,.7),lambda t:lerp(52,30,ease(t/d,.3,1)),.02); spray(m,c,90,.8)
+    c=follow_cam(ref,lambda t:(-.3,-2.4,1.15),lambda t:(-1.0,-30,.7),lambda t:lerp(95,30,ease(t/d,.15,.95)),.02); spray(m,c,90,.8); halo(m,'minicar_headlight_L',c,lambda a:.42+a*.011)
 def s27a_turbo():
     sky(); autobahn(seed=27); m=load("minicar"); d=T(S.n); m.drive(lambda t:(LANE[1],3.3*t+70*max(0,t-.12)**2,0),pitch=lambda t:.075*ease(t,.08,.25),spin=lambda t:.6)
     c=follow_cam(lambda t:(LANE[1],0,0),lambda t:(-1.6,-5.4,.55),lambda t:lerp3((0,0,.75),(0,9,.85),ease(t,.1,d)),24,.12)
@@ -158,7 +158,7 @@ def s31_achteuro():
     sky("abend"); koeln(); m=load("minicar"); d=T(S.n); m.drive(lambda t:(1.95,1.2,0),yaw=lambda t:-.10); p=person("manni"); seat(p,m); no_mirror(m); g=person("gast"); seat(g,m,"passenger"); koffer(None); cabin(m,e=7,loc=(.05,.50,1.40)); q=m.get("taxameter_display") or m.get("taxameter")
     p.face("bored"); p.face("smile",1.35,amount=.9); p.talk("m3"); p.look(lambda t:-.62*ease(t,.0,.25)+.50*ease(t,1.45,1.7),lambda t:0,lambda t:5*ease(t,.1,.5)); p.pose("hold_phone",.05,blend=2,target=(.24,.30,.26)); p.blinks(1.1)
     g.face("shocked"); g.look(lambda t:.45,lambda t:-4); g.blinks(.8,1.9)
-    car_cam(m,lambda t:lerp3((.03,.70,1.25),(-.02,.62,1.25),ease(t/d)),lambda t:(-.01,-.18,1.17),16.5,shift=-.07)
+    car_cam(m,lambda t:(.03,.70,1.25),lambda t:(-.01,-.18,1.17),lambda t:lerp(15.6,16.8,ease(t/d)),shift=-.07)
 # ---------------------------------------------------------------- Innen: Manni
 def manni_in(v=None,seed=41,lane=0,ort=None,mood="day"):
     if ort=="hamburg": sky(); hamburg()

@@ -114,6 +114,25 @@ def spray(car,cam,v,strength=1.0,seed=1):
     puffs(em,int(26*min(3.2,T(S.n)+.45)),.42,lambda R:(R.uniform(-.8,.8),v*R.uniform(.55,.86),R.uniform(.5,1.9)),lambda a:.18+1.0*a**.7,cam,m,seed,strength)
 def smoke(emit,cam,n=60,life=1.1,size=1.7,seed=2,alpha=1.0,vel=None,dens=.55,colr=(.72,.70,.68),rate=None):
     puffs(emit,n,life,vel or (lambda R:(R.uniform(-.9,.9),R.uniform(-2.2,-.4),R.uniform(.4,1.3))),lambda a:.25+size*a**.6,cam,puff_mat("rauch%.2f"%dens,colr,dens),seed,alpha,rate)
+def halo(car,matname,cam,size,strength=9,colr=(1,.80,.50)):
+    """Lichtschein um einen Scheinwerfer, immer zur Kamera gedreht; size(abstand)->Radius. Rein additiv, verdeckt also nichts."""
+    pts=[]
+    bpy.context.view_layer.update(); inv=car.root.matrix_world.inverted()
+    for o in car.root.children_recursive:
+        if o.type!="MESH": continue
+        ids=[i for i,s in enumerate(o.material_slots) if s.material and s.material.name==matname]
+        for p in o.data.polygons:
+            if p.material_index in ids: pts.append(inv@o.matrix_world@p.center)
+    y=max(p.y for p in pts); vorn=[p for p in pts if p.y>y-.25]; c0=sum(vorn,Vector())/len(vorn); c0.y=y+.12
+    m=bpy.data.materials.new("schein"); m.use_nodes=True; nt=m.node_tree; nt.nodes.clear(); N=nt.nodes.new; L=nt.links.new
+    tc=N("ShaderNodeTexCoord"); ln=N("ShaderNodeVectorMath"); ln.operation="LENGTH"; L(tc.outputs["Object"],ln.inputs[0])
+    mr=N("ShaderNodeMapRange"); mr.inputs["From Min"].default_value=0; mr.inputs["From Max"].default_value=1; mr.inputs["To Min"].default_value=1; mr.inputs["To Max"].default_value=0; L(ln.outputs["Value"],mr.inputs["Value"])
+    pw=N("ShaderNodeMath"); pw.operation="POWER"; pw.inputs[1].default_value=3.2; L(mr.outputs[0],pw.inputs[0]); mu=N("ShaderNodeMath"); mu.operation="MULTIPLY"; mu.inputs[1].default_value=strength; L(pw.outputs[0],mu.inputs[0])
+    em=N("ShaderNodeEmission"); em.inputs[0].default_value=(*colr,1); L(mu.outputs[0],em.inputs[1]); ad=N("ShaderNodeAddShader"); tr=N("ShaderNodeBsdfTransparent"); L(em.outputs[0],ad.inputs[0]); L(tr.outputs[0],ad.inputs[1]); ou=N("ShaderNodeOutputMaterial"); L(ad.outputs[0],ou.inputs[0])
+    me=bpy.data.meshes.new("schein"); me.from_pydata([(-1,-1,0),(1,-1,0),(1,1,0),(-1,1,0)],[],[(0,1,2,3)]); me.materials.append(m); o=bpy.data.objects.new("schein",me); (bpy.data.collections.get("wolken") or col("wolken")).objects.link(o); o.visible_shadow=False; o.visible_diffuse=False
+    for f in frames():
+        q=CAMP(f,cam); p=Vector(car.pos(T(f)))+c0; o.location=p; o.rotation_euler=(q-p).to_track_quat("Z","Y").to_euler(); s=size((q-p).length); o.scale=(s,s,s)
+        for pr in("location","scale","rotation_euler"): o.keyframe_insert(pr,frame=f)
 def sparks(origin,times,n=26,seed=3,colr=(1,.62,.18),e=60,direction=(0,-1,.6)):
     R=random.Random(seed); m=mat("funken",colr,.4,emit=e); C=bpy.data.collections.get("funken") or col("funken"); me=mesh("funke0",[(0,0,.011),(.011,0,0),(0,.011,0),(-.011,0,0),(0,-.011,0),(0,0,-.011)],[(0,1,2),(0,2,3),(0,3,4),(0,4,1),(5,2,1),(5,3,2),(5,4,3),(5,1,4)],m,C).data
     for t0 in times:
