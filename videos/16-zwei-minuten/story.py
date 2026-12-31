@@ -53,14 +53,14 @@ LINES=[
 ]
 # Einstellungen: id, Start, Ende, Bilder pro Sekunde beim Rendern (0 = Standbild mit Bewegung aus HyperFrames)
 SHOTS=[
- ("s01_gast_ruft",0,2.2,15),("s02_manni_funk",2.2,4.35,15),("s03_koeln",4.35,6.55,15),("s04_hamburg",6.55,8.65,15),
+ ("s01_gast_ruft",0,2.2,30),("s02_manni_funk",2.2,4.35,30),("s03_koeln",4.35,6.55,30),("s04_hamburg",6.55,8.65,30),
  ("s05_uber_faehrt",8.65,11.25,30),("s06_uwe_innen",11.25,14.25,30),("s07_akku3",14.25,16.6,0),("s08_uwe_friert",16.6,20.75,30),
- ("s09_akku2",20.75,22.3,0),("s10_gruen",22.3,24.3,30),("s11_kaffee",24.3,26.7,15),("s12_kassette_a",26.7,29.2,15),
+ ("s09_akku2",20.75,22.3,0),("s10_gruen",22.3,24.3,30),("s11_kaffee",24.3,26.7,30),("s12_kassette_a",26.7,29.2,30),
  ("s13_start",29.2,30.45,30),("s14_300",30.45,31.9,30),("s15_porsche",31.9,34.6,30),("s16_ice",34.6,38.2,30),("s17_ice_innen",38.2,41.6,30),
- ("s18_saeule",41.6,43.85,15),("s19_apps",43.85,47.0,0),("s20_defekt",47.0,49.05,15),("s21_akku1",49.05,50.5,0),("s22_zwoelf",50.5,52.5,30),
- ("s23_oma",52.5,55.85,30),("s24a_blick",55.85,57.45,30),("s24b_licht",57.45,61.2,30),("s25_schrott",61.2,63.3,30),("s26_kassette_b",63.3,66.4,15),
- ("s27a_turbo",66.4,67.05,30),("s27b_nein",67.05,68.2,30),("s27c_vorbei",68.2,69.4,30),("s28_ohne_spiegel",69.4,71.75,30),("s29_akku4",71.75,74.2,0),("s29b_starrt",74.2,76.7,15),("s30_ankunft",76.7,78.8,15),
- ("s31_achteuro",78.8,81.05,15),("s32_schiebt",81.05,84.4,15),("s33_ende",84.4,88.0,0)]
+ ("s18_saeule",41.6,43.85,30),("s19_apps",43.85,47.0,0),("s20_defekt",47.0,49.05,30),("s21_akku1",49.05,50.5,0),("s22_zwoelf",50.5,52.5,30),
+ ("s23_oma",52.5,55.85,30),("s24a_blick",55.85,57.45,30),("s24b_licht",57.45,61.2,30),("s25_schrott",61.2,63.3,30),("s26_kassette_b",63.3,66.4,30),
+ ("s27a_turbo",66.4,67.05,30),("s27b_nein",67.05,68.2,30),("s27c_vorbei",68.2,69.4,30),("s28_ohne_spiegel",69.4,71.75,30),("s29_akku4",71.75,74.2,0),("s29b_starrt",74.2,76.7,30),("s30_ankunft",76.7,78.8,30),
+ ("s31_achteuro",78.8,81.05,30),("s32_schiebt",81.05,84.4,30),("s33_ende",84.4,88.0,0)]
 END=88.0
 if __name__=="__main__":
     last=0
@@ -69,3 +69,8 @@ if __name__=="__main__":
         for x,s,e,c in w: assert a-0.05<=s<e<=b+0.05,(i,x,s,e,a,b)
     assert all(SHOTS[k][2]==SHOTS[k+1][1] for k in range(len(SHOTS)-1)) and SHOTS[-1][2]==END
     print("Zeilen",len(LINES),"Woerter",sum(len(l[5]) for l in LINES),"Einstellungen",len(SHOTS),"zu rendernde Bilder",sum(round((b-a)*f) if f else 1 for _,a,b,f in SHOTS))
+# Diese Einstellungen wurden in 15er-Schritten angelegt: Uebergaenge zaehlen dort doppelt, gerechnet wird trotzdem mit 30 Bildern pro Sekunde.
+RUHIG=set("s01_gast_ruft s02_manni_funk s03_koeln s04_hamburg s11_kaffee s12_kassette_a s18_saeule s20_defekt s26_kassette_b s29b_starrt s30_ankunft s31_achteuro s32_schiebt".split())
+def bilder(i):
+    """So viele Bilder braucht die Einstellung im fertigen Film (30 pro Sekunde)."""
+    a,b=next((q[1],q[2]) for q in SHOTS if q[0]==i); return round(b*30)-round(a*30)

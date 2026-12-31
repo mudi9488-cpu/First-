@@ -6,7 +6,7 @@ from world import *
 from sets import *
 KMH=1/3.6
 bpy.context.preferences.edit.keyframe_new_interpolation_type="LINEAR"
-class S: fps=30; n=30; t0=0.0                       # laufende Einstellung
+class S: fps=30; auth=30; n=30; t0=0.0                       # laufende Einstellung
 def T(f): return f/S.fps
 def ease(x,a=0,b=1):
     x=max(0,min(1,(x-a)/(b-a))) if b!=a else float(x>=a); return x*x*(3-2*x)
@@ -89,7 +89,7 @@ def puffs(emit,n,life,vel,size,cam,m,seed=1,alpha=1.0,rate=None):
     R=random.Random(seed); C=bpy.data.collections.get("wolken") or col("wolken"); me=bpy.data.meshes.new("wolke"); me.from_pydata([(-1,-1,0),(1,-1,0),(1,1,0),(-1,1,0)],[],[(0,1,2,3)]); me.materials.append(m)
     dur=T(S.n)+life
     for i in range(n):
-        o=bpy.data.objects.new("wolke",me); C.objects.link(o); o.visible_shadow=False; o.visible_glossy=False; birth=-life+dur*i/n+R.uniform(0,dur/n); pts=emit(max(birth,-1/S.fps) if birth>-1/S.fps else birth); p0=Vector(R.choice(pts)); v=Vector(vel(R)); rz=R.uniform(0,6.28); vr=R.uniform(-1.5,1.5); k=R.uniform(.7,1.3)
+        o=bpy.data.objects.new("wolke",me); C.objects.link(o); o.visible_shadow=False; o.visible_glossy=False; birth=-life+dur*i/n+R.uniform(0,dur/n); pts=emit(max(birth,-1/S.auth) if birth>-1/S.auth else birth); p0=Vector(R.choice(pts)); v=Vector(vel(R)); rz=R.uniform(0,6.28); vr=R.uniform(-1.5,1.5); k=R.uniform(.7,1.3)
         for f in frames():
             t=T(f); a=(t-birth)/life; on=0<=a<=1 and (rate is None or rate(birth))
             o.location=p0+v*max(0,t-birth); s=size(max(0,min(1,a)))*k if on else 0; o.scale=(s,s,s); o.color=(1,1,1,alpha*min(1,a*6)*(1-a)**1.2 if on else 0)

@@ -180,7 +180,7 @@ def kassette(b):
     q=lambda x:x-S.t0; x0=o.rotation_euler[2]
     if b: k0,k1=q(64.05),q(64.85); bake(o,"rotation_euler",lambda t:x0+math.pi*ease(t,k0,k1),2); p.face("smile",k1+.15,amount=1.0); raus=d-.55
     else: p.face("smile",.9,amount=.5); raus=d-.62
-    p.pose("reach_radio",raus+.42,blend=max(3,round(.36*S.fps)),target=(.36,.55,.30)); return m,p,d,o
+    p.pose("reach_radio",raus+.42,blend=max(3,round(.36*S.auth)),target=(.36,.55,.30)); return m,p,d,o
 def kass_cam(m,p,o,d):
     bpy.context.scene.frame_set(0); bpy.context.view_layer.update(); W=m.root.matrix_world.inverted(); c=W@o.matrix_world.translation; e=W@bpy.data.objects["manni_head"].matrix_world.translation+Vector((0,.08,.18)); r=(c-e).normalized(); a=c+r*.205+Vector((.012,0,.0))
     car_cam(m,lambda t:tuple(a+r*.03*(1-ease(t/d))),lambda t:tuple(c+Vector((-.012,0,.030))),30,.002,dof=.25,fstop=7,shift=-.13)
@@ -222,14 +222,16 @@ def order(n,fps,stufe):
     return [f for f in range(n) if (f%(6*k)==0 or f==n-1 if stufe==0 else f%k==0 if stufe==1 else True)]
 def main():
     a=argparse.ArgumentParser(); a.add_argument("id"); a.add_argument("--probe"); a.add_argument("--w",type=int,default=576); a.add_argument("--spp",type=int,default=8); a.add_argument("--stufe",type=int,default=2); a.add_argument("--threads",type=int,default=4); a.add_argument("--out",default="/tmp/claude-0/s/771202273759/scratchpad/render"); a=a.parse_args()
-    _,t0,t1,fps=SH.get(a.id) or (a.id,0,.1,0); S.fps=fps or 30; S.t0=t0; S.n=max(1,round((t1-t0)*fps)) if fps else 1
-    q=time.time(); SHOT_FN[a.id](); settings(a.w,round(a.w*8/9 if a.id in HALF else a.w*16/9),a.spp,True,a.threads); sc=bpy.context.scene; sc.render.fps=S.fps; b=time.time()-q; os.makedirs(a.out,exist_ok=True)
+    _,t0,t1,fps=SH.get(a.id) or (a.id,0,.1,0); S.fps=fps or 30; S.t0=t0; S.auth=15 if a.id in story.RUHIG else S.fps; S.n=max(1,round((t1-t0)*S.auth)*(S.fps//S.auth)) if fps else 1
+    q=time.time(); SHOT_FN[a.id](); settings(a.w,round(a.w*8/9 if a.id in HALF else a.w*16/9),a.spp,True,a.threads); sc=bpy.context.scene; sc.render.fps=S.fps; sc.render.motion_blur_shutter=.5*S.fps/S.auth; b=time.time()-q; os.makedirs(a.out,exist_ok=True)
     if a.probe:
         for p in a.probe.split(","):
             f=round(float(p)*(S.n-1)); sc.frame_set(f); sc.render.filepath=f"{a.out}/{a.id}_{p}.png"; q=time.time(); bpy.ops.render.render(write_still=True); print(f"{a.id} Aufbau {b:.1f}s Bild {time.time()-q:.1f}s",flush=True)
         return
     d=f"{a.out}/{a.id}"; os.makedirs(d,exist_ok=True)
-    for f in order(S.n,fps,a.stufe):
+    ende=float(os.environ.get("RENDER_ENDE","inf"))
+    for f in order(story.bilder(a.id),fps,a.stufe):
+        if time.time()>ende: return
         fp=f"{d}/{f:04d}.png"
         if os.path.exists(fp): continue
         sc.frame_set(f); sc.render.filepath=fp+".tmp.png"; bpy.ops.render.render(write_still=True); os.replace(fp+".tmp.png",fp)

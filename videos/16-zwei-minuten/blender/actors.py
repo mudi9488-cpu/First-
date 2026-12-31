@@ -27,20 +27,20 @@ def envelope(src):
     return _env[src]
 class Person:
     def __init__(s,n): s.n=n; s.root=bpy.data.objects[n+"_root"]; s.wheel=None; s.R=random.Random(sum(map(ord,n)))
-    def fr(s,t): return None if t is None else round(t*S.fps)
+    def fr(s,t): return None if t is None else round(t*S.auth)*(S.fps//S.auth)
     def place(s,loc,yaw=0,pose="stand"):
         P.set_pose(s.n,pose); z=P.stand_height(s.n) if s.n!="oma" else 0; s.root.location=Vector(loc)+Vector((0,0,z)); s.root.rotation_euler=(0,0,yaw); return s
     def pose(s,p,t=None,blend=8,**k):
         if s.wheel: k.setdefault("wheel",s.wheel)
-        P.set_pose(s.n,p,frame=s.fr(t),blend=blend,**k); return s
-    def face(s,e,t=None,blend=4,amount=1.0): P.set_face(s.n,e,frame=s.fr(t),blend=blend,amount=amount); return s
-    def gaze(s,y,p,t=None,blend=2): P.set_gaze(s.n,y,p,frame=s.fr(t),blend=blend); return s
+        P.set_pose(s.n,p,frame=s.fr(t),blend=blend*(S.fps//S.auth),**k); return s
+    def face(s,e,t=None,blend=4,amount=1.0): P.set_face(s.n,e,frame=s.fr(t),blend=blend*(S.fps//S.auth),amount=amount); return s
+    def gaze(s,y,p,t=None,blend=2): P.set_gaze(s.n,y,p,frame=s.fr(t),blend=blend*(S.fps//S.auth)); return s
     def look(s,yaw,pitch,roll=None,eyes=.3):
         """yaw(t), pitch(t) in RAD-freien Einheiten: yaw in Radiant (Kompatibilitaet), pitch in Grad."""
         for f in frames(): t=T(f); P.look_at_angle(s.n,math.degrees(yaw(t)),pitch(t),frame=f,roll=roll(t) if roll else None,eyes=eyes,blend=0)
         return s
     def blinks(s,*ts):
-        for t in ts: P.blink(s.n,s.fr(t),length=max(3,round(S.fps*.17)))
+        for t in ts: P.blink(s.n,s.fr(t),length=8 if S.auth==15 else max(3,round(S.fps*.17)))
         return s
     def talk(s,lid,amp=1.0):
         """Mund nach Lautstaerke der Aufnahme, Form nach dem Vokal im Wort."""
