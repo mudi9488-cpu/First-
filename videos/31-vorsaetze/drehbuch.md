@@ -21,7 +21,7 @@ Jede Zeile ist eine Einstellung; der nächste Startzeitpunkt ist der Schnittpunk
 | 13 | 0:19.11–0:20.59 | Du schielst keuchend zu ihr. | **Du:** Und was machen Sie? | Untertitel | Musik |
 | 14 | 0:20.59–0:23.48 | Sie steht mit Kaffee und Torte daneben. | **Frau Zwirn:** Nummer drei. Mehr Pausen. | Untertitel | Musik; chime |
 | 15 | 0:23.48–0:24.47 | Sie hält eine Tafel hoch. | **Erzähler:** Eine neue Gewohnheit | 66 TAGE | Musik; pop |
-| 16 | 0:24.47–0:26.83 | Näher an die Tafel. | **Erzähler:** dauert im Schnitt 66 Tage. | im Schnitt, 18 bis 254, je nach Mensch | Musik; ping |
+| 16 | 0:24.47–0:26.83 | Näher an die Tafel. | **Erzähler:** dauert im Schnitt 66 Tage. | im Schnitt, 18 bis 254, je nach Mensch | Musik |
 | 17 | 0:26.83–0:29.73 | Frau Zwirn urteilt. | **Frau Zwirn:** Oder 254. | Untertitel | Musik; ping |
 | 18 | 0:29.73–0:31.29 | Du leidest. | **Erzähler:** Tag fünf. Kein Zucker. | TAG 5 | Musik; pop |
 | 19 | 0:31.29–0:32.33 | Deine Augen werden groß. | **Erzähler:** Plötzlich sieht alles aus | Untertitel | Musik |
