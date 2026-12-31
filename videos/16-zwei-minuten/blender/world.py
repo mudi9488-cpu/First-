@@ -147,8 +147,8 @@ def autobahn(seed=4,signs=True):
     return C
 
 def settings(w=576,h=1024,samples=24,blur=True,threads=4):
-    s=bpy.context.scene; r=s.render; r.engine="CYCLES"; c=s.cycles; c.device="CPU"; c.samples=samples; c.use_adaptive_sampling=True; c.adaptive_threshold=.05; c.use_denoising=True; c.denoiser="OPENIMAGEDENOISE"
-    c.max_bounces=6; c.diffuse_bounces=2; c.glossy_bounces=3; c.transmission_bounces=6; c.transparent_max_bounces=12; c.caustics_reflective=False; c.caustics_refractive=False; c.sample_clamp_indirect=4
+    s=bpy.context.scene; r=s.render; r.engine="CYCLES"; c=s.cycles; c.device="CPU"; c.samples=samples; c.use_adaptive_sampling=True; c.adaptive_threshold=.12; c.adaptive_min_samples=4; c.use_denoising=True; c.denoiser="OPENIMAGEDENOISE"
+    c.denoising_prefilter="FAST"; c.denoising_quality="BALANCED"; c.max_bounces=5; c.diffuse_bounces=2; c.glossy_bounces=2; c.transmission_bounces=4; c.transparent_max_bounces=32; c.caustics_reflective=False; c.caustics_refractive=False; c.sample_clamp_indirect=4
     r.resolution_x=w; r.resolution_y=h; r.use_motion_blur=blur; r.motion_blur_shutter=.5; r.use_persistent_data=True; r.threads_mode="FIXED"; r.threads=threads; r.fps=30
     s.view_settings.view_transform="AgX"; s.view_settings.look="AgX - Medium High Contrast"; s.view_settings.exposure=.52
     r.image_settings.file_format="PNG"; r.image_settings.color_mode="RGB"

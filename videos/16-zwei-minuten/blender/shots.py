@@ -40,7 +40,7 @@ def s23_oma():
     follow_cam(u.pos,lambda t:lerp3((3.5,6.9,1.25),(3.1,7.3,1.15),t/d),lambda t:lerp3((1.45,-.6,.85),(1.95,1.2,.85),ease(t/d)),36,.012)
 def s24b_licht():
     """Blick nach hinten wie im Rueckspiegel: erst nur ein Punkt, dann der gelbe Wagen mit einem Licht."""
-    sky(); autobahn(seed=24); v=kmh(12); m=load("minicar"); d=T(S.n); ref=lambda t:(LANE[2],800+v*t,0)
+    sky(); autobahn(seed=24); v=kmh(12); m=load("minicar"); d=T(S.n); hell(m,40); ref=lambda t:(LANE[2],800+v*t,0)
     def y(t): return 800+v*t-8.5-210*(1-ease(t/d,0,1.02))**1.7
     m.drive(lambda t:(LANE[2]-lerp(0,3.2,ease(t,d*.62,d)),y(t),0),roll=lambda t:.012*math.sin(t*23))
     if m.get("seat_driver"): seat(person("manni"),m)
@@ -135,6 +135,9 @@ def s29b_starrt():
     u,p,d=uwe_drive(kmh(12),36,2); cabin(u,(.6,1,.7),6); p.face("neutral"); p.face("bored",1.55,amount=.8); p.look(lambda t:-.40*(1-ease(t,1.2,1.7)),lambda t:-12*(1-ease(t,1.2,1.7))); p.gaze(-14,-12); p.gaze(0,0,1.6); p.blinks(.6,2.05)
     car_cam(u,lambda t:(-.14,.60,1.21),lambda t:(-.36,-.18,1.16),26)
 # ---------------------------------------------------------------- Fahrgast und Koeln
+def hell(car,k):
+    m=bpy.data.materials.get(car.name+"_headlight_L")
+    if m: next(n for n in m.node_tree.nodes if n.type=="BSDF_PRINCIPLED").inputs["Emission Strength"].default_value=k
 def koffer(loc,yaw=0):
     k=bpy.data.objects.get("gast_suitcase_root")
     if not k: return
@@ -145,7 +148,7 @@ def s01_gast_ruft():
     k=bpy.data.objects.get("gast_suitcase_root")
     if k: k.parent=None; k.location=(5.55,.72,.14); k.rotation_euler=(0,0,2.75)
     lamp("schluessel","AREA",(3.4,-1.3,2.6),42,(1,.80,.60),bpy.context.scene.collection,.9,((Vector((3.4,-1.3,2.6))-Vector((5,.9,1.4))).to_track_quat("Z","Y").to_euler()))
-    follow_cam(lambda t:(0,0,0),lambda t:lerp3((4.62,-.72,1.60),(4.70,-.38,1.63),ease(t/d)),lambda t:(4.97,.9,1.50),29,.012,shift=-.06)
+    follow_cam(lambda t:(0,0,0),lambda t:lerp3((4.65,-.55,1.61),(4.72,-.28,1.64),ease(t/d)),lambda t:(4.97,.9,1.50),29,.012,shift=-.06)
 def s03_koeln():
     sky("abend"); koeln(); g=person("gast"); d=T(S.n); g.place((4.75,2.6,.14),2.95,"stand"); g.face("sceptical"); g.look(lambda t:-.8+1.5*ease(t,.5,1.25),lambda t:0); g.ink(3)
     k=bpy.data.objects.get("gast_suitcase_root")
@@ -201,7 +204,7 @@ def s20_defekt():
 # ---------------------------------------------------------------- Standbilder
 def still_dash(name,v,dark=False,write=False):
     u,p,d=uwe_drive(v,39,2); kopf_weg("uwe")
-    s=u.get("screen"); glow(s,"schwarz.png",0.2); l=cabin(u,(.45,.65,1) if dark else (1,.86,.70),4 if dark else 16,(-.05,-.35,1.22),.5); l.rotation_euler=(Vector((-.05,-.35,1.22))-Vector((0,.8,.75))).to_track_quat('Z','Y').to_euler(); p.pose("drive"); front_cam(s,540,742,1000,24,"screen" if write else None,u)
+    s=u.get("screen"); glow(s,"schwarz.png",0.2); l=cabin(u,(.45,.65,1) if dark else (1,.86,.70),16 if dark else 60,(-.05,-.35,1.22),.5); l.rotation_euler=(Vector((-.05,-.35,1.22))-Vector((0,.7,.60))).to_track_quat('Z','Y').to_euler(); [setattr(cabin(u,(.35,.6,1) if dark else (1,.9,.8),e,p,.25),'rotation_euler',(Vector(p)-Vector(z)).to_track_quat('Z','Y').to_euler()) for e,p,z in ((9 if dark else 26,(.05,.05,.95),(0,.5,.55)),)]; p.pose("drive"); front_cam(s,540,742,1000,24,"screen" if write else None,u)
 def dash_hell(): still_dash("hell",kmh(75),False,True)
 def dash_dunkel(): still_dash("dunkel",kmh(12),True)
 def phone():
@@ -210,19 +213,23 @@ def phone():
 def ende_manni():
     m,p,d=manni_in(kmh(120),43,1); cabin(m,e=8); p.face("smile"); p.look(lambda t:-.18,lambda t:2,lambda t:5); p.gaze(-4,0); car_cam(m,lambda t:(-.12,.56,1.36),lambda t:(-.33,-.18,1.30),30)
 def ende_uwe():
-    u,p,d=uwe_drive(kmh(12),44,2); cabin(u,(.75,.88,1),7); p.face("panic",amount=.9); p.look(lambda t:-.18,lambda t:0,lambda t:-6); p.gaze(-4,2); car_cam(u,lambda t:(-.14,.54,1.24),lambda t:(-.35,-.18,1.18),30)
+    u,p,d=uwe_drive(kmh(12),44,2); cabin(u,(.75,.88,1),7); p.face("panic",amount=.9); p.look(lambda t:-.18,lambda t:0,lambda t:-6); p.gaze(-4,2); car_cam(u,lambda t:(-.14,.54,1.24),lambda t:(-.35,-.18,1.18),30,shift=.02)
 SHOT_FN={k:v for k,v in globals().items() if (k[:1]=="s" and k[1:3].isdigit() or k in("dash_hell","dash_dunkel","phone","ende_manni","ende_uwe")) and callable(v)}
 HALF={"ende_manni","ende_uwe"}                   # Querformat 1080x960
+def order(n,fps,stufe):
+    """Stufe 0: Kontrollbilder, 1: jedes zweite Bild (15 pro Sekunde), 2: alle."""
+    k=fps//15
+    return [f for f in range(n) if (f%(6*k)==0 or f==n-1 if stufe==0 else f%k==0 if stufe==1 else True)]
 def main():
-    a=argparse.ArgumentParser(); a.add_argument("id"); a.add_argument("--probe"); a.add_argument("--w",type=int,default=576); a.add_argument("--spp",type=int,default=20); a.add_argument("--threads",type=int,default=4); a.add_argument("--out",default="/tmp/claude-0/s/771202273759/scratchpad/render"); a=a.parse_args()
+    a=argparse.ArgumentParser(); a.add_argument("id"); a.add_argument("--probe"); a.add_argument("--w",type=int,default=576); a.add_argument("--spp",type=int,default=8); a.add_argument("--stufe",type=int,default=2); a.add_argument("--threads",type=int,default=4); a.add_argument("--out",default="/tmp/claude-0/s/771202273759/scratchpad/render"); a=a.parse_args()
     _,t0,t1,fps=SH.get(a.id) or (a.id,0,.1,0); S.fps=fps or 30; S.t0=t0; S.n=max(1,round((t1-t0)*fps)) if fps else 1
-    q=time.time(); SHOT_FN[a.id](); settings(a.w,round(a.w*8/9 if a.id in HALF else a.w*16/9),a.spp,True,a.threads); sc=bpy.context.scene; sc.cycles.transparent_max_bounces=64; sc.render.fps=S.fps; b=time.time()-q; os.makedirs(a.out,exist_ok=True)
+    q=time.time(); SHOT_FN[a.id](); settings(a.w,round(a.w*8/9 if a.id in HALF else a.w*16/9),a.spp,True,a.threads); sc=bpy.context.scene; sc.render.fps=S.fps; b=time.time()-q; os.makedirs(a.out,exist_ok=True)
     if a.probe:
         for p in a.probe.split(","):
             f=round(float(p)*(S.n-1)); sc.frame_set(f); sc.render.filepath=f"{a.out}/{a.id}_{p}.png"; q=time.time(); bpy.ops.render.render(write_still=True); print(f"{a.id} Aufbau {b:.1f}s Bild {time.time()-q:.1f}s",flush=True)
         return
     d=f"{a.out}/{a.id}"; os.makedirs(d,exist_ok=True)
-    for f in range(S.n):
+    for f in order(S.n,fps,a.stufe):
         fp=f"{d}/{f:04d}.png"
         if os.path.exists(fp): continue
         sc.frame_set(f); sc.render.filepath=fp+".tmp.png"; bpy.ops.render.render(write_still=True); os.replace(fp+".tmp.png",fp)

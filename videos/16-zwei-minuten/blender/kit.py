@@ -37,6 +37,10 @@ class Car:
             a.append(ang)
         for w in s.wheels:
             for f,v in zip(frames(),a): w.rotation_euler[0]=v; w.keyframe_insert("rotation_euler",index=0,frame=f)
+def warm(n,hue=.482):
+    """Gelb etwas Richtung Orange drehen, sonst wirkt es unter dem tuerkisen Himmel gruenlich."""
+    nt=bpy.data.materials[n].node_tree; p=next(q for q in nt.nodes if q.type=="BSDF_PRINCIPLED"); s=p.inputs["Base Color"]
+    if s.is_linked: q=s.links[0].from_socket; h=nt.nodes.new("ShaderNodeHueSaturation"); h.inputs["Hue"].default_value=hue; nt.links.new(q,h.inputs["Color"]); nt.links.new(h.outputs[0],s)
 def load(name):
     """Holt die Sammlung aus <name>.blend, sonst ein Platzhalter mit den richtigen Massen."""
     p=os.path.join(HERE,name+".blend")
@@ -44,6 +48,7 @@ def load(name):
     if os.path.exists(p):
         with bpy.data.libraries.load(p,link=False) as (src,dst): dst.collections=[c for c in src.collections if c==name]
         c=dst.collections[0]; bpy.context.scene.collection.children.link(c); root=bpy.data.objects[name+"_root"]
+        if name=="minicar": warm("minicar_paint")
         return Car(name,root,[o for o in c.all_objects if o.name.startswith(name+"_wheel_")])
     c=col(name); root=empty(name+"_root",c); L,W,Hh,cl={"uber":(4.78,1.86,1.44,(.01,.01,.012)),"minicar":(4.32,1.74,1.66,(.85,.50,.02)),"sport":(4.4,1.8,1.3,(.5,.5,.52))}[name]
     m=mat(name+"_ph",cl,.15); 

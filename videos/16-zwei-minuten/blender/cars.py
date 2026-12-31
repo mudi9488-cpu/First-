@@ -1400,7 +1400,7 @@ def minicar_interior(ctx, S, D, B):
     a.add(np.concatenate([top_, bot_]), f + [[i + len(V) for i in t_[::-1]] for t_ in f] +
           [(i, i + len(V), (i + 1) % k + len(V), (i + 1) % k) for i in range(k)], 0)
     pipe(a, [(0, 0, 0), (0, 0, -L_ - .004)], .0009, 5, mat=1)
-    ctx.obj('airfreshener', a, [pbr('minicar_airfreshener', (.02, .34, .06), .6), pbr('minicar_string', (.7, .68, .6), .8)], 30,
+    ctx.obj('airfreshener', a, [pbr('minicar_airfreshener', (.012, .085, .024), .85, spec=.2), pbr('minicar_string', (.7, .68, .6), .8)], 30,
             loc=tuple(mp + [.018, .0, -.030]), rot=(0, 0, math.radians(12)))
 
     # ---- door cards with window cranks
