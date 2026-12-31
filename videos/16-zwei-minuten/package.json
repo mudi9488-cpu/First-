@@ -1,0 +1,9 @@
+{
+  "name": "16-zwei-minuten",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "npx --yes hyperframes@0.10.84 check",
+    "render": "npx --yes hyperframes@0.10.84 render"
+  }
+}
