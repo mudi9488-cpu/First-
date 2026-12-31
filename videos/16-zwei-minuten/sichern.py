@@ -1,5 +1,6 @@
 """Sichert fertige Einstellungen klein (Rechengroesse 576x1024) nach assets/sicherung/ und holt sie in einer neuen Sitzung zurueck.
 python3 sichern.py            neue oder feinere Clips sichern
+python3 sichern.py --alle     alles neu sichern
 python3 sichern.py --zurueck  fehlende assets/clips/ aus der Sicherung in 1080x1920 wiederherstellen"""
 import glob,os,subprocess,sys
 from story import SHOTS
@@ -12,4 +13,4 @@ for i,_,_,fps in SHOTS:
     if not fps: continue
     if "--zurueck" in sys.argv:
         if zahl(B,i)>zahl(C,i): kopie(B,C,i,"scale=1080:1920:flags=lanczos",17)
-    elif zahl(C,i)>zahl(B,i): kopie(C,B,i,"scale=576:1024:flags=lanczos",18)
+    elif zahl(C,i)>zahl(B,i) or "--alle" in sys.argv and zahl(C,i): kopie(C,B,i,"scale=576:1024:flags=lanczos",18)
