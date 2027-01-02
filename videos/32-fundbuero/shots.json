@@ -1,0 +1,288 @@
+{
+ "titel": "Frau Zwirn, Folge 12: Fundbüro – Drehbuch",
+ "kopf": "Format: Frau Zwirn · Ich-Perspektive, Look „ink“. Erzähler: Stimme aus Folge 1. Beat: 152 BPM, startet bei „Er gehörte dieser Frau“.",
+ "namen": {
+  "erz": "Erzähler",
+  "du": "Du",
+  "zwirn": "Frau Zwirn"
+ },
+ "fuss": "\n**Fakten:** Funde im Wert bis zehn Euro müssen nicht angezeigt werden ([§ 965 BGB](https://www.gesetze-im-internet.de/bgb/__965.html)). Sechs Monate nach der Anzeige gehört die Sache dem Finder, wenn sich bis dahin kein Berechtigter meldet ([§ 973 BGB](https://www.gesetze-im-internet.de/bgb/__973.html)). Die Tafel nennt deshalb „nach der Meldung“.",
+ "shots": [
+  [
+   0.0,
+   0.0,
+   "Regen. Ein Windstoß zerrt an dem lila Schirm mit gelben Punkten.",
+   ""
+  ],
+  [
+   "n01.verloren",
+   0.1,
+   "Standbild in Grau: Der Schirm fliegt davon.",
+   "WUSCH!"
+  ],
+  [
+   "n01.gehörte",
+   -0.12,
+   "Frau Zwirn steht vor dir. Der Beat setzt ein.",
+   ""
+  ],
+  [
+   "n02",
+   -0.06,
+   "Ihr Fundbüro. Die ganze Rückwand ist ein Regal, an ihrem Kleid hängt ein Zettel.",
+   "Nr. 1"
+  ],
+  [
+   "n02.In",
+   -0.1,
+   "Sie zeigt auf das Schild.",
+   "FUNDBÜRO"
+  ],
+  [
+   "n03",
+   -0.08,
+   "Du stehst vor dem Regal.",
+   ""
+  ],
+  [
+   "n03.hört",
+   -0.3,
+   "Der Gang hat kein Ende.",
+   ""
+  ],
+  [
+   "n04",
+   -0.1,
+   "Du wühlst im Regal.",
+   "STUNDE 1"
+  ],
+  [
+   "d1",
+   -0.15,
+   "Du hältst stolz einen Flamingo hoch.",
+   ""
+  ],
+  [
+   "z1",
+   -0.12,
+   "Frau Zwirn urteilt.",
+   ""
+  ],
+  [
+   "n05",
+   -0.12,
+   "Schirme fliegen hinter dir heraus.",
+   "STUNDE 3"
+  ],
+  [
+   "n05.Alle",
+   -0.15,
+   "Alle Schirme springen gleichzeitig auf.",
+   "FLOPP!"
+  ],
+  [
+   "d2",
+   -0.1,
+   "Du steckst zwischen den Schirmen.",
+   ""
+  ],
+  [
+   "z2",
+   -0.15,
+   "Sie steht selbst unter einem offenen Schirm.",
+   ""
+  ],
+  [
+   "n06",
+   -0.1,
+   "Sie hält eine Tafel hoch.",
+   "BIS 10 €"
+  ],
+  [
+   "n06.10",
+   -0.1,
+   "Näher an die Tafel.",
+   "keine Meldepflicht, § 965 BGB"
+  ],
+  [
+   "z3",
+   -0.12,
+   "Sie hält einen Knopf mit Fundzettel hoch.",
+   "2 Cent"
+  ],
+  [
+   "n07",
+   -0.12,
+   "Du wühlst weiter.",
+   "TAG 2"
+  ],
+  [
+   "n07.Gebiss",
+   -0.2,
+   "Im Regal sitzt ein Gebiss mit Augen.",
+   ""
+  ],
+  [
+   "n07.dich",
+   -0.35,
+   "Es springt los.",
+   "KLAPPER"
+  ],
+  [
+   "d3",
+   -0.1,
+   "Es hängt an deiner Nase.",
+   "SCHNAPP!"
+  ],
+  [
+   "z4",
+   -0.15,
+   "Sie hat das Gebiss in der Hand.",
+   ""
+  ],
+  [
+   "n08",
+   -0.1,
+   "Sie hält die nächste Tafel hoch.",
+   "6 MONATE"
+  ],
+  [
+   "n08.gehört",
+   -0.1,
+   "Näher an die Tafel.",
+   "nach der Meldung gehört es dem Finder, § 973 BGB"
+  ],
+  [
+   "n08.Merk",
+   -0.12,
+   "Sie hebt den Finger.",
+   ""
+  ],
+  [
+   "n09",
+   -0.14,
+   "Du tastest dich durchs Dunkle.",
+   "TAG 5"
+  ],
+  [
+   "n09.Lila",
+   -0.15,
+   "Ein lila Schirm glänzt im Regal.",
+   ""
+  ],
+  [
+   "d4",
+   -0.1,
+   "Du jubelst unter dem offenen Schirm, Konfetti.",
+   "GEFUNDEN!"
+  ],
+  [
+   "d4>",
+   0.12,
+   "Stille. Du strahlst noch.",
+   ""
+  ],
+  [
+   "z5",
+   -0.25,
+   "Frau Zwirn urteilt.",
+   ""
+  ],
+  [
+   "z5>",
+   0.1,
+   "Du schaust hoch: weiße Punkte statt gelber.",
+   ""
+  ],
+  [
+   "n10",
+   -0.15,
+   "Dein Kopf sinkt.",
+   ""
+  ],
+  [
+   "n10.Jetzt",
+   -0.12,
+   "Du sitzt im Regal.",
+   "FACH 812, FUNDSACHE Nr. 812"
+  ],
+  [
+   "n11",
+   -0.12,
+   "Dein Blick wandert nach gegenüber.",
+   "FACH 1"
+  ],
+  [
+   "n11.Darin",
+   -0.12,
+   "Dort sitzt Frau Zwirn.",
+   "FUNDSACHE Nr. 1"
+  ],
+  [
+   "n12",
+   -0.2,
+   "Der echte Schirm steht draußen im Regen.",
+   ""
+  ],
+  [
+   "n12.steht",
+   -0.2,
+   "Darunter steht Schaf Nummer 13, ganz trocken.",
+   ""
+  ],
+  [
+   "n13",
+   -0.1,
+   "Frau Zwirn sitzt allein im Fach.",
+   ""
+  ],
+  [
+   "n13.dass",
+   -0.1,
+   "Näher: Sie schaut nach unten.",
+   ""
+  ],
+  [
+   "d5",
+   -0.25,
+   "Du hebst den Finger.",
+   ""
+  ],
+  [
+   "z6",
+   -0.2,
+   "Sie ist überrascht.",
+   ""
+  ],
+  [
+   "d6",
+   -0.15,
+   "Du lächelst.",
+   ""
+  ],
+  [
+   "d6.Den",
+   -0.1,
+   "Ihr eigener Zettel wird hochgehalten.",
+   "FUNDSACHE Nr. 1"
+  ],
+  [
+   "z7",
+   -0.2,
+   "Sie strahlt.",
+   ""
+  ],
+  [
+   "n14",
+   -0.14,
+   "Beide stehen draußen im Regen, der Schirm ist noch zu.",
+   ""
+  ],
+  [
+   "n14>",
+   0.1,
+   "Der Schirm springt auf, das Schaf stellt sich dazu.",
+   "ABGEHOLT!"
+  ]
+ ]
+}

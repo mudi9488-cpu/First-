@@ -1,0 +1,1014 @@
+{
+"n01": {
+"text": "Du hast gerade einen Regenschirm verloren. Er gehörte dieser Frau.",
+"dur": 3.87,
+"words": [
+[
+"Du",
+0,
+0.09
+],
+[
+"hast",
+0.09,
+0.29
+],
+[
+"gerade",
+0.38,
+0.61
+],
+[
+"einen",
+0.61,
+0.87
+],
+[
+"Regenschirm",
+0.87,
+1.49
+],
+[
+"verloren.",
+1.49,
+1.99
+],
+[
+"Er",
+2.5,
+2.63
+],
+[
+"gehörte",
+2.64,
+2.99
+],
+[
+"dieser",
+3.0,
+3.27
+],
+[
+"Frau.",
+3.27,
+3.69
+]
+]
+},
+"n02": {
+"text": "Also suchst du ihn. In ihrem Fundbüro.",
+"dur": 2.92,
+"words": [
+[
+"Also",
+0.04,
+0.4
+],
+[
+"suchst",
+0.4,
+0.9
+],
+[
+"du",
+0.91,
+1.02
+],
+[
+"ihn.",
+1.02,
+1.22
+],
+[
+"In",
+1.76,
+1.86
+],
+[
+"ihrem",
+1.86,
+2.08
+],
+[
+"Fundbüro.",
+2.47,
+2.74
+]
+]
+},
+"n03": {
+"text": "Es gibt dort nur ein einziges Regal. Es hört nur nicht auf.",
+"dur": 3.82,
+"words": [
+[
+"Es",
+0.04,
+0.13
+],
+[
+"gibt",
+0.14,
+0.33
+],
+[
+"dort",
+0.34,
+0.51
+],
+[
+"nur",
+0.57,
+0.67
+],
+[
+"ein",
+0.67,
+0.83
+],
+[
+"einziges",
+0.99,
+1.39
+],
+[
+"Regal.",
+1.4,
+1.95
+],
+[
+"Es",
+2.42,
+2.53
+],
+[
+"hört",
+2.53,
+2.71
+],
+[
+"nur",
+2.72,
+3.01
+],
+[
+"nicht",
+3.01,
+3.21
+],
+[
+"auf.",
+3.22,
+3.57
+]
+]
+},
+"n04": {
+"text": "Stunde eins. Du findest einen Schirm.",
+"dur": 2.81,
+"words": [
+[
+"Stunde",
+0.06,
+0.32
+],
+[
+"eins.",
+0.33,
+0.72
+],
+[
+"Du",
+1.46,
+1.5
+],
+[
+"findest",
+1.51,
+1.98
+],
+[
+"einen",
+1.99,
+2.22
+],
+[
+"Schirm.",
+2.22,
+2.7
+]
+]
+},
+"n05": {
+"text": "Stunde drei. Du findest zwölf Schirme. Alle gehen auf.",
+"dur": 4.38,
+"words": [
+[
+"Stunde",
+0.03,
+0.26
+],
+[
+"drei.",
+0.26,
+0.74
+],
+[
+"Du",
+1.33,
+1.4
+],
+[
+"findest",
+1.4,
+1.76
+],
+[
+"zwölf",
+1.9,
+2.38
+],
+[
+"Schirme.",
+2.38,
+2.8
+],
+[
+"Alle",
+3.26,
+3.48
+],
+[
+"gehen",
+3.48,
+3.8
+],
+[
+"auf.",
+3.81,
+4.18
+]
+]
+},
+"n06": {
+"text": "In Deutschland muss man Funde bis 10 Euro nicht melden.",
+"dur": 3.37,
+"words": [
+[
+"In",
+0.04,
+0.14
+],
+[
+"Deutschland",
+0.14,
+0.46
+],
+[
+"muss",
+0.47,
+0.88
+],
+[
+"man",
+0.89,
+1.08
+],
+[
+"Funde",
+1.08,
+1.42
+],
+[
+"bis",
+1.42,
+1.66
+],
+[
+"10",
+1.67,
+2.0
+],
+[
+"Euro",
+2.01,
+2.42
+],
+[
+"nicht",
+2.42,
+2.74
+],
+[
+"melden.",
+2.85,
+3.18
+]
+]
+},
+"n07": {
+"text": "Tag zwei. Du findest ein Gebiss. Es findet dich auch.",
+"dur": 4.06,
+"words": [
+[
+"Tag",
+0.04,
+0.19
+],
+[
+"zwei.",
+0.2,
+0.63
+],
+[
+"Du",
+1.34,
+1.41
+],
+[
+"findest",
+1.41,
+1.77
+],
+[
+"ein",
+1.78,
+1.97
+],
+[
+"Gebiss.",
+1.98,
+2.43
+],
+[
+"Es",
+2.98,
+3.13
+],
+[
+"findet",
+3.13,
+3.39
+],
+[
+"dich",
+3.51,
+3.61
+],
+[
+"auch.",
+3.61,
+3.99
+]
+]
+},
+"n08": {
+"text": "Nach sechs Monaten gehört ein Fund dem Finder. Merk dir das.",
+"dur": 3.84,
+"words": [
+[
+"Nach",
+0.04,
+0.18
+],
+[
+"sechs",
+0.19,
+0.48
+],
+[
+"Monaten",
+0.49,
+0.94
+],
+[
+"gehört",
+0.95,
+1.38
+],
+[
+"ein",
+1.39,
+1.62
+],
+[
+"Fund",
+1.62,
+1.88
+],
+[
+"dem",
+2.11,
+2.2
+],
+[
+"Finder.",
+2.2,
+2.66
+],
+[
+"Merk",
+3.1,
+3.32
+],
+[
+"dir",
+3.33,
+3.44
+],
+[
+"das.",
+3.45,
+3.7
+]
+]
+},
+"n09": {
+"text": "Tag fünf. Ganz hinten. Lila, mit Punkten.",
+"dur": 3.61,
+"words": [
+[
+"Tag",
+0.04,
+0.2
+],
+[
+"fünf.",
+0.21,
+0.66
+],
+[
+"Ganz",
+1.3,
+1.42
+],
+[
+"hinten.",
+1.42,
+1.86
+],
+[
+"Lila,",
+2.36,
+2.66
+],
+[
+"mit",
+2.95,
+3.02
+],
+[
+"Punkten.",
+3.02,
+3.46
+]
+]
+},
+"n10": {
+"text": "Da brichst du. Jetzt bist du selbst eine Fundsache.",
+"dur": 3.21,
+"words": [
+[
+"Da",
+0.04,
+0.17
+],
+[
+"brichst",
+0.18,
+0.63
+],
+[
+"du.",
+0.64,
+0.77
+],
+[
+"Jetzt",
+1.26,
+1.49
+],
+[
+"bist",
+1.64,
+1.71
+],
+[
+"du",
+1.71,
+1.91
+],
+[
+"selbst",
+1.92,
+2.19
+],
+[
+"eine",
+2.19,
+2.47
+],
+[
+"Fundsache.",
+2.48,
+2.97
+]
+]
+},
+"n11": {
+"text": "Und gegenüber siehst du Fach Nummer eins. Darin sitzt Frau Zwirn.",
+"dur": 4.08,
+"words": [
+[
+"Und",
+0.04,
+0.13
+],
+[
+"gegenüber",
+0.14,
+0.65
+],
+[
+"siehst",
+0.65,
+1.11
+],
+[
+"du",
+1.12,
+1.27
+],
+[
+"Fach",
+1.27,
+1.47
+],
+[
+"Nummer",
+1.48,
+1.71
+],
+[
+"eins.",
+1.72,
+2.09
+],
+[
+"Darin",
+2.61,
+2.95
+],
+[
+"sitzt",
+2.95,
+3.19
+],
+[
+"Frau",
+3.2,
+3.45
+],
+[
+"Zwirn.",
+3.46,
+3.99
+]
+]
+},
+"n12": {
+"text": "Ach, und der Schirm? Dem geht's blendend. Er steht im Regen.",
+"dur": 3.8,
+"words": [
+[
+"Ach,",
+0.04,
+0.22
+],
+[
+"und",
+0.46,
+0.58
+],
+[
+"der",
+0.58,
+0.72
+],
+[
+"Schirm?",
+0.72,
+1.02
+],
+[
+"Dem",
+1.5,
+1.6
+],
+[
+"geht's",
+1.61,
+1.96
+],
+[
+"blendend.",
+2.35,
+2.5
+],
+[
+"Er",
+2.86,
+2.96
+],
+[
+"steht",
+2.97,
+3.12
+],
+[
+"im",
+3.13,
+3.32
+],
+[
+"Regen.",
+3.32,
+3.68
+]
+]
+},
+"n13": {
+"text": "Frau Zwirn wollte nur, dass sie mal jemand abholt.",
+"dur": 2.78,
+"words": [
+[
+"Frau",
+0.04,
+0.18
+],
+[
+"Zwirn",
+0.18,
+0.66
+],
+[
+"wollte",
+0.66,
+0.86
+],
+[
+"nur,",
+0.86,
+1.22
+],
+[
+"dass",
+1.39,
+1.5
+],
+[
+"sie",
+1.5,
+1.64
+],
+[
+"mal",
+1.64,
+1.8
+],
+[
+"jemand",
+1.8,
+2.04
+],
+[
+"abholt.",
+2.05,
+2.6
+]
+]
+},
+"n14": {
+"text": "Draußen regnet es. Ein Schirm reicht.",
+"dur": 2.67,
+"words": [
+[
+"Draußen",
+0.04,
+0.43
+],
+[
+"regnet",
+0.44,
+0.83
+],
+[
+"es.",
+0.84,
+1.01
+],
+[
+"Ein",
+1.48,
+1.69
+],
+[
+"Schirm",
+1.69,
+2.01
+],
+[
+"reicht.",
+2.01,
+2.33
+]
+]
+},
+"d1": {
+"text": "Ist das der hier?",
+"dur": 1.24,
+"words": [
+[
+"Ist",
+0.04,
+0.15
+],
+[
+"das",
+0.15,
+0.35
+],
+[
+"der",
+0.49,
+0.61
+],
+[
+"hier?",
+0.61,
+0.93
+]
+]
+},
+"d2": {
+"text": "Hilfe!",
+"dur": 0.92,
+"words": [
+[
+"Hilfe!",
+0.04,
+0.46
+]
+]
+},
+"d3": {
+"text": "Aua!",
+"dur": 0.9,
+"words": [
+[
+"Aua!",
+0.04,
+0.44
+]
+]
+},
+"d4": {
+"text": "Das ist er! Gefunden!",
+"dur": 1.89,
+"words": [
+[
+"Das",
+0.04,
+0.17
+],
+[
+"ist",
+0.17,
+0.43
+],
+[
+"er!",
+0.44,
+0.67
+],
+[
+"Gefunden!",
+0.98,
+1.47
+]
+]
+},
+"d5": {
+"text": "Ich möchte was abholen.",
+"dur": 1.39,
+"words": [
+[
+"Ich",
+0.04,
+0.2
+],
+[
+"möchte",
+0.21,
+0.44
+],
+[
+"was",
+0.45,
+0.66
+],
+[
+"abholen.",
+0.66,
+1.36
+]
+]
+},
+"d6": {
+"text": "Ja. Den hier.",
+"dur": 1.67,
+"words": [
+[
+"Ja.",
+0.0,
+0.37
+],
+[
+"Den",
+1.05,
+1.19
+],
+[
+"hier.",
+1.19,
+1.45
+]
+]
+},
+"z1": {
+"text": "Das ist ein Flamingo.",
+"dur": 1.48,
+"words": [
+[
+"Das",
+0.01,
+0.2
+],
+[
+"ist",
+0.2,
+0.44
+],
+[
+"ein",
+0.45,
+0.64
+],
+[
+"Flamingo.",
+0.64,
+1.36
+]
+]
+},
+"z2": {
+"text": "Drinnen aufspannen bringt Unglück.",
+"dur": 2.34,
+"words": [
+[
+"Drinnen",
+0.04,
+0.37
+],
+[
+"aufspannen",
+0.37,
+1.11
+],
+[
+"bringt",
+1.12,
+1.53
+],
+[
+"Unglück.",
+1.53,
+2.17
+]
+]
+},
+"z3": {
+"text": "Ich melde alles.",
+"dur": 1.32,
+"words": [
+[
+"Ich",
+0.04,
+0.17
+],
+[
+"melde",
+0.17,
+0.53
+],
+[
+"alles.",
+0.69,
+0.95
+]
+]
+},
+"z4": {
+"text": "Das gehört Ihnen nicht.",
+"dur": 1.47,
+"words": [
+[
+"Das",
+0.04,
+0.19
+],
+[
+"gehört",
+0.2,
+0.55
+],
+[
+"Ihnen",
+0.56,
+0.83
+],
+[
+"nicht.",
+0.83,
+1.21
+]
+]
+},
+"z5": {
+"text": "Falsche Punkte.",
+"dur": 1.19,
+"words": [
+[
+"Falsche",
+0.01,
+0.5
+],
+[
+"Punkte.",
+0.51,
+0.9
+]
+]
+},
+"z6": {
+"text": "Haben Sie einen Zettel?",
+"dur": 1.37,
+"words": [
+[
+"Haben",
+0.04,
+0.26
+],
+[
+"Sie",
+0.26,
+0.46
+],
+[
+"einen",
+0.46,
+0.68
+],
+[
+"Zettel?",
+0.69,
+1.2
+]
+]
+},
+"z7": {
+"text": "Das wurde auch Zeit.",
+"dur": 1.44,
+"words": [
+[
+"Das",
+0.04,
+0.24
+],
+[
+"wurde",
+0.24,
+0.5
+],
+[
+"auch",
+0.5,
+0.7
+],
+[
+"Zeit.",
+0.71,
+1.06
+]
+]
+}
+}
